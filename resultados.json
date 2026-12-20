@@ -1,18 +1,33 @@
 {
- "actualizado": "2026-12-20T09:57:00.796333-03:00",
+ "actualizado": "2026-12-20T10:02:32.638950-03:00",
  "activas_revisadas": 4110,
  "prueba_bases": [
   {
    "codigo": "542429-14-LE26",
    "pasos": [
-    "ficha: HTTP 200, 215353 bytes, título: Ficha Licitación",
-    "adjuntos: HTTP 200, 5586 bytes, url final: https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=sBXJrH33f9tVcvWsVBo%2fnww3pI6jfCt1m",
+    "ficha: HTTP 200, 215347 bytes, título: Ficha Licitación",
+    "postback ficha: HTTP 200, 215390 bytes",
+    "adjuntos: HTTP 200, 5583 bytes, url final: https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=Qh9PKl9X1QW8wn7WKMmfyt%2f4LqXATP082",
     "botones de descarga: 0; filas con archivos: 0"
    ],
    "archivos": [],
-   "enlace_enc": "../Attachment/ViewAttachment.aspx?enc=sBXJrH33f9tVcvWsVBo%2fnww3pI6jfCt1mwKJ5NoMK0BFaacgKuWdzIvvqVvDRb0HpIW9P5DeeS7KcH7kTAx5g4CIvbBY6S3sxlV6H6Yf3iCUrhKSHdkAknVfRowgbYCDry4V4F4Sq%2bgJR46IN21Y3d%2fPR5OI",
-   "muestra_adjuntos": " <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" > <head id=\"Head1\"><title> Ver anexos </title><link id=\"lnkStyleSheet\" href=\"../../Includes/styles/ChileCompra.css\" type=\"text/css\" rel=\"stylesheet\" /> <!-- Global Site Tag (gtag.js) - Google Analytics --> </head> <body> <form name=\"form1\" method=\"post\" action=\"./ViewAttachment.aspx?enc=sBXJrH33f9tVcvWsVBo%2fnww3pI6jfCt1mwKJ5NoMK0BFaacgKuWdzIvvqVvDRb0HpIW9P5DeeS7KcH7kTAx5g4CIvbBY6S3sxlV6H6Yf3iCUrhKSHdkAknVfRowgbYCDry4V4F4Sq%2bgJR46IN21Y3d%2fPR5OINae2DiWkvV1aOYeNlcHCaCcSbgh9neZMLAPYmG0E%2fM0TwcYHSP%2bDv68xXCftdWU1Xo7ZTAzpC4aAqJw4Vq9V70DHDUihrcHzs4oLbWpK9wHBqX5Ru9rExNd%2b6I%2bUSOBwhcSnu7XkrDv6y3C%2bGK7CpiUcYT19Wn%2f6fPNo\" id=\"form1\"> <div> <input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"/wEPDwUKLTg5Mjk2MTgzNWRkGQ8slOgFL5EJZgy13Ww3aFVinjM=\" /> </div> <div> <input type=\"hidden\" name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\" value=\"B3D4C169\" /> </div> </form> </body> </html> ",
-   "contexto_ficha": " <div class=\"caja_iconos02\"> <div id=\"alerta\"></div> <div class=\"iconos00\"> <input type=\"image\" name=\"imgAdjuntos\" id=\"imgAdjuntos\" src=\"../../Includes/images/FichaLight/iconos_licitacion/ic-21.png\" onclick=\"open(&#39;../Attachment/ViewAttachment.aspx?enc=sBXJrH33f9tVcvWsVBo%2fnww3pI6jfCt1mwKJ5NoMK0BFaacgKuWdzIvvqVvDRb0HpIW9P5DeeS7KcH7kTAx5g4CIvbBY6S3sxlV6H6Yf3iCUrhKSHdkAknVfRowgbYCDry4V4F4Sq%2bgJR46IN21Y3d%2fPR5OINae2DiWkvV1aOYeNlcHCaCcSbgh9neZMLAPYmG0E%2fM0TwcYHSP%2bDv68xXCftdWU1Xo7ZTAzpC4aAqJw4Vq9V70DHDUihrcHz",
+   "enlace_enc": "../Attachment/ViewAttachment.aspx?enc=Qh9PKl9X1QW8wn7WKMmfyt%2f4LqXATP082HMttyVbvBJMlEAgIyFWvGFwgT5ctEXqJ3Ro4urkD7S8Ij8nZddMkSnSnJttkEIicoG0tVagihobE4%2f4qVmeuojfTab3X87vwMsa%2bToxrYblfNPV7JWx%2fQY%2f",
+   "muestra_adjuntos": " <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" > <head id=\"Head1\"><title> Ver anexos </title><link id=\"lnkStyleSheet\" href=\"../../Includes/styles/ChileCompra.css\" type=\"text/css\" rel=\"stylesheet\" /> <!-- Global Site Tag (gtag.js) - Google Analytics --> </head> <body> <form name=\"form1\" method=\"post\" action=\"./ViewAttachment.aspx?enc=Qh9PKl9X1QW8wn7WKMmfyt%2f4LqXATP082HMttyVbvBJMlEAgIyFWvGFwgT5ctEXqJ3Ro4urkD7S8Ij8nZddMkSnSnJttkEIicoG0tVagihobE4%2f4qVmeuojfTab3X87vwMsa%2bToxrYblfNPV7JWx%2fQY%2fMMHB1m85VsLoFuvNwzsubtcJxTPZz2MbQGEXwfaR5O51unhgc3LQsG918Vkk2db5Fom8iFIFhnJOfd4fLvISVwSzefjYBK2eB%2fOygeo%2bLEAbtbNzUzFS9kcIGtds7b1b2hnp86HObt%2f60q4v9wLM3lh7fkiPXQOSR0PiMWZF\" id=\"form1\"> <div> <input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"/wEPDwUKLTg5Mjk2MTgzNWRkGQ8slOgFL5EJZgy13Ww3aFVinjM=\" /> </div> <div> <input type=\"hidden\" name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\" value=\"B3D4C169\" /> </div> </form> </body> </html> ",
+   "contexto_ficha": " <div class=\"caja_iconos02\"> <div id=\"alerta\"></div> <div class=\"iconos00\"> <input type=\"image\" name=\"imgAdjuntos\" id=\"imgAdjuntos\" src=\"../../Includes/images/FichaLight/iconos_licitacion/ic-21.png\" onclick=\"open(&#39;../Attachment/ViewAttachment.aspx?enc=Qh9PKl9X1QW8wn7WKMmfyt%2f4LqXATP082HMttyVbvBJMlEAgIyFWvGFwgT5ctEXqJ3Ro4urkD7S8Ij8nZddMkSnSnJttkEIicoG0tVagihobE4%2f4qVmeuojfTab3X87vwMsa%2bToxrYblfNPV7JWx%2fQY%2fMMHB1m85VsLoFuvNwzsubtcJxTPZz2MbQGEXwfaR5O51unhgc3LQsG918Vkk2db5Fom8iFIFhnJOfd4fLvISVwSzefjYBK2eB%2f",
+   "filas": []
+  },
+  {
+   "codigo": "2591-228-LE26",
+   "pasos": [
+    "ficha: HTTP 200, 260839 bytes, título: Ficha Licitación",
+    "postback ficha: HTTP 200, 260833 bytes",
+    "adjuntos: HTTP 200, 5585 bytes, url final: https://www.mercadopublico.cl/Procurement/Modules/Attachment/ViewAttachment.aspx?enc=5nTnhC7QaCl%2blHPdJDWv0u0MqvG9GMDNk",
+    "botones de descarga: 0; filas con archivos: 0"
+   ],
+   "archivos": [],
+   "enlace_enc": "../Attachment/ViewAttachment.aspx?enc=5nTnhC7QaCl%2blHPdJDWv0u0MqvG9GMDNko%2bxIItrryEqreIeHr4j49%2bWXFpUDcXJ0ahorzqOcDb4RhRtjvc0JuoXP0i8WuKW%2b7U5vRttph3fzMF883VBtMOR4W2OeEEbAK98kWGNTOoLQLa47QRt%2fS%2",
+   "muestra_adjuntos": " <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" > <head id=\"Head1\"><title> Ver anexos </title><link id=\"lnkStyleSheet\" href=\"../../Includes/styles/ChileCompra.css\" type=\"text/css\" rel=\"stylesheet\" /> <!-- Global Site Tag (gtag.js) - Google Analytics --> </head> <body> <form name=\"form1\" method=\"post\" action=\"./ViewAttachment.aspx?enc=5nTnhC7QaCl%2blHPdJDWv0u0MqvG9GMDNko%2bxIItrryEqreIeHr4j49%2bWXFpUDcXJ0ahorzqOcDb4RhRtjvc0JuoXP0i8WuKW%2b7U5vRttph3fzMF883VBtMOR4W2OeEEbAK98kWGNTOoLQLa47QRt%2fS%2bC7gyFlbmNQq9I9j9SN5Dt7NV6lXpov1R2UREvLGfoogZ1NN4%2bZO03PpxiXcI4bT9Q29mxl8UKmtJF7%2bvUyTFQL1DuBa%2bBLoUgQGpSHkT0Hj2ydJXovlNwxCDXET19ys8yRebsgFypFbyysymVfxaQWq5H66h1hZCKZDvsWMep\" id=\"form1\"> <div> <input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"/wEPDwUKLTg5Mjk2MTgzNWRkGQ8slOgFL5EJZgy13Ww3aFVinjM=\" /> </div> <div> <input type=\"hidden\" name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\" value=\"B3D4C169\" /> </div> </form> </body> </html> ",
+   "contexto_ficha": " <div class=\"caja_iconos02\"> <div id=\"alerta\"></div> <div class=\"iconos00\"> <input type=\"image\" name=\"imgAdjuntos\" id=\"imgAdjuntos\" src=\"../../Includes/images/FichaLight/iconos_licitacion/ic-21.png\" onclick=\"open(&#39;../Attachment/ViewAttachment.aspx?enc=5nTnhC7QaCl%2blHPdJDWv0u0MqvG9GMDNko%2bxIItrryEqreIeHr4j49%2bWXFpUDcXJ0ahorzqOcDb4RhRtjvc0JuoXP0i8WuKW%2b7U5vRttph3fzMF883VBtMOR4W2OeEEbAK98kWGNTOoLQLa47QRt%2fS%2bC7gyFlbmNQq9I9j9SN5Dt7NV6lXpov1R2UREvLGfoogZ1NN4%2bZO03PpxiXcI4bT9Q29mxl8UKmtJF7%2bvUyTFQL1DuBa%2bB",
    "filas": []
   }
  ],
