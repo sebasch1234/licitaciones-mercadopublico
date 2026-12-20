@@ -53,6 +53,10 @@ EXCLUIR = [
     r"juridic", r"abogad", r"legal", r"cobranza", r"publicidad", r"difusion", r"evento",
     r"asesoria a la inspeccion fiscal", r"inspeccion fiscal", r"vialidad", r"puente", r"camino",
     r"agua potable", r"aguas lluvias", r"alcantarillado", r"electric", r"pladeco", r"plan de desarrollo comunal",
+    r"pacientes", r"radiolog", r"litiasis", r"colangio", r"personal para", r"sistemas? electronicos?",
+    r"zonificacion", r"tarifari", r"tuberculosis", r"bovin", r"ingenier(o|ia) (civil|constructor)",
+    r"comunicacion", r"marketing", r"propiedad intelectual", r"oficinas", r"edificio", r"conservacion",
+    r"\bvias\b", r"revisor independiente", r"conectividad", r"explotacion sexual", r"programas? especializados?",
 ]
 # Seguimiento especial: el SLEP de Chiloé revocó su levantamiento de procesos (1393093-126-LE26).
 VIGILAR_PREFIJOS = {"1393093-": "SLEP Chiloé (revocó su levantamiento de procesos en nov-2026)"}
