@@ -5,8 +5,8 @@ Usa los mismos botones que una persona en la ficha pública:
   2. Adjuntos ingresados por el comprador: página ViewAttachmentLC.aspx (o ViewAttachment.aspx en
      fichas antiguas), un botón «Ver» por archivo.
   3. Antecedentes para incluir en la oferta: páginas VerAntecedentes.aspx.
-Pide los archivos de a uno, con pausas, y se detiene si el portal muestra un CAPTCHA o
-"Acceso denegado". No usa ninguna clave.
+Pide los archivos de a uno, con pausas, nunca usa «Descargar seleccionados» y se detiene si el
+portal muestra un CAPTCHA o "Acceso denegado" en lugar de los archivos. No usa ninguna clave.
 """
 import html
 import http.cookiejar
@@ -48,13 +48,19 @@ class Sesion:
                 cabeceras, final = dict(r.headers), r.geturl()
         finally:
             self.ultima = time.time()
-        if cuerpo[:4] != b"%PDF":
-            texto = cuerpo[:300000].decode("utf-8", "ignore").lower()
-            if "captcha" in texto:
-                raise Bloqueo("el portal pidió CAPTCHA")
-            if "acceso denegado" in texto or "robot.png" in texto:
-                raise Bloqueo("el portal respondió Acceso denegado")
         return cuerpo, cabeceras, final
+
+
+def _bloqueo(cuerpo):
+    """Devuelve el motivo si la respuesta es una página de bloqueo (y no trae archivos)."""
+    if cuerpo[:4] == b"%PDF":
+        return None
+    texto = cuerpo[:300000].decode("utf-8", "ignore").lower()
+    if "acceso denegado" in texto or "robot.png" in texto:
+        return "el portal respondió Acceso denegado"
+    if "captcha" in texto:
+        return "el portal pidió CAPTCHA"
+    return None
 
 
 def _ocultos(pagina):
@@ -142,6 +148,8 @@ def descargar(codigo, carpeta="bases"):
     url_ficha = FICHA.format(codigo)
     try:
         cuerpo, _, final = s.pedir(url_ficha)
+        if _bloqueo(cuerpo) and FICHA.format(codigo).split("?")[0] not in final:
+            raise Bloqueo(_bloqueo(cuerpo))
         ficha = cuerpo.decode("utf-8", "replace")
         resumen["ficha_bytes"] = len(cuerpo)
         if codigo.upper() not in ficha.upper():
@@ -172,8 +180,12 @@ def descargar(codigo, carpeta="bases"):
             c, _, url_pag = s.pedir(url, referer=final)
             pagina = c.decode("utf-8", "replace")
             filas = _filas(pagina)
+            resumen.setdefault("paginas", []).append({"origen": origen, "bytes": len(c), "filas": len(filas),
+                                                      "menciona_captcha": "captcha" in pagina.lower()})
+            if not filas and _bloqueo(c):
+                raise Bloqueo(_bloqueo(c))
             if not filas:
-                resumen["avisos"].append(f"{origen}: página sin archivos ({len(c)} bytes) {url.split('?')[0].rsplit('/',1)[-1]}")
+                resumen["avisos"].append(f"{origen}: página sin archivos ({len(c)} bytes)")
                 continue
             for nombre, boton in filas:
                 if len(resumen["archivos"]) >= MAX_ARCHIVOS:
@@ -185,6 +197,8 @@ def descargar(codigo, carpeta="bases"):
                     continue
                 datos = dict(_ocultos(pagina), **{boton + ".x": "8", boton + ".y": "8"})
                 ca, ha, _ = s.pedir(_accion(pagina, url_pag), datos, referer=url_pag)
+                if "html" in ha.get("Content-Type", "").lower() and _bloqueo(ca):
+                    raise Bloqueo(_bloqueo(ca) + f" al abrir «{nombre}»")
                 if "html" in ha.get("Content-Type", "").lower() and ca[:4] != b"%PDF":
                     resumen["avisos"].append(f"{origen}: «{nombre}» devolvió una página, no un archivo")
                     continue

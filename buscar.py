@@ -3,7 +3,8 @@
 Corre en GitHub Actions. Lee el ticket de la API desde la variable de entorno TICKET_MP
 (guardada como secreto del repositorio) y nunca lo escribe en los resultados.
 Genera resultados.md (para leer), resultados.json (para máquinas) y vistos.json (historial).
-Si existe bases_pedidas.txt, descarga además las bases de esos códigos en bases/<código>/.
+Si existe bases_pedidas.txt, descarga además las bases públicas de esos códigos en bases/<código>/
+(solo con los botones de la ficha; se detiene si el portal muestra CAPTCHA o Acceso denegado).
 """
 import json
 import os
