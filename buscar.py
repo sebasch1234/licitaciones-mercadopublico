@@ -3,8 +3,8 @@
 Corre en GitHub Actions. Lee el ticket de la API desde la variable de entorno TICKET_MP
 (guardada como secreto del repositorio) y nunca lo escribe en los resultados.
 Genera resultados.md (para leer), resultados.json (para máquinas) y vistos.json (historial).
-Si existe bases_pedidas.txt, guarda además el texto de la ficha pública de esos códigos en
-bases/<código>/ficha.txt (los adjuntos del portal piden CAPTCHA y no se intentan).
+Para cada resultado guarda además el texto de su ficha pública en bases/<código>/ficha.txt y un
+resumen de lo que pide en resultados.json (los adjuntos del portal piden CAPTCHA y no se intentan).
 """
 import json
 import os
@@ -206,6 +206,7 @@ def main():
         return (orden.get(c["nivel"], 2), cierre)
     resultados.sort(key=clave)
 
+    leer_fichas(resultados)
     escribir_md(resultados, vigiladas, len(listado), len(candidatas), ahora)
     with open("resultados.json", "w", encoding="utf-8") as fh:
         json.dump({"actualizado": ahora.isoformat(), "activas_revisadas": len(listado),
@@ -257,30 +258,17 @@ def escribir_md(resultados, vigiladas, total, candidatas, ahora):
         fh.write("\n".join(lineas))
 
 
-def bajar_bases():
-    """Guarda la ficha pública de los códigos listados en bases_pedidas.txt (uno por línea)."""
+def leer_fichas(resultados):
+    """Agrega a cada resultado el resumen de su ficha pública (lo que pide la licitación)."""
     import subprocess
-    try:
-        import bases
-        with open("bases_pedidas.txt", encoding="utf-8") as fh:
-            codigos = [l.split("#")[0].strip() for l in fh if l.split("#")[0].strip()]
-    except FileNotFoundError:
-        return
-    for codigo in codigos:
-        resumen_ruta = os.path.join("bases", codigo, "resumen.json")
-        if os.path.exists(resumen_ruta):
-            with open(resumen_ruta, encoding="utf-8") as fh:
-                previo = json.load(fh)
-                if previo.get("archivos") or previo.get("ficha_txt"):
-                    continue  # ya descargadas
-        print(f"Bajando bases de {codigo}...")
-        resumen = bases.descargar(codigo)
-        with open(resumen_ruta, "w", encoding="utf-8") as fh:
-            json.dump(resumen, fh, ensure_ascii=False, indent=1)
-        print(json.dumps(resumen, ensure_ascii=False))
+    import ficha
+    for r in resultados:
+        try:
+            r["ficha"] = ficha.leer_ficha(r["codigo"])
+        except Exception as e:  # una ficha que falla no detiene la corrida
+            r["ficha_error"] = f"{type(e).__name__}: {str(e)[:150]}"
     subprocess.run(["git", "add", "bases"], check=False)
 
 
 if __name__ == "__main__":
     main()
-    bajar_bases()
