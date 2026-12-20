@@ -205,8 +205,16 @@ def main():
     resultados.sort(key=clave)
 
     escribir_md(resultados, vigiladas, len(listado), len(candidatas), ahora)
+    prueba = []
+    try:  # prueba temporal: ¿se pueden descargar las bases desde aquí?
+        import bases
+        for codigo in ("542429-14-LE26", "2591-228-LE26"):
+            prueba.append(bases.descargar(codigo, "bases_descargadas"))
+    except Exception as e:
+        prueba.append({"error": f"{type(e).__name__}: {e}"})
     with open("resultados.json", "w", encoding="utf-8") as fh:
         json.dump({"actualizado": ahora.isoformat(), "activas_revisadas": len(listado),
+                   "prueba_bases": prueba,
                    "resultados": resultados, "vigiladas": vigiladas}, fh, ensure_ascii=False, indent=1)
     with open("vistos.json", "w", encoding="utf-8") as fh:
         json.dump(vistos, fh, ensure_ascii=False, indent=0, sort_keys=True)
