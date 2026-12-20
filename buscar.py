@@ -57,6 +57,7 @@ EXCLUIR = [
     r"zonificacion", r"tarifari", r"tuberculosis", r"bovin", r"ingenier(o|ia) (civil|constructor)",
     r"comunicacion", r"marketing", r"propiedad intelectual", r"oficinas", r"edificio", r"conservacion",
     r"\bvias\b", r"revisor independiente", r"conectividad", r"explotacion sexual", r"programas? especializados?",
+    r"\barq\b", r"disenos", r"reposicion", r"servidor", r"expediente tecnico", r"iniciativas? de inversion", r"contable",
 ]
 # Seguimiento especial: el SLEP de Chiloé revocó su levantamiento de procesos (1393093-126-LE26).
 VIGILAR_PREFIJOS = {"1393093-": "SLEP Chiloé (revocó su levantamiento de procesos en nov-2026)"}
