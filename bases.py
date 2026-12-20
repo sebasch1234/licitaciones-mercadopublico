@@ -63,6 +63,16 @@ def descargar(codigo, carpeta):
             diag["muestra"] = pagina[:400]
             return diag
         url_adj = urllib.parse.urljoin(BASE, "../Attachment/ViewAttachment.aspx?enc=" + m.group(1))
+        # el navegador, al tocar el ícono, también envía el formulario de la ficha (postback);
+        # eso deja en la sesión qué adjuntos mostrar
+        datos = _ocultos(pagina_ficha)
+        datos["imgAdjuntos.x"] = "10"
+        datos["imgAdjuntos.y"] = "10"
+        try:
+            st0, _, c0, _ = _leer(op, url_ficha, urllib.parse.urlencode(datos).encode(), referer=url_ficha)
+            diag["pasos"].append(f"postback ficha: HTTP {st0}, {len(c0)} bytes")
+        except Exception as e:
+            diag["pasos"].append(f"postback ficha falló: {type(e).__name__}: {str(e)[:120]}")
         st, hd, cuerpo, final = _leer(op, url_adj, referer=url_ficha)
         pagina = cuerpo.decode("utf-8", "replace")
         diag["pasos"].append(f"adjuntos: HTTP {st}, {len(cuerpo)} bytes, url final: {final[:120]}")
