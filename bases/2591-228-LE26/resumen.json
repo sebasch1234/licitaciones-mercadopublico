@@ -3,15 +3,11 @@
  "archivos": [],
  "avisos": [
   "la ficha no tiene botón «Descarga bases» (las bases deben venir como adjunto)",
-  "detenido: el portal pidió CAPTCHA"
+  "adjuntos no solicitados: el portal los protege con CAPTCHA"
  ],
- "ficha_bytes": 260853,
- "paginas": [
-  {
-   "origen": "adjunto",
-   "bytes": 5598,
-   "filas": 0,
-   "menciona_captcha": true
-  }
+ "ficha_bytes": 260844,
+ "ficha_txt": "bases/2591-228-LE26/ficha.txt",
+ "correos": [
+  "director.daf@impa.gob.cl"
  ]
 }

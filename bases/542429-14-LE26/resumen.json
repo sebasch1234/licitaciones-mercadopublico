@@ -3,15 +3,11 @@
  "archivos": [],
  "avisos": [
   "la ficha no tiene botón «Descarga bases» (las bases deben venir como adjunto)",
-  "detenido: el portal pidió CAPTCHA"
+  "adjuntos no solicitados: el portal los protege con CAPTCHA"
  ],
- "ficha_bytes": 215356,
- "paginas": [
-  {
-   "origen": "adjunto",
-   "bytes": 5590,
-   "filas": 0,
-   "menciona_captcha": true
-  }
+ "ficha_bytes": 215357,
+ "ficha_txt": "bases/542429-14-LE26/ficha.txt",
+ "correos": [
+  "yblanco@atta.gov.cl"
  ]
 }
