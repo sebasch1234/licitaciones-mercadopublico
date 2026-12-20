@@ -3,6 +3,7 @@
 Corre en GitHub Actions. Lee el ticket de la API desde la variable de entorno TICKET_MP
 (guardada como secreto del repositorio) y nunca lo escribe en los resultados.
 Genera resultados.md (para leer), resultados.json (para máquinas) y vistos.json (historial).
+Si existe bases_pedidas.txt, descarga además las bases de esos códigos en bases/<código>/.
 """
 import json
 import os
@@ -40,7 +41,7 @@ MEDIO = [
     r"diagnostico", r"estudio de (costos|demanda|mercado|tarifas?)", r"asesoria (tecnica )?administrativa",
     r"consultoria", r"asesoria",
 ]
-# Se descarta si el nombre apunta a otra cosa.
+# Se descarta si el nombre o la descripción apunta a otra cosa.
 EXCLUIR = [
     r"\bobras?\b", r"construccion", r"suministro", r"adquisicion", r"compra de", r"arriendo",
     r"mecanica de suelos?", r"topograf", r"arquitect", r"ingenieria de detalle", r"diseno de ingenieria",
@@ -255,5 +256,29 @@ def escribir_md(resultados, vigiladas, total, candidatas, ahora):
         fh.write("\n".join(lineas))
 
 
+def bajar_bases():
+    """Descarga las bases de los códigos listados en bases_pedidas.txt (uno por línea)."""
+    import subprocess
+    try:
+        import bases
+        with open("bases_pedidas.txt", encoding="utf-8") as fh:
+            codigos = [l.split("#")[0].strip() for l in fh if l.split("#")[0].strip()]
+    except FileNotFoundError:
+        return
+    for codigo in codigos:
+        resumen_ruta = os.path.join("bases", codigo, "resumen.json")
+        if os.path.exists(resumen_ruta):
+            with open(resumen_ruta, encoding="utf-8") as fh:
+                if json.load(fh).get("archivos"):
+                    continue  # ya descargadas
+        print(f"Bajando bases de {codigo}...")
+        resumen = bases.descargar(codigo)
+        with open(resumen_ruta, "w", encoding="utf-8") as fh:
+            json.dump(resumen, fh, ensure_ascii=False, indent=1)
+        print(json.dumps(resumen, ensure_ascii=False))
+    subprocess.run(["git", "add", "bases"], check=False)
+
+
 if __name__ == "__main__":
     main()
+    bajar_bases()
