@@ -57,6 +57,7 @@ def descargar(codigo, carpeta):
                              + (re.search(r"<title>(.*?)</title>", pagina, re.S | re.I).group(1).strip()
                                 if re.search(r"<title>", pagina, re.I) else "-"))
         m = re.search(r"(?:\.\./)?Attachment/ViewAttachment\.aspx\?enc=([^'\"&\s]+)", pagina)
+        pagina_ficha, pos = pagina, (m.start() if m else 0)
         if not m:
             diag["pasos"].append("no se encontró el enlace a adjuntos en la ficha")
             diag["muestra"] = pagina[:400]
@@ -64,7 +65,14 @@ def descargar(codigo, carpeta):
         url_adj = urllib.parse.urljoin(BASE, "../Attachment/ViewAttachment.aspx?enc=" + m.group(1))
         st, hd, cuerpo, final = _leer(op, url_adj, referer=url_ficha)
         pagina = cuerpo.decode("utf-8", "replace")
-        diag["pasos"].append(f"adjuntos: HTTP {st}, {len(cuerpo)} bytes")
+        diag["pasos"].append(f"adjuntos: HTTP {st}, {len(cuerpo)} bytes, url final: {final[:120]}")
+        diag["enlace_enc"] = m.group(0)[:200]
+        limpio = re.sub(r'value="[^"]{80,}"', 'value="…"', pagina)
+        limpio = re.sub(r"<script.*?</script>", "", limpio, flags=re.S | re.I)
+        limpio = re.sub(r"<style.*?</style>", "", limpio, flags=re.S | re.I)
+        diag["muestra_adjuntos"] = re.sub(r"\s+", " ", limpio)[:3500]
+        contexto = pagina_ficha[max(0, pos - 300): pos + 300]
+        diag["contexto_ficha"] = re.sub(r"\s+", " ", contexto)
         botones = re.findall(r'<input[^>]+type="image"[^>]+name="([^"]+)"', pagina, re.I)
         filas = re.findall(r"<tr[^>]*>(.*?)</tr>", pagina, re.S | re.I)
         nombres = []

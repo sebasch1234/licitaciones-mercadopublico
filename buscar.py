@@ -208,7 +208,7 @@ def main():
     prueba = []
     try:  # prueba temporal: ¿se pueden descargar las bases desde aquí?
         import bases
-        for codigo in ("542429-14-LE26", "2591-228-LE26"):
+        for codigo in ("542429-14-LE26",):
             prueba.append(bases.descargar(codigo, "bases_descargadas"))
     except Exception as e:
         prueba.append({"error": f"{type(e).__name__}: {e}"})
