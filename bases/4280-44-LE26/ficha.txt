@@ -1,0 +1,637 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 4280-44-LE26
+SERVICIO DE ASESORÍA AL PROGRAMA SIFIM
+Responsable de esta licitación:
+I MUNICIPALIDAD DE CATEMU
+Fecha de Cierre: 21-12-2026 15:05:00
+Reclamos recibidos por incumplir plazo de pago:
+3
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+1
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Servicios de instituciones públicas
+1
+Unidad
+Cod:
+93151512
+La Municipalidad de Catemu requiere contratar el servicio de Asesoría al Programa de Asistencia Remota del Proyecto SIFIM, destinado a proporcionar apoyo técnico, orientación, capacitación y asistencia a los funcionarios de la Municipalidad de Catemu y de
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+SERVICIO DE ASESORÍA AL PROGRAMA SIFIM
+Estado:
+Publicada
+Descripción:
+Proporcionar asistencia técnica y orientación a los funcionarios de la Municipalidad de Catemu y del área de Salud, con el propósito de fortalecer sus conocimientos y facilitar la correcta operación y administración de las aplicaciones y módulos del sistema SIFIM, permitiendo un adecuado desarrollo de sus funciones y atención de los requerimientos de información provenientes de organismos públicos.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+I MUNICIPALIDAD DE CATEMU
+Unidad de compra:
+Finanzas
+R.U.T.:
+69.050.900-8
+Dirección:
+BORJA GARCIA HUIDOBRO N° 25
+Comuna:
+Catemu
+Región en que se genera la licitación:
+Región de Valparaíso
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+21-12-2026 15:05:00
+Fecha de Publicación:
+11-12-2026 10:57:26
+Fecha inicio de preguntas:
+11-12-2026 11:00:00
+Fecha final de preguntas:
+14-12-2026 12:00:00
+Fecha de publicación de respuestas:
+15-12-2026 16:00:00
+Fecha de acto de apertura técnica:
+21-12-2026 15:06:00
+Fecha de acto de apertura económica (referencial):
+21-12-2026 15:06:00
+Fecha de Adjudicación:
+28-12-2026 15:06:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+Identificación completa del oferente y de su representante legal. Utilizar Formulario [F1] debidamente firmado por el oferente o su representante legal , según corresponde, a través del cual el oferente se individualiza acepta las presentes bases.
+2.-
+Declaración jurada simple Sin Conflicto de Interés Utilizar Formulario [F2]
+3.-
+Fotocopia Cedula de Identidad
+Documentos Técnicos
+1.-
+PORPUESTA TÉCNICA
+El oferente deberá presentar una Propuesta Técnica, en un documento formal, que describa detalladamente la metodología de trabajo, actividades, acciones y procedimientos que implementará para dar cumplimiento al servicio de Asesoría al Programa de Asistencia Remota del Proyecto SIFIM, durante el período de contratación.
+La propuesta deberá abordar, de manera individual y en el mismo orden, los nueve (9) objetivos específicos establecidos en las Especificaciones Técnicas, señalando para cada uno de ellos, a lo menos:
+• Descripción de las actividades y acciones que desarrollará para dar cumplimiento al objetivo.
+• Metodología de trabajo que utilizará para abordar los requerimientos.
+• Forma de coordinación y apoyo a los funcionarios y unidades municipales involucradas, cuando corresponda.
+• Resultados o productos esperados de las actividades propuestas.
+Respecto del objetivo específico relativo a la validación de los procesos de morosidad de las unidades giradoras, la propuesta deberá desarrollar especialmente la metodología para revisar y validar los procesos asociados a Permisos de Circulación, Patentes Comerciales y Derechos de Aseo; identificar los cambios que afectan las deudas históricas; establecer los mecanismos de tratamiento, registro y coordinación de la información entre las unidades giradoras, Tesorería y Contabilidad; y elaborar o actualizar los procedimientos administrativos correspondientes, considerando los contenidos mínimos del informe establecidos en las Especificaciones Técnicas.
+La propuesta técnica deberá entregar antecedentes suficientes y específicos que permitan evaluar el nivel de desarrollo, detalle y concordancia de las acciones propuestas con los objetivos del servicio.
+La presentación de este documento será obligatoria y constituirá el antecedente para la evaluación del criterio «Propuesta Técnica», cuya ponderación corresponde al 40% del puntaje total, de acuerdo con la metodología y pauta de evaluación establecida en las presentes Bases.
+La sola reproducción o transcripción de los objetivos establecidos en las Especificaciones Técnicas, sin desarrollar las actividades y metodología para su cumplimiento, no será considerada como una propuesta técnica desarrollada para efectos de su evaluación.
+2.-
+EXPERIENCIA DEL PROVEEDOR
+El oferente deberá presentar antecedentes documentales que permitan acreditar su experiencia en la prestación de servicios relacionados con CAS Chile y/o Proyecto SIFIM, conforme a las características del servicio requerido en las Especificaciones Técnicas.
+Para efectos de la evaluación de este criterio, el oferente deberá adjuntar los siguientes antecedentes:
+a) Certificados de experiencia emitidos por la Dirección de Administración y Finanzas (DAF) de la Municipalidad de Catemu y de otras municipalidades.
+El oferente deberá presentar certificados de experiencia y/o recepción conforme, emitidos por la Dirección de Administración y Finanzas (DAF) de otras municipalidades, que acrediten la prestación de servicios relacionados con CAS Chile y/o Proyecto SIFIM.
+Los certificados deberán contener, a lo menos, la siguiente información:
+• Identificación de la municipalidad emisora.
+• Identificación del proveedor que prestó el servicio.
+• Descripción del servicio ejecutado, indicando su relación con CAS Chile y/o Proyecto SIFIM.
+• Identificación y cargo de quien emite el certificado.
+b) Experiencia acreditada mediante otros antecedentes.
+El oferente podrá presentar documentación complementaria que permita acreditar la efectiva prestación de servicios relacionados con CAS Chile y/o Proyecto SIFIM, tales como:
+• Facturas asociadas a los servicios prestados.
+• Órdenes de Compra.
+• Contratos de prestación de servicios.
+• Actas de recepción conforme.
+• Otros documentos emitidos por organismos públicos o instituciones que permitan acreditar la experiencia declarada.
+Los documentos deberán permitir identificar, a lo menos, la institución contratante, el proveedor y la naturaleza del servicio ejecutado.
+Consideraciones generales:
+• Los antecedentes deberán ser presentados junto con la oferta, en formato digital y de manera legible.
+• Será responsabilidad del oferente adjuntar la documentación necesaria para acreditar su experiencia.
+• No se contabilizará un mismo antecedente documental para ambos subcriterios de evaluación.
+• La evaluación se realizará exclusivamente sobre la documentación acompañada por el oferente al momento de presentar su oferta, aplicando los tramos de puntaje establecidos en la pauta de evaluación de las presentes Bases.
+Documentos Económicos
+1.-
+Formulario “Oferta Económica” adjunto a las Bases, con la información requerida en ésta. Utilizar Formato [F3], El Proponente deberá complementar el formulario en todos los campos solicitados.
+La no presentación de F3 (Formulario N° 3), o error, es causal de no evaluación.
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Cumplimiento de los requisitos
+Ítem: Cumplimiento de documentación solicitada
+Se evaluará el cumplimiento en la presentación de los antecedentes administrativos y técnicos solicitados, de acuerdo con la siguiente tabla:
+Requisitos a cumplir y Puntajes
+Formulario F1 (Identificación del Oferente) 20%
+Formulario F2 (Declaración Jurada Simple Sin Conflicto de Intereses) 20%
+Fotocopia de Cédula de Identidad del representante legal 20%
+Experiencia del oferente mediante certificados 20%
+Experiencia del oferente mediante facturas, órdenes de compra u otros documentos de respaldo 20%
+Total 100% total
+Asignación de puntaje:
+- 100 puntos: El oferente presenta la totalidad de los antecedentes solicitados, correctamente y dentro del plazo establecido para ofertar.
+- 50 puntos: El oferente presenta antecedentes incompletos o con omisiones que requieren aclaración o complementación, siendo solicitado a través del mecanismo de aclaración de ofertas establecido en las bases.
+- 0 puntos: El oferente no presenta los antecedentes solicitados o no responde dentro del plazo otorgado para aclarar o complementar la información, cuando corresponda.
+Puntaje máximo: 100 puntos
+Ponderación de evaluación: 5% de la Evaluación Total
+5%
+2
+Experiencia de los Oferentes
+La experiencia se evaluará de acuerdo con los antecedentes presentados por el oferente, considerando los siguientes subcriterios:
+1) Certificados de experiencia emitidos por la Dirección de Administración y Finanzas (DAF) de la Municipalidad de Catemu y de otras municipalidades (20%).
+Se evaluará la cantidad de certificados de recepción conforme que acrediten la prestación de servicios relacionados con CAS Chile y/o Proyecto SIFIM, conforme a lo establecido en las Especificaciones Técnicas.
+Cantidad de certificados Puntaje
+5 certificados o más 20 puntos
+4 certificados 15 puntos
+3 certificados 10 puntos
+2 certificados 5 puntos
+1 certificado o no presenta 0 puntos
+Los certificados deberán identificar al proveedor, describir el servicio prestado y señalar el período de ejecución.
+2) Experiencia acreditada mediante otros antecedentes (10%).
+Se evaluará la presentación de documentación complementaria que permita acreditar la efectiva prestación de servicios relacionados con CAS Chile y/o Proyecto SIFIM, tales como facturas, órdenes de compra, contratos, actas de recepción conforme u otros documentos emitidos por organismos o instituciones.
+Cantidad de documentos Puntaje
+5 documentos o más 10 puntos
+3 a 4 documentos 5 puntos
+1 a 2 documentos o no presenta 0 puntos
+Los antecedentes deberán permitir identificar, a lo menos, la institución contratante y la naturaleza del servicio ejecutado.
+No se contabilizará un mismo antecedente en ambos subcriterios de experiencia.
+30%
+3
+Calidad Técnica de los Bienes o Servicios
+Se evaluará el nivel de desarrollo, detalle y concordancia de la propuesta técnica presentada por el oferente, considerando los nueve objetivos específicos establecidos en las Especificaciones Técnicas.
+La ponderación se distribuirá de la siguiente manera:
+a) Apoyo técnico a los funcionarios en la operación y utilización de las aplicaciones. 4%
+b) Orientación en el correcto funcionamiento y utilización administrativa de los sistemas, se solicita conocimiento y/o manejo en gestión administrativa, contable y financiera para apoyar a la unidad de contabilidad y tesorería en los asientos contables, normativas de la CGR, obligaciones, devengos y otros temas relacionados. 6%
+c) Apoyo en la resolución de consultas y dificultades relacionadas con los sistemas. 3%
+d) Apoyo en la obtención y manejo de información requerida por organismos públicos externos, (Dipres, CGR, SUBDERE, Consejo para la Transparencia, INE, entre otros). 3%
+e) Revisión y mejora continua de los sistemas, incluyendo orientación sobre configuraciones. 4%
+f) Apoyo técnico en procesos de cierre del ejercicio contable y preparación del nuevo ejercicio, (Disponibilidad absoluta a los llamados telefónicos o contacto remoto el mes de diciembre y enero, durante la jornada en que se necesite el servicio). 6%
+g) Realización de capacitaciones online sobre los diferentes módulos existentes. 3%
+h) Disponibilidad para atender requerimientos de las áreas financieras, contables y de RR.HH., dentro de los horarios establecidos en las EETT. 3%
+i) Validación de procesos relacionados con la morosidad de las unidades giradoras y elaboración o actualización de procedimientos administrativos. 8%
+Metodología de evaluación:
+Para cada objetivo específico se asignará el puntaje correspondiente según el nivel de desarrollo y detalle presentado en la propuesta técnica:
+• Cumple completamente: Presenta una descripción clara, detallada y coherente de las acciones y metodología que utilizará para desarrollar el objetivo. Obtiene el 100% de la ponderación del subcriterio.
+• Cumple parcialmente: Presenta información general o incompleta respecto de las acciones y metodología para desarrollar el objetivo. Obtiene el 50% de la ponderación del subcriterio.
+• No cumple: No presenta información que permita evaluar el desarrollo del objetivo. Obtiene 0 puntos.
+Para el objetivo específico i), se considerará especialmente el desarrollo de la validación de los procesos de las unidades giradoras de Permisos de Circulación, Patentes Comerciales y Derechos de Aseo; la identificación de cambios que afectan las deudas históricas; el tratamiento y registro de dichos cambios entre las unidades giradoras, Tesorería y Contabilidad; y la elaboración o actualización de procedimientos administrativos, incluyendo los contenidos mínimos del informe solicitado en las EETT.
+40%
+4
+Precio
+Se evaluará el valor total de la oferta económica presentada por el proveedor para los 22 meses de prestación del servicio, considerando los impuestos que correspondan.
+Se asignará el porcentaje mediante la siguiente fórmula:
+Puntaje = (Menor precio ofertado / Precio de la oferta evaluada) × 25
+La oferta de menor valor obtendrá el puntaje máximo de 25 porcientos. Las demás ofertas recibirán un porcentaje proporcional de acuerdo con la fórmula indicada.
+25%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+Presupuesto Municipal
+Monto Total Estimado:
+25500000
+Justificación del monto estimado
+El presupuesto máximo disponible para la presente contratación es de 25.500.000.- veinticinco millones quinientos mil pesos, impuestos incluidos, correspondiente al servicio por un período total de veintidós 22 meses.
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+22 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Valeria
+e-mail de responsable de pago:
+vnunezc@municatemu.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+Resolución de Empates
+Resolución de empates:
+De existir un empate durante la evaluación de las ofertas, se considerar ganador, a aquellas ofertas que tengan mayor puntaje:
+Criterio 1°: En Criterio de evaluación “Propuesta Técnica”.
+Criterio 2°: Si aún existe el empate, será Criterio de evaluación de Experiencia de los Oferentes.
+Criterio 3°: Si aún existe el empate a partir de lo expuesto anteriormente, será el criterio de evaluación “Oferta Económica”.
+Criterio 4°: Si aún existe el empate a partir de lo expuesto anteriormente, será el criterio de evaluación “Cumplimiento de requisitos”.
+Criterio 5° y final: Orden cronológico de ingreso al portal Mercado Público.
+Mecanismo para solución de consultas respecto a la adjudicación
+Los oferentes que tengan dudas respecto de la adjudicación, podrán efectuar sus consultas a través del foro de consultas del portal Mercado Público.
+Presentación de antecedentes omitidos por los oferentes
+La comisión técnica de evaluación, se reserva el derecho de solicitar con posterioridad al acto de apertura, aclaraciones, antecedentes o información complementaria que considere necesaria para la evaluación de la propuesta. Podrá aceptar ofertas que presenten defectos de forma, omisión o errores menores, siempre que éstos no sean sobre cuestiones de fondo, ni su corrección altere el monto de su oferta, ni atente contra el proceso de licitación y el principio de igual de los oferentes.
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1.- El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo a los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+2.-El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3.- El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4.- El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+5.- El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+6.- El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7.- El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8.- El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9.- El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+MODALIDAD DEL CONTRATO
+La presente Licitación Pública es a SUMA ALZADA y de ADJUDICACIÓN SIMPLE. Solo se aceptará una oferta por oferente, en caso de que algún oferente ingrese más de una oferta en el portal, solo se considera la primera ingresada en el sistema.
+Marcha blanca, Implementación del Contrato; Una vez iniciado el plazo de vigencia del contrato, el presente proceso, contempla un periodo de marcha blanca y/o implementación, sin sujeto a multas, por un periodo de 10 días hábiles. En este plazo el contratista deberá implementar y verificar constantemente el buen funcionamiento del servicio.
+PLAZO DEL CONTRATO
+El plazo del Contrato será de 22 (veintidós) meses.
+ACEPTACIÓN DE LOS TÉRMINOS DE LAS BASES.
+La participación en el proceso implica la aceptación de los oferentes de todas y cada una de las disposiciones contenidas en las Bases, sin necesidad de declaración expresa.
+a. INTERPRETACIÓN DE LAS BASES.
+El Municipio se reserva la facultad de interpretar las diferentes materias relacionadas con las presentes Bases de Licitación, conforme a los criterios de ecuanimidad que estime convenientes, sin perjuicio de tener presente siempre la necesidad de máxima eficacia, eficiencia y ahorro en la contratación materia de este proceso concursal, sin que ello implique que necesariamente se adjudicará a la oferta que resulte de menor costo y, en todo caso, sin perjuicio de las atribuciones de la Contraloría General de la República y del Tribunal de Contratación Pública.
+b. ACLARACIONES Y/O COMPLEMENTACIONES A LAS BASES.
+El Municipio podrá complementar o aclarar las bases de la licitación, hasta el período de tiempo indicado en las presentes bases, relativa a respuestas a consultas y aclaraciones de la licitación, a través del portal www.mercadopublico.cl. Si se tratara de una complementación sustancial, se otorgará la extensión de plazo correspondiente para la debida preparación de las ofertas.
+c. GASTOS
+Los gastos en que incurra el oferente con motivo de la presente licitación serán de su exclusivo cargo, sin derecho a ningún tipo de reembolso por parte del Municipio.
+d. DOCUMENTACIÓN QUE RIGE LA CONTRATACIÓN.
+La contratación se regirá por lo previsto en la Ley de Compras y en el Reglamento de Compras, y por los siguientes documentos, los que en caso de discrepancia se interpretarán en forma armónica, sin perjuicio de la preeminencia de las Bases.
+a) Bases Administrativas y técnicos y los respectivos Anexos.
+b) Aclaraciones y Modificaciones a las Bases o a las Especificaciones Técnicas entregadas por el Municipio, de oficio o con motivo de alguna consulta de los proponentes, y respuestas a consultas de los oferentes.
+c) Anexos
+d) Oferta del Proponente.
+e) Decreto de Adjudicación.
+f) El Contrato.
+g) Decreto que Aprueba Contrato.
+CONTENIDO DE LA PROPUESTA
+Los oferentes deberán presentar sus propuestas a través del portal Mercado Público, en formato electrónico o digital, dentro del plazo de recepción de las mismas establecido en el Cronograma de Actividades.
+El Municipio aceptará un máximo de una (1) propuesta por proponente. En caso que un proponente presente más de una propuesta, el Municipio aceptará sólo la primera en orden cronológico de ingreso al portal Mercado Público.
+La propuesta se compone de los antecedentes correspondientes a Antecedentes Administrativos, Oferta Técnica y Oferta Económica, según se detalla en los siguientes puntos 4.1, 4.2 y 4.3. La falta de presentación de cualquiera de los antecedentes indicados en esos puntos, será condición suficiente para no considerar la propuesta en el proceso de evaluación. Solamente se evaluarán los oferentes que presenten los antecedentes de acuerdo a las exigencias e indicaciones específicas de las presentes bases.
+Todos los proponentes, deberán adjuntar, dentro del plazo de recepción de ofertas, los antecedentes que se singulariza a continuación, en soporte electrónico en formato jpg y/o pdf y a través de www.mercadopublico.cl. Toda presentación que sea ingresada en cualquier otro lugar y fuera de la hora establecida, carecerá de validez para la propuesta, quedando fuera de bases.
+Todos los documentos serán presentados en idioma español, sin enmiendas ni borrones ni frases manuscritas y firmados a pie de página por el representante legal del proponente o por quien reciba esta responsabilidad a través de documento notarial. Solamente se admitirá que el oferente escriba a mano, su firma a pie de página de cada documento solicitado. Todos los documentos presentados por el oferente, con excepción de los formatos y/o formularios entregados en las bases de licitación, deberá ser identificados en el encabezado con el “nombre de la licitación pública” y la “identificación del documento”
+DE LA APERTURA DE LAS OFERTAS
+La apertura de las ofertas se efectuará a través del portal Mercado Público de acuerdo al Cronograma de la Licitación. Se imprimirá el acta de apertura del portal antes mencionado.
+Una vez realizada la apertura electrónica de las ofertas, la I. Municipalidad de Catemu, podrá solicitar a los oferentes que salven errores u omisiones formales.
+Se permitirá, a decisión Municipal, la presentación de certificados o antecedentes que los oferentes hayan omitido presentar al momento de efectuar la oferta, en un plazo de 48 horas corridas desde la solicitud por parte de la I. Municipalidad de Catemu, debiendo considerar que será descontado en el criterio de evaluación “Cumplimiento de Requisitos”. Salvo en el caso del Formulario N° 3 “Oferta Económica”, que al no ser ingresado se desestimara la oferta.
+Se deja expresamente establecido que frente a situaciones técnicas que afecten la plataforma electrónica del portal Mercado Público, impidiendo el desarrollo de la apertura electrónica, el Municipio estará facultado para interrumpir la continuidad administrativa de tal proceso y disponer su prosecución el día hábil siguiente, previa certificación de indisponibilidad técnica de la Dirección de Compras Públicas.
+Asimismo, en caso de producirse un problema de indisponibilidad técnica en el señalado Portal, que provoque la imposibilidad de ingresar los archivos correspondientes de algún oferente, este último tendrá un plazo de 24 horas, contados desde el inicio del acto de apertura, para presentar al Municipio un certificado emitido por la Dirección de Compras y Contratación Pública que ratifique dicha circunstancia. En tal evento, se admitirá que el oferente haga entrega en soporte papel de los antecedentes y de la oferta técnica y económica en lugar establecido para la entrega la garantía de seriedad de la oferta. Adicionalmente deberá acompañar el código de reclamo efectuado al Sistema de Información de Compras y Contratación Pública, que deberá haber efectuado al momento de no poder ingresar la información.
+DE LA EVALUACIÓN
+El proceso de evaluación será interno, se efectuará de acuerdo con los criterios establecidos en las presentes bases y estará a cargo de una Comisión Evaluadora, la que estará integrada por funcionarios municipales. Esta Comisión podrá requerir las asesorías y los antecedentes que estime pertinentes para el cumplimiento de su labor.
+La Comisión Evaluadora deberá dar estricto cumplimiento a lo prescrito en los artículos 54 y 57 de Reglamento de la Ley de Compras y Contratación Pública 19.886.
+VERIFICACIÓN DE LA CORRECTA PRESENTACIÓN DE LAS PROPUESTAS
+La Comisión Evaluadora, en primer lugar, verificará respecto de cada propuesta que haya sido presentada siguiendo las indicaciones entregadas en las bases y que no exista ninguna deficiencia en ella que pueda alterar los principios de igualdad entre los oferentes y de estricta sujeción a las bases, contenidos en los artículos 6 y 10 de la ley de Compras.
+La Comisión Evaluadora en su informe de recomendación de adjudicación deberá en primer lugar verificar si cada oferente presento los documentos señalados en las bases (Principio de igualdad de los oferentes) y posteriormente si estos documentos son pertinentes de acuerdo a lo solicitado en las bases, es decir, si cumplen con las bases licitación (Principio de estricta sujeción a las bases).
+De acuerdo a lo anterior, se considerará fuera de bases y su oferta no será evaluada a la(s) propuesta(s) respecto de la(s) cual(es) se presente una o más de las siguientes situaciones, relativa a la inobservancia de las indicaciones específicas entregadas para la presentación de las propuestas, de los siguientes tópicos:
+1. Falta de presentar F4, oferta económica.
+2. Presentar documentos ilegibles y/o fragmentados.
+3. No concordancia del valor neto ingresado al portal Mercado Público con el valor neto del ofertado en el formulario de F4 oferta económica.
+4. Presentar documentos adulterados o Falsificados.
+Sin perjuicio de lo anterior, la Comisión Evaluadora podrá solicitar a los oferentes, a través del portal Mercado Público, que salven errores u omisiones formales, quienes deberán responder dentro del plazo de 48 horas de formulada la solicitud, siempre y cuando las rectificaciones de dichos errores u omisiones no les confieran a éstos una situación de privilegio respecto de los demás competidores, esto es, en tanto no se afecten los principios de estricta sujeción a las bases y de igualdad de los oferentes.
+Del mismo modo, la Comisión Evaluadora podrá solicitar a los oferentes la presentación de antecedentes que permitan corroborar la exactitud y veracidad de la información contenida en alguno de los documentos que componen las propuestas. Dicha solicitud deberá ser fundada y atendida por el respectivo proponente dentro de 48 horas de formulada por el Portal Mercado Público.
+INFORME DE LA COMISION EVALUADORA
+La Comisión Evaluadora deberá emitir un Informe dirigido al señor Alcalde del Municipio, en el que se deberá contener un resumen del proceso de licitación con todos sus participantes y las evaluaciones realizadas, indicando el puntaje que hayan obtenido los respectivos proponentes. Dicho informe culminará con la propuesta de adjudicación para el señor Alcalde.
+La Comisión Evaluadora deberá dar estricto cumplimiento a lo prescrito en los artículos 54 y 57 de Reglamento de la Ley de Compras y Contratación Pública 19.886.
+El informe de la comisión evaluadora debe contener como mínimo las materias establecidas en el art. 57 del Reglamento de la Ley de Compras y Contratación Pública 19.886.
+1. Los criterios y ponderaciones utilizados en la evaluación de las ofertas.
+2. Las ofertas que deben declararse inadmisibles por no ajustarse a los requerimientos señalados en las Bases de licitación, la Ley de Compras o este reglamento; o por corresponder a empresas relacionadas o pertenecientes a un mismo grupo empresarial, en conformidad al artículo 60 de este reglamento.
+3. La proposición de declaración de la licitación como desierta, cuando no se presentaren ofertas, o bien, cuando la comisión evaluadora determinare que las ofertas presentadas no resultan convenientes a los intereses de la Entidad licitante.
+4. La asignación de puntajes a las ofertas, por cada criterio y las fórmulas de cálculo aplicadas para la asignación de dichos puntajes, así como cualquier observación relativa a la forma de aplicar los criterios de evaluación.
+5. La proposición de adjudicación, dirigida a la autoridad facultada para adoptar la decisión final.
+La Municipalidad declarará inadmisibles las ofertas cuando determine que estas no se ajustan a los requerimientos señalados en las presentes Bases de Licitación, la ley o el reglamento. Asimismo, serán declaradas inadmisibles aquellas ofertas presentadas por personas naturales o jurídicas que mantengan litigios, procedimientos administrativos pendientes o deudas exigibles con la Municipalidad, que puedan afectar el adecuado cumplimiento del contrato. En todos los casos, la resolución de la Entidad Licitante deberá ser debidamente fundada y publicada en el Sistema de Información correspondiente.
+Cuando se trate de ofertas consideradas riesgosas o temerarias, la Municipalidad podrá declarar inadmisible una o más ofertas, si determina que se trata de ofertas en las cuales el precio ofertado está significativamente por debajo del promedio de las otras propuestas o de los precios de mercado, sin justificar documentadamente cómo se cumplirán los requisitos del contrato. Se entenderá especialmente que se trata de una oferta riesgosa o temerarias, si la oferta económica presentada es inferior al 70% del presupuesto disponible.
+Para determinar si la oferta es temeraria o riesgosa, la Municipalidad analizara la viabilidad de la oferta de acuerdo con lo establecido en el artículo 61 del Reglamento de la Ley 19.886, esto es:
+a) La Comisión evaluadora deberá solicitará, a través del Sistema de Información, al o los proveedores que, en un plazo de tres días hábiles, acompañen antecedentes que justifiquen detalladamente los precios, costos o cualquier parámetro por el cual han definido la oferta. Esto incluye demostrar factores como ahorros e innovaciones técnicas en su productividad, condiciones excepcionalmente favorables y/o subsidios.
+b) La Comisión evaluadora analizará la información y documentos acompañados por el oferente y deberá, en un plazo de cinco días hábiles, evacuar su informe, junto a la propuesta de adjudicación, señalando si propone adjudicar la oferta o declararla inadmisible.
+Se considerará que la justificación presentada por el Proveedor no es suficiente si está incompleta, si está basada en suposiciones o prácticas inadecuadas desde una perspectiva técnica o económica, o que el precio compromete el cumplimiento del contrato. Asimismo, las ofertas serán rechazadas si el precio ofertado es resultado del incumplimiento de normativas sociales, laborales y medioambientales o conductas que vulneran la libre competencia.
+De ser adjudicada la oferta, la Municipalidad solicitará al contratista el aumento de la garantía de fiel y oportuno cumplimiento. El monto de esta garantía deberá corresponder al cinco por ciento neto del valor resultante entre la diferencia entre el precio de este oferente y el precio ofertado por el que le siga en su calificación económica.
+DE LA ADJUDICACION
+El Municipio aceptará la oferta de acuerdo con los criterios de evaluación contemplados en las presentes Bases, adjudicando la propuesta mediante Decreto Exento.
+De acuerdo a lo establecido en el artículo 61 de la Ley 19.880, el Municipio se reserva el derecho de revocar la licitación. La revocación NO dará derecho a reclamar indemnización de cualquier especie o causa por parte de los oferentes.
+DE LA FACULTAD DE DECLARAR DESIERTA LA LICITACIÓN
+De acuerdo a lo establecido en el artículo 9 de la Ley Nº 19.886, el Municipio declarará inadmisibles, mediante acto administrativo fundado, las ofertas cuando determine que éstas no se ajustan a los requerimientos señalados en las bases de licitación, la ley o el reglamento. Asimismo, declarará inadmisible una o más ofertas cuando se presenten en un procedimiento de contratación, ofertas simultáneas respecto de un mismo bien o servicio por parte de empresas pertenecientes al mismo grupo empresarial o relacionadas entre sí. Asimismo, se declarará desierto el procedimiento de contratación, cuando no se presenten ofertas, o cuando las ofertas presentadas no fueran convenientes a los intereses de la Municipalidad.
+DE LA FACULTAD DE READJUDICAR
+El Municipio podrá readjudicar la licitación al oferente que siga en orden de prelación de acuerdo con el puntaje obtenido, dejando sin efecto la adjudicación previa, en los siguientes casos:
+b) Si el contrato no se firma en el plazo estipulado, por causas atribuibles al adjudicatario.
+c) Si el adjudicatario se desiste de su oferta.
+d) Si el adjudicatario es inhábil para contratar con órganos del Estado en los términos del artículo 4° de la Ley de Compras o no proporciona los documentos que le sean requeridos para verificar dicha condición.
+e) Si el adjudicatario no se inscribe en el Registro Electrónico Oficial de Proveedores del Estado dentro del plazo establecido en las presentes bases.
+ASPECTOS BÁSICOS DEL CONTRATO
+El contrato a suscribirse contendrá las condiciones básicas que se indican en el siguiente cuadro:
+Cesión de Derechos No se permite, excepto en el caso de fusión, absorción o división de la empresa contratista, situación en que las obligaciones se traspasarán al continuador legal, en las mismas condiciones establecidas en el contrato.
+En estos casos el contratista deberá informar al Municipio a la brevedad posible, respecto de la fusión, absorción o división.
+Además, el Municipio podrá solicitar al continuador legal la entrega de una nueva garantía que reemplazará a la que haya entregado el contratista.
+Reajustes El valor del servicio no considera reajuste.
+Vigencia del contrato A contar de la fecha de notificación al contratista del acto administrativo que aprueba el contrato, totalmente tramitada, sin perjuicio de su publicación en el Portal Mercado Público.
+Vigencia y duración del contrato A contar de la fecha de notificación al contratista del acto administrativo que aprueba el contrato, totalmente tramitada, sin perjuicio de su publicación en el Portal Mercado Público y se extenderá hasta la liquidación definitiva del contrato.
+Se considera una duración del contrato de 22 meses corridos.
+Documentación integrante del contrato Se considerará como parte integrante del Contrato las Bases de Licitación (bases Administrativas, antecedentes técnicos, anexos); así como las Aclaraciones y Modificaciones a las Bases; las Preguntas y Respuestas del período de consultas; la Oferta Técnica y Económica.
+Solución de controversias y legislación aplicable El contrato se regirá por las leyes chilenas y en el caso de existir desacuerdos que no puedan ser solucionados entre las partes, serán sometidos al conocimiento de los Tribunales Ordinarios de Justicia.
+Modificación del Contrato Las presentes bases contemplan la posibilidad de modificar el contrato suscrito, siempre y cuando no se alteren los elementos esenciales del mismo y de la Orden de Compra inicial, cumpliéndose con los requisitos del art. 129 del Reglamento de la Ley de Compras y Contratación Pública 19.886.
+Las partes, de común acuerdo, podrán modificar el contrato únicamente por motivos fundados y cuando ello resulte estrictamente indispensable para la correcta ejecución del contrato.
+En ningún caso el monto de estas modificaciones podrá exceder, independientemente o en su conjunto con las demás modificaciones realizadas durante su vigencia, el equivalente al 30% del monto originalmente convenido, siempre que se cuente con disponibilidad presupuestaria.
+Lo anterior, se entenderá sin perjuicio de las demás menciones que deba contener el contrato de acuerdo a lo establecido en estas bases.
+OBLIGACIONES DEL CONTRATISTA
+Deberá ejecutar el contrato de acuerdo con todos los antecedentes del proyecto, sus condiciones específicas y los precios establecidos en el presupuesto de la oferta.
+En general deberá prestar el servicio conforme a las bases de la propuesta y metodología de trabajo en que fundó su oferta, con dedicación exclusiva en personal.
+9.2.1 Cumplir con las leyes laborales, tributarias, previsionales y de seguridad vigentes, debiendo cubrir todos los gastos que ello derive.
+9.2.2 Prestar el servicio en forma continua y sin intervalos.
+MULTAS
+El incumplimiento de las obligaciones establecidas en las presentes Bases Administrativas, Especificaciones Técnicas y contrato dará lugar a la aplicación de las sanciones que se indican a continuación, de acuerdo con la naturaleza y gravedad de cada infracción.
+A) INCUMPLIMIENTOS LEVES
+Se considerarán incumplimientos leves las siguientes conductas:
+1. No contestar llamados telefónicos, mensajes de WhatsApp o correos electrónicos efectuados por las contrapartes técnicas de la Municipalidad o del área de Salud, dentro del plazo máximo de 24 horas establecido en las Especificaciones Técnicas, sin justificación debidamente acreditada.
+Sanción: Amonestación por escrito por la primera infracción. En caso de reiteración, multa de 0,5 UTM por cada nuevo incumplimiento.
+B) INCUMPLIMIENTOS GRAVES
+Se considerarán incumplimientos graves las siguientes conductas:
+1. No entregar respuesta formal a los requerimientos de mediana complejidad dentro del plazo máximo de 48 horas, sin justificación debidamente acreditada.
+2. No entregar respuesta formal a los requerimientos de mayor complejidad dentro del plazo máximo de 72 horas, sin justificación debidamente acreditada.
+3. No realizar las capacitaciones online previamente solicitadas y coordinadas por la contraparte técnica, sin justificación o aviso oportuno.
+4. No asistir a reuniones de coordinación o actividades de capacitación previamente programadas y confirmadas por ambas partes, sin justificación debidamente acreditada.
+Sanción: Multa equivalente a 1 UTM por cada incumplimiento debidamente acreditado.
+C) INCUMPLIMIENTOS GRAVÍSIMOS
+Se considerarán incumplimientos gravísimos las siguientes conductas:
+1. Acceder remotamente a los sistemas municipales o del área de Salud sin contar con la solicitud o autorización previa de los funcionarios correspondientes.
+2. Divulgar, entregar o utilizar para fines distintos de la prestación del servicio información, documentación o datos municipales a los que haya tenido acceso durante la ejecución del contrato, vulnerando las obligaciones de confidencialidad establecidas en las Especificaciones Técnicas.
+3. Suspender injustificadamente la prestación del servicio durante períodos en que exista una asistencia técnica previamente coordinada y confirmada con la contraparte municipal, impidiendo la atención del requerimiento correspondiente.
+Sanción: Multa equivalente a 2 UTM por cada incumplimiento debidamente acreditado, sin perjuicio de la facultad de la Municipalidad de disponer el término anticipado del contrato cuando los hechos configuren alguna de las causales establecidas en las presentes Bases y en el contrato.
+DISPOSICIONES GENERALES
+• Las multas se expresarán en Unidades Tributarias Mensuales (UTM), considerando el valor correspondiente al mes en que se haya producido el incumplimiento.
+• Cada incumplimiento deberá encontrarse debidamente acreditado mediante antecedentes que permitan verificar la infracción.
+• No procederá la aplicación de más de una multa por un mismo hecho.
+• La aplicación de multas no eximirá al proveedor de cumplir las obligaciones contractuales pendientes.
+• Las multas estarán sujetas al procedimiento establecido en el numeral 9.4 de las presentes Bases Administrativas.
+PROCEDIMIENTO PARA LA APLICACIÓN DE MULTAS
+a) NOTIFICACIÓN DEL INCUMPLIMIENTO: Verificado un incumplimiento por parte del proveedor, la Unidad Técnica deberá notificarlo formalmente mediante correo electrónico, indicando los hechos que configuran la infracción, los antecedentes que la respaldan y la eventual multa que podría aplicarse, conforme a las presentes Bases Administrativas y al contrato.
+b) PLAZO PARA PRESENTAR DESCARGOS: El proveedor dispondrá de un plazo de cinco (5) días hábiles administrativos, contado desde la notificación del incumplimiento, para presentar sus descargos y acompañar los antecedentes que estime pertinentes.
+c) INFORME DE LA UNIDAD TÉCNICA: Recibidos los descargos, o vencido el plazo para presentarlos, la Unidad Técnica deberá elaborar un informe fundado que contenga los antecedentes del incumplimiento, los descargos presentados, si los hubiere, y una propuesta respecto de la procedencia o improcedencia de la multa. Dicho informe será remitido a la autoridad municipal competente para su resolución.
+d) RESOLUCIÓN: La autoridad municipal competente resolverá mediante el correspondiente Decreto Exento fundado, determinando la aplicación de la multa o el archivo de los antecedentes, según corresponda, considerando los antecedentes del proceso y los descargos presentados por el proveedor.
+e) NOTIFICACIÓN DE LA RESOLUCIÓN: El Decreto Exento que resuelva la aplicación de la multa deberá ser notificado formalmente al proveedor, indicando los fundamentos de hecho y de derecho, el monto de la sanción y los recursos que procedan.
+f) RECURSO DE REPOSICIÓN: El proveedor podrá interponer recurso de reposición en contra del acto administrativo que aplique la multa, de conformidad con el artículo 59 de la Ley N° 19.880, dentro del plazo legal de cinco (5) días hábiles.
+g) PAGO DE MULTAS: Una vez que la multa se encuentre firme, su monto será descontado del pago de la cuota mensual correspondiente o de los estados de pago pendientes. Si no fuere posible efectuar dicho descuento, la Municipalidad podrá exigir su pago por los medios administrativos y legales que correspondan
+TERMINO ANTICIPADO DEL CONTRATO
+el contrato de ejecución de los servicios podrá terminarse anticipadamente o modificarse por cualquiera de las siguientes causales:
+a) Por no cumplir con algún criterio ofertado que fue adjudicado.
+a) Por vencimiento del pazo pactado.
+b) Por mutuo acuerdo de las partes, debidamente manifestar dicha voluntad con anticipación mínima de 30 dias hábiles a la fecha en que se haga efectiva.
+c) Por concurrir alguna causal contemplada por la Ley N° 19886 Bases sobre Contratos Administrativos de suministros y prestación de servicios y sus modificaciones, en conjunto con su Reglamento, contenido en el Decreto nro. 661, de 2024, del Ministerio de Hacienda.
+d) Por incumplimiento grave o reiterado de las obligaciones contractuales que afecten la correcta y oportuna prestación del servicio, especialmente cuando el proveedor incurra en alguna de las siguientes conductas:
+1. No proporcionar la asistencia técnica requerida por la Municipalidad de Catemu o el área de Salud, incumpliendo los tiempos de respuesta establecidos en las Especificaciones Técnicas, de manera reiterada.
+2. No entregar los informes, productos o antecedentes técnicos comprometidos en las Especificaciones Técnicas, o entregarlos sin cumplir los contenidos mínimos exigidos, sin subsanar las observaciones formuladas por la contraparte técnica dentro del plazo otorgado.
+3. No realizar las capacitaciones, actividades de asistencia técnica o reuniones de coordinación previamente solicitadas y coordinadas con la contraparte técnica, sin justificación debidamente acreditada.
+4. Suspender o abandonar injustificadamente la prestación del servicio, impidiendo la continuidad de la asistencia técnica a las unidades municipales y al área de Salud.
+5. Acceder, utilizar o divulgar información de los sistemas municipales sin la autorización correspondiente, o incumplir las obligaciones de confidencialidad y resguardo de la información establecidas en las Especificaciones Técnicas.
+Asimismo, podrá disponerse el término anticipado del contrato cuando se configure alguna de las siguientes situaciones:
+I. Acumulación de cuatro (4) incumplimientos leves.
+II. Acumulación de dos (2) incumplimientos graves.
+III. Comisión de uno (1) o más incumplimientos gravísimos.
+La aplicación de esta causal deberá encontrarse debidamente fundamentada en los antecedentes que acrediten el incumplimiento, previa tramitación del procedimiento correspondiente y garantizando el derecho del proveedor a presentar sus descargos.
+e) Por razones de interés público.
+f) Por caso fortuito o fuerza mayor debidamente calificado.
+g) Por exigirlo la seguridad nacional.
+h) Por encontrarse la comuna, provincia o la región en estado de excepción por catástrofe decretada por el Presidente de la República u otra autoridad competente.
+i) Por muerte del prestador del servicio.
+DE LA SUPERVICIÓN TECNICA DEL SERVICIO
+• La Supervisión diaria, semanal y mensual, será realizada por parte de la Unidad Técnica de la Dirección de Administración y Finanzas (doña Valeria Núñez Cáceres) o quien lo subrogue.
+• La Unidad Técnica debe velar por el fiel cumplimiento del servicio contratado, coordinado para ello, los mecanismos de control para velar por su optima ejecución.
+• Es responsabilidad de la Unidad Técnica notificar las multas y realizar el trabajo administrativo.
+• La Unidad Técnica es la responsable del servicio y solicitar el pago cuando el proveedor cumplió satisfactoriamente e íntegramente todo lo ofertado.
+• La Unidad Técnica deberá tener el control del presupuesto del gasto, tener la Orden de Compra aceptad en el portal mercado público.
+• La Unidad Técnica debe revisar la correcta facturación emitida.
+• La Unidad Técnica deberá emitir la conformidad del servicio.
+• No se efectuará ningún caso pagos anticipados.
+DE LAS MODIFICACIONES DEL CONTRATO
+La Municipalidad podrá aumentar o disminuir el servicio. En caso de aumento de servicio, el Contratista tendrá derecho a su pago de acuerdo con su oferta económica, y en las condiciones que se indican en las presentes bases.
+La suma de los aumentos y/o disminuciones de contrato, no podrá exceder el 30% del monto total del contrato IVA incluido. No obstante, y en casos excepcionales, se podrá efectuar una disminución superior al 30% siempre que para ello exista mutuo acuerdo en los contratantes.
+Toda modificación por la que se realice un aumento y/o disminución se dispondrá previo Decreto Exento y se modificara el contrato, el que debe ser aprobado por decreto exento, toda modificación se encabezara bajo el título de “Anexo de Contrato” y llevara un numero correlativo.
+Todas las modificaciones de contrato que impliquen un aumento, el contratista deberá complementar o reemplazar la garantía de fiel y oportuno cumplimiento del contrato si aplica, por una que cubra el monto total del contrato, aumentando en el porcentaje de variación del monto original del contrato.
+DE LOS PAGOS
+El pago del servicio, se realizará mes vencido, contra factura 30 días del mes siguiente que presto los servicios, según informe del proveedor y certificación conforme emitido por la Unidad Técnica.
+Los Estados de pago deberán contener a lo menos los siguientes antecedentes:
+a) Solicitud formal de estado de pago que realiza el contratista a la Unidad Técnica.
+b) Factura a nombre del Mandante.
+c) Certificado de la Dirección Provincial del Trabajo, vigente a la fecha del Estado de Pago, que acredite que la empresa contratista no tiene deudas laborales ni previsionales pendientes.
+a. Certificado de Antecedentes Laborales y Previsionales Formulario F30
+b. Certificado de Cumplimiento de Obligaciones Laborales y Previsionales F30-1
+c. Comprobante de Pago de las Cotizaciones Previsionales
+REAJUSTE DEL CONTRATO
+El siguiente contrato no considera reajuste del contrato
+ADMINISTRACION Y CONTROL DEL SERVICIO
+El Municipio, durante la vigencia del Contrato, en las fechas y formas que estime conveniente, estará facultado para efectuar la supervisión y control de cumplimiento de éste. El Contratista deberá otorgar todas las facilidades destinadas a la ejecución de dicha supervisión y control.
+FALLECIMIENTO DEL CONTRATISTA
+En caso de fallecimiento del contratista o disolución de la sociedad en caso que la empresa sea persona jurídica, se procederá a la terminación del contrato y, si existiera saldo a favor, se girará a sus herederos, conjuntamente con las garantías y retenciones, previas suscripción del finiquito.
+Para efectos del contrato, a la decisión de un árbitro designado de común acuerdo o por la justicia, en caso de desacuerdo respecto de la persona del árbitro, quien resolverá en calidad de arbitrador, sin forma de juicio y en única instancia cualquiera de tales dificultades.
+ESPECIFICACIONES TÉCNICAS
+SERVICIO DE ASESORÍA AL PROGRAMA DE ASISTENCIA REMOTA DEL PROYECTO SIFIM
+1. ANTECEDENTES
+La Municipalidad de Catemu requiere contratar el servicio de Asesoría al Programa de Asistencia Remota del Proyecto SIFIM, destinado a proporcionar apoyo técnico, orientación, capacitación y asistencia a los funcionarios de la Municipalidad de Catemu y del área de Salud, en la operación, administración y utilización de las aplicaciones y módulos que forman parte de los sistemas implementados en ambas áreas.
+El servicio deberá permitir a los funcionarios contar con asistencia técnica y capacitación frente a consultas, dificultades de operación, configuración y utilización de las aplicaciones, contribuyendo a la continuidad y correcto funcionamiento de los procesos administrativos, financieros, contables, de abastecimiento, recursos humanos y demás procesos asociados a los sistemas contemplados.
+2. OBJETIVO GENERAL
+Proporcionar asistencia técnica y orientación a los funcionarios de la Municipalidad de Catemu y del área de Salud, con el propósito de fortalecer sus conocimientos y facilitar la correcta operación y administración de las aplicaciones y módulos del sistema SIFIM, permitiendo un adecuado desarrollo de sus funciones y atención de los requerimientos de información provenientes de organismos públicos.
+3. OBJETIVOS ESPECÍFICOS
+El servicio deberá considerar, a lo menos, los siguientes objetivos:
+a) Brindar apoyo técnico a los funcionarios de la Municipalidad y Depto. de Salud en la operación y utilización de las aplicaciones contempladas en el servicio.
+b) b) Orientación en el correcto funcionamiento y utilización administrativa de los sistemas, se solicita conocimiento y/o manejo en gestión administrativa, contable y financiera para apoyar a la unidad de contabilidad y tesorería en los asientos contables, normativas de la CGR, obligaciones, devengos y otros temas relacionados.
+c) Apoyar la resolución de consultas y dificultades relacionadas con la operación de las distintas aplicaciones.
+d) Apoyo en la obtención y manejo de información requerida por organismos públicos externos, (Dipres, CGR, SUBDERE, Consejo para la Transparencia, INE, entre otros).
+e) Apoyar la revisión y mejora continua de los sistemas, orientando respecto de las configuraciones necesarias para su correcto funcionamiento.
+f) Apoyo técnico en procesos de cierre del ejercicio contable y preparación del nuevo ejercicio, (Disponibilidad absoluta a los llamados telefónicos o contacto remoto el mes de diciembre y enero, durante la jornada en que se necesite el servicio).
+g) El proveedor deberá considerar dentro del servicio la realización de capacitaciones en modalidad online sobre los diferentes módulos existentes, según cláusula N°6.
+h) Disposición inmediata para apoyar procesos y resolver dudas de las áreas financieras-contables-RR.HH de ambas unidades municipales, de lunes a viernes desde las 8:00 hasta las 21 horas y sábados desde 9 a 14 horas.
+i) Realizar la validación de los procesos que actualmente existen en la Municipalidad de Catemu relacionados con la morosidad en las diferentes unidades giradoras. Apoyar la confección o actualización de los procedimientos administrativos que permitan garantizar la coherencia de la información entre las unidades giradoras, la unidad recaudadora de Tesorería y Contabilidad. La revisión deberá considerar las unidades giradoras de Permisos de Circulación, Patentes Comerciales y Derechos de Aseo. Para cada una de ellas, se deberán identificar los principales cambios que afectan los montos de las deudas históricas y analizar cómo dichos cambios serán tratados, registrados y comunicados, tanto para mantener el control de la deuda en Contabilidad como para mantener actualizada la información de morosidad en Tesorería.
+Entregable a exigir para el objetivo específico denominado i):
+Informe de validación de procesos y procedimientos, que deberá contener, como mínimo:
+ Validación de los procesos actualmente utilizados por las unidades giradoras de Permisos de Circulación, Patentes Comerciales y Derechos de Aseo.
+ Identificación de los principales cambios que afectan los montos de las deudas históricas en cada unidad giradora.
+ Descripción del tratamiento y registro de dichos cambios en las unidades giradoras, Tesorería y Contabilidad.
+ Identificación de diferencias, inconsistencias o brechas en la información y en los procedimientos existentes.
+ Procedimientos administrativos confeccionados o actualizados, cuando corresponda, para garantizar la coherencia de la información entre las unidades involucradas.
+ Recomendaciones para mantener el control de la deuda en Contabilidad y la morosidad actualizada en Tesorería.
+4. ALCANCE DEL SERVICIO
+El servicio de asistencia técnica y capacitación deberá contemplar las aplicaciones y módulos utilizados por la Municipalidad de Catemu y el área de Salud, de acuerdo con el siguiente detalle:
+4.1. Módulo Financiero Contable SIFIM
+Contabilidad – Municipal / Salud.
+Tesorería – Municipal / Salud.
+Órdenes de Ingreso – Municipal / Salud.
+Conciliación Bancaria – Municipal / Salud.
+4.2. Módulo de Abastecimiento
+Activo Fijo – Municipal / Salud.
+Adquisiciones – Municipal / Salud.
+4.3. Módulo de Recursos Humanos
+Remuneraciones – Municipal / Salud.
+Personal – Municipal / Salud.
+4.4. Módulo de Giradores
+Permisos de Circulación.
+Licencias de Conducir.
+Derechos de Aseo.
+Patentes Comerciales.
+Juzgado de Policía Local.
+Convenios.
+Declaraciones de Renta.
+El servicio debe incorporar la implementación de todos los módulos faltantes que ofrece la plataforma de CAS CHILE, o aquellos que se ocupan de manera parcial.
+5. MODALIDAD DE PRESTACIÓN DEL SERVICIO
+La asistencia técnica se prestará principalmente mediante atención telefónica, conexión remota y capacitaciones en modalidad online, de acuerdo con las necesidades y requerimientos de la Municipalidad de Catemu, el área de Salud, la Dirección de Administración y Finanzas (DAF) y/o las demás unidades municipales que requieran apoyo en las aplicaciones contempladas en el servicio.
+Las capacitaciones online deberán ser coordinadas previamente con la contraparte técnica y podrán abordar materias relacionadas con la operación, utilización, configuración y funcionalidades de los sistemas y módulos contemplados en las presentes Especificaciones Técnicas.
+En caso de que la Administración Municipal o la contraparte técnica (DAF) lo requiera, el proveedor deberá considerar realizar visitas a terreno de carácter presencial, destinadas a efectuar capacitaciones, reuniones de equipo, levantamiento de requerimientos u otras actividades relacionadas directamente con la correcta ejecución del servicio.
+Las visitas a terreno deberán ser previamente coordinadas entre el proveedor y la contraparte técnica de la Municipalidad, indicando fecha, horario, objetivo y participantes. El costo de la visita a terreno está contemplado dentro del servicio.
+6. CAPACITACIONES
+El proveedor deberá considerar dentro del servicio la realización de capacitaciones en modalidad online, cuando sean requeridas por la Dirección de Administración y Finanzas (DAF), el área de Salud u otras unidades de la Municipalidad de Catemu, de acuerdo con las necesidades detectadas durante la ejecución del servicio.
+Las capacitaciones podrán estar orientadas, entre otras materias, al uso y operación de los sistemas, funcionalidades específicas, procedimientos administrativos, resolución de consultas recurrentes, procesos de cierre y apertura de ejercicios, y demás materias relacionadas con las aplicaciones contempladas en el servicio.
+Cuando la Administración Municipal determine que, por la naturaleza del requerimiento, resulta necesaria una actividad presencial, el proveedor deberá coordinar y efectuar la correspondiente visita a terreno, de acuerdo con lo señalado en las presentes Especificaciones Técnicas.
+7. EXPERIENCIA DEL PROVEEDOR
+El proveedor deberá acreditar experiencia en servicios relacionados con CAS Chile y/o Proyecto SIFIM, debiendo contar con experiencia en asistencia técnica, soporte, capacitación y/o asesoría asociada a los sistemas y módulos contemplados en la presente contratación.
+La experiencia específica deberá ser acreditada mediante certificados de recepción conforme, emitidos por la Dirección de Administración y Finanzas de la Municipalidad de Catemu y de otras Municipalidades, en los cuales se indique, a lo menos, la identificación del proveedor, descripción del servicio prestado y período de ejecución.
+Adicionalmente, el proveedor podrá acreditar y complementar su experiencia mediante facturas, contratos, órdenes de compra, actas de recepción conforme u otros documentos emitidos por organismos o instituciones que permitan verificar la experiencia declarada.
+Para efectos de la evaluación de este requisito, la documentación presentada deberá corresponder a prestaciones efectivamente realizadas y permitir identificar, a lo menos, la institución contratante y la naturaleza del servicio ejecutado.
+La Municipalidad podrá solicitar al proveedor los antecedentes de respaldo correspondientes cuando resulte necesario verificar la experiencia declarada.
+8. REQUERIMIENTOS DE LA CONTRAPARTE TÉCNICA
+El proveedor deberá atender los requerimientos efectuados por las contrapartes técnicas de la Municipalidad de Catemu y del área de Salud, dentro del ámbito del servicio contratado.
+Cuando la Contraparte Técnica lo requiera, el proveedor deberá participar en reuniones de coordinación de equipo, capacitaciones u otras instancias técnicas relacionadas con los sistemas y aplicaciones contemplados en el servicio.
+Las actividades presenciales serán previamente coordinadas con el proveedor, estableciendo la fecha, horario, lugar y objetivo de la actividad.
+9. ACREDITACIÓN DE LA EXPERIENCIA
+Los oferentes deberán adjuntar junto con su oferta los antecedentes que permitan acreditar la experiencia en CAS Chile y/o Proyecto SIFIM, según corresponda.
+La documentación deberá ser suficiente para verificar la experiencia declarada. La falta de antecedentes que permitan acreditar el cumplimiento de este requisito podrá implicar que la oferta no cumpla con las condiciones técnicas establecidas para la contratación.
+10. COORDINACIÓN DEL SERVICIO
+Una vez adjudicado el servicio, el proveedor deberá coordinar una reunión de inicio con la Municipalidad de Catemu, en la cual se establecerán los mecanismos de coordinación, canales de comunicación, responsables y principales aspectos operativos para la prestación del servicio.
+Para estos efectos, la Municipalidad de Catemu proporcionará al proveedor los datos de contacto de las contrapartes técnicas de la Municipalidad y del área de Salud, quienes serán responsables de canalizar los requerimientos, coordinar las asistencias y mantener la comunicación con el proveedor.
+Asimismo, el proveedor deberá proporcionar los datos de contacto de la persona o personas responsables de prestar la asistencia técnica.
+11. CONTRAPARTES TÉCNICAS
+La Municipalidad informará al proveedor adjudicado, una vez formalizada la contratación, los antecedentes de las respectivas contrapartes técnicas de la Municipalidad y del área de Salud, incluyendo nombre, cargo, unidad, correo electrónico y teléfono de contacto, según corresponda.
+Las contrapartes tendrán como función coordinar y canalizar los requerimientos de asistencia técnica, reuniones, actividades y demás acciones necesarias para la adecuada prestación del servicio.
+12. CONDICIONES DEL SERVICIO
+El proveedor deberá considerar dentro de su oferta todos los recursos necesarios para proporcionar el servicio de asistencia técnica requerido.
+La asistencia deberá ser proporcionada por personal con conocimientos y experiencia en las aplicaciones y módulos contemplados en las presentes especificaciones técnicas.
+El tiempo de respuesta a las consultas deberá ajustarse a los siguientes plazos:
+Tiempo de respuesta para contestar un llamado telefónico, mensaje de whatsapp o correo electrónico, tendrá un plazo máximo de 24 horas.
+Tiempo de respuesta formal a un requerimiento de mediana complejidad, no podrá superar las 48 horas, y si el requerimiento es de mayor complejidad el plazo máximo de respuesta será de 72 horas
+Cualquier modificación, incorporación o eliminación de módulos o sistemas respecto de los señalados en estas especificaciones deberá ser previamente coordinada y autorizada por la Municipalidad, cuando corresponda.
+La prestación del servicio deberá efectuarse resguardando la confidencialidad y seguridad de la información a la que eventualmente tenga acceso el proveedor durante la asistencia técnica.
+13. PLAZO DE PRESTACIÓN
+El servicio tendrá una duración de veintidós (22) meses, contados desde la fecha de inicio que se establezca en el respectivo contrato y en el acto administrativo que formalice la contratación.
+14. VALOR DEL SERVICIO Y PRESUPUESTO
+El presupuesto máximo disponible para la presente contratación es de $25.500.000.- (veinticinco millones quinientos mil pesos), impuestos incluidos, correspondiente al servicio por un período total de veintidós (22) meses.
+El oferente deberá presentar una cotización detallada, indicando el valor mensual del servicio y el valor total correspondiente a los veintidós (22) meses de contratación.
+Los valores deberán expresarse en pesos chilenos, indicando si los montos incluyen los impuestos que correspondan. La cotización deberá señalar claramente el valor mensual y el valor total de la oferta, el cual no podrá superar el presupuesto máximo disponible.
+15. CONTENIDO MÍNIMO DE LA COTIZACIÓN
+Los oferentes deberán adjuntar una cotización que indique, a lo menos:
+Razón social o nombre del proveedor.
+RUT.
+Valor mensual del servicio.
+Impuestos, cuando corresponda.
+Valor total de la oferta.
+Identificación de la persona responsable de proporcionar la asistencia técnica.
+16. RECEPCIÓN CONFORME
+La recepción conforme del servicio será por la Unidad Técnica designada por la Municipalidad de Catemu, una vez verificado el cumplimiento de las prestaciones contratadas durante el período respectivo.
+Para efectos de la recepción conforme, el proveedor deberá proporcionar, cuando sea requerido, los antecedentes que permitan acreditar las asistencias realizadas durante el período, tales como registro de atenciones, requerimientos atendidos, asistencia remota u otros respaldos asociados al servicio.
+17. CONFIDENCIALIDAD Y RESGUARDO DE LA INFORMACIÓN
+El proveedor deberá mantener estricta confidencialidad respecto de toda información, documentación, datos y antecedentes a los que tenga acceso con ocasión de la prestación del servicio, comprometiéndose a utilizarlos exclusivamente para los fines relacionados con la asistencia técnica contratada.
+El acceso remoto a los sistemas deberá realizarse únicamente cuando sea solicitado o autorizado por los funcionarios correspondientes y deberá limitarse a las acciones necesarias para atender el requerimiento.
+18. CONSIDERACIONES GENERALES
+La presente contratación contempla la prestación del servicio de Asesoría al Programa de Asistencia Remota del Proyecto SIFIM para la Municipalidad de Catemu y el área de Salud, comprendiendo los módulos y aplicaciones individualizados en estas Especificaciones Técnicas.
+Los oferentes deberán considerar en sus propuestas todos los costos asociados a la correcta prestación del servicio, sin que puedan generarse cobros adicionales por conceptos que se encuentren comprendidos dentro del alcance definido en las presentes especificaciones.
+La presentación de una oferta implica la aceptación de las condiciones y requerimientos establecidos en las presentes Especificaciones Técnicas.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

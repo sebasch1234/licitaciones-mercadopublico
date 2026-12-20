@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T10:32:28.406708-03:00",
+ "actualizado": "2026-12-20T10:49:52.355995-03:00",
  "activas_revisadas": 4110,
  "resultados": [
   {
@@ -16,7 +16,78 @@
    "preguntas": "13-12-2026 20:34",
    "publicacion": "09-12-2026 17:33",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3143-62-L126"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3143-62-L126",
+   "ficha": {
+    "descripcion": "SERVICIO DE AUDITORÍA EXTERNA OPERATIVA, ADMINISTRATIVA Y DE CONTROL DE GESTIÓN DEL JUZGADO DE POLICÍA LOCAL DE LA I. MUNICIPALIDAD DE LAGO RANCO",
+    "tipo": "Pública-Licitación Pública inferior a 100 UTM (L1)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "09-12-2026 17:33:26",
+     "fin_preguntas": "13-12-2026 20:34:00",
+     "respuestas": "15-12-2026 17:34:00",
+     "cierre": "21-12-2026 15:02:00",
+     "adjudicacion": "25-01-2027 17:35:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "• Formulario 1: Identificación del oferente (y de cada integrante, si es UTP).",
+     "• Formulario 2: Declaración jurada simple.",
+     "• Formulario 10: Declaración de parentesco y vinculación.",
+     "• Persona natural: cédula de identidad.",
+     "• Persona jurídica: cédula de identidad del representante legal; RUT de la empresa; certificado de vigencia de la sociedad y documento que acredite la personería del representante (mandatos, poderes o delegaciones), con certificado de vigencia de antigüedad no superior a 60 días a la fecha de cierre; y declaración de la nómina de socios o accionistas.",
+     "• Los antecedentes anteriores que el oferente tenga acreditados en el Registro de Proveedores no necesitan adjuntarse, y se verificarán allí al momento de la apertura; si no estuvieren, se aplica el numeral 4.6.",
+     "• UTP: el documento de constitución o la declaración de compromiso de formalizarla, con representante común.",
+     "Documentos Técnicos",
+     "• Formulario 3: Equipo de trabajo, con copia del título profesional de cada integrante y currículum del Jefe(a) de proyecto.",
+     "• Formulario 4: Experiencia del oferente, con los certificados que la respalden.",
+     "• Formulario 5: Experiencia específica del equipo profesional, con certificados."
+    ],
+    "criterios": [
+     {
+      "nombre": "Experiencia y competencias del equipo profesional",
+      "peso": "30%",
+      "detalle": "B.1 Jefe(a) de proyecto (50); B.2 Experiencia específica del equipo (30); B.3 Composición y complementariedad (20)"
+     },
+     {
+      "nombre": "Experiencia del oferente",
+      "peso": "15%",
+      "detalle": "C.1 Servicios similares (70); C.2 Servicios para el sector público (30)"
+     },
+     {
+      "nombre": "Metodología y programa de auditoría",
+      "peso": "25%",
+      "detalle": "D.1 Comprensión y enfoque (40); D.2 Muestreo y pruebas (25); D.3 Plan de trabajo (20); D.4 Confidencialidad e independencia (15)"
+     },
+     {
+      "nombre": "Programa de integridad y ética empresarial",
+      "peso": "5%",
+      "detalle": "Declaración y antecedentes"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "20%",
+      "detalle": "X= Precio mínimo ofertado * 100 /Precio Oferta X"
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "Presentación completa en plazo"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "90 Días",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "director.finazas@lagoranco.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "4013-11-LE26",
@@ -32,7 +103,72 @@
    "preguntas": "15-12-2026 15:00",
    "publicacion": "10-12-2026 12:15",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4013-11-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4013-11-LE26",
+   "ficha": {
+    "descripcion": "Se requiere contratar una consultoría especializada para el fortalecimiento de las capacidades de gestión administrativa, financiera y operativa de la red de salud municipal de Puchuncaví, que contemple el diagnóstico, diseño, aplicación inicial, acompañamiento directivo y transferencia de herramientas de gestión, abarcando la unidad central y los cinco establecimientos de salud. El servicio deberá orientarse al fortalecimiento de la gestión institucional, la optimización de los recursos disponibles, la mejora de los procesos internos y la instalación de capacidades en los equipos directivos, conforme a los productos, entregables, plazos y criterios de recepción establecidos en las Bases Técnicas de la licitación.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "10-12-2026 12:15:00",
+     "fin_preguntas": "15-12-2026 15:00:00",
+     "respuestas": "16-12-2026 17:00:00",
+     "cierre": "21-12-2026 15:30:00",
+     "adjudicacion": "08-01-2027 17:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Se adjuntan anexos administrativos",
+     "Documentos Técnicos",
+     "Se adjuntan anexos técnicos",
+     "Documentos Económicos",
+     "Se adjuntan anexos económicos"
+    ],
+    "criterios": [
+     {
+      "nombre": "Programa de integridad y ética empresarial",
+      "peso": "5%",
+      "detalle": "Puntaje conforme a lo establecido en Bases Administrativas"
+     },
+     {
+      "nombre": "Condiciones comerciales (Oferta económica)",
+      "peso": "30%",
+      "detalle": "Este criterio, determinará cual oferta es económicamente más conveniente para la Municipalidad de Puchuncaví, de acuerdo con lo indicado por cada oferente en el Anexo N°4 y la aplicación de la siguiente fórmula X= Precio mínimo ofertado * 100 /Precio Oferta X, lo que no significa necesariamente, que aquella de menor valor se adjudicará la Licitación."
+     },
+     {
+      "nombre": "Experiencia del oferente en servicios similares",
+      "peso": "15%",
+      "detalle": "se evaluará la experiencia del oferente en el rubro en virtud de la información presentada por el oferente de acuerdo al ANEXO \"EXPERIENCIA DEL OFERENTE \" de las presentes bases, considerando los puntajes definidos en las bases administrativas."
+     },
+     {
+      "nombre": "Oferta Técnica (Metodología y plan de trabajo)",
+      "peso": "30%",
+      "detalle": "Se evaluará la oferta técnica con descripción detallada de todas y cada una de las características de los servicios y productos requeridos presentes en el ANEXO 5, considerando los puntajes definidos en las bases administrativas."
+     },
+     {
+      "nombre": "Plazo de ejecución y entrega del servicio",
+      "peso": "15%",
+      "detalle": "Puntaje conforme a lo establecido en Bases Administrativas"
+     },
+     {
+      "nombre": "Cumplimientos de los requisitos formales de la ofe",
+      "peso": "5%",
+      "detalle": "Puntaje conforme a lo establecido en Bases Administrativas"
+     }
+    ],
+    "monto": "$30.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Municipalidad de Puchuncaví Fecha de vencimiento: 31-05-2027 Monto: 5 % Descripción: No hay información Glosa: Para garantizar el fiel y oportuno cumplimiento del contrato y las obligaciones laborales y sociales de la licitación pública denominada “Consultoría para el fortalecimiento de la gestión administrativa, financiera y operativa de la red de salud municipal de Puchuncaví”. Forma y oportunidad de restitución: La garantía será restituida una vez cumplido su período de vigencia, previa certificación por parte de la Contraparte Técnica",
+    "contacto": "bbernal@munipuchuncavi.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "2667-98-LE26",
@@ -48,7 +184,72 @@
    "preguntas": "04-12-2026 12:00",
    "publicacion": "30-11-2026 17:23",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2667-98-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2667-98-LE26",
+   "ficha": {
+    "descripcion": "El objeto de la presente licitación es contratar a una persona natural o jurídica especializada en evaluación y gestión educacional para desarrollar un diagnóstico institucional estratégico y plan de desarrollo 2027 - 2030 para el Liceo Bicentenario Amanda Labarca y del Colegio Bicentenario Antártica Chilena. El diagnóstico deberá contemplar como base los principios orientadores de los liceos bicentenarios: innovación educativa, integralidad, inclusión, colaboración, autonomía y confianza, para representar el resultado de la trayectoria y sentidos del programa, con metodologías cuantitativas y cualitativas validadas. El servicio deberá concluir con un plan de desarrollo 2027 – 2030 que considere la identificación de fortalezas, brechas, riesgos y oportunidades de desarrollo y mejora, proponiendo recomendaciones y acciones con horizonte de corto, mediano y largo plazo, basado en evidencia y alineado con el sello de liceos bicentenarios, los Estándares Indicativos de Desempeño, la normativa educacional vigente y las prioridades estratégicas definidas por la Municipalidad de Vitacura. El diagnóstico deberá contemplar como base los principios orientadores de los liceos bicentenarios: innovación educativa, integralidad, inclusión, colaboración, autonomía y confianza, para representar el resultado de la trayectoria y sentidos del programa, con metodologías cuantitativas y cualitativas validadas. El servicio deberá concluir con un plan de desarrollo 2027 – 2030 que considere la iden",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "30-11-2026 17:23:00",
+     "fin_preguntas": "04-12-2026 12:00:00",
+     "respuestas": "14-12-2026 21:00:00",
+     "cierre": "22-12-2026 15:00:00",
+     "adjudicacion": "16-02-2027 17:30:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Adjuntar antecedentes Administrativos, según numeral 5 de las Bases Administrativas Especiales. Revisar archivo adjunto Anexos en Formato Editable.",
+     "Documentos Técnicos",
+     "Adjuntar antecedentes Técnicos, según numeral 5 de las Bases Administrativas Especiales. Revisar archivo adjunto Anexos en Formato Editable.",
+     "Documentos Económicos",
+     "Adjuntar antecedentes Económicos, según numeral 5 de las Bases Administrativas Especiales. Revisar archivo adjunto Anexos en Formato Editable."
+    ],
+    "criterios": [
+     {
+      "nombre": "Evaluación Equipo Profesional",
+      "peso": "30%",
+      "detalle": "Según el numeral 7.1.2 de las BA."
+     },
+     {
+      "nombre": "Alcance",
+      "peso": "10%",
+      "detalle": "Según el numeral 7.1.2 de las BA."
+     },
+     {
+      "nombre": "Políticas de Integridad",
+      "peso": "1%",
+      "detalle": "Según el numeral 7.1 de las BA."
+     },
+     {
+      "nombre": "Oferta Económica",
+      "peso": "42%",
+      "detalle": "Según el numeral 7.1.2 de las BA."
+     },
+     {
+      "nombre": "Experiencia de los Oferentes",
+      "peso": "15%",
+      "detalle": "Según el numeral 7.1.2 de las BA."
+     },
+     {
+      "nombre": "Cumplimiento de Requisitos Formales",
+      "peso": "2%",
+      "detalle": "Según el numeral 7.1.2 de las BA."
+     }
+    ],
+    "monto": "$50.000.000",
+    "estimacion": "Precio Referencial",
+    "duracion": "6 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Municipalidad de Vitacura Fecha de vencimiento: 26-11-2027 Monto: 5 % Descripción: Notificada la adjudicación a través del Portal, y dentro del mismo plazo otorgado para acompañar la documentación legal señalada en el Numeral 11.2 “Documentación para elaborar el contrato” de las presentes Bases Administrativas, el oferente adjudicado, deberá presentar una garantía de fiel cumplimiento del contrato y de las obligaciones laborales y previsionales del contratista, con el objeto de resguardar el correcto cumplimiento de las obligaciones emana",
+    "contacto": "nortiz@vitacura.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "4803-32-LE26",
@@ -64,7 +265,70 @@
    "preguntas": "21-12-2026 16:00",
    "publicacion": "16-12-2026 18:06",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4803-32-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4803-32-LE26",
+   "ficha": {
+    "descripcion": "Las presentes Bases regulan la participación, adjudicación y contratación en el proceso de licitación pública del servicio de validación técnica externa del grado de cumplimiento de los objetivos de gestión del programa de mejoramiento de la gestión del Senado, año 2026, en la comuna de Valparaíso. La entidad licitante es el Senado, indistintamente en adelante La Corporación.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "16-12-2026 18:06:29",
+     "fin_preguntas": "21-12-2026 16:00:00",
+     "respuestas": "22-12-2026 14:00:00",
+     "cierre": "24-12-2026 11:00:00",
+     "adjudicacion": "30-12-2026 17:30:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "ANEXO N°1: IDENTIFICACIÓN DEL OFERENTE",
+     "ANEXO N°3: ACEPTACIÓN DE BASES",
+     "ANEXO N°4: HABILIDAD PARA CONTRATAR",
+     "ANEXO N°5: FORMULARIO DE EQUIDAD DE GÉNERO",
+     "Documentos Técnicos",
+     "ANEXO N°6: EXPERIENCIA DEL OFERENTE",
+     "ANEXO N°7: PARTICIPACIÓN DE ASESORES SENIOR",
+     "ANEXO N°8: EQUIPO DE TRABAJO",
+     "ANEXO N°9: METODOLOGÍA Y CRONOGRAMA DE TRABAJO",
+     "ANEXO N°10: CRITERIOS DE MATERIA DE ALTO IMPACTO SOCIAL",
+     "Documentos Económicos"
+    ],
+    "criterios": [
+     {
+      "nombre": "OFERTA TÉCNICA",
+      "peso": "48%",
+      "detalle": "el puntaje máximo asignado a este criterio es de cuarenta y ocho (48) puntos y se compone de los siguientes factores de evaluación:Experiencia del Oferente diez (10) puntos. Participación de Asesores Senior diez (10) puntos. Equipo de Trabajo catorce (14) puntos. Metodología y Cronograma de Trabajo catorce (14) puntos"
+     },
+     {
+      "nombre": "CRITERIO MATERIAS DE EQUIDAD DE GÉNERO",
+      "peso": "10%",
+      "detalle": "Documentos de Acreditación Tramos Puntaje El oferente deberá acreditar cada uno de los 3 criterios de equidad de género: 1) Sello Empresa Mujer; 2) Equipo de trabajo; y 3) Normativa interna con enfoque de género, debiendo completar el “Anexo formulario requisitos equidad de género” e incorporando los medios de verificación que correspondan en cada caso. Acredita todos requisitos de equidad de género 10 Acredita 2 de los requisitos de equidad de género 6 Acredita solo 1 requisito de equidad de género 3 No acredita requisitos, o sólo cumple con exigencias legales mínimas 0"
+     },
+     {
+      "nombre": "CUMPLIMIENTO DE REQUISITOS FORMALES",
+      "peso": "4%",
+      "detalle": "Criterio Tramos Puntaje Entrega de documentos formales, y sus respectivos adjuntos, a través del Portal: • Anexo N° 1 - Identificación del Oferente y sus anexos. • Anexo N° 2 - Oferta económica • Anexo N° 3 - Declaración de aceptación de las bases, • Anexo N° 4 - Declaración de habilidad para contratar. • Anexo N° 5 - Formulario cumplimiento equidad de género (solo si corresponde acreditar) • Anexo N° 6: Oferta Técnica/Experiencia del Oferente • Anexo N° 7: Oferta Técnica/Participación de Asesores Senior • Anexo N° 8: Oferta Técnica/Equipo de Trabajo. • Anexo N° 9: Metodología y cronograma de trabajo) • Anexo N°10: Declaración Jurada Simple (si corresponde para acreditar criterios de impacto"
+     },
+     {
+      "nombre": "OFERTA ECONÓMICA",
+      "peso": "35%",
+      "detalle": "[(Precio ofertado menor / monto ofertado) x 100] x 0,35"
+     },
+     {
+      "nombre": "CRITERIO MATERIA DE ALTO IMPACTO SOCIAL",
+      "peso": "3%",
+      "detalle": "Documentos de Acreditación Tramos Puntaje El oferente para acreditar cada uno de los 3 criterios de alto impacto: A) Flexibilidad horaria de los trabajadores/as; y B) Contratación de personas en situación de discapacidad. No ofrece o no certifica condiciones en materias de Alto Impacto Social. 0 Cumple con 1 condición en materias de Alto Impacto Social. 2 Cumple con 2 condiciones en materias de Alto Impacto Social. 3"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "lahumada@senado.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "2342-53-LE26",
@@ -80,7 +344,67 @@
    "preguntas": "17-12-2026 09:00",
    "publicacion": "14-12-2026 16:37",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2342-53-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2342-53-LE26",
+   "ficha": {
+    "descripcion": "CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "14-12-2026 16:37:00",
+     "fin_preguntas": "17-12-2026 9:00:00",
+     "respuestas": "23-12-2026 18:00:00",
+     "cierre": "28-12-2026 15:01:00",
+     "adjudicacion": "19-02-2027 20:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "De acuerdo a lo indicado en el punto 12.1 de las bases administrativas.",
+     "Documentos Técnicos",
+     "De acuerdo a lo indicado en el punto 12.2 de las bases administrativas.",
+     "Documentos Económicos",
+     "De acuerdo a lo indicado en el punto 12.3 de las bases administrativas."
+    ],
+    "criterios": [
+     {
+      "nombre": "Servicios Adicionales",
+      "peso": "30%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra c) de las bases administrativas."
+     },
+     {
+      "nombre": "Cumplimiento presentación de oferta",
+      "peso": "2%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra e) de las bases administrativas."
+     },
+     {
+      "nombre": "Experiencia",
+      "peso": "30%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra b) de las bases administrativas."
+     },
+     {
+      "nombre": "Cumplimiento programa de integridad",
+      "peso": "3%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra d) de las bases administrativas."
+     },
+     {
+      "nombre": "Oferta económica",
+      "peso": "35%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra a) de las bases administrativas."
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Ilustre Municipalidad de San Bernardo, RUT: 69.072.700-5 Fecha de vencimiento: 30-10-2027 Monto: 5 % Descripción: De acuerdo a lo indicado en el punto 18 letra b.1) de las bases administrativas. Glosa: De acuerdo a lo indicado en el punto 18 letra b.5) de las bases administrativas. Forma y oportunidad de restitución: De acuerdo a lo indicado en el punto 18 letra b.7) de las bases administrativas.",
+    "contacto": "jmartinez@sanbernardo.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "2591-228-LE26",
@@ -96,7 +420,82 @@
    "preguntas": "21-12-2026 17:30",
    "publicacion": "15-12-2026 12:24",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2591-228-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2591-228-LE26",
+   "ficha": {
+    "descripcion": "La Municipalidad regula su funcionamiento interno y su relación con la comunidad a través de un conjunto disperso de Ordenanzas, Reglamentos Municipales, Manuales de Procedimientos, Protocolos e Instructivos, dictados en distintas épocas y bajo marco normativos sucesivos. SOL N 1797, CERT DE DISP N 902, CI N 127316",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "15-12-2026 12:24:50",
+     "fin_preguntas": "21-12-2026 17:30:00",
+     "respuestas": "23-12-2026 17:41:00",
+     "cierre": "28-12-2026 15:30:00",
+     "adjudicacion": "22-01-2027 16:36:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "VER EN LA BASES ADMINISTRATIVAS",
+     "Documentos Técnicos",
+     "VER EN LA BASES ADMINISTRATIVAS",
+     "Documentos Económicos",
+     "VER EN LA BASES ADMINISTRATIVAS"
+    ],
+    "criterios": [
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "10%",
+      "detalle": "Da cumplimiento a la entrega de los antecedentes requeridos para ofertar dentro del plazo dispuesto y de acuerdo a las condiciones establecidas en las bases de Licitación. 100 Presenta antecedentes con errores u omisiones formales, pero los subsana dentro de cuarenta y ocho (48) horas desde el requerimiento por parte de la Municipalidad. 50 No subsana correctamente los errores u omisiones formales dentro del plazo de cuarenta y ocho (48) horas desde el requerimiento. 0"
+     },
+     {
+      "nombre": "PACTO DE INTEGRIDAD",
+      "peso": "3%",
+      "detalle": "• Acredita la existencia de un Programa de Integridad vigente mediante documento formal adjunto a la oferta. 100% del factor. • No acredita la existencia de un Programa de Integridad. Cero porcientos del factor (0%)"
+     },
+     {
+      "nombre": "Metodología",
+      "peso": "30%",
+      "detalle": "El oferente deberá adjuntar su propuesta técnica y metodológica. Se evaluará conforme a la siguiente tabla: Dimensión: calidad y valor estratégico de la propuesta Puntaje Propuesta sobresaliente: la propuesta cumple de manera sobresaliente con todos los elementos solicitados, exponiéndolos de manera precisa y con un desarrollo sin faltas ni omisiones. 100 Propuesta satisfactoria: la propuesta cumple correctamente con los elementos solicitados. Sin embargo, presenta menor nivel de desarrollo, detalle o articulación en uno o más de los elementos evaluados. 70 Propuesta suficiente: la propuesta cumple con los elementos solicitados. Solo presenta una descripción general de estos y/o reflexiones "
+     },
+     {
+      "nombre": "Experiencia de los Oferentes",
+      "peso": "10%",
+      "detalle": "El oferente deberá adjuntar a su propuesta certificados de experiencia y el resumen de antecedentes solicitados en el Anexo Nº 3, individualizando al equipo ejecutor y especificando asesorías afines ejecutadas relacionadas con la materia de la licitación. Se evaluará conforme a la siguiente tabla: Dimensión experiencia del oferente Puntaje Acredita experiencia en 5 contratos, servicios o asesorías relacionadas con la licitación en los se haya ejecutado la revisión, actualización, diseño o elaboración de ordenanzas, reglamentos, manuales de procedimiento, protocolos o instructivos en materia municipal. 100 Acredita experiencia en 2 contratos, servicios o asesorías relacionadas con la licitaci"
+     },
+     {
+      "nombre": "Equipo de trabajo",
+      "peso": "15%",
+      "detalle": "C.1 Formación del Equipo (40%) El equipo propuesto acredita pos títulos (Magíster o Diplomados) en materia municipal, derecho público o administrativo o gestión de al menos dos de sus integrantes. 100 El equipo propuesto acredita pos títulos (Magíster o Diplomados) en materia municipal, derecho público o administrativo o gestión de al menos 1 de sus integrantes. 70 El equipo propuesto no acredita pos títulos (Magíster o Diplomados) en materia municipal, derecho público o administrativo o gestión en sus integrantes. 0 C.2 Dedicación horaria comprometida (30%) Presenta dedicación horaria detallada por profesional. por fase y por producto, equilibrada entre los distintos perfiles y consistente "
+     },
+     {
+      "nombre": "Solución tecnológica propuesta",
+      "peso": "20%",
+      "detalle": "Solución sobresaliente: acredita el cumplimiento de la totalidad de los requisitos funcionales mínimos, describe la arquitectura y la forma concreta de integración con la plataforma municipal sin requerir licencias adicionales, detalla las medidas de ciberseguridad, respaldo y auditoría conforme a la Ley Nº 21.663. y propone un modelo de sostenibilidad y actualización posterior al contrato con roles y procedimientos definidos. 100 Solución satisfactoria: acredita el cumplimiento de la totalidad de los requisitos funcionales mínimos y describe la integración con la plataforma municipal, pero presenta menor desarrollo en materia de seguridad, respaldo o sostenibilidad posterior al contrato. 70"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "10%",
+      "detalle": "Este criterio considera la propuesta económica por el costo total de la prestación del servicio, incluidos impuestos y cualquier otro gasto asociado a la oferta. A cada propuesta se le asignará un puntaje en una escala de 1 a 100, mediante la aplicación de la siguiente fórmula: POE = (valor oferta mínima/ valor oferente) x 100 Las ofertas no deberán sobrepasar el presupuesto máximo disponible; en caso contrario, la oferta quedará automáticamente inadmisible en el acto de apertura y no será evaluada. El puntaje obtenido se multiplicará por 0,10."
+     },
+     {
+      "nombre": "Cumplimiento variable de Género",
+      "peso": "2%",
+      "detalle": "• Empresa o sociedad con Sello Mujer. • Representante legal es mujer o el 50 % de trabajadoras son mujeres. • Mantiene vigentes protocolos de acoso laboral y violencia contra la mujer en el trabajo. Si acredita fechacientemente con documentación oficial o formal a lo menos 1 de estos criterios, 100% del factor (2%), de lo contrario cero porcientos (0%)."
+     }
+    ],
+    "monto": "$20.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "150 Días",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "director.daf@impa.gob.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "542429-14-LE26",
@@ -112,7 +511,57 @@
    "preguntas": "21-12-2026 11:00",
    "publicacion": "15-12-2026 17:04",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=542429-14-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=542429-14-LE26",
+   "ficha": {
+    "descripcion": "Evaluación de metas de desempeño, resultados y calidad de los servicios prestados por los Tribunales Tributarios y Aduaneros durante el año 2026",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "15-12-2026 17:04:39",
+     "fin_preguntas": "21-12-2026 11:00:00",
+     "respuestas": "22-12-2026 18:00:00",
+     "cierre": "28-12-2026 15:30:00",
+     "adjudicacion": "07-01-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Según bases",
+     "Documentos Técnicos",
+     "Según bases",
+     "Documentos Económicos",
+     "Según bases"
+    ],
+    "criterios": [
+     {
+      "nombre": "Evaluación de la oferta económica",
+      "peso": "27%",
+      "detalle": "Según bases"
+     },
+     {
+      "nombre": "Evaluación de la oferta técnica",
+      "peso": "70%",
+      "detalle": "Según bases"
+     },
+     {
+      "nombre": "Evaluación cumplimiento de requisitos formales",
+      "peso": "3%",
+      "detalle": "Según bases"
+     }
+    ],
+    "monto": "$14.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "5 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "yblanco@atta.gov.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "1618-12-LP26",
@@ -128,7 +577,70 @@
    "preguntas": "18-12-2026 16:00",
    "publicacion": "10-12-2026 15:36",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1618-12-LP26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1618-12-LP26",
+   "ficha": {
+    "descripcion": "El objetivo de los servicios a contratar es efectuar el proceso de validación técnica del grado de cumplimiento de los objetivos de gestión formulados por las instituciones referidas en las Bases de Licitación.",
+    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "10-12-2026 15:36:00",
+     "fin_preguntas": "18-12-2026 16:00:00",
+     "respuestas": "23-12-2026 22:00:00",
+     "cierre": "30-12-2026 16:00:00",
+     "adjudicacion": "29-01-2027 20:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "a. Carta de postulación y compromiso. Se debe adjuntar una carta de compromiso (se incluye formato en Anexo N°1) dirigida al Director de Presupuestos, que explicite que el oferente conoce a cabalidad el contenido y alcance de los términos de estas Bases Administrativas, Técnicas y sus Anexos (incluidas las respuestas a las preguntas y la información contenida en la Ficha de Licitación, las que se entienden forman parte integrante de las presentes Bases), y que acepta someterse a ellos. Esta carta debe ser firmada por el oferente o el representante legal de la persona jurídica interesada.",
+     "b. Identificación del oferente: Nombre, domicilio, correo electrónico, RUT de la entidad y de su representante legal en el caso de personas jurídicas, salvo que esté inscrito en MercadoPúblico y que esta información se encuentre disponible y actualizada en el Registro de Proveedores de dicho Portal. El formato de la identificación del oferente se incluye en el Anexo N°2.",
+     "c. En el caso que el postulante sea una persona jurídica, deberá acompañar a su oferta los siguientes documentos, salvo que esté inscrito en MercadoPúblico y que esta información se encuentre disponible y actualizada en el Registro de Proveedores de dicho Portal, en los términos que aquí se detallan:",
+     "i. E-Rut del oferente.",
+     "ii. Fotocopia simple de la cédula de identidad del representante legal.",
+     "iii. Copia de Inscripción con vigencia de la sociedad, de una antigüedad no superior a sesenta (60) días contados desde la fecha de cierre del proceso señalada en el numeral 4. del Título I. de estas Bases; y",
+     "iv. Personería de quienes comparecen en representación del oferente, y vigencia, de una antigüedad no superior a sesenta (60) días contados desde la fecha de cierre del proceso señalada en el numeral 4. del Título I. de estas Bases.",
+     "v. Si la persona jurídica es extranjera o no tiene domicilio en Chile, deberá agregar una declaración jurada notarial con firma electrónica avanzada que se obliga a otorgar y constituir, al momento de la adjudicación, mandato con poder suficiente o la constitución de sociedad de nacionalidad chilena o agencia de la extranjera, según corresponda, con la cual se celebrará el contrato y cuyo objeto deberá comprender la ejecución del contrato, debiendo especialmente considerar que los servicios contemplan instancias de trabajo presencial, tales como la asistencia a capacitaciones, reuniones, coordinaciones y/o revisiones in situ. Así también, deberán considerar las obligaciones tributarias para el pago impuestos asociados a la prestación de los servicios bajo la legislación chilena.",
+     "d. En el caso que el postulante sea una institución de educación superior, deberá acompañar a la oferta, los siguientes documentos:",
+     "i. Copia simple de sus estatutos y/o del instrumento de constitución.",
+     "ii. Certificado emitido por la Subsecretaría de Educación Superior del Ministerio de Educación en que acredita la vigencia de su constitución legal."
+    ],
+    "criterios": [
+     {
+      "nombre": "Programas de integridad o de compliance.",
+      "peso": "2%",
+      "detalle": "Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
+     },
+     {
+      "nombre": "Precio",
+      "peso": "23%",
+      "detalle": "Oferta económica. Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "2%",
+      "detalle": "Cumplimiento de requisitos formales de presentación de la oferta. Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
+     },
+     {
+      "nombre": "Calidad Técnica de los Bienes o Servicios",
+      "peso": "72%",
+      "detalle": "Oferta técnica. Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
+     },
+     {
+      "nombre": "Fomento de prácticas ambientalmente sustentables.",
+      "peso": "1%",
+      "detalle": "Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
+     }
+    ],
+    "monto": "$130.000.000",
+    "estimacion": "Precio Referencial",
+    "duracion": "300 Días",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "No permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Dirección de Presupuestos Fecha de vencimiento: 31-03-2028 Monto: 5 % Descripción: Esta garantía deberá cumplir con las siguientes condiciones: estar emitida por al menos el monto indicado precedentemente, ser pagadera a la vista, tener el carácter de irrevocable y a primer requerimiento, haber sido tomada en una institución financiera con agencia en Chile, a nombre de la Dirección de Presupuestos, RUT N°60.802.000-4, estar el monto expresado en la moneda en que se ejecutará el contrato, que en este caso corresponde a pesos chilenos, cump",
+    "contacto": "proveedores@dipres.gob.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "4280-44-LE26",
@@ -144,7 +656,68 @@
    "preguntas": "14-12-2026 12:00",
    "publicacion": "11-12-2026 10:57",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4280-44-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4280-44-LE26",
+   "ficha": {
+    "descripcion": "Proporcionar asistencia técnica y orientación a los funcionarios de la Municipalidad de Catemu y del área de Salud, con el propósito de fortalecer sus conocimientos y facilitar la correcta operación y administración de las aplicaciones y módulos del sistema SIFIM, permitiendo un adecuado desarrollo de sus funciones y atención de los requerimientos de información provenientes de organismos públicos.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "11-12-2026 10:57:26",
+     "fin_preguntas": "14-12-2026 12:00:00",
+     "respuestas": "15-12-2026 16:00:00",
+     "cierre": "21-12-2026 15:05:00",
+     "adjudicacion": "28-12-2026 15:06:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Identificación completa del oferente y de su representante legal. Utilizar Formulario [F1] debidamente firmado por el oferente o su representante legal , según corresponde, a través del cual el oferente se individualiza acepta las presentes bases.",
+     "Declaración jurada simple Sin Conflicto de Interés Utilizar Formulario [F2]",
+     "Fotocopia Cedula de Identidad",
+     "Documentos Técnicos",
+     "PORPUESTA TÉCNICA",
+     "El oferente deberá presentar una Propuesta Técnica, en un documento formal, que describa detalladamente la metodología de trabajo, actividades, acciones y procedimientos que implementará para dar cumplimiento al servicio de Asesoría al Programa de Asistencia Remota del Proyecto SIFIM, durante el período de contratación.",
+     "La propuesta deberá abordar, de manera individual y en el mismo orden, los nueve (9) objetivos específicos establecidos en las Especificaciones Técnicas, señalando para cada uno de ellos, a lo menos:",
+     "• Descripción de las actividades y acciones que desarrollará para dar cumplimiento al objetivo.",
+     "• Metodología de trabajo que utilizará para abordar los requerimientos.",
+     "• Forma de coordinación y apoyo a los funcionarios y unidades municipales involucradas, cuando corresponda.",
+     "• Resultados o productos esperados de las actividades propuestas."
+    ],
+    "criterios": [
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "Ítem: Cumplimiento de documentación solicitada Se evaluará el cumplimiento en la presentación de los antecedentes administrativos y técnicos solicitados, de acuerdo con la siguiente tabla: Requisitos a cumplir y Puntajes Formulario F1 (Identificación del Oferente) 20% Formulario F2 (Declaración Jurada Simple Sin Conflicto de Intereses) 20% Fotocopia de Cédula de Identidad del representante legal 20% Experiencia del oferente mediante certificados 20% Experiencia del oferente mediante facturas, órdenes de compra u otros documentos de respaldo 20% Total 100% total Asignación de puntaje: - 100 puntos: El oferente presenta la totalidad de los antecedentes solicitados, correctamente y dentro del p"
+     },
+     {
+      "nombre": "Experiencia de los Oferentes",
+      "peso": "30%",
+      "detalle": "La experiencia se evaluará de acuerdo con los antecedentes presentados por el oferente, considerando los siguientes subcriterios: 1) Certificados de experiencia emitidos por la Dirección de Administración y Finanzas (DAF) de la Municipalidad de Catemu y de otras municipalidades (20%). Se evaluará la cantidad de certificados de recepción conforme que acrediten la prestación de servicios relacionados con CAS Chile y/o Proyecto SIFIM, conforme a lo establecido en las Especificaciones Técnicas. Cantidad de certificados Puntaje 5 certificados o más 20 puntos 4 certificados 15 puntos 3 certificados 10 puntos 2 certificados 5 puntos 1 certificado o no presenta 0 puntos Los certificados deberán iden"
+     },
+     {
+      "nombre": "Calidad Técnica de los Bienes o Servicios",
+      "peso": "40%",
+      "detalle": "Se evaluará el nivel de desarrollo, detalle y concordancia de la propuesta técnica presentada por el oferente, considerando los nueve objetivos específicos establecidos en las Especificaciones Técnicas. La ponderación se distribuirá de la siguiente manera: a) Apoyo técnico a los funcionarios en la operación y utilización de las aplicaciones. 4% b) Orientación en el correcto funcionamiento y utilización administrativa de los sistemas, se solicita conocimiento y/o manejo en gestión administrativa, contable y financiera para apoyar a la unidad de contabilidad y tesorería en los asientos contables, normativas de la CGR, obligaciones, devengos y otros temas relacionados. 6% c) Apoyo en la resoluc"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "25%",
+      "detalle": "Se evaluará el valor total de la oferta económica presentada por el proveedor para los 22 meses de prestación del servicio, considerando los impuestos que correspondan. Se asignará el porcentaje mediante la siguiente fórmula: Puntaje = (Menor precio ofertado / Precio de la oferta evaluada) × 25 La oferta de menor valor obtendrá el puntaje máximo de 25 porcientos. Las demás ofertas recibirán un porcentaje proporcional de acuerdo con la fórmula indicada."
+     }
+    ],
+    "monto": "$25.500.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "22 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "vnunezc@municatemu.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "2902-21-LE26",
@@ -160,7 +733,64 @@
    "preguntas": "19-12-2026 12:00",
    "publicacion": "15-12-2026 18:29",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2902-21-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2902-21-LE26",
+   "ficha": {
+    "descripcion": "Servicio de auditoría financiera y de inventario de bienes muebles, del Departamento de Educación de la Municipalidad de Hualaihué.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "15-12-2026 18:29:22",
+     "fin_preguntas": "19-12-2026 12:00:00",
+     "respuestas": "21-12-2026 14:00:00",
+     "cierre": "24-12-2026 11:30:00",
+     "adjudicacion": "07-01-2027 11:35:00"
+    },
+    "persona_natural": false,
+    "docs_persona_natural": [],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Anexos Administrativos",
+     "Documentos Técnicos",
+     "Nomina de Personal",
+     "Documentos Económicos",
+     "Formato Oficial de Oferta Económica"
+    ],
+    "criterios": [
+     {
+      "nombre": "Experiencia",
+      "peso": "55%",
+      "detalle": "Evaluación según tabla de subcriterios punto 10.4 bases administrativas generales"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "15%",
+      "detalle": "Evaluación según lo establecido en el punto 10.3 de las bases administrativas generales"
+     },
+     {
+      "nombre": "Cumplimiento de Requisitos Formales",
+      "peso": "5%",
+      "detalle": "Evaluación según lo establecido en el punto 10.1 de las bases administrativas generales"
+     },
+     {
+      "nombre": "Plazo de Ejecución",
+      "peso": "15%",
+      "detalle": "Evaluación según lo establecido en el punto 10.2 de las bases administrativas generales"
+     },
+     {
+      "nombre": "Accesibilidad",
+      "peso": "10%",
+      "detalle": "Evaluación según lo establecido en el punto 10.5 de las bases administrativas generales"
+     }
+    ],
+    "monto": "$30.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Municipalidad de Hualaihué Fecha de vencimiento: 18-11-2027 Monto: 5 % Descripción: Una vez adjudicada la propuesta y dentro del término de cinco días corridos contados desde la fecha de notificación de la adjudicación de la propuesta, y antes de formalizar el contrato, el adjudicatario deberá presentar garantía, por fiel cumplimiento del contrato, equivalente al 5% del monto neto contratado, con una vigencia igual al plazo del contrato más 60 días corridos. Será obligación del proveedor mantener vigentes estas garantías durante todo el p",
+    "contacto": "daemh@gmail.com",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "1126922-50-LE26",
@@ -176,7 +806,64 @@
    "preguntas": "18-12-2026 20:00",
    "publicacion": "15-12-2026 17:59",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1126922-50-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1126922-50-LE26",
+   "ficha": {
+    "descripcion": "Conforme a la Ley N°19.886 de Compras Públicas, el Decreto Nº661 que fija el reglamento y sus modificaciones, el Servicio Local de Educación Pública de Llanquihue llama a licitación pública a personas naturales o jurídicas, empresas y/o proveedores del rubro, o unión temporal de proveedores, para suscribir un contrato para ejecutar el “CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO, BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE”, a fin de satisfacer su demanda de una manera eficiente y eficaz.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "15-12-2026 17:59:40",
+     "fin_preguntas": "18-12-2026 20:00:00",
+     "respuestas": "21-12-2026 18:00:00",
+     "cierre": "28-12-2026 15:01:00",
+     "adjudicacion": "12-01-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "El oferente debe completar y adjuntar Anexo N°1-4 y N°8",
+     "Documentos Técnicos",
+     "El oferente debe completar y adjuntar Anexos N°5 y 6.",
+     "Documentos Económicos",
+     "El oferente debe completar y adjuntar Anexo N°7"
+    ],
+    "criterios": [
+     {
+      "nombre": "Oferta Económica",
+      "peso": "50%",
+      "detalle": "Se clasificarán la sumatoria de los precios netos ofrecidos por los oferentes de menor a mayor, obteniendo el puntaje 100 el precio más bajo y porcentualmente se disminuirá el puntaje en la misma proporción que el aumento del precio. La información para evaluar este criterio es obtenido desde el Anexo N°7 Oferta Económica. Para la evaluación económica se considerará el valor total consignado en el Anexo Oferta Económica y sin decimales, por lo tanto, si existiera alguna diferencia en los valores ofertados en algún otro documento como por ejemplo cotización, o lo ingresado en el comprobante de ingreso de oferta, se privilegiará el Anexo N°7 “Oferta económica”. OFERTA ECONÓMICA Puntaje precio "
+     },
+     {
+      "nombre": "Plazo de entrega",
+      "peso": "30%",
+      "detalle": "Se considerará en factor de evaluación el plazo de entrega ofertado en el Anexo N°6 “Plazo de Entrega”. El plazo debe ser expresado en días corridos y serán contabilizados desde la total tramitación de la Resolución que aprueba el contrato. Plazo de entrega (Días corridos) Puntaje Menor a 25 Inadmisible 25 a 30 100 puntos 31 a 35 70 puntos 36 a 40 40 puntos Mayor a 40 Inadmisible PLAZO DE ENTREGA Puntaje plazo de entrega 0.30* Puntaje obtenido Nota: Para el plazo de entrega debe considerarse el servicio completo Nota 2: El plazo mínimo a ofertar es de 25 días corridos y el máximo es de 40 días corridos."
+     },
+     {
+      "nombre": "Experiencia del Oferente",
+      "peso": "10%",
+      "detalle": "El oferente deberá declarar en el Anexo N°5 si posee o no experiencia en convenios con instituciones públicas o privadas ejecutados durante los años 2024, 2025 y 2026, por montos iguales o superiores a $5.000.000.- (cinco millones de pesos), correspondientes a servicios de similares características a la materia del encargo. En caso de declarar experiencia, deberá completar todos los datos solicitados en la tabla del Anexo N° 5 (Nombre de la Institución, servicio realizado, ID orden de compra o factura, monto del contrato ($), nombre de contacto, fono o celular, correo de contacto, mes y año del servicio), respaldando cada convenio con al menos uno de los siguientes documentos: 1.- Orden de c"
+     },
+     {
+      "nombre": "Programa de Integridad",
+      "peso": "5%",
+      "detalle": "Para la evaluación de este criterio, se verificará que el oferente cuente con un programa de integridad que sea conocido por su personal —o, en el caso de personas naturales sin trabajadores dependientes, que disponga de mecanismos concretos de aplicación y difusión hacia terceros o colaboradores—.Se entenderá por programas de integridad cualquier sistema de gestión que tenga como objetivo prevenir ─y si resulta necesario, identificar y sancionar─ las infracciones de leyes, regulaciones, códigos o procedimientos internos que tienen lugar en una organización, promoviendo una cultura de cumplimiento, lo cual deberá acreditarse en el Anexo N°8."
+     },
+     {
+      "nombre": "Cumplimiento Requisitos Formales",
+      "peso": "5%",
+      "detalle": "Cumplimiento requisitos formales Puntaje Entrega todos los antecedentes en el acto de apertura administrativas de la forma solicitada, punto 6.5.1 de las Bases. 100 Entrega algún antecedente posterior a la realización del Acto de Apertura Administrativo, punto 6.5.1 de las Bases. 50 No realiza entrega de documento(s) solicitados. 0 CUMPLIMIENTO DE REQUISITOS Puntaje cumplimiento= 0.05 * Puntaje obtenido Nota: En el caso que las evaluaciones presenten decimales a nivel de criterios, se aproximará hacia arriba al entero más inmediato desde las 5 décimas, ejemplo 9,5 se aproximará a 10. Si las evaluaciones presentan decimales inferiores a 5 décimas se aproximará hacia abajo al entero más inmedi"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "eduardo.garcia@slepllanquihue.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "734-85-LE26",
@@ -192,7 +879,69 @@
    "preguntas": "22-12-2026 17:00",
    "publicacion": "17-12-2026 14:47",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-85-LE26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-85-LE26",
+   "ficha": {
+    "descripcion": "SEGUNDO LLAMADO ASESORIA TÉCNICA ADMINISTRATIVA PARA SECCIÓN DE EQUIPAMIENTO DEL SERVICIO DE SALUD AYSÉN",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "17-12-2026 14:47:57",
+     "fin_preguntas": "22-12-2026 17:00:00",
+     "respuestas": "24-12-2026 18:00:00",
+     "cierre": "28-12-2026 18:00:00",
+     "adjudicacion": "26-01-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "ANEXO N°1 IDENTIFICACIÓN DEL OFERENTE",
+     "ANEXO N°2 DECLARACIÓN SIMPLE DE CONOCIMIENTO Y ACEPTACIÓN DE LOS TERMINOS DE REFERENCIA",
+     "ANEXO N°3 DECLARACIÓN SIMPLE DE INHABILIDADES PARA CONTRATAR CON EL ESTADO",
+     "Documentos Técnicos",
+     "ANEXO N°4 EXPERIENCIA DEL OFERENTE",
+     "Documentos Económicos",
+     "ANEXO N°5 OFERTA ECONÓMICA"
+    ],
+    "criterios": [
+     {
+      "nombre": "OFERTA ECONÓMICA",
+      "peso": "15%",
+      "detalle": ""
+     },
+     {
+      "nombre": "CUMPLIMIENTO REQUISITOS FORMALES",
+      "peso": "5%",
+      "detalle": ""
+     },
+     {
+      "nombre": "ENTREVISTA PERSONAL",
+      "peso": "50%",
+      "detalle": ""
+     },
+     {
+      "nombre": "PROGRAMA DE INTEGRIDAD",
+      "peso": "5%",
+      "detalle": ""
+     },
+     {
+      "nombre": "EVALUACIÓN TÉCNICA",
+      "peso": "25%",
+      "detalle": ""
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "12 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "No permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "patricio.velasquez@saludaysen.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "5067-241-LP25",
@@ -208,7 +957,64 @@
    "preguntas": "21-12-2026 15:00",
    "publicacion": "15-12-2026 18:29",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5067-241-LP25"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5067-241-LP25",
+   "ficha": {
+    "descripcion": "La Universidad de Santiago de Chile requiere contratar un servicio integral de levantamiento, conciliación, valoración y etiquetado físico de activos fijos, de acuerdo con las Normas Internacionales de Información Financiera IFRS, particularmente NIC 16 activos tangibles y NIC 38 intangibles. El servicio deberá asegurar trazabilidad, seguridad y confiabilidad de la información contable, de manera que se refleje adecuadamente en los Estados Financieros de la Universidad.",
+    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "15-12-2026 18:29:50",
+     "fin_preguntas": "21-12-2026 15:00:00",
+     "respuestas": "23-12-2026 18:00:00",
+     "cierre": "04-01-2027 15:01:00",
+     "adjudicacion": "14-01-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "según bases",
+     "Documentos Técnicos",
+     "según bases",
+     "Documentos Económicos",
+     "según bases"
+    ],
+    "criterios": [
+     {
+      "nombre": "Calidad Técnica de los Bienes o Servicios",
+      "peso": "35%",
+      "detalle": "según bases"
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "según bases"
+     },
+     {
+      "nombre": "Experiencia de los Oferentes",
+      "peso": "20%",
+      "detalle": "según bases"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "35%",
+      "detalle": "según bases"
+     },
+     {
+      "nombre": "Programa de integridad y cumplimiento",
+      "peso": "5%",
+      "detalle": "según bases"
+     }
+    ],
+    "monto": "$220.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "24 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Universidad de Santiago de Chile Fecha de vencimiento: 23-04-2029 Monto: 5 % Descripción: No hay información Glosa: Glosa: “Para garantizar el fiel y oportuno cumplimiento de la contratación del servicio integral de levantamiento, conciliación, valoración, etiquetado y software de gestión de activo fijo, destinado a la Dirección de Gestión Financiera de la Universidad de Santiago de Chile”, o similar, indicando el ID asignado a la licitación en el portal www.mercadopublico.cl. Forma y oportunidad de restitución: La garantía de fiel y opor",
+    "contacto": "ximena.acevedo@usach.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "2408-263-LP26",
@@ -224,7 +1030,72 @@
    "preguntas": "23-12-2026 12:00",
    "publicacion": "16-12-2026 12:25",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2408-263-LP26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2408-263-LP26",
+   "ficha": {
+    "descripcion": "Se requiere servicio de auditoría de la Municipalidad de Los Ángeles, de acuerdo a lo estipulado en las Bases Técnicas adjuntas.",
+    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "16-12-2026 12:25:51",
+     "fin_preguntas": "23-12-2026 12:00:00",
+     "respuestas": "29-12-2026 17:00:00",
+     "cierre": "06-01-2027 9:00:00",
+     "adjudicacion": "04-03-2027 17:30:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Para los efectos de presentación de la oferta, deberá adjuntarse la siguiente documentación administrativa:",
+     "ANEXO N°1: IDENTIFICACIÓN DEL OFERENTE.",
+     "ANEXO N°2: DECLARACIÓN JURADA REQUISITOS PARA OFERTAR: En caso que el oferente, postule con la modalidad “Unión Temporal de Proveedores”, el representante de dicha unión deberá adjuntar obligatoriamente el documento público o privado, que da cuenta del acuerdo para participar de ésta forma, documento que deberá tener una antigüedad no superior a 30 días corridos contados hacia atrás de la fecha de apertura. Además, en el evento de no haber suscrito la Declaración Jurada Requisitos para Ofertar a través del portal de www.mercadopublico.cl deberá adjuntar Anexo N°2, declaración que deberá ser entregada por cada uno de los Integrantes de dicha Unión, de lo contrario, el oferente se considerará fuera de bases.",
+     "Toda la documentación requerida, deberá ser remitida mediante alguna de las siguientes extensiones: .jpg .bmp .pdf .doc .tif .xls .mpp. zip. rar. u otros.",
+     "Documentos Técnicos",
+     "ANEXO N°3: PROGRAMA DE INTEGRIDAD: Este anexo deberá ser presentado por el oferente junto a la copia del programa de integridad. En caso de que la oferta sea presentada por una Unión Temporal de Proveedores (UTP), este anexo deberá ser presentadopor cada uno de sus integrantes junto a la copia del programa de integridad de cada uno de estos.",
+     "ANEXO N°4: EXPERIENCIA DE LA EMPRESA: La experiencia de la empresa se evaluará en base a servicios de auditoría prestados a Municipalidades, en los últimos 5 años contados hacia atrás desde la fecha de cierre de recepción de las ofertas, de la presente licitación; de acuerdo a la información señalada en Anexo N°4 Experiencia de la Empresa. Se requiere que al menos una (1) de las auditorías presentadas como experiencia haya sido realizada a una Municipalidad cuyo Presupuesto Inicial del año auditado haya sido superior a $30.000 millones (pesos chilenos), considerando el ejercicio contable objeto de la auditoría.",
+     "(*) La experiencia del proveedor deberá ser acreditada mediante orden de compra con recepción conforme o factura con detalle correspondiente del servicio que se licita. (se considerará solo 1 orden de Compra o factura por cada Servicio de auditoría prestado).",
+     "(**) Para acreditar el presupuesto inicial del año auditado, el oferente deberá indicar en el anexo el ID de la Licitación o Nº de órden de compra del servicio de auditoría, para que el presupuesto sea verificado por la comisión evaluadora.",
+     "(***) La comprobación de los documentos de acreditación se realizará en la etapa de evaluación. En el caso que el oferente no acredite la experiencia de acuerdo a los términos indicados anteriormente, la oferta será declarada inadmisible. Lo mismo ocurrirá en caso de no presentar experiencia o no acreditar correctamente.",
+     "ANEXO N°5 EXPERIENCIA DEL JEFE DEL EQUIPO DE AUDITORÍA:"
+    ],
+    "criterios": [
+     {
+      "nombre": "Experiencia del Jefe del Equipo de Auditoría",
+      "peso": "20%",
+      "detalle": "Se evaluará de acuerdo a lo estipulado en la cláusula N°9.17. DE LOS CRITERIOS DE EVALUACIÓN de las presentes bases."
+     },
+     {
+      "nombre": "Cumplimiento de Requisitos Formales",
+      "peso": "2%",
+      "detalle": "Se evaluará de acuerdo a lo estipulado en la cláusula N°9.17. DE LOS CRITERIOS DE EVALUACIÓN de las presentes bases."
+     },
+     {
+      "nombre": "Programa de integridad.",
+      "peso": "5%",
+      "detalle": "Se evaluará de acuerdo a lo estipulado en la cláusula N°9.17. DE LOS CRITERIOS DE EVALUACIÓN de las presentes bases."
+     },
+     {
+      "nombre": "Precio",
+      "peso": "50%",
+      "detalle": "Se evaluará de acuerdo a lo estipulado en la cláusula N°9.17. DE LOS CRITERIOS DE EVALUACIÓN de las presentes bases."
+     },
+     {
+      "nombre": "Experiencia de la Empresa",
+      "peso": "23%",
+      "detalle": "Se evaluará de acuerdo a lo estipulado en la cláusula N°9.17. DE LOS CRITERIOS DE EVALUACIÓN de las presentes bases."
+     }
+    ],
+    "monto": "$100.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "No permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Municipalidad de Los Ángeles Fecha de vencimiento: 10-12-2027 Monto: 5 % Descripción: Para garantizar el fiel cumplimiento del contrato, el adjudicatario entregará las cauciones o garantías, cuyo monto será el equivalente en pesos al 5% del precio final neto ofertado. El adjudicatario deberá presentar documento Financiero de Garantía. La caución o garantía deberá serpagadera \"A LA VISTA\" y tener el carácter de \"IRREVOCABLE\" asegurando el cobro de la misma de manera rápida y efectiva, según lo indicado en los artículos nº 121 Y 122 del D.S",
+    "contacto": "mjimenez@losangeles.cl",
+    "bases_boton": false
+   }
   },
   {
    "codigo": "906816-27-LP26",
@@ -240,7 +1111,83 @@
    "preguntas": "23-12-2026 23:59",
    "publicacion": "16-12-2026 11:33",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=906816-27-LP26"
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=906816-27-LP26",
+   "ficha": {
+    "descripcion": "DIAGNOSTICO Y ELABORACIÓN DEL PLAN DE ACCIÓN COMUNAL CAMBIO CLIMÁTICO, COMUNA DE TALTAL",
+    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "16-12-2026 11:33:00",
+     "fin_preguntas": "23-12-2026 23:59:00",
+     "respuestas": "04-01-2027 23:59:00",
+     "cierre": "20-01-2027 15:00:00",
+     "adjudicacion": "25-02-2027 20:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "1.1. Formulario A-1 (Persona Jurídica)",
+     "1.1. Formulario A-2 (Persona Natural)",
+     "1.3. Formulario B-1 (Persona Jurídica)",
+     "1.3. Formulario B-2 (Persona Natural)",
+     "1.4. Formulario C.",
+     "Documentos Técnicos",
+     "2.1. Formulario D.",
+     "2.3. Formulario E.",
+     "2.4. Formulario F.",
+     "2.5. Formulario G.",
+     "2.6 Formulario H"
+    ],
+    "criterios": [
+     {
+      "nombre": "Comportamiento contractual anterior",
+      "peso": "5%",
+      "detalle": "BASES ADMINISTRATIVAS PUNTO 24 CRITERIOS DE EVALUACION"
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "BASES ADMINISTRATIVAS PUNTO 24 CRITERIOS DE EVALUACION"
+     },
+     {
+      "nombre": "Experiencia de los Oferentes",
+      "peso": "20%",
+      "detalle": "BASES ADMINISTRATIVAS PUNTO 24 CRITERIOS DE EVALUACION"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "15%",
+      "detalle": "BASES ADMINISTRATIVAS PUNTO 24 CRITERIOS DE EVALUACION"
+     },
+     {
+      "nombre": "Mejoras y valor agregado",
+      "peso": "10%",
+      "detalle": "BASES ADMINISTRATIVAS PUNTO 24 CRITERIOS DE EVALUACION"
+     },
+     {
+      "nombre": "OFERTA TECNICA",
+      "peso": "25%",
+      "detalle": "BASES ADMINISTRATIVAS PUNTO 24 CRITERIOS DE EVALUACION"
+     },
+     {
+      "nombre": "Plan de difusión y participación",
+      "peso": "20%",
+      "detalle": "BASES ADMINISTRATIVAS PUNTO 24 CRITERIOS DE EVALUACION"
+     }
+    ],
+    "monto": "$93.891.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: GOBIERNO REGIONAL DE ANTOFAGASTA Fecha de vencimiento: 03-04-2028 Monto: 5 % Descripción: No hay información Glosa: “Para garantizar el fiel y oportuno cumplimiento del contrato de la licitación Diagnóstico y Elaboración del Plan de Acción Comunal de Cambio Climático, comuna de Taltal, código BIP 40068368-0” Forma y oportunidad de restitución: La devolución de la garantía procederá una vez cumplidas las condiciones del apartado 12.2.4 y del contrato. La recepción final deberá constar en el acto administrativo correspondiente. La Inspecció",
+    "contacto": "oosorio@goreantofagasta.cl",
+    "bases_boton": false
+   }
   }
  ],
  "vigiladas": [

@@ -1,0 +1,265 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 3143-62-L126
+SERVICIO DE AUDITORÍA EXTERNA OPERATIVA ADMINISTRATIVA Y DE CONTROL DE GESTIÓN DEL JUZGADO DE POLICÍA LOCAL DE LA I. MUNICIPALIDAD DE LAGO RANCO
+Responsable de esta licitación:
+I MUNICIPALIDAD DE LAGO RANCO
+Fecha de Cierre: 21-12-2026 15:02:00
+Reclamos recibidos por incumplir plazo de pago:
+3
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+1
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Profesionales
+1
+Unidad
+Cod:
+80111715
+SERVICIO DE AUDITORÍA EXTERNA OPERATIVA ADMINISTRATIVA Y DE CONTROL DE GESTIÓN DEL JUZGADO DE POLICÍA LOCAL DE LA I. MUNICIPALIDAD DE LAGO RANCO
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+SERVICIO DE AUDITORÍA EXTERNA OPERATIVA ADMINISTRATIVA Y DE CONTROL DE GESTIÓN DEL JUZGADO DE POLICÍA LOCAL DE LA I. MUNICIPALIDAD DE LAGO RANCO
+Estado:
+Publicada
+Descripción:
+SERVICIO DE AUDITORÍA EXTERNA OPERATIVA, ADMINISTRATIVA Y DE CONTROL DE GESTIÓN DEL JUZGADO DE POLICÍA LOCAL DE LA I. MUNICIPALIDAD DE LAGO RANCO
+Tipo de licitación:
+Pública-Licitación Pública inferior a 100 UTM (L1)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+I MUNICIPALIDAD DE LAGO RANCO
+Unidad de compra:
+Departamento de Secplan
+R.U.T.:
+69.201.100-7
+Dirección:
+Viña del Mar 345
+Comuna:
+Lago Ranco
+Región en que se genera la licitación:
+Región de Los Ríos
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+21-12-2026 15:02:00
+Fecha de Publicación:
+09-12-2026 17:33:26
+Fecha inicio de preguntas:
+09-12-2026 20:34:00
+Fecha final de preguntas:
+13-12-2026 20:34:00
+Fecha de publicación de respuestas:
+15-12-2026 17:34:00
+Fecha de acto de apertura técnica:
+21-12-2026 15:05:00
+Fecha de acto de apertura económica (referencial):
+21-12-2026 15:05:00
+Fecha de Adjudicación:
+25-01-2027 17:35:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+• Formulario 1: Identificación del oferente (y de cada integrante, si es UTP).
+• Formulario 2: Declaración jurada simple.
+• Formulario 10: Declaración de parentesco y vinculación.
+• Persona natural: cédula de identidad.
+• Persona jurídica: cédula de identidad del representante legal; RUT de la empresa; certificado de vigencia de la sociedad y documento que acredite la personería del representante (mandatos, poderes o delegaciones), con certificado de vigencia de antigüedad no superior a 60 días a la fecha de cierre; y declaración de la nómina de socios o accionistas.
+• Los antecedentes anteriores que el oferente tenga acreditados en el Registro de Proveedores no necesitan adjuntarse, y se verificarán allí al momento de la apertura; si no estuvieren, se aplica el numeral 4.6.
+• UTP: el documento de constitución o la declaración de compromiso de formalizarla, con representante común.
+Documentos Técnicos
+1.-
+• Formulario 3: Equipo de trabajo, con copia del título profesional de cada integrante y currículum del Jefe(a) de proyecto.
+• Formulario 4: Experiencia del oferente, con los certificados que la respalden.
+• Formulario 5: Experiencia específica del equipo profesional, con certificados.
+• Formulario 6: Propuesta técnica (metodología y programa de auditoría), de extensión máxima de 15 páginas sin contar anexos.
+• Formulario 7: Declaración sobre programa de integridad y ética empresarial.
+• Formulario 9: Carta de compromiso de participación del Jefe(a) de proyecto, firmada por el oferente y por el profesional, durante todo el plazo de ejecución.
+Documentos Económicos
+1.-
+Formulario 8: Oferta económica, con el precio total en pesos chilenos, impuestos incluidos, que no podrá exceder el monto del numeral 1.2. Se evalúa el precio total; no se admiten ofertas parciales, alternativas ni condicionadas.
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Experiencia y competencias del equipo profesional
+B.1 Jefe(a) de proyecto (50); B.2 Experiencia específica del equipo (30); B.3 Composición y complementariedad (20)
+30%
+2
+Experiencia del oferente
+C.1 Servicios similares (70); C.2 Servicios para el sector público (30)
+15%
+3
+Metodología y programa de auditoría
+D.1 Comprensión y enfoque (40); D.2 Muestreo y pruebas (25); D.3 Plan de trabajo (20); D.4 Confidencialidad e independencia (15)
+25%
+4
+Programa de integridad y ética empresarial
+Declaración y antecedentes
+5%
+5
+Precio
+X= Precio mínimo ofertado * 100 /Precio Oferta X
+20%
+6
+Cumplimiento de los requisitos
+Presentación completa en plazo
+5%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+Municipal
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+90 Días
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Cristian Soto Leal
+e-mail de responsable de pago:
+director.finazas@lagoranco.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Resolución de Empates
+Si dos o más ofertas empatan en el puntaje final, se prefiere, en este orden: (1) la de mayor puntaje en el criterio B; (2) la de mayor puntaje en el criterio D; (3) la de mayor puntaje en el criterio C; (4) la de menor precio. Si persiste el empate, se resolverá por sorteo ante ministro de fe, dejándose constancia en el acta.
+Mecanismo para solución de consultas respecto a la adjudicación
+será a traves del foro mercado público
+Presentación de antecedentes omitidos por los oferentes
+a traves del foro mercado público
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1.- El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo a los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+2.-El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3.- El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4.- El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+5.- El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+6.- El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7.- El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8.- El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9.- El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

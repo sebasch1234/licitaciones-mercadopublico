@@ -1,0 +1,285 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 4803-32-LE26
+VALIDACION TÉCNICA GRADO DE CUMPLIMIENTO GESTIÓN
+Responsable de esta licitación:
+SENADO DE LA REPUBLICA
+Fecha de Cierre: 24-12-2026 11:00:00
+Reclamos recibidos por incumplir plazo de pago:
+4
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+4
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Otras evaluaciones (Gestión y diseño institucional)
+1
+Unidad
+Cod:
+80101901
+SERVICIO DE VALIDACIÓN TÉCNICA EXTERNA DEL GRADO DE CUMPLIMIENTO DE LOS OBJETIVOS DE GESTIÓN DEL PROGRAMA DE MEJORAMIENTO DE LA GESTIÓN DEL SENADO, AÑO 2026
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+VALIDACION TÉCNICA GRADO DE CUMPLIMIENTO GESTIÓN
+Estado:
+Publicada
+Descripción:
+Las presentes Bases regulan la participación, adjudicación y contratación en el proceso de licitación pública del servicio de validación técnica externa del grado de cumplimiento de los objetivos de gestión del programa de mejoramiento de la gestión del Senado, año 2026, en la comuna de Valparaíso. La entidad licitante es el Senado, indistintamente en adelante La Corporación.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+El contrato se formalizará con la orden de compra
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+SENADO DE LA REPUBLICA
+Unidad de compra:
+Senado de la República de Chile
+R.U.T.:
+60.201.000-7
+Dirección:
+MORANDE 441 SENADO SANTIAGO - T.22-5196788
+Comuna:
+Santiago Centro
+Región en que se genera la licitación:
+Región de Valparaíso
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+24-12-2026 11:00:00
+Fecha de Publicación:
+16-12-2026 18:06:29
+Fecha inicio de preguntas:
+16-12-2026 19:01:00
+Fecha final de preguntas:
+21-12-2026 16:00:00
+Fecha de publicación de respuestas:
+22-12-2026 14:00:00
+Fecha de acto de apertura técnica:
+24-12-2026 11:01:00
+Fecha de acto de apertura económica (referencial):
+24-12-2026 11:01:00
+Fecha de Adjudicación:
+30-12-2026 17:30:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+ANEXO N°1: IDENTIFICACIÓN DEL OFERENTE
+2.-
+ANEXO N°3: ACEPTACIÓN DE BASES
+3.-
+ANEXO N°4: HABILIDAD PARA CONTRATAR
+4.-
+ANEXO N°5: FORMULARIO DE EQUIDAD DE GÉNERO
+Documentos Técnicos
+1.-
+ANEXO N°6: EXPERIENCIA DEL OFERENTE
+2.-
+ANEXO N°7: PARTICIPACIÓN DE ASESORES SENIOR
+3.-
+ANEXO N°8: EQUIPO DE TRABAJO
+4.-
+ANEXO N°9: METODOLOGÍA Y CRONOGRAMA DE TRABAJO
+5.-
+ANEXO N°10: CRITERIOS DE MATERIA DE ALTO IMPACTO SOCIAL
+Documentos Económicos
+1.-
+ANEXO N°2: OFERTA ECONÓMICA
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+OFERTA TÉCNICA
+el puntaje máximo asignado a este criterio es de cuarenta y ocho (48) puntos y se compone de los siguientes factores de evaluación:Experiencia del Oferente
+diez (10) puntos. Participación de Asesores Senior
+diez (10) puntos. Equipo de Trabajo
+catorce (14) puntos. Metodología y Cronograma de Trabajo
+catorce (14) puntos
+48%
+2
+CRITERIO MATERIAS DE EQUIDAD DE GÉNERO
+Documentos de Acreditación Tramos Puntaje
+El oferente deberá acreditar cada uno de los 3 criterios de equidad de género: 1) Sello Empresa Mujer; 2) Equipo de trabajo; y 3) Normativa interna con enfoque de género, debiendo completar el “Anexo formulario requisitos equidad de género” e incorporando los medios de verificación que correspondan en cada caso. Acredita todos requisitos de equidad de género 10
+Acredita 2 de los requisitos de equidad de género 6
+Acredita solo 1 requisito de equidad de género 3
+No acredita requisitos, o sólo cumple con exigencias legales mínimas 0
+10%
+3
+CUMPLIMIENTO DE REQUISITOS FORMALES
+Criterio Tramos Puntaje
+Entrega de documentos formales, y sus respectivos adjuntos, a través del Portal:
+• Anexo N° 1 - Identificación del Oferente y sus anexos.
+• Anexo N° 2 - Oferta económica
+• Anexo N° 3 - Declaración de aceptación de las bases,
+• Anexo N° 4 - Declaración de habilidad para contratar.
+• Anexo N° 5 - Formulario cumplimiento equidad de género (solo si corresponde acreditar)
+• Anexo N° 6: Oferta Técnica/Experiencia del Oferente
+• Anexo N° 7: Oferta Técnica/Participación de Asesores Senior
+• Anexo N° 8: Oferta Técnica/Equipo de Trabajo.
+• Anexo N° 9: Metodología y cronograma de trabajo)
+• Anexo N°10: Declaración Jurada Simple (si corresponde para acreditar criterios de impacto social). Cumple con todos los anexos solicitados, y sus respectivos adjuntos y los archivos subidos cumplen con el título correspondiente al mismo y la firma del representante legal, de acuerdo con las Bases. 4
+Cumple con todos los anexos solicitados, y sus respectivos adjuntos, pero algunos
+4%
+4
+OFERTA ECONÓMICA
+[(Precio ofertado menor / monto ofertado) x 100] x 0,35
+35%
+5
+CRITERIO MATERIA DE ALTO IMPACTO SOCIAL
+Documentos de Acreditación Tramos Puntaje
+El oferente para acreditar cada uno de los 3 criterios de alto impacto: A) Flexibilidad horaria de los trabajadores/as; y B) Contratación de personas en situación de discapacidad. No ofrece o no certifica condiciones en materias de Alto Impacto Social. 0
+Cumple con 1 condición en materias de Alto Impacto Social. 2
+Cumple con 2 condiciones en materias de Alto Impacto Social. 3
+3%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+Certificado de Disponibilidad Presupuestaria
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Liliana Ahumada
+e-mail de responsable de pago:
+lahumada@senado.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Procederá la readjudicación de conformidad a lo establecido en el artículo 34 del Reglamento de Compras Públicas del Senado.
+De esta forma, si el adjudicatario no acepta la orden de compra en el plazo correspondiente, o manifiesta su decisión de desistirse de su oferta, la Corporación podrá readjudicar la licitación, contratando con aquél oferente que haya quedado en segundo lugar en la respectiva evaluación, o sucesivamente, con quien la acepte.
+Asimismo, procederá la readjudicación si el adjudicatario fuese inhábil en los términos del artículo 4 de la Ley N° 19.886 al momento de la suscripción del contrato. En el caso de que el adjudicatario sea una UTP y alguno de sus integrantes estuviese afecto a la citada inhabilidad del artículo 4, la UTP deberá informar por escrito, dentro del plazo de 5 días hábiles, si se desiste o si decide igualmente ejecutar la contratación adjudicada, con la integración del resto de sus miembros, siempre que éstos fuesen hábiles. En el evento de no informar lo anterior o de manifestar su intención de desistirse, la licitación será readjudicada al siguiente oferente mejor evaluado.
+Pacto de integridad
+10.14.- Pacto de Integridad El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo con las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+A. El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República, en conformidad al artículo 485 del Código del Trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan.
+B. El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de el o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+C. El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquiera de sus tipos o formas.
+D. El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar su veracidad, integridad, legalidad, consistencia, precisión y vigencia.
+E. El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, probidad y transparencia en el presente proceso licitatorio.
+F. El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+G. El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+H. El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados, dependientes, asesores y/o agentes y, en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+PACTO DE INTEGRIDAD
+10.14.- Pacto de Integridad El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo con las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+A. El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República, en conformidad al artículo 485 del Código del Trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan.
+B. El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de el o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+C. El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquiera de sus tipos o formas.
+D. El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar su veracidad, integridad, legalidad, consistencia, precisión y vigencia.
+E. El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, probidad y transparencia en el presente proceso licitatorio.
+F. El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+G. El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+H. El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados, dependientes, asesores y/o agentes y, en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

@@ -1,0 +1,195 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 2902-21-LE26
+“SERVICIO DE AUDITORÍA FINANCIERA Y DE INVENTARIO DE BIENES MUEBLES DAEM MUNICIPALIDAD DE HUALAIHUÉ”.
+Responsable de esta licitación:
+I MUNICIPALIDAD DE HUALAIHUE
+Fecha de Cierre: 24-12-2026 11:30:00
+Reclamos recibidos por incumplir plazo de pago:
+0
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+4
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Auditorias de balances anuales
+1
+Unidad
+Cod:
+84111601
+“SERVICIO DE AUDITORÍA FINANCIERA Y DE INVENTARIO DE BIENES MUEBLES DAEM MUNICIPALIDAD DE HUALAIHUÉ”
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+“SERVICIO DE AUDITORÍA FINANCIERA Y DE INVENTARIO DE BIENES MUEBLES DAEM MUNICIPALIDAD DE HUALAIHUÉ”.
+Estado:
+Publicada
+Descripción:
+Servicio de auditoría financiera y de inventario de bienes muebles, del Departamento de Educación de la Municipalidad de Hualaihué.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+El contrato se formalizará con la orden de compra
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+I MUNICIPALIDAD DE HUALAIHUE
+Unidad de compra:
+DEPARTAMENTO EDUCACION
+R.U.T.:
+69.252.200-1
+Dirección:
+21 DE SEPTIEMBRE 450
+Comuna:
+Hualaihué
+Región en que se genera la licitación:
+Región de los Lagos
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+24-12-2026 11:30:00
+Fecha de Publicación:
+15-12-2026 18:29:22
+Fecha inicio de preguntas:
+15-12-2026 18:40:00
+Fecha final de preguntas:
+19-12-2026 12:00:00
+Fecha de publicación de respuestas:
+21-12-2026 14:00:00
+Fecha de acto de apertura técnica:
+24-12-2026 11:30:00
+Fecha de acto de apertura económica (referencial):
+24-12-2026 11:30:00
+Fecha de Adjudicación:
+07-01-2027 11:35:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+Anexos Administrativos
+Documentos Técnicos
+1.-
+Nomina de Personal
+Documentos Económicos
+1.-
+Formato Oficial de Oferta Económica
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+No hay información de requisitos para persona natural
+No hay información de requisitos para persona jurídica
+Documentos persona jurídica
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Experiencia
+Evaluación según tabla de subcriterios punto 10.4 bases administrativas generales
+55%
+2
+Precio
+Evaluación según lo establecido en el punto 10.3 de las bases administrativas generales
+15%
+3
+Cumplimiento de Requisitos Formales
+Evaluación según lo establecido en el punto 10.1 de las bases administrativas generales
+5%
+4
+Plazo de Ejecución
+Evaluación según lo establecido en el punto 10.2 de las bases administrativas generales
+15%
+5
+Accesibilidad
+Evaluación según lo establecido en el punto 10.5 de las bases administrativas generales
+10%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+Presupuesto Municipal
+Monto Total Estimado:
+30000000
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica, Cheque
+Nombre de responsable de pago:
+Depto. de Educación
+e-mail de responsable de pago:
+daemh@gmail.com
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+Municipalidad de Hualaihué
+Fecha de vencimiento:
+18-11-2027
+Monto:
+5
+%
+Descripción:
+Una vez adjudicada la propuesta y dentro del término de cinco días corridos contados desde la fecha de notificación de la adjudicación de la propuesta, y antes de formalizar el contrato, el adjudicatario deberá presentar garantía, por fiel cumplimiento del contrato, equivalente al 5% del monto neto contratado, con una vigencia igual al plazo del contrato más 60 días corridos. Será obligación del proveedor mantener vigentes estas garantías durante todo el plazo de ejecución del contrato.
+Glosa:
+“Garantizar el Fiel Cumplimiento de Contrato y Correcta Ejecución de Los Servicios en Licitación Pública denominada “SERVICIO DE AUDITORÍA FINANCIERA Y DE INVENTARIO DE BIENES MUEBLES DAEM MUNICIPALIDAD DE HUALAIHUÉ”.
+Forma y oportunidad de restitución:
+La garantía por Fiel Cumplimiento de Contrato se devolverá al Adjudicatario, después de finalizado el contrato más 60 días corridos.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Resolución de Empates
+En caso de producirse empate entre 2 o más oferentes, se definirá la adjudicación por el proponente que hubiese obtenido la mayor ponderación en el siguiente orden de criterios y sub criterios (1° Experiencia Contador Auditor, 2° Experiencia de la Empresa, 3° Precio, 4° Plazo de Ejecución, 5° Equipo Profesional Ofertado, 6° Accesibilidad y 7° Cumplimiento de Requisitos Formales).
+Los proponentes que no resulten seleccionados no tendrán derecho a indemnización de ninguna naturaleza.
+.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

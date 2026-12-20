@@ -1,0 +1,267 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 2667-98-LE26
+DIAGNÓSTICO INSTITUCIONAL ESTRATÉGICO Y PLAN DE DESARROLLO 2027 – 2030 PARA LICEOS BICENTENARIOS DE LA COMUNA
+Responsable de esta licitación:
+I MUNICIPALIDAD DE VITACURA
+Fecha de Cierre: 22-12-2026 15:00:00
+Reclamos recibidos por incumplir plazo de pago:
+30
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+2
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Servicios de formación en educación
+1
+Global
+Cod:
+86101710
+VALOR TOTAL NETO por el servicio de Diagnóstico Institucional para el Colegio Bicentenario Antártica Chilena y del Liceo Bicentenario Amanda Labarca.
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+DIAGNÓSTICO INSTITUCIONAL ESTRATÉGICO Y PLAN DE DESARROLLO 2027 – 2030 PARA LICEOS BICENTENARIOS DE LA COMUNA
+Estado:
+Publicada
+Descripción:
+El objeto de la presente licitación es contratar a una persona natural o jurídica especializada en evaluación y gestión educacional para desarrollar un diagnóstico institucional estratégico y plan de desarrollo 2027 - 2030 para el Liceo Bicentenario Amanda Labarca y del Colegio Bicentenario Antártica Chilena.
+El diagnóstico deberá contemplar como base los principios orientadores de los liceos bicentenarios: innovación educativa, integralidad, inclusión, colaboración, autonomía y confianza, para representar el resultado de la trayectoria y sentidos del programa, con metodologías cuantitativas y cualitativas validadas.
+El servicio deberá concluir con un plan de desarrollo 2027 – 2030 que considere la identificación de fortalezas, brechas, riesgos y oportunidades de desarrollo y mejora, proponiendo recomendaciones y acciones con horizonte de corto, mediano y largo plazo, basado en evidencia y alineado con el sello de liceos bicentenarios, los Estándares Indicativos de Desempeño, la normativa educacional vigente y las prioridades estratégicas definidas por la Municipalidad de Vitacura.
+El diagnóstico deberá contemplar como base los principios orientadores de los liceos bicentenarios: innovación educativa, integralidad, inclusión, colaboración, autonomía y confianza, para representar el resultado de la trayectoria y sentidos del programa, con metodologías cuantitativas y cualitativas validadas.
+El servicio deberá concluir con un plan de desarrollo 2027 – 2030 que considere la identificación de fortalezas, brechas, riesgos y oportunidades de desarrollo y mejora, proponiendo recomendaciones y acciones con horizonte de corto, mediano y largo plazo, basado en evidencia y alineado con el sello de liceos bicentenarios, los Estándares Indicadores de Desempeño, la normativa educacional vigente y las prioridades estratégicas definidas por la Municipalidad de Vitacura.
+El objeto definido deberá ser ejecutado conforme a lo indicado en las BA, BT y sus Anexos, Modificaciones y/o Aclaraciones (si correspondiere), Respuestas a Consultas y en el Contrato, así como en otros requerimientos consignados en los documentos de Licitación.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+I MUNICIPALIDAD DE VITACURA
+Unidad de compra:
+SECPLA
+R.U.T.:
+69.255.600-3
+Dirección:
+AVDA. BICENTENARIO N° 3800.
+Comuna:
+Vitacura
+Región en que se genera la licitación:
+Región Metropolitana de Santiago
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+22-12-2026 15:00:00
+Fecha de Publicación:
+30-11-2026 17:23:00
+Fecha inicio de preguntas:
+30-11-2026 21:00:00
+Fecha final de preguntas:
+04-12-2026 12:00:00
+Fecha de publicación de respuestas:
+14-12-2026 21:00:00
+Fecha de acto de apertura técnica:
+22-12-2026 15:30:00
+Fecha de acto de apertura económica (referencial):
+22-12-2026 15:30:00
+Fecha de Adjudicación:
+16-02-2027 17:30:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+Adjuntar antecedentes Administrativos, según numeral 5 de las Bases Administrativas Especiales. Revisar archivo adjunto Anexos en Formato Editable.
+Documentos Técnicos
+1.-
+Adjuntar antecedentes Técnicos, según numeral 5 de las Bases Administrativas Especiales. Revisar archivo adjunto Anexos en Formato Editable.
+Documentos Económicos
+1.-
+Adjuntar antecedentes Económicos, según numeral 5 de las Bases Administrativas Especiales. Revisar archivo adjunto Anexos en Formato Editable.
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Evaluación Equipo Profesional
+Según el numeral 7.1.2 de las BA.
+30%
+2
+Alcance
+Según el numeral 7.1.2 de las BA.
+10%
+3
+Políticas de Integridad
+Según el numeral 7.1 de las BA.
+1%
+4
+Oferta Económica
+Según el numeral 7.1.2 de las BA.
+42%
+5
+Experiencia de los Oferentes
+Según el numeral 7.1.2 de las BA.
+15%
+6
+Cumplimiento de Requisitos Formales
+Según el numeral 7.1.2 de las BA.
+2%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Precio Referencial
+Fuente de financiamiento:
+Municipal
+Monto Total Estimado:
+50000000
+Contrato con Renovación:
+NO
+Observaciones
+Impuestos Incluidos.
+Tiempo del Contrato
+6 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica, Cheque
+Nombre de responsable de pago:
+Nancy Ortiz
+e-mail de responsable de pago:
+nortiz@vitacura.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+Municipalidad de Vitacura
+Fecha de vencimiento:
+26-11-2027
+Monto:
+5
+%
+Descripción:
+Notificada la adjudicación a través del Portal, y dentro del mismo plazo otorgado para acompañar la documentación legal señalada en el Numeral 11.2 “Documentación para elaborar el contrato” de las presentes Bases Administrativas, el oferente adjudicado, deberá presentar una garantía de fiel cumplimiento del contrato y de las obligaciones laborales y previsionales del contratista, con el objeto de resguardar el correcto cumplimiento de las obligaciones emanadas del contrato.
+El monto de esta Garantía será el equivalente al 5% del precio neto final ofertado y adjudicado para la contratación, expresada en pesos chilenos, y su vigencia deberá comprender todo el período de ejecución de la contratación, definido en el Numeral 11.4 de las BA, más al menos, 60 días hábiles posteriores a la fecha de término de la contratación.
+Se establece la exigencia de una Garantía de Fiel Cumplimiento del Contrato, atendida la naturaleza estratégica de la contratación, cuyo objeto consiste en la realización de un diagnóstico institucional de establecimientos educacionales, destinado a generar información técnica que servirá de base para la adopción de decisiones de gestión, planificación y mejora continua por parte de la entidad licitante.
+La correcta ejecución del contrato no se limita a la entrega de un informe, sino que comprende el cumplimiento íntegro de la metodología comprometida, la realización oportuna de las actividades en terreno, el levantamiento y análisis de información, la calidad técnica de los productos entregables, el cumplimiento de los plazos establecidos y la observancia de las obligaciones contractuales, incluyendo aquellas relativas a la confidencialidad y protección de la información obtenida durante el desarrollo del estudio.
+En consecuencia, un eventual incumplimiento, cumplimiento parcial o ejecución deficiente podría afectar directamente la confiabilidad de los resultados del diagnóstico, comprometer la planificación institucional, retrasar la implementación de acciones de mejora y generar un perjuicio al interés público que persigue la contratación.
+Todo eventual aumento del contrato deberá ser igualmente garantizado, de modo que se cumpla con el porcentaje señalado para el valor total de la misma y su plazo de vigencia.
+Sin establecer restricciones respecto a un instrumento en particular, la garantía podrá consistir, a modo de ejemplo, en los siguientes instrumentos: boleta de garantía bancaria pagadera a la vista; vale vista a la orden de la Municipalidad de Vitacura; certificado de fianza a la vista de sociedades de garantía recíproca; póliza de seguro de ejecución inmediata; depósito a la vista, o cualquier otro instrumento que asegure el pago en forma rápida y efectiva.
+Glosa:
+“Garantiza el Fiel cumplimiento del contrato licitación ID 2667-98-LE26”.
+Forma y oportunidad de restitución:
+La devolución de la garantía se efectuará en Tesorería Municipal, una vez transcurridos 60 días hábiles posteriores al término de vigencia del contrato, y sólo previa certificación por la Unidad Técnica supervisora del contrato, de la circunstancia de no existir obligaciones pendientes, tanto desde el punto de vista contractual, como del punto de vista laboral y previsional, de los trabajadores del contratista y/o de sus subcontratistas, a través de la presentación del Certificado de Antecedentes Laborales y Previsionales y del Certificado de Cumplimiento de Obligaciones Laborales y Previsionales (F30 y F30-1 respectivamente), emitidos por la Dirección del Trabajo.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Resolución de Empates
+Si al completarse la evaluación dos o más oferentes tuviesen igualdad de puntaje, se entregará la primera opción a favor de quien presente el mayor puntaje en el criterio “ Oferta Económica ”. En caso de mantenerse el empate, será definido en favor de quien obtenga el mayor puntaje en el criterio “Equipo profesional”. En caso de persistir la igualdad, será definido a favor de quien obtenga el mejor puntaje en el criterio “Experiencia ”. En caso de mantenerse el empate, será definido en favor de quien obtenga el mayor puntaje en el criterio “Alcance” . De persistir el empate, será definida a favor del oferente que obtenga el mayor puntaje en el criterio “ Cumplimiento de requisitos formales ” . Con todo, y si aún no se resolviera la igualdad, esta será resuelta en favor quien obtenga el mayor puntaje en el criterio “ Políticas de Integridad ”. Por último, de mantenerse el empate, y habiéndose aplicado todos los criterios de desempate anteriores, la adjudicación será decidida en favor de la oferta que primero haya sido ingresada al portal www.mercadopublico.cl .
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x
