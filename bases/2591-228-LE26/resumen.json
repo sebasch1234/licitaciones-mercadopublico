@@ -5,5 +5,13 @@
   "la ficha no tiene botón «Descarga bases» (las bases deben venir como adjunto)",
   "detenido: el portal pidió CAPTCHA"
  ],
- "ficha_bytes": 260824
+ "ficha_bytes": 260853,
+ "paginas": [
+  {
+   "origen": "adjunto",
+   "bytes": 5598,
+   "filas": 0,
+   "menciona_captcha": true
+  }
+ ]
 }
