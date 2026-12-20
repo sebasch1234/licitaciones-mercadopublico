@@ -268,6 +268,8 @@ def leer_fichas(resultados):
         except Exception as e:  # una ficha que falla no detiene la corrida
             r["ficha_error"] = f"{type(e).__name__}: {str(e)[:150]}"
     subprocess.run(["git", "add", "bases"], check=False)
+    # si alguien subió cambios mientras corría, nos ponemos al día para que el push no falle
+    subprocess.run(["git", "pull", "--ff-only", "--quiet"], check=False)
 
 
 if __name__ == "__main__":
