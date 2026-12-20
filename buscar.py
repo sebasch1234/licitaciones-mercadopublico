@@ -40,7 +40,7 @@ MEDIO = [
     r"diagnostico", r"estudio de (costos|demanda|mercado|tarifas?)", r"asesoria (tecnica )?administrativa",
     r"consultoria", r"asesoria",
 ]
-# Se descarta si el nombre o la descripción apunta a otra cosa.
+# Se descarta si el nombre apunta a otra cosa.
 EXCLUIR = [
     r"\bobras?\b", r"construccion", r"suministro", r"adquisicion", r"compra de", r"arriendo",
     r"mecanica de suelos?", r"topograf", r"arquitect", r"ingenieria de detalle", r"diseno de ingenieria",
@@ -184,8 +184,6 @@ def main():
             d = {}
         if d:
             nivel = clasificar(c["nombre"], d.get("descripcion", ""))
-            if coincide(EXCLUIR, norm(d.get("descripcion", ""))) and nivel == "medio":
-                continue
             c["nivel"] = nivel or c["nivel"]
         c.update(d)
         c["nueva"] = (not primera_vez) and c["codigo"] not in vistos
