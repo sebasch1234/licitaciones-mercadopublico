@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T09:34:47.622824-03:00",
+ "actualizado": "2026-12-20T09:39:26.325472-03:00",
  "activas_revisadas": 4110,
  "resultados": [
   {
@@ -147,6 +147,22 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4280-44-LE26"
   },
   {
+   "codigo": "3768-28-LE26",
+   "nombre": "CONSULTORÍA ADECUACIÓN DISEÑO ARQ. MUSEO",
+   "nivel": "medio",
+   "descripcion": "“CONSULTORÍA ADECUACIÓN DISEÑO DE ARQUITECTURA Y ESPECIALIDADES PROYECTO REPOSICIÓN MUSEO DE ACHAO, COMUNA DE QUINCHAO”",
+   "organismo": "I MUNICIPALIDAD DE QUINCHAO",
+   "unidad": "Secplan",
+   "region": "Región de los Lagos",
+   "monto": "$26.500.000",
+   "tipo": "LE",
+   "cierre": "23-12-2026 09:00",
+   "preguntas": "16-12-2026 18:00",
+   "publicacion": "11-12-2026 16:07",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3768-28-LE26"
+  },
+  {
    "codigo": "2902-21-LE26",
    "nombre": "“SERVICIO DE AUDITORÍA FINANCIERA Y DE INVENTARIO DE BIENES MUEBLES DAEM MUNICIPALIDAD DE HUALAIHUÉ”.",
    "nivel": "medio",
@@ -163,6 +179,70 @@
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2902-21-LE26"
   },
   {
+   "codigo": "1126922-49-LP26",
+   "nombre": "CONSULTORÍA REPOSICIÓN ESCUELA RURAL CRISTO REY",
+   "nivel": "medio",
+   "descripcion": "PROPUESTA PÚBLICA N°43.2026 “CONSULTORÍA, DISEÑO, ARQUITECTURA, INGENIERÍA, ESPECIALIDADES Y REVISORES INDEPENDIENTES PROYECTO REPOSICIÓN ESCUELA RURAL CRISTO REY, COMUNA DE PUERTO VARAS”.",
+   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+   "unidad": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+   "region": "Región de los Lagos",
+   "monto": "$173.977.000",
+   "tipo": "LP",
+   "cierre": "28-12-2026 15:01",
+   "preguntas": "01-12-2026 20:00",
+   "publicacion": "23-11-2026 13:17",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1126922-49-LP26"
+  },
+  {
+   "codigo": "1126922-50-LE26",
+   "nombre": "CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE",
+   "nivel": "medio",
+   "descripcion": "Conforme a la Ley N°19.886 de Compras Públicas, el Decreto Nº661 que fija el reglamento y sus modificaciones, el Servicio Local de Educación Pública de Llanquihue llama a licitación pública a personas naturales o jurídicas, empresas y/o proveedores del rubro, o unión temporal de proveedores, para suscribir un contrato para ejecutar el “CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO, BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE”, a fin de satisfacer su demanda de una manera eficiente y eficaz.",
+   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+   "unidad": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+   "region": "Región de los Lagos",
+   "monto": "No informado",
+   "tipo": "LE",
+   "cierre": "28-12-2026 15:01",
+   "preguntas": "18-12-2026 20:00",
+   "publicacion": "15-12-2026 17:59",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1126922-50-LE26"
+  },
+  {
+   "codigo": "324-68-LE26",
+   "nombre": "SERVIDOR PARA SISTEMA DE GESTIÓN DOCUMENTAL",
+   "nivel": "medio",
+   "descripcion": "La Municipalidad de Cerrillos requiere adquirir e implementar un servidor físico de características empresariales dedicado, destinado principalmente a soportar la operación del Sistema de Gestión Documental Institucional. De esta manera, deberá considerar el suministro del equipamiento, instalación, configuración, puesta en marcha, garantía, soporte técnico, respaldo de información y mecanismos de recuperación ante fallas.",
+   "organismo": "I MUNICIPALIDAD DE CERRILLOS",
+   "unidad": "Administración y Finanzas - Abastecimiento",
+   "region": "Región Metropolitana de Santiago",
+   "monto": "No informado",
+   "tipo": "LE",
+   "cierre": "28-12-2026 15:01",
+   "preguntas": "21-12-2026 17:30",
+   "publicacion": "17-12-2026 18:00",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=324-68-LE26"
+  },
+  {
+   "codigo": "3760-9-LE26",
+   "nombre": "CONSULTORIA DESARROLLO EXPEDIENTE TECNICO - Q.M.B.",
+   "nivel": "medio",
+   "descripcion": "CONTRATACION DE CONSULTORIA PARA DESARROLLO DE EXPEDIENTE TECNICO DEL PLAN DE GESTION DE OBRAS BARRIO MONTE CENTRO - SOLICITADO POR PROGRAMA QUIERO MI BARRIO\r\nBASES ADMINISTRATIVAS Y TECNICAS SEGUN DECRETO ALCALDICIO 1273",
+   "organismo": "I MUNICIPALIDAD DE EL MONTE",
+   "unidad": "IM De El Monte - Adquisiciones",
+   "region": "Región Metropolitana de Santiago",
+   "monto": "$18.000.000",
+   "tipo": "LE",
+   "cierre": "28-12-2026 16:22",
+   "preguntas": "21-12-2026 21:32",
+   "publicacion": "16-12-2026 18:07",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3760-9-LE26"
+  },
+  {
    "codigo": "734-85-LE26",
    "nombre": "SEGUNDO LLAMADO ASESORIA TÉCNICA ADMINISTRATIVA",
    "nivel": "medio",
@@ -177,6 +257,22 @@
    "publicacion": "17-12-2026 14:47",
    "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-85-LE26"
+  },
+  {
+   "codigo": "3665-12-LE26",
+   "nombre": "ASESORÍA TÉCNICA ESPECIALIZADA EN GESTION CONTABLE",
+   "nivel": "medio",
+   "descripcion": "La necesidad de Proporcionar a funcionarios de la Ilustre Municipalidad de Til Til, apoyo, asistencia, soporte en el uso de los sistemas de la plataforma SIFIM, giradores Cas Chile y sistemas de inventario y activo fijo utilizados en el Municipio.",
+   "organismo": "I MUNICIPALIDAD DE TIL TIL",
+   "unidad": "Municipalidad",
+   "region": "Región Metropolitana de Santiago",
+   "monto": "$21.000.000",
+   "tipo": "LE",
+   "cierre": "29-12-2026 10:00",
+   "preguntas": "21-12-2026 12:00",
+   "publicacion": "18-12-2026 12:58",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3665-12-LE26"
   },
   {
    "codigo": "5067-241-LP25",
@@ -225,6 +321,22 @@
    "publicacion": "16-12-2026 11:33",
    "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=906816-27-LP26"
+  },
+  {
+   "codigo": "2595-122-LS26",
+   "nombre": "SPE - ASESORÍA DISEÑOS INICIATIVAS DE INVERSIÓN",
+   "nivel": "medio",
+   "descripcion": "La Municipalidad de Parral requiere contratar los servicios profesionales de cinco Arquitectos, con el objeto de apoyar técnica y profesionalmente el desarrollo de proyectos de infraestructura pública y de inversión comunal impulsados por la Secretaría Comunal de Planiﬁcación SECPLAN.",
+   "organismo": "I MUNICIPALIDAD DE PARRAL",
+   "unidad": "I MUNICIPALIDAD DE PARRAL",
+   "region": "Región del Maule",
+   "monto": "No informado",
+   "tipo": "LS",
+   "cierre": "",
+   "preguntas": "",
+   "publicacion": "04-12-2026 17:38",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2595-122-LS26"
   }
  ],
  "vigiladas": [
