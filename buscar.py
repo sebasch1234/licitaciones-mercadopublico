@@ -3,8 +3,8 @@
 Corre en GitHub Actions. Lee el ticket de la API desde la variable de entorno TICKET_MP
 (guardada como secreto del repositorio) y nunca lo escribe en los resultados.
 Genera resultados.md (para leer), resultados.json (para máquinas) y vistos.json (historial).
-Si existe bases_pedidas.txt, descarga además las bases públicas de esos códigos en bases/<código>/
-(solo con los botones de la ficha; se detiene si el portal muestra CAPTCHA o Acceso denegado).
+Si existe bases_pedidas.txt, guarda además el texto de la ficha pública de esos códigos en
+bases/<código>/ficha.txt (los adjuntos del portal piden CAPTCHA y no se intentan).
 """
 import json
 import os
@@ -258,7 +258,7 @@ def escribir_md(resultados, vigiladas, total, candidatas, ahora):
 
 
 def bajar_bases():
-    """Descarga las bases de los códigos listados en bases_pedidas.txt (uno por línea)."""
+    """Guarda la ficha pública de los códigos listados en bases_pedidas.txt (uno por línea)."""
     import subprocess
     try:
         import bases
@@ -270,7 +270,8 @@ def bajar_bases():
         resumen_ruta = os.path.join("bases", codigo, "resumen.json")
         if os.path.exists(resumen_ruta):
             with open(resumen_ruta, encoding="utf-8") as fh:
-                if json.load(fh).get("archivos"):
+                previo = json.load(fh)
+                if previo.get("archivos") or previo.get("ficha_txt"):
                     continue  # ya descargadas
         print(f"Bajando bases de {codigo}...")
         resumen = bases.descargar(codigo)

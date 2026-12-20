@@ -5,6 +5,7 @@ Usa los mismos botones que una persona en la ficha pública:
   2. Adjuntos ingresados por el comprador: página ViewAttachmentLC.aspx (o ViewAttachment.aspx en
      fichas antiguas), un botón «Ver» por archivo.
   3. Antecedentes para incluir en la oferta: páginas VerAntecedentes.aspx.
+Guarda además el texto de la ficha (requisitos, criterios, plazos, montos, contactos).
 Pide los archivos de a uno, con pausas, nunca usa «Descargar seleccionados» y se detiene si el
 portal muestra un CAPTCHA o "Acceso denegado" en lugar de los archivos. No usa ninguna clave.
 """
@@ -139,7 +140,22 @@ def _guardar(destino, nombre, cuerpo, cabeceras):
     return ruta
 
 
-def descargar(codigo, carpeta="bases"):
+def texto_ficha(pagina):
+    """Convierte el HTML de la ficha en texto legible (sin scripts ni estilos)."""
+    t = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", pagina)
+    t = re.sub(r'(?is)<input[^>]*type="hidden"[^>]*>', " ", t)
+    t = re.sub(r"(?i)<br\s*/?>|</(p|div|tr|li|h\d|table)>", "\n", t)
+    t = re.sub(r"(?i)</t[dh]>", " | ", t)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    lineas = []
+    for l in t.splitlines():
+        l = re.sub(r"[ \t\xa0]+", " ", l).strip(" |")
+        if l and (not lineas or lineas[-1] != l):
+            lineas.append(l)
+    return "\n".join(lineas)
+
+
+def descargar(codigo, carpeta="bases", adjuntos=False):
     """Descarga bases y adjuntos de una licitación. Devuelve un resumen."""
     resumen = {"codigo": codigo, "archivos": [], "avisos": []}
     destino = os.path.join(carpeta, codigo)
@@ -155,6 +171,11 @@ def descargar(codigo, carpeta="bases"):
         if codigo.upper() not in ficha.upper():
             resumen["avisos"].append("la ficha no muestra el código de la licitación")
             return resumen
+        texto = texto_ficha(ficha)
+        with open(os.path.join(destino, "ficha.txt"), "w", encoding="utf-8") as fh:
+            fh.write(texto)
+        resumen["ficha_txt"] = os.path.join(destino, "ficha.txt")
+        resumen["correos"] = sorted(set(re.findall(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+", texto)))
 
         # 1. «Descarga bases»
         if "descargar_pdf_baseFirmada" in ficha:
@@ -169,6 +190,9 @@ def descargar(codigo, carpeta="bases"):
             resumen["avisos"].append("la ficha no tiene botón «Descarga bases» (las bases deben venir como adjunto)")
 
         # 2 y 3. Adjuntos del comprador y antecedentes para la oferta
+        if not adjuntos:
+            resumen["avisos"].append("adjuntos no solicitados: el portal los protege con CAPTCHA")
+            return resumen
         paginas = []
         url_adj = _url_adjuntos(ficha)
         if url_adj:
