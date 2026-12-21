@@ -1,175 +1,7 @@
 {
- "actualizado": "2026-12-20T10:49:52.355995-03:00",
- "activas_revisadas": 4110,
+ "actualizado": "2026-12-21T16:36:02.593669-03:00",
+ "activas_revisadas": 3756,
  "resultados": [
-  {
-   "codigo": "3143-62-L126",
-   "nombre": "SERVICIO DE AUDITORÍA EXTERNA OPERATIVA ADMINISTRATIVA Y DE CONTROL DE GESTIÓN DEL JUZGADO DE POLICÍA LOCAL DE LA I. MUNICIPALIDAD DE LAGO RANCO",
-   "nivel": "alto",
-   "descripcion": "SERVICIO DE AUDITORÍA EXTERNA OPERATIVA, ADMINISTRATIVA Y DE CONTROL DE GESTIÓN DEL JUZGADO DE POLICÍA LOCAL DE LA I. MUNICIPALIDAD DE LAGO RANCO",
-   "organismo": "I MUNICIPALIDAD DE LAGO RANCO",
-   "unidad": "Departamento de Secplan",
-   "region": "Región de Los Ríos",
-   "monto": "No informado",
-   "tipo": "L1",
-   "cierre": "21-12-2026 15:02",
-   "preguntas": "13-12-2026 20:34",
-   "publicacion": "09-12-2026 17:33",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3143-62-L126",
-   "ficha": {
-    "descripcion": "SERVICIO DE AUDITORÍA EXTERNA OPERATIVA, ADMINISTRATIVA Y DE CONTROL DE GESTIÓN DEL JUZGADO DE POLICÍA LOCAL DE LA I. MUNICIPALIDAD DE LAGO RANCO",
-    "tipo": "Pública-Licitación Pública inferior a 100 UTM (L1)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "09-12-2026 17:33:26",
-     "fin_preguntas": "13-12-2026 20:34:00",
-     "respuestas": "15-12-2026 17:34:00",
-     "cierre": "21-12-2026 15:02:00",
-     "adjudicacion": "25-01-2027 17:35:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "• Formulario 1: Identificación del oferente (y de cada integrante, si es UTP).",
-     "• Formulario 2: Declaración jurada simple.",
-     "• Formulario 10: Declaración de parentesco y vinculación.",
-     "• Persona natural: cédula de identidad.",
-     "• Persona jurídica: cédula de identidad del representante legal; RUT de la empresa; certificado de vigencia de la sociedad y documento que acredite la personería del representante (mandatos, poderes o delegaciones), con certificado de vigencia de antigüedad no superior a 60 días a la fecha de cierre; y declaración de la nómina de socios o accionistas.",
-     "• Los antecedentes anteriores que el oferente tenga acreditados en el Registro de Proveedores no necesitan adjuntarse, y se verificarán allí al momento de la apertura; si no estuvieren, se aplica el numeral 4.6.",
-     "• UTP: el documento de constitución o la declaración de compromiso de formalizarla, con representante común.",
-     "Documentos Técnicos",
-     "• Formulario 3: Equipo de trabajo, con copia del título profesional de cada integrante y currículum del Jefe(a) de proyecto.",
-     "• Formulario 4: Experiencia del oferente, con los certificados que la respalden.",
-     "• Formulario 5: Experiencia específica del equipo profesional, con certificados."
-    ],
-    "criterios": [
-     {
-      "nombre": "Experiencia y competencias del equipo profesional",
-      "peso": "30%",
-      "detalle": "B.1 Jefe(a) de proyecto (50); B.2 Experiencia específica del equipo (30); B.3 Composición y complementariedad (20)"
-     },
-     {
-      "nombre": "Experiencia del oferente",
-      "peso": "15%",
-      "detalle": "C.1 Servicios similares (70); C.2 Servicios para el sector público (30)"
-     },
-     {
-      "nombre": "Metodología y programa de auditoría",
-      "peso": "25%",
-      "detalle": "D.1 Comprensión y enfoque (40); D.2 Muestreo y pruebas (25); D.3 Plan de trabajo (20); D.4 Confidencialidad e independencia (15)"
-     },
-     {
-      "nombre": "Programa de integridad y ética empresarial",
-      "peso": "5%",
-      "detalle": "Declaración y antecedentes"
-     },
-     {
-      "nombre": "Precio",
-      "peso": "20%",
-      "detalle": "X= Precio mínimo ofertado * 100 /Precio Oferta X"
-     },
-     {
-      "nombre": "Cumplimiento de los requisitos",
-      "peso": "5%",
-      "detalle": "Presentación completa en plazo"
-     }
-    ],
-    "monto": "No informado",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "90 Días",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "No hay información de Garantías",
-    "contacto": "director.finazas@lagoranco.cl",
-    "bases_boton": false
-   }
-  },
-  {
-   "codigo": "4013-11-LE26",
-   "nombre": "Consultoría para el fortalecimiento de la gestión",
-   "nivel": "alto",
-   "descripcion": "Se requiere contratar una consultoría especializada para el fortalecimiento de las capacidades de gestión administrativa, financiera y operativa de la red de salud municipal de Puchuncaví, que contemple el diagnóstico, diseño, aplicación inicial, acompañamiento directivo y transferencia de herramientas de gestión, abarcando la unidad central y los cinco establecimientos de salud.\r\n\r\nEl servicio deberá orientarse al fortalecimiento de la gestión institucional, la optimización de los recursos disponibles, la mejora de los procesos internos y la instalación de capacidades en los equipos directivos, conforme a los productos, entregables, plazos y criterios de recepción establecidos en las Bases Técnicas de la licitación.",
-   "organismo": "I MUNICIPALIDAD DE PUCHUNCAVI",
-   "unidad": "Departamento De Salud",
-   "region": "Región de Valparaíso",
-   "monto": "$30.000.000",
-   "tipo": "LE",
-   "cierre": "21-12-2026 15:30",
-   "preguntas": "15-12-2026 15:00",
-   "publicacion": "10-12-2026 12:15",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4013-11-LE26",
-   "ficha": {
-    "descripcion": "Se requiere contratar una consultoría especializada para el fortalecimiento de las capacidades de gestión administrativa, financiera y operativa de la red de salud municipal de Puchuncaví, que contemple el diagnóstico, diseño, aplicación inicial, acompañamiento directivo y transferencia de herramientas de gestión, abarcando la unidad central y los cinco establecimientos de salud. El servicio deberá orientarse al fortalecimiento de la gestión institucional, la optimización de los recursos disponibles, la mejora de los procesos internos y la instalación de capacidades en los equipos directivos, conforme a los productos, entregables, plazos y criterios de recepción establecidos en las Bases Técnicas de la licitación.",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "10-12-2026 12:15:00",
-     "fin_preguntas": "15-12-2026 15:00:00",
-     "respuestas": "16-12-2026 17:00:00",
-     "cierre": "21-12-2026 15:30:00",
-     "adjudicacion": "08-01-2027 17:00:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "Se adjuntan anexos administrativos",
-     "Documentos Técnicos",
-     "Se adjuntan anexos técnicos",
-     "Documentos Económicos",
-     "Se adjuntan anexos económicos"
-    ],
-    "criterios": [
-     {
-      "nombre": "Programa de integridad y ética empresarial",
-      "peso": "5%",
-      "detalle": "Puntaje conforme a lo establecido en Bases Administrativas"
-     },
-     {
-      "nombre": "Condiciones comerciales (Oferta económica)",
-      "peso": "30%",
-      "detalle": "Este criterio, determinará cual oferta es económicamente más conveniente para la Municipalidad de Puchuncaví, de acuerdo con lo indicado por cada oferente en el Anexo N°4 y la aplicación de la siguiente fórmula X= Precio mínimo ofertado * 100 /Precio Oferta X, lo que no significa necesariamente, que aquella de menor valor se adjudicará la Licitación."
-     },
-     {
-      "nombre": "Experiencia del oferente en servicios similares",
-      "peso": "15%",
-      "detalle": "se evaluará la experiencia del oferente en el rubro en virtud de la información presentada por el oferente de acuerdo al ANEXO \"EXPERIENCIA DEL OFERENTE \" de las presentes bases, considerando los puntajes definidos en las bases administrativas."
-     },
-     {
-      "nombre": "Oferta Técnica (Metodología y plan de trabajo)",
-      "peso": "30%",
-      "detalle": "Se evaluará la oferta técnica con descripción detallada de todas y cada una de las características de los servicios y productos requeridos presentes en el ANEXO 5, considerando los puntajes definidos en las bases administrativas."
-     },
-     {
-      "nombre": "Plazo de ejecución y entrega del servicio",
-      "peso": "15%",
-      "detalle": "Puntaje conforme a lo establecido en Bases Administrativas"
-     },
-     {
-      "nombre": "Cumplimientos de los requisitos formales de la ofe",
-      "peso": "5%",
-      "detalle": "Puntaje conforme a lo establecido en Bases Administrativas"
-     }
-    ],
-    "monto": "$30.000.000",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Municipalidad de Puchuncaví Fecha de vencimiento: 31-05-2027 Monto: 5 % Descripción: No hay información Glosa: Para garantizar el fiel y oportuno cumplimiento del contrato y las obligaciones laborales y sociales de la licitación pública denominada “Consultoría para el fortalecimiento de la gestión administrativa, financiera y operativa de la red de salud municipal de Puchuncaví”. Forma y oportunidad de restitución: La garantía será restituida una vez cumplido su período de vigencia, previa certificación por parte de la Contraparte Técnica",
-    "contacto": "bbernal@munipuchuncavi.cl",
-    "bases_boton": false
-   }
-  },
   {
    "codigo": "2667-98-LE26",
    "nombre": "DIAGNÓSTICO INSTITUCIONAL ESTRATÉGICO Y PLAN DE DESARROLLO 2027 – 2030 PARA LICEOS BICENTENARIOS DE LA COMUNA",
@@ -643,83 +475,6 @@
    }
   },
   {
-   "codigo": "4280-44-LE26",
-   "nombre": "SERVICIO DE ASESORÍA AL PROGRAMA SIFIM",
-   "nivel": "medio",
-   "descripcion": "Proporcionar asistencia técnica y orientación a los funcionarios de la Municipalidad de Catemu y del área de Salud, con el propósito de fortalecer sus conocimientos y facilitar la correcta operación y administración de las aplicaciones y módulos del sistema SIFIM, permitiendo un adecuado desarrollo de sus funciones y atención de los requerimientos de información provenientes de organismos públicos.",
-   "organismo": "I MUNICIPALIDAD DE CATEMU",
-   "unidad": "Finanzas",
-   "region": "Región de Valparaíso",
-   "monto": "$25.500.000",
-   "tipo": "LE",
-   "cierre": "21-12-2026 15:05",
-   "preguntas": "14-12-2026 12:00",
-   "publicacion": "11-12-2026 10:57",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4280-44-LE26",
-   "ficha": {
-    "descripcion": "Proporcionar asistencia técnica y orientación a los funcionarios de la Municipalidad de Catemu y del área de Salud, con el propósito de fortalecer sus conocimientos y facilitar la correcta operación y administración de las aplicaciones y módulos del sistema SIFIM, permitiendo un adecuado desarrollo de sus funciones y atención de los requerimientos de información provenientes de organismos públicos.",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "11-12-2026 10:57:26",
-     "fin_preguntas": "14-12-2026 12:00:00",
-     "respuestas": "15-12-2026 16:00:00",
-     "cierre": "21-12-2026 15:05:00",
-     "adjudicacion": "28-12-2026 15:06:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "Identificación completa del oferente y de su representante legal. Utilizar Formulario [F1] debidamente firmado por el oferente o su representante legal , según corresponde, a través del cual el oferente se individualiza acepta las presentes bases.",
-     "Declaración jurada simple Sin Conflicto de Interés Utilizar Formulario [F2]",
-     "Fotocopia Cedula de Identidad",
-     "Documentos Técnicos",
-     "PORPUESTA TÉCNICA",
-     "El oferente deberá presentar una Propuesta Técnica, en un documento formal, que describa detalladamente la metodología de trabajo, actividades, acciones y procedimientos que implementará para dar cumplimiento al servicio de Asesoría al Programa de Asistencia Remota del Proyecto SIFIM, durante el período de contratación.",
-     "La propuesta deberá abordar, de manera individual y en el mismo orden, los nueve (9) objetivos específicos establecidos en las Especificaciones Técnicas, señalando para cada uno de ellos, a lo menos:",
-     "• Descripción de las actividades y acciones que desarrollará para dar cumplimiento al objetivo.",
-     "• Metodología de trabajo que utilizará para abordar los requerimientos.",
-     "• Forma de coordinación y apoyo a los funcionarios y unidades municipales involucradas, cuando corresponda.",
-     "• Resultados o productos esperados de las actividades propuestas."
-    ],
-    "criterios": [
-     {
-      "nombre": "Cumplimiento de los requisitos",
-      "peso": "5%",
-      "detalle": "Ítem: Cumplimiento de documentación solicitada Se evaluará el cumplimiento en la presentación de los antecedentes administrativos y técnicos solicitados, de acuerdo con la siguiente tabla: Requisitos a cumplir y Puntajes Formulario F1 (Identificación del Oferente) 20% Formulario F2 (Declaración Jurada Simple Sin Conflicto de Intereses) 20% Fotocopia de Cédula de Identidad del representante legal 20% Experiencia del oferente mediante certificados 20% Experiencia del oferente mediante facturas, órdenes de compra u otros documentos de respaldo 20% Total 100% total Asignación de puntaje: - 100 puntos: El oferente presenta la totalidad de los antecedentes solicitados, correctamente y dentro del p"
-     },
-     {
-      "nombre": "Experiencia de los Oferentes",
-      "peso": "30%",
-      "detalle": "La experiencia se evaluará de acuerdo con los antecedentes presentados por el oferente, considerando los siguientes subcriterios: 1) Certificados de experiencia emitidos por la Dirección de Administración y Finanzas (DAF) de la Municipalidad de Catemu y de otras municipalidades (20%). Se evaluará la cantidad de certificados de recepción conforme que acrediten la prestación de servicios relacionados con CAS Chile y/o Proyecto SIFIM, conforme a lo establecido en las Especificaciones Técnicas. Cantidad de certificados Puntaje 5 certificados o más 20 puntos 4 certificados 15 puntos 3 certificados 10 puntos 2 certificados 5 puntos 1 certificado o no presenta 0 puntos Los certificados deberán iden"
-     },
-     {
-      "nombre": "Calidad Técnica de los Bienes o Servicios",
-      "peso": "40%",
-      "detalle": "Se evaluará el nivel de desarrollo, detalle y concordancia de la propuesta técnica presentada por el oferente, considerando los nueve objetivos específicos establecidos en las Especificaciones Técnicas. La ponderación se distribuirá de la siguiente manera: a) Apoyo técnico a los funcionarios en la operación y utilización de las aplicaciones. 4% b) Orientación en el correcto funcionamiento y utilización administrativa de los sistemas, se solicita conocimiento y/o manejo en gestión administrativa, contable y financiera para apoyar a la unidad de contabilidad y tesorería en los asientos contables, normativas de la CGR, obligaciones, devengos y otros temas relacionados. 6% c) Apoyo en la resoluc"
-     },
-     {
-      "nombre": "Precio",
-      "peso": "25%",
-      "detalle": "Se evaluará el valor total de la oferta económica presentada por el proveedor para los 22 meses de prestación del servicio, considerando los impuestos que correspondan. Se asignará el porcentaje mediante la siguiente fórmula: Puntaje = (Menor precio ofertado / Precio de la oferta evaluada) × 25 La oferta de menor valor obtendrá el puntaje máximo de 25 porcientos. Las demás ofertas recibirán un porcentaje proporcional de acuerdo con la fórmula indicada."
-     }
-    ],
-    "monto": "$25.500.000",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "22 Meses",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "No hay información de Garantías",
-    "contacto": "vnunezc@municatemu.cl",
-    "bases_boton": false
-   }
-  },
-  {
    "codigo": "2902-21-LE26",
    "nombre": "“SERVICIO DE AUDITORÍA FINANCIERA Y DE INVENTARIO DE BIENES MUEBLES DAEM MUNICIPALIDAD DE HUALAIHUÉ”.",
    "nivel": "medio",
@@ -1186,6 +941,82 @@
     "subcontratacion": "Se permite subcontratación",
     "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: GOBIERNO REGIONAL DE ANTOFAGASTA Fecha de vencimiento: 03-04-2028 Monto: 5 % Descripción: No hay información Glosa: “Para garantizar el fiel y oportuno cumplimiento del contrato de la licitación Diagnóstico y Elaboración del Plan de Acción Comunal de Cambio Climático, comuna de Taltal, código BIP 40068368-0” Forma y oportunidad de restitución: La devolución de la garantía procederá una vez cumplidas las condiciones del apartado 12.2.4 y del contrato. La recepción final deberá constar en el acto administrativo correspondiente. La Inspecció",
     "contacto": "oosorio@goreantofagasta.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "1017312-25-LP26",
+   "nombre": "SERVICIO DE RESOLUCIÓN INTEGRAL DE CARDIOPATÍA CONGÉNITA EN MENORES DE 15 AÑOS MEDIANTE EL MECANISMO DE PAGO POR GRUPOS RELACIONADOS POR DIAGNÓSTICO GRD PARA EL SISTEMA DE SALUD NAVAL ",
+   "nivel": "medio",
+   "descripcion": "Que, el Sistema de Salud Naval (SISAN) requiere contar con un convenio de atención destinado a otorgar el “Servicio de Resolución Integral de Cardiopatía Congénita en Menores de 15 Años, mediante el Mecanismo de Pago por Grupos Relacionados por Diagnóstico (GRD), para el Sistema de Salud Naval”. Lo anterior, debido a que las Unidades Ejecutoras dependientes del SISAN no cuentan con la capacidad técnico-asistencial suficiente para satisfacer los requerimientos de salud de sus beneficiarios con esta condición. En consecuencia, y considerando que se trata de una patología grave y compleja que exige una resolución inmediata, se hace estrictamente necesaria su derivación a prestadores privados en convenio, con el objeto de garantizar una atención oportuna, eficiente y con la cobertura requerida.",
+   "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA",
+   "unidad": "DIRECCION DE SANIDAD DE LA ARMADA (CONVENIOS)",
+   "region": "Región de Valparaíso",
+   "monto": "No informado",
+   "tipo": "LP",
+   "cierre": "03-02-2027 16:00",
+   "preguntas": "30-12-2026 23:59",
+   "publicacion": "21-12-2026 08:42",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1017312-25-LP26",
+   "ficha": {
+    "descripcion": "Que, el Sistema de Salud Naval (SISAN) requiere contar con un convenio de atención destinado a otorgar el “Servicio de Resolución Integral de Cardiopatía Congénita en Menores de 15 Años, mediante el Mecanismo de Pago por Grupos Relacionados por Diagnóstico (GRD), para el Sistema de Salud Naval”. Lo anterior, debido a que las Unidades Ejecutoras dependientes del SISAN no cuentan con la capacidad técnico-asistencial suficiente para satisfacer los requerimientos de salud de sus beneficiarios con esta condición. En consecuencia, y considerando que se trata de una patología grave y compleja que exige una resolución inmediata, se hace estrictamente necesaria su derivación a prestadores privados en convenio, con el objeto de garantizar una atención oportuna, eficiente y con la cobertura requerida.",
+    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "21-12-2026 8:42:40",
+     "fin_preguntas": "30-12-2026 23:59:00",
+     "respuestas": "11-01-2027 23:59:00",
+     "cierre": "03-02-2027 16:00:00",
+     "adjudicacion": "26-04-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "De acuerdo al Artículo 52 y 53 de las Bases Administrativas.",
+     "Documentos Técnicos",
+     "De acuerdo al Artículo 54 de las Bases Administrativas.",
+     "Documentos Económicos",
+     "De acuerdo al Artículo 55 de las Bases Administrativas."
+    ],
+    "criterios": [
+     {
+      "nombre": "Precio",
+      "peso": "45%",
+      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "1%",
+      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
+     },
+     {
+      "nombre": "Calidad Técnica de los Bienes o Servicios",
+      "peso": "50%",
+      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
+     },
+     {
+      "nombre": "Programa de Integridad y Ética Empresarial",
+      "peso": "1%",
+      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
+     },
+     {
+      "nombre": "Condiciones de Empleo y Remuneraciones",
+      "peso": "3%",
+      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Precio Referencial",
+    "duracion": "36 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "No permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Dirección de Sanidad de la Armada Fecha de vencimiento: 11-10-2027 Monto: 5 % Descripción: Segun el art 96 al 107 de las presentes Bases Licitatorias Glosa: Para Garantizar el Fiel y Oportuno Cumplimiento del Contrato del “Servicio de Resolución Integral de Cardiopatía Congénita en Menores de 15 Años, mediante el Mecanismo de Pago por Grupos Relacionados por Diagnóstico (GRD), para el Sistema de Salud Naval, así como también todas y cada una de las obligaciones laborales y sociales del prestador de dicho servicio Forma y oportunidad de re",
+    "contacto": "mcisternask@sanidadnaval.cl",
     "bases_boton": false
    }
   }
