@@ -12,13 +12,13 @@ Licitación ID: 4803-32-LE26
 VALIDACION TÉCNICA GRADO DE CUMPLIMIENTO GESTIÓN
 Responsable de esta licitación:
 SENADO DE LA REPUBLICA
-Fecha de Cierre: 24-12-2026 11:00:00
+Fecha de Cierre: 28-12-2026 15:01:00
 Reclamos recibidos por incumplir plazo de pago:
 4
 Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
 Descargar ficha
 Faltan
-3
+6
 días para que cierre esta licitación.
 Descarga los datos de esta licitación en formato CSV .
 Más información .
@@ -82,9 +82,9 @@ Región de Valparaíso
 Subir
 3. Etapas y plazos
 Fecha de cierre de recepción de la oferta:
-24-12-2026 11:00:00
+28-12-2026 15:01:00
 Fecha de Publicación:
-16-12-2026 18:06:29
+16-12-2026 18:06:00
 Fecha inicio de preguntas:
 16-12-2026 19:01:00
 Fecha final de preguntas:
@@ -92,9 +92,9 @@ Fecha final de preguntas:
 Fecha de publicación de respuestas:
 22-12-2026 14:00:00
 Fecha de acto de apertura técnica:
-24-12-2026 11:01:00
+28-12-2026 15:01:00
 Fecha de acto de apertura económica (referencial):
-24-12-2026 11:01:00
+28-12-2026 15:01:00
 Fecha de Adjudicación:
 30-12-2026 17:30:00
 Fecha de entrega en soporte fisico

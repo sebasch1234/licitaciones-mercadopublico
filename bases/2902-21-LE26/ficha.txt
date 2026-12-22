@@ -18,7 +18,7 @@ Reclamos recibidos por incumplir plazo de pago:
 Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
 Descargar ficha
 Faltan
-3
+2
 días para que cierre esta licitación.
 Descarga los datos de esta licitación en formato CSV .
 Más información .
@@ -84,13 +84,13 @@ Subir
 Fecha de cierre de recepción de la oferta:
 24-12-2026 11:30:00
 Fecha de Publicación:
-15-12-2026 18:29:22
+15-12-2026 18:29:00
 Fecha inicio de preguntas:
 15-12-2026 18:40:00
 Fecha final de preguntas:
 19-12-2026 12:00:00
 Fecha de publicación de respuestas:
-21-12-2026 14:00:00
+22-12-2026 9:30:00
 Fecha de acto de apertura técnica:
 24-12-2026 11:30:00
 Fecha de acto de apertura económica (referencial):

@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-21T16:36:02.593669-03:00",
- "activas_revisadas": 3756,
+ "actualizado": "2026-12-22T14:18:26.237300-03:00",
+ "activas_revisadas": 3765,
  "resultados": [
   {
    "codigo": "2667-98-LE26",
@@ -84,85 +84,6 @@
    }
   },
   {
-   "codigo": "4803-32-LE26",
-   "nombre": "VALIDACION TÉCNICA GRADO DE CUMPLIMIENTO GESTIÓN",
-   "nivel": "alto",
-   "descripcion": "Las presentes Bases regulan la participación, adjudicación y contratación en el proceso de licitación pública del servicio de validación técnica externa del grado de cumplimiento de los objetivos de gestión del programa de mejoramiento de la gestión del Senado, año 2026, en la comuna de Valparaíso. La entidad licitante es el Senado, indistintamente en adelante La Corporación.",
-   "organismo": "SENADO DE LA REPUBLICA",
-   "unidad": "Senado de la República de Chile",
-   "region": "Región de Valparaíso",
-   "monto": "No informado",
-   "tipo": "LE",
-   "cierre": "24-12-2026 11:00",
-   "preguntas": "21-12-2026 16:00",
-   "publicacion": "16-12-2026 18:06",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4803-32-LE26",
-   "ficha": {
-    "descripcion": "Las presentes Bases regulan la participación, adjudicación y contratación en el proceso de licitación pública del servicio de validación técnica externa del grado de cumplimiento de los objetivos de gestión del programa de mejoramiento de la gestión del Senado, año 2026, en la comuna de Valparaíso. La entidad licitante es el Senado, indistintamente en adelante La Corporación.",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "16-12-2026 18:06:29",
-     "fin_preguntas": "21-12-2026 16:00:00",
-     "respuestas": "22-12-2026 14:00:00",
-     "cierre": "24-12-2026 11:00:00",
-     "adjudicacion": "30-12-2026 17:30:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "ANEXO N°1: IDENTIFICACIÓN DEL OFERENTE",
-     "ANEXO N°3: ACEPTACIÓN DE BASES",
-     "ANEXO N°4: HABILIDAD PARA CONTRATAR",
-     "ANEXO N°5: FORMULARIO DE EQUIDAD DE GÉNERO",
-     "Documentos Técnicos",
-     "ANEXO N°6: EXPERIENCIA DEL OFERENTE",
-     "ANEXO N°7: PARTICIPACIÓN DE ASESORES SENIOR",
-     "ANEXO N°8: EQUIPO DE TRABAJO",
-     "ANEXO N°9: METODOLOGÍA Y CRONOGRAMA DE TRABAJO",
-     "ANEXO N°10: CRITERIOS DE MATERIA DE ALTO IMPACTO SOCIAL",
-     "Documentos Económicos"
-    ],
-    "criterios": [
-     {
-      "nombre": "OFERTA TÉCNICA",
-      "peso": "48%",
-      "detalle": "el puntaje máximo asignado a este criterio es de cuarenta y ocho (48) puntos y se compone de los siguientes factores de evaluación:Experiencia del Oferente diez (10) puntos. Participación de Asesores Senior diez (10) puntos. Equipo de Trabajo catorce (14) puntos. Metodología y Cronograma de Trabajo catorce (14) puntos"
-     },
-     {
-      "nombre": "CRITERIO MATERIAS DE EQUIDAD DE GÉNERO",
-      "peso": "10%",
-      "detalle": "Documentos de Acreditación Tramos Puntaje El oferente deberá acreditar cada uno de los 3 criterios de equidad de género: 1) Sello Empresa Mujer; 2) Equipo de trabajo; y 3) Normativa interna con enfoque de género, debiendo completar el “Anexo formulario requisitos equidad de género” e incorporando los medios de verificación que correspondan en cada caso. Acredita todos requisitos de equidad de género 10 Acredita 2 de los requisitos de equidad de género 6 Acredita solo 1 requisito de equidad de género 3 No acredita requisitos, o sólo cumple con exigencias legales mínimas 0"
-     },
-     {
-      "nombre": "CUMPLIMIENTO DE REQUISITOS FORMALES",
-      "peso": "4%",
-      "detalle": "Criterio Tramos Puntaje Entrega de documentos formales, y sus respectivos adjuntos, a través del Portal: • Anexo N° 1 - Identificación del Oferente y sus anexos. • Anexo N° 2 - Oferta económica • Anexo N° 3 - Declaración de aceptación de las bases, • Anexo N° 4 - Declaración de habilidad para contratar. • Anexo N° 5 - Formulario cumplimiento equidad de género (solo si corresponde acreditar) • Anexo N° 6: Oferta Técnica/Experiencia del Oferente • Anexo N° 7: Oferta Técnica/Participación de Asesores Senior • Anexo N° 8: Oferta Técnica/Equipo de Trabajo. • Anexo N° 9: Metodología y cronograma de trabajo) • Anexo N°10: Declaración Jurada Simple (si corresponde para acreditar criterios de impacto"
-     },
-     {
-      "nombre": "OFERTA ECONÓMICA",
-      "peso": "35%",
-      "detalle": "[(Precio ofertado menor / monto ofertado) x 100] x 0,35"
-     },
-     {
-      "nombre": "CRITERIO MATERIA DE ALTO IMPACTO SOCIAL",
-      "peso": "3%",
-      "detalle": "Documentos de Acreditación Tramos Puntaje El oferente para acreditar cada uno de los 3 criterios de alto impacto: A) Flexibilidad horaria de los trabajadores/as; y B) Contratación de personas en situación de discapacidad. No ofrece o no certifica condiciones en materias de Alto Impacto Social. 0 Cumple con 1 condición en materias de Alto Impacto Social. 2 Cumple con 2 condiciones en materias de Alto Impacto Social. 3"
-     }
-    ],
-    "monto": "No informado",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "No hay información de Garantías",
-    "contacto": "lahumada@senado.cl",
-    "bases_boton": false
-   }
-  },
-  {
    "codigo": "2342-53-LE26",
    "nombre": "CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO",
    "nivel": "alto",
@@ -235,6 +156,85 @@
     "subcontratacion": "Se permite subcontratación",
     "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Ilustre Municipalidad de San Bernardo, RUT: 69.072.700-5 Fecha de vencimiento: 30-10-2027 Monto: 5 % Descripción: De acuerdo a lo indicado en el punto 18 letra b.1) de las bases administrativas. Glosa: De acuerdo a lo indicado en el punto 18 letra b.5) de las bases administrativas. Forma y oportunidad de restitución: De acuerdo a lo indicado en el punto 18 letra b.7) de las bases administrativas.",
     "contacto": "jmartinez@sanbernardo.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "4803-32-LE26",
+   "nombre": "VALIDACION TÉCNICA GRADO DE CUMPLIMIENTO GESTIÓN",
+   "nivel": "alto",
+   "descripcion": "Las presentes Bases regulan la participación, adjudicación y contratación en el proceso de licitación pública del servicio de validación técnica externa del grado de cumplimiento de los objetivos de gestión del programa de mejoramiento de la gestión del Senado, año 2026, en la comuna de Valparaíso. La entidad licitante es el Senado, indistintamente en adelante La Corporación.",
+   "organismo": "SENADO DE LA REPUBLICA",
+   "unidad": "Senado de la República de Chile",
+   "region": "Región de Valparaíso",
+   "monto": "No informado",
+   "tipo": "LE",
+   "cierre": "28-12-2026 15:01",
+   "preguntas": "21-12-2026 16:00",
+   "publicacion": "16-12-2026 18:06",
+   "nueva": false,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4803-32-LE26",
+   "ficha": {
+    "descripcion": "Las presentes Bases regulan la participación, adjudicación y contratación en el proceso de licitación pública del servicio de validación técnica externa del grado de cumplimiento de los objetivos de gestión del programa de mejoramiento de la gestión del Senado, año 2026, en la comuna de Valparaíso. La entidad licitante es el Senado, indistintamente en adelante La Corporación.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "16-12-2026 18:06:00",
+     "fin_preguntas": "21-12-2026 16:00:00",
+     "respuestas": "22-12-2026 14:00:00",
+     "cierre": "28-12-2026 15:01:00",
+     "adjudicacion": "30-12-2026 17:30:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "ANEXO N°1: IDENTIFICACIÓN DEL OFERENTE",
+     "ANEXO N°3: ACEPTACIÓN DE BASES",
+     "ANEXO N°4: HABILIDAD PARA CONTRATAR",
+     "ANEXO N°5: FORMULARIO DE EQUIDAD DE GÉNERO",
+     "Documentos Técnicos",
+     "ANEXO N°6: EXPERIENCIA DEL OFERENTE",
+     "ANEXO N°7: PARTICIPACIÓN DE ASESORES SENIOR",
+     "ANEXO N°8: EQUIPO DE TRABAJO",
+     "ANEXO N°9: METODOLOGÍA Y CRONOGRAMA DE TRABAJO",
+     "ANEXO N°10: CRITERIOS DE MATERIA DE ALTO IMPACTO SOCIAL",
+     "Documentos Económicos"
+    ],
+    "criterios": [
+     {
+      "nombre": "OFERTA TÉCNICA",
+      "peso": "48%",
+      "detalle": "el puntaje máximo asignado a este criterio es de cuarenta y ocho (48) puntos y se compone de los siguientes factores de evaluación:Experiencia del Oferente diez (10) puntos. Participación de Asesores Senior diez (10) puntos. Equipo de Trabajo catorce (14) puntos. Metodología y Cronograma de Trabajo catorce (14) puntos"
+     },
+     {
+      "nombre": "CRITERIO MATERIAS DE EQUIDAD DE GÉNERO",
+      "peso": "10%",
+      "detalle": "Documentos de Acreditación Tramos Puntaje El oferente deberá acreditar cada uno de los 3 criterios de equidad de género: 1) Sello Empresa Mujer; 2) Equipo de trabajo; y 3) Normativa interna con enfoque de género, debiendo completar el “Anexo formulario requisitos equidad de género” e incorporando los medios de verificación que correspondan en cada caso. Acredita todos requisitos de equidad de género 10 Acredita 2 de los requisitos de equidad de género 6 Acredita solo 1 requisito de equidad de género 3 No acredita requisitos, o sólo cumple con exigencias legales mínimas 0"
+     },
+     {
+      "nombre": "CUMPLIMIENTO DE REQUISITOS FORMALES",
+      "peso": "4%",
+      "detalle": "Criterio Tramos Puntaje Entrega de documentos formales, y sus respectivos adjuntos, a través del Portal: • Anexo N° 1 - Identificación del Oferente y sus anexos. • Anexo N° 2 - Oferta económica • Anexo N° 3 - Declaración de aceptación de las bases, • Anexo N° 4 - Declaración de habilidad para contratar. • Anexo N° 5 - Formulario cumplimiento equidad de género (solo si corresponde acreditar) • Anexo N° 6: Oferta Técnica/Experiencia del Oferente • Anexo N° 7: Oferta Técnica/Participación de Asesores Senior • Anexo N° 8: Oferta Técnica/Equipo de Trabajo. • Anexo N° 9: Metodología y cronograma de trabajo) • Anexo N°10: Declaración Jurada Simple (si corresponde para acreditar criterios de impacto"
+     },
+     {
+      "nombre": "OFERTA ECONÓMICA",
+      "peso": "35%",
+      "detalle": "[(Precio ofertado menor / monto ofertado) x 100] x 0,35"
+     },
+     {
+      "nombre": "CRITERIO MATERIA DE ALTO IMPACTO SOCIAL",
+      "peso": "3%",
+      "detalle": "Documentos de Acreditación Tramos Puntaje El oferente para acreditar cada uno de los 3 criterios de alto impacto: A) Flexibilidad horaria de los trabajadores/as; y B) Contratación de personas en situación de discapacidad. No ofrece o no certifica condiciones en materias de Alto Impacto Social. 0 Cumple con 1 condición en materias de Alto Impacto Social. 2 Cumple con 2 condiciones en materias de Alto Impacto Social. 3"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "lahumada@senado.cl",
     "bases_boton": false
    }
   },
@@ -494,9 +494,9 @@
     "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
     "etapas": "Una Etapa",
     "fechas": {
-     "publicacion": "15-12-2026 18:29:22",
+     "publicacion": "15-12-2026 18:29:00",
      "fin_preguntas": "19-12-2026 12:00:00",
-     "respuestas": "21-12-2026 14:00:00",
+     "respuestas": "22-12-2026 9:30:00",
      "cierre": "24-12-2026 11:30:00",
      "adjudicacion": "07-01-2027 11:35:00"
     },
@@ -699,6 +699,169 @@
    }
   },
   {
+   "codigo": "4589-32-LE26",
+   "nombre": "ASESORIA PROFESIONAL EN GESTION DEL RIESGO DE DESA",
+   "nivel": "medio",
+   "descripcion": "Las presentes Bases regulan la licitación pública denominada “Asesoría profesional en Gestión del Riesgo de Desastres y Gestión Territorial de la comuna de Torres del Paine”. Las Especificaciones Técnicas y anexos forman parte integrante de la licitación.",
+   "organismo": "ILUSTRE MUNICIPALIDAD DE TORRES DEL PAIN",
+   "unidad": "adquisiciones",
+   "region": "Región de Magallanes y de la Antártica",
+   "monto": "No informado",
+   "tipo": "LE",
+   "cierre": "29-12-2026 10:00",
+   "preguntas": "24-12-2026 13:29",
+   "publicacion": "22-12-2026 09:45",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4589-32-LE26",
+   "ficha": {
+    "descripcion": "Las presentes Bases regulan la licitación pública denominada “Asesoría profesional en Gestión del Riesgo de Desastres y Gestión Territorial de la comuna de Torres del Paine”. Las Especificaciones Técnicas y anexos forman parte integrante de la licitación.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "22-12-2026 9:45:10",
+     "fin_preguntas": "24-12-2026 13:29:00",
+     "respuestas": "25-12-2026 13:29:00",
+     "cierre": "29-12-2026 10:00:00",
+     "adjudicacion": "30-12-2026 10:01:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "a) Persona Natural:",
+     "• Copia de cédula de identidad vigente.",
+     "b) Persona Jurídica:",
+     "• Copia del RUT de la persona jurídica.",
+     "• Copia de cédula de identidad vigente del representante legal.",
+     "• Certificado de vigencia de la sociedad, con una antigüedad no superior a 30 días corridos, contados desde la fecha de apertura de las ofertas.",
+     "• Certificado de vigencia del poder del representante legal, con una antigüedad no superior a 60 días corridos, contados desde la fecha de apertura de las ofertas.",
+     "c) Unión Temporal de Proveedores (UTP):",
+     "Documento que acredite el acuerdo de constitución de la Unión Temporal de Proveedores, conforme a lo establecido en la Ley N.º 19.886 y su Reglamento vigente, en el cual deberá constar la responsabilidad solidaria de sus integrantes, la designación de un representante o apoderado común y su vigencia durante todo el período contractual, incluidas sus eventuales prórrogas.",
+     "Cada integrante de la UTP deberá presentar los antecedentes administrativos correspondientes a su naturaleza jurídica.",
+     "Todos los oferentes, cualquiera sea su naturaleza jurídica, deberán adjuntar:"
+    ],
+    "criterios": [
+     {
+      "nombre": "Precio",
+      "peso": "10%",
+      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO PRECIO"
+     },
+     {
+      "nombre": "Experiencia en áreas silvestres protegidas",
+      "peso": "20%",
+      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO EXPERIENCIA EN AREAS SILVESTRES PROTEGIDAS"
+     },
+     {
+      "nombre": "Capacitación en montaña",
+      "peso": "20%",
+      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO CAPACITACION EN MONTANA"
+     },
+     {
+      "nombre": "Programa de Integridad",
+      "peso": "5%",
+      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO PROGRAMA DE INTEGRIDAD"
+     },
+     {
+      "nombre": "Cursos y capacitaciones",
+      "peso": "40%",
+      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO CURSOS Y CAPACITACIONES"
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO REQUISITOS FORMALES"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "12 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "daf@munitorresdelpaine.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "835727-48-LE26",
+   "nombre": "CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS PARA EL PRIMER SEMESTRE DEL AÑO 2027.-",
+   "nivel": "medio",
+   "descripcion": "CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS, PARA EL PRIMER SEMESTRE DEL AÑO 2027.-",
+   "organismo": "Ilustre Municipalidad de General Lagos",
+   "unidad": "Administracion Municipal",
+   "region": "Región de Arica y Parinacota",
+   "monto": "No informado",
+   "tipo": "LE",
+   "cierre": "31-12-2026 11:00",
+   "preguntas": "24-12-2026 19:30",
+   "publicacion": "21-12-2026 17:45",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=835727-48-LE26",
+   "ficha": {
+    "descripcion": "CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS, PARA EL PRIMER SEMESTRE DEL AÑO 2027.-",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "21-12-2026 17:45:34",
+     "fin_preguntas": "24-12-2026 19:30:00",
+     "respuestas": "25-12-2026 19:35:00",
+     "cierre": "31-12-2026 11:00:00",
+     "adjudicacion": "14-01-2027 15:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "REMITIRSE A LAS BASES ADMINISTRATIVAS Y ESPECIFICACIONES TÉCNICAS",
+     "Documentos Técnicos",
+     "REMITIRSE A LAS BASES ADMINISTRATIVAS Y ESPECIFICACIONES TÉCNICAS",
+     "Documentos Económicos",
+     "REMITIRSE A LAS BASES ADMINISTRATIVAS Y ESPECIFICACIONES TÉCNICAS"
+    ],
+    "criterios": [
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "- Cumple con la presentación de los antecedentes al momento de la apertura de las ofertas =100 - Entrega los antecedentes con posterioridad a la apertura de las ofertas= 20"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "40%",
+      "detalle": "Puntaje = (PMmin / PMi) *100 Dónde: PMmin: Oferta económica más conveniente PMi: Oferta económica del oferente i"
+     },
+     {
+      "nombre": "Experiencia de los Oferentes",
+      "peso": "40%",
+      "detalle": "Experiencia superior a 5 servicios similares = 100 puntos Experiencia entre 4 y 5 servicios similares = 80 puntos Experiencia entre 3 y 2 servicios similares = 40 puntos Experiencia de 1 servicio similar o sin experiencia = 10 puntos"
+     },
+     {
+      "nombre": "Programa de Integridad",
+      "peso": "5%",
+      "detalle": "Se evaluará si el oferente cuenta o no con Programa de Integridad que sean conocidos por su Personal. Si cuenta = 100 puntos. - Si no cuenta = 0 puntos."
+     },
+     {
+      "nombre": "AÑO DE FABRICACIÓN DEL VEHICULO",
+      "peso": "10%",
+      "detalle": "Año de fabricación 2016 o superior =100 Año de fabricación 2014 a 2015=80 Año de fabricación 2012 a 2013=60 Año de fabricación 2012 a 2013=40 Año de fabricación inferior a 2010 = se declarar inadmisible la oferta"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Precio Referencial",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "secretario_municipal@portalvisviri.cl",
+    "bases_boton": false
+   }
+  },
+  {
    "codigo": "5067-241-LP25",
    "nombre": "CDP 87783 CC 31 Gestión y control de activos fijos",
    "nivel": "medio",
@@ -768,6 +931,88 @@
     "subcontratacion": "Se permite subcontratación",
     "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Universidad de Santiago de Chile Fecha de vencimiento: 23-04-2029 Monto: 5 % Descripción: No hay información Glosa: Glosa: “Para garantizar el fiel y oportuno cumplimiento de la contratación del servicio integral de levantamiento, conciliación, valoración, etiquetado y software de gestión de activo fijo, destinado a la Dirección de Gestión Financiera de la Universidad de Santiago de Chile”, o similar, indicando el ID asignado a la licitación en el portal www.mercadopublico.cl. Forma y oportunidad de restitución: La garantía de fiel y opor",
     "contacto": "ximena.acevedo@usach.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "1161266-7-LE26",
+   "nombre": "SERVICIO CONSULTORÍA PARA EMPRENDEDORES DE TUCAPEL",
+   "nivel": "medio",
+   "descripcion": "CONTRATAR EL SERVICIO DE CONSULTORÍA, SERVICIOS PROFESIONALES Y CAPACITACIÓN ESPECIALIZADA PARA EL DISEÑO, PLANIFICACIÓN Y EJECUCIÓN DE UN PLAN DE TRABAJO INTEGRAL DIRIGIDO A 60 EMPRENDEDORES Y EMPRENDEDORAS DE LA COMUNA DE TUCAPEL, MEDIANTE UN PROCESO INTEGRAL DE CAPACITACIÓN PRESENCIAL QUE CONTRIBUYA AL DESARROLLO, CONSOLIDACIÓN Y SOSTENIBILIDAD DE SUS EMPRENDIMIENTOS.",
+   "organismo": "I MUNICIPALIDAD DE TUCAPEL",
+   "unidad": "Adquisiciones Contratos y Licitaciones",
+   "region": "Región del Biobío",
+   "monto": "$30.000.000",
+   "tipo": "LE",
+   "cierre": "05-01-2027 19:00",
+   "preguntas": "28-12-2026 15:00",
+   "publicacion": "22-12-2026 13:15",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1161266-7-LE26",
+   "ficha": {
+    "descripcion": "CONTRATAR EL SERVICIO DE CONSULTORÍA, SERVICIOS PROFESIONALES Y CAPACITACIÓN ESPECIALIZADA PARA EL DISEÑO, PLANIFICACIÓN Y EJECUCIÓN DE UN PLAN DE TRABAJO INTEGRAL DIRIGIDO A 60 EMPRENDEDORES Y EMPRENDEDORAS DE LA COMUNA DE TUCAPEL, MEDIANTE UN PROCESO INTEGRAL DE CAPACITACIÓN PRESENCIAL QUE CONTRIBUYA AL DESARROLLO, CONSOLIDACIÓN Y SOSTENIBILIDAD DE SUS EMPRENDIMIENTOS.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "22-12-2026 13:15:28",
+     "fin_preguntas": "28-12-2026 15:00:00",
+     "respuestas": "30-12-2026 17:15:00",
+     "cierre": "05-01-2027 19:00:00",
+     "adjudicacion": "19-01-2027 15:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Documentos administrativos.",
+     "Se deberán subir al portal www.mercadopublico.cl apartado anexos administrativos, los documentos y anexos que se detallan a continuación:",
+     "a) Identificación del oferente (anexo 1).",
+     "b) Fotocopia cedula identidad del representante legal.",
+     "c) En el caso que el oferente fuese persona jurídica, deberá presentar:",
+     "• Certificado de vigencia de la sociedad o empresa (vigencia 30 días).",
+     "• Fotocopia RUT de la empresa.",
+     "d) Documentación que acredite la existencia de programas de Integridad conocidos por el personal de la empresa. Se evaluará con mayor puntaje la existencia de programa de integridad conocidos por el personal de la empresa.",
+     "e) Documento de formalización de la Unión Temporal de proveedores, solo si corresponde.",
+     "Documentos Técnicos",
+     "Documentos técnicos."
+    ],
+    "criterios": [
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "10%",
+      "detalle": "INGRESO DE TODOS LOS REQUERIMIENTOS 100 PTS ERROR U OMISIÓN DE UN REQUERIMIENTO 50 PTS ERROR U OMISIÓN DE DOS O MÁS REQUERIMIENTOS 0 PTS"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "35%",
+      "detalle": "X= Precio mínimo ofertado * 100 /Precio Oferta X"
+     },
+     {
+      "nombre": "OFERTA TÉCNICA DEL SERVICIO",
+      "peso": "30%",
+      "detalle": "MEJOR OFERTA TÉCNICA 100 PTS SEGUNDA MEJOR OFERTA TÉCNICA 50 PTS RESTO DE LAS OFERTAS TÉCNICAS 0 PTS"
+     },
+     {
+      "nombre": "EXPERIENCIA EN SERVICIOS EJECUTADOS",
+      "peso": "20%",
+      "detalle": "5 O MÁS CONTRATOS EJECUTADOS 100 PTS ENTRE 4 Y 3 CONTRATOS EJECUTADOS 50 PTS MENOS DE 2 CONTRATOS EJECUTADOS 25 PTS"
+     },
+     {
+      "nombre": "PROGRAMA DE INTEGRIDAD CONOCIDOS POR EL PERSONAL",
+      "peso": "5%",
+      "detalle": "CUENTA CON PROGRAMA DE INTEGRIDAD CONOCIDO POR SU PERSONAL 100 PTS NO CUENTA CON PROGRAMA DE INTEGRIDAD CONOCIDO POR SU PERSONAL 0 PTS"
+     }
+    ],
+    "monto": "$30.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "DAF@MUNITUCAPEL.CL",
     "bases_boton": false
    }
   },
@@ -957,7 +1202,7 @@
    "cierre": "03-02-2027 16:00",
    "preguntas": "30-12-2026 23:59",
    "publicacion": "21-12-2026 08:42",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1017312-25-LP26",
    "ficha": {
     "descripcion": "Que, el Sistema de Salud Naval (SISAN) requiere contar con un convenio de atención destinado a otorgar el “Servicio de Resolución Integral de Cardiopatía Congénita en Menores de 15 Años, mediante el Mecanismo de Pago por Grupos Relacionados por Diagnóstico (GRD), para el Sistema de Salud Naval”. Lo anterior, debido a que las Unidades Ejecutoras dependientes del SISAN no cuentan con la capacidad técnico-asistencial suficiente para satisfacer los requerimientos de salud de sus beneficiarios con esta condición. En consecuencia, y considerando que se trata de una patología grave y compleja que exige una resolución inmediata, se hace estrictamente necesaria su derivación a prestadores privados en convenio, con el objeto de garantizar una atención oportuna, eficiente y con la cobertura requerida.",

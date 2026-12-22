@@ -1,0 +1,263 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 835727-48-LE26
+CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS PARA EL PRIMER SEMESTRE DEL AÑO 2027.-
+Responsable de esta licitación:
+I. Municipalidad de General Lagos
+Fecha de Cierre: 31-12-2026 11:00:00
+Reclamos recibidos por incumplir plazo de pago:
+2
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+9
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Profesionales
+1
+Global
+Cod:
+80111715
+SERVICIO DE CONSULTORÍA EXTERNA PARA EL REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO, DE LA COMUNA DE GENERAL LAGOS, ESTE SERVICIO DEBE AJUSTARSE A LO ESTIPULADO EN LOS MEMORÁNDUM ADJUNTOS Y A LAS ESPECIFICACIONES TÉCNICAS ADJUNTAS.
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS PARA EL PRIMER SEMESTRE DEL AÑO 2027.-
+Estado:
+Publicada
+Descripción:
+CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS, PARA EL PRIMER SEMESTRE DEL AÑO 2027.-
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+I. Municipalidad de General Lagos
+Unidad de compra:
+Administracion Municipal
+R.U.T.:
+69.250.700-2
+Dirección:
+Ignacio Carrera Pinto S/N
+Comuna:
+General Lagos
+Región en que se genera la licitación:
+Región de Arica y Parinacota
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+31-12-2026 11:00:00
+Fecha de Publicación:
+21-12-2026 17:45:34
+Fecha inicio de preguntas:
+21-12-2026 21:00:00
+Fecha final de preguntas:
+24-12-2026 19:30:00
+Fecha de publicación de respuestas:
+25-12-2026 19:35:00
+Fecha de acto de apertura técnica:
+31-12-2026 11:05:00
+Fecha de acto de apertura económica (referencial):
+31-12-2026 11:05:00
+Fecha de Adjudicación:
+14-01-2027 15:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+REMITIRSE A LAS BASES ADMINISTRATIVAS Y ESPECIFICACIONES TÉCNICAS
+Documentos Técnicos
+1.-
+REMITIRSE A LAS BASES ADMINISTRATIVAS Y ESPECIFICACIONES TÉCNICAS
+Documentos Económicos
+1.-
+REMITIRSE A LAS BASES ADMINISTRATIVAS Y ESPECIFICACIONES TÉCNICAS
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Cumplimiento de los requisitos
+- Cumple con la presentación de los antecedentes al
+momento de la apertura de las ofertas =100
+- Entrega los antecedentes con posterioridad a la
+apertura de las ofertas= 20
+5%
+2
+Precio
+Puntaje = (PMmin / PMi) *100
+Dónde: PMmin: Oferta económica más conveniente
+PMi: Oferta económica del oferente i
+40%
+3
+Experiencia de los Oferentes
+Experiencia superior a 5 servicios similares = 100 puntos
+Experiencia entre 4 y 5 servicios similares = 80 puntos
+Experiencia entre 3 y 2 servicios similares = 40 puntos
+Experiencia de 1 servicio similar o sin experiencia = 10
+puntos
+40%
+4
+Programa de Integridad
+Se evaluará si el oferente cuenta o no con Programa de
+Integridad que sean conocidos por su Personal.
+Si cuenta = 100 puntos.
+- Si no cuenta = 0 puntos.
+5%
+5
+AÑO DE FABRICACIÓN DEL VEHICULO
+Año de fabricación 2016 o superior =100
+Año de fabricación 2014 a 2015=80
+Año de fabricación 2012 a 2013=60
+Año de fabricación 2012 a 2013=40
+Año de fabricación inferior a 2010 = se declarar
+inadmisible la oferta
+10%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Precio Referencial
+Fuente de financiamiento:
+MUNICIPAL
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+LUIS MANZANO SOZA
+e-mail de responsable de pago:
+secretario_municipal@portalvisviri.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Resolución de Empates
+En caso de presentarse un empate entre 2 o más ofertas, ello se resolverá adjudicando al oferente que hubiese obtenido el mayor puntaje en el criterio “USTED DEBE COMPLETAR ESTE CAMPO”. Si aplicando la fórmula anterior aún persiste el empate entre oferentes, dicha situación se resolverá adjudicando al oferente que hubiese obtenido el mayor puntaje en el sub-criterio “USTED DEBE COMPLETAR ESTE CAMPO”. De persistir el empate, se adjudicará al oferente que hubiese obtenido el mayor puntaje en el sub-criterio "USTED DEBE COMPLETAR ESTE CAMPO” y, finalmente, de continuar aun así empatados los oferentes, se adjudicará al oferente que hubiese obtenido el mayor puntaje en el sub-criterio “USTED DEBE COMPLETAR ESTE CAMPO”.
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1.- El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo a los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+2.-El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3.- El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4.- El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+5.- El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+6.- El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7.- El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8.- El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9.- El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x
