@@ -1,0 +1,809 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1213301-21-LE26
+Consultoría confección PLADETUR 2027-2032
+Responsable de esta licitación:
+ILUSTRE MUNICIPALIDAD DE QUILLON
+Fecha de Cierre: 08-01-2027 12:00:00
+Reclamos recibidos por incumplir plazo de pago:
+21
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+16
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Asesorías en planificación estratégica
+1
+Global
+Cod:
+80101504
+SERVICIO DE CONSULTORÍA PARA LA CONFECCIÓN DEL PLAN DE DESARROLLO TURÍSTICO COMUNAL (PLADETUR) 2027 – 2032
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+Consultoría confección PLADETUR 2027-2032
+Estado:
+Publicada
+Descripción:
+La Ilustre Municipalidad de Quillón requiere contratar el “Servicio de Consultoría para la Confección del Plan de Desarrollo Turístico”, cuyo objetivo es disponer de un instrumento de planificación estratégica que oriente el desarrollo turístico sustentable de la comuna, considerando sus características territoriales, patrimonio natural y cultural, oferta turística y potencialidades de desarrollo.
+El servicio deberá contemplar un diagnóstico de la situación turística comunal, instancias de participación de actores públicos, privados y comunitarios, y la definición de objetivos, lineamientos estratégicos y un plan de acción con iniciativas priorizadas, plazos, responsables e indicadores de seguimiento, en concordancia con los instrumentos de planificación comunal vigentes.
+La consultoría deberá ejecutarse conforme a los alcances, metodología, productos, plazos y demás condiciones establecidas en las Bases Técnicas de la presente licitación.
+Las propuestas deben contener la totalidad del requerimiento solicitado en las Bases Técnicas señaladas, de lo contrario será declarada Fuera de Bases.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+ILUSTRE MUNICIPALIDAD DE QUILLON
+Unidad de compra:
+OFICINA DE TURISMO Y CULTURA
+R.U.T.:
+69.141.400-0
+Dirección:
+Calle 18 de Septiembre N°250
+Comuna:
+Quillón
+Región en que se genera la licitación:
+Región del Ñuble
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+08-01-2027 12:00:00
+Fecha de Publicación:
+23-12-2026 13:53:19
+Fecha inicio de preguntas:
+28-12-2026 8:30:00
+Fecha final de preguntas:
+30-12-2026 15:00:00
+Fecha de publicación de respuestas:
+04-01-2027 17:30:00
+Fecha de acto de apertura técnica:
+08-01-2027 12:01:00
+Fecha de acto de apertura económica (referencial):
+08-01-2027 12:01:00
+Fecha de Adjudicación:
+22-01-2027 16:30:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+Punto 12.1 de las BAE
+Documentos Técnicos
+1.-
+Punto 12.2 de las BAE
+Documentos Económicos
+1.-
+Punto 12.3 de las BAE
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Programa de integridad y Ética empresarial
+Punto 17 letra b) de las BAE
+5%
+2
+Cumplimiento de los requisitos
+Punto 17 letra a) de las BAE
+5%
+3
+Experiencia de los Oferentes
+Punto 17 letra c) de las BAE
+20%
+4
+Experiencia y calificación del Equipo de Trabajo
+Punto 17 letra d) de las BAE
+20%
+5
+Calidad Técnica de los Bienes o Servicios
+Punto 17 letra e) de las BAE
+10%
+6
+Metodología
+Punto 17 letra f) de las BAE
+10%
+7
+Precio
+Punto 17 letra g) de las BAE
+30%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+Ilustre Municipalidad de Quillon
+Monto Total Estimado:
+20000000
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Gerardo Vasquez Navarrete
+e-mail de responsable de pago:
+finanzas@quillon.cl
+Prohibición de subcontratación:
+No permite subcontratación
+Según Clausula 21 de las BAE
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+I.Municipalidad de Quillón
+Fecha de vencimiento:
+23-10-2027
+Monto:
+5
+%
+Descripción:
+No hay información
+Glosa:
+“Para garantizar el Fiel cumplimiento de contrato del Servicio de consultoría para la confección del Plan de Desarrollo Turístico Comunal (PLADETUR) 2027 – 2032”
+Forma y oportunidad de restitución:
+La garantía de fiel y oportuno cumplimiento de contrato se devolverá al adjudicatario a su solicitud por escrito, a través de oficina de partes de la municipalidad, previa presentación de informe favorable por parte de la ITS.
+Finalmente, cabe señalar que toda clase de garantías o cauciones que se constituyan en el contexto de esta cláusula, se enmarcan de acuerdo con lo dispuesto por el artículo 11 de la Ley N° 19.886, a partir de lo cual se asegurará el fiel y oportuno cumplimiento del contrato, el pago de las obligaciones laborales y sociales con los trabajadores de los contratantes, y permanecerán vigentes hasta 60 días hábiles después de culminado el contrato. Asimismo, con cargo a estas mismas cauciones podrán hacerse efectivas las multas y demás sanciones que afecten a los contratistas adjudicados.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+La readjudicación podrá ser ejercida por la entidad licitante cuando el proveedor adjudicado incurra en alguna de las siguientes causales:
+9. Se desiste de su oferta, o se entiende desistimiento de ésta según lo señalado en la cláusula N°19, de la adjudicación.
+10. Incurre en alguna causal de inhabilidad legal para contratar con el Estado.
+11. No entregue la documentación requerida para contratar, de conformidad con lo dispuesto en la cláusula N°12 de las presentes bases.
+12. De conformidad con lo señalado en la cláusula N°20.1 de estas bases, si no firma el contrato que procede como consecuencia de su adjudicación en esta licitación.
+13. Si el producto o servicio adjudicado perdió la certificación, registro, autorización u otro antecedente exigido en estas bases de licitación. En este caso operará la readjudicación cuando se produzca la situación anteriormente señalada.
+14. No cumple con las demás condiciones y requisitos establecidos en las presentes bases para la respectiva contratación.
+15. Si el proveedor no mantiene las condiciones originalmente ofertadas, producto de las cuales, resultó adjudicado.
+En caso de concurrir a alguna de las causales señaladas, la entidad licitante podrá dejar sin efecto la adjudicación original y, dentro del plazo de 10 días hábiles administrativos contados desde la publicación de la adjudicación original, adjudicar al oferente que le seguía en puntaje, o bien, a los que le sigan sucesivamente, según las readjudicaciones que se lleven a cabo en dicho plazo.
+La readjudicación procederá a menos que, de acuerdo con los intereses de la entidad licitante se estime conveniente declarar desierta la licitación.
+1.- GENERALIDADES
+Las Bases Administrativas Especiales se refieren al llamado a Propuesta Pública para ejecutar el requerimiento denominado “SERVICIO DE CONSULTORÍA PARA LA CONFECCIÓN DEL PLAN DE DESARROLLO TURÍSTICO COMUNAL (PLADETUR) 2027 – 2032”.
+En caso de haber cualquier discrepancia entre las Bases Administrativas, Ficha de Licitación, Contrato (Orden de Compra), Requerimientos Técnicos y demás documentos, será facultad de la Municipalidad de Quillón, interpretarlas en la forma acorde a lo indicado en la cláusula N°4.3.
+2.- DEFINICIONES
+Para todos los efectos de estas bases, los términos utilizados que se indican a continuación tienen el significado que en cada caso se precisa:
+a) Adjudicatario: Es el Oferente cuya oferta ha sido aceptada por la Municipalidad de Quillón para ejecutar el requerimiento denominado “SERVICIO DE CONSULTORÍA PARA LA CONFECCIÓN DEL PLAN DE DESARROLLO TURÍSTICO COMUNAL (PLADETUR) 2027 – 2032”, de acuerdo a lo solicitado.
+b) Bases: Son el conjunto de normas y disposiciones que regulan el proceso de ejecución del proyecto, programa o actividad, a la cual queda sometida la relación del Municipio y el Oferente. Comprenden las Bases Administrativas Especiales, Bases Técnicas, anexos y cualquier otro documento que forme parte de la licitación.
+c) Bases Técnicas: Son el conjunto de características que condicionan al proveedor en la elaboración de la propuesta.
+d) Contrato: Es el acto jurídico que establece los derechos y obligaciones precisas a que se sujetará la vinculación entre la Municipalidad y el proveedor en relación de ejecutar el requerimiento denominado “SERVICIO DE CONSULTORÍA PARA LA CONFECCIÓN DEL PLAN DE DESARROLLO TURÍSTICO COMUNAL (PLADETUR) 2027 – 2032”.
+e) Días: Siempre significa días corridos, salvo que específicamente en las bases se indique lo contrario.
+f) I.T.S.: Inspección Técnica del Servicio, que en este caso recae en los profesionales de la Unidad Técnica, quienes a su vez podrán ser asesorados por otros funcionarios municipales competentes y con conocimientos en el área.
+g) Mandante: Ilustre Municipalidad de Quillón.
+h) Municipalidad: Corporación autónoma de derecho público, con personalidad jurídica y patrimonio propio, a la cual le corresponde la administración de una comuna cuya finalidad es satisfacer las necesidades de la comunidad local y asegurar su participación en el progreso económico, social y cultural de la comuna.
+i) Oferente: Cualquier persona natural o jurídica que cumpla con los requisitos exigidos para participar en la Propuesta Pública y que se encuentre inscrito en el Registro de Proveedores del Estado.
+j) Oferta o Propuesta: Es el conjunto de proposiciones técnico-económicas presentadas por el Oferente, las que deberán ajustarse a los antecedentes exigidos.
+k) Suma Alzada: La oferta a precio fijo, en que la cantidad y equipamiento tiene valores unitarios inamovibles, sin que proceda en consecuencia, cancelar mayores cantidades, ampliar plazos ni otorgar indemnización por concepto o motivo alguno.
+l) Unidad Técnica: Unidad encargada fundamentalmente de la gestión del Proceso Licitatorio.
+3.- APLICACIÓN DE NORMAS DE DERECHO
+La presente licitación y su consecuente contrato se regirán exclusivamente por las presentes bases, anexos, oficios y enmiendas que formen parte del mismo y que pueda emitir la Municipalidad durante el proceso de licitación hasta la fecha de respuesta de las aclaraciones.
+Supletoriamente se aplicarán las disposiciones legales y reglamentarias que contempla la legislación vigente en la materia.
+Toda divergencia que surja entre las partes acerca de la interpretación o aplicación de cualquiera de las cláusulas del contrato será sometida a conocimiento de los Tribunales Ordinarios correspondientes a la comuna de Quillón, ciudad donde las partes fijan su domicilio.
+4.- CONDICIONES DE LA LICITACIÓN
+4.1.- Modalidad de Contratación
+Propuesta Pública a suma Alzada, en moneda corriente, sin intereses ni reajustes, ni indemnizaciones de ningún tipo, según calendario de licitación contenido en portal mercado público.
+4.2.- Reglamentación
+El Marco Regulatorio, será el siguiente:
+a) Ley de Bases sobre Contratos Administrativos de Suministros y Prestación de Servicios Nº 19.886.
+b) Ley N°21.634, que Moderniza la Ley N°19.886 y otras leyes, para mejorar la calidad del gasto público, aumentar los estándares de probidad y transparencia e introducir principios de economía circular en las compras del estado.
+c) Las disposiciones contenidas en el Decreto N°661, de fecha 03 de junio de 2024 del Ministerio de Hacienda, donde aprueba reglamento de la Ley N°19.886, de bases sobre contratos administrativos de suministro y prestación de servicios, y deja sin efecto el Decreto Supremo N°250 de 2004.
+d) Ley Orgánica Constitucional de Municipalidades Nº18.695.
+e) Ley de Bases de Procedimientos Administrativos Nº19.880.
+f) Ley Orgánica Constitucional de Bases Generales de la Administración del Estado Nº18.575.
+g) Ley N° 20.730 y su reglamento de fecha 08.03.2014, la Ley del Lobby.
+h) Por las presentes Bases, con todos los antecedentes que ellas incluyen y las eventuales aclaraciones y/o respuestas, posteriores.
+i) Ley N°20.123 y reglamento que regula el trabajo y en régimen de subcontratación, el funcionamiento de empresas de servicios transitorios y el contrato de trabajo de servicios transitorios.
+j) Decreto Supremo N°44, de 2023, del Ministerio del Trabajo y Previsión Social, que aprueba el nuevo reglamento sobre gestión preventiva de los riesgos laborales para un entorno de trabajo seguro y saludable, vigente desde el 1 de febrero de 2025, sin perjuicio de las demás normas de seguridad aplicables a la faena.
+k) Normativa Aplicable vigente.
+4.3.- Orden de Prelación
+Ante cualquier incongruencia, de los antecedentes que rigen la presente Licitación, el orden de prelación de la documentación (en orden de mayor a menor importancia), será:
+Prelación Administrativa
+1. Respuestas y aclaraciones de las propuestas (en caso de haberlas). Decretadas
+2. Bases Administrativas Especiales Decretadas
+3. Formularios
+4. Contrato
+Prelación Técnica
+1. Respuestas y aclaraciones de las propuestas (en caso de haberlas). Decretadas
+2. Requerimientos Técnicos del servicio y todo aquel antecedente emanado por la municipalidad y que norma el proceso de licitación y ejecución del evento.
+3. Contrato
+4. Propuesta del oferente.
+La publicación de la licitación se efectuará en el portal www.mercadopublico.cl Además, se solicita la presentación de toda la documentación que conforma la oferta del Proveedor por el mismo medio, según calendario contenido en el portal.
+5.- DEL REQUERIMIENTO
+La Ilustre Municipalidad de Quillón requiere contratar el “Servicio de Consultoría para la Confección del Plan de Desarrollo Turístico”, cuyo objetivo es disponer de un instrumento de planificación estratégica que oriente el desarrollo turístico sustentable de la comuna, considerando sus características territoriales, patrimonio natural y cultural, oferta turística y potencialidades de desarrollo.
+El servicio deberá contemplar un diagnóstico de la situación turística comunal, instancias de participación de actores públicos, privados y comunitarios, y la definición de objetivos, lineamientos estratégicos y un plan de acción con iniciativas priorizadas, plazos, responsables e indicadores de seguimiento, en concordancia con los instrumentos de planificación comunal vigentes.
+La consultoría deberá ejecutarse conforme a los alcances, metodología, productos, plazos y demás condiciones establecidas en las Bases Técnicas de la presente licitación.
+Las propuestas deben contener la totalidad del requerimiento solicitado en las Bases Técnicas señaladas, de lo contrario será declarada Fuera de Bases.
+6.- DEL PRECIO
+El presupuesto disponible para la presente Licitación es de $20.000.000.- (veinte millones de pesos), impuestos incluidos, sin reajuste ni intereses a suma alzada.
+El valor ofertado, considerando la totalidad del servicio será propuesto por el oferente y deberá ser acorde a los valores promedio del mercado nacional, los que no podrán en ningún caso superar el 30% por sobre los mismos.
+Cabe destacar que es necesario que el o los proponentes interesados oferten con el 100% del servicio descrito en las Bases Técnicas, para que su propuesta sea aceptada y evaluada.
+La Unidad Técnica, podrá adjudicar la contratación cuando el monto ofertado no supere el monto indicado, conforme al marco presupuestario efectivamente autorizado.
+7.- DE LOS PLAZOS
+El p la z o total que rige para su ejecución será de 202 días corridos, el cual contempla 120 días de ejecución del estudio y 82 días para revisión y subsanación de observaciones, a contar de la puesta en marcha del servicio en el mes de marzo de 2027, cuya notificación será efectuada por la Inspección Técnica del Servicio, lo que ocurrirá.
+La puesta en marcha no podrá ser superior a 7 días corridos , la que será notificada por correo electrónico al consultor a los mecanismos de contacto indicados en el Formulario Anexo N°1.
+El desarrollo de la consultoría considera (4) etapas, según detalle establecido en el Punto N°7 de las Bases Técnicas.
+Etapa
+Producto
+Plazo estimado
+Etapa 1
+Coordinación y Diseño Metodológico e Inicio del Expediente ZOIT
+15 días corridos
+Etapa 2
+Diagnóstico participativo – actualización del diagnóstico comunal con actores relevantes del turismo local y formulación de la base técnica ZOIT
+45 días corridos
+Revisión UEM y subsanación
+La unidad ejecutora municipal tendrá 12 días corridos para la validación de la respectiva etapa
+12 días corridos
+Las observaciones podrán ser subsanadas por la consultora en un plazo
+8 días corridos
+Etapa 3
+Elaboración y Entrega del Expediente Oficial de Postulación ZOIT
+25 días corridos
+Revisión UEM y subsanación
+La unidad ejecutora municipal tendrá 7 días corridos para la validación de la respectiva etapa
+7 días corridos
+Las observaciones podrán ser subsanadas por la consultora en un plazo
+5 días corridos
+Etapa 3 .1
+Planificación estratégica definición de imagen objetivo, lineamientos y ejes estratégicos de desarrollo ( a la par con etapa 3)
+15 días corridos
+Revisión UEM y subsanación
+La ejecutora municipal tendrá 12 días corridos para la validación de la respectiva etapa
+12 días corridos
+Las observaciones podrán ser subsanadas por la consultora en un plazo
+8 días corridos
+Etapa 4
+Construcción de cartera de programas y/o proyectos para el desarrollo turístico y cierre del proceso
+20 días corridos
+Revisión UEM y subsanación
+La ejecutora municipal tendrá 20 días corridos para la validación de la respetiva etapa
+20 días corridos
+Las observaciones podrán ser subsanadas por la consultora en un plazo
+10 días corridos
+TOTAL
+202 días corridos
+El detalle de las etapas se detalla en Bases Técnicas.
+La Orden de Compra, no podrá ser aceptada en un plazo mayor a 2 días hábiles, a contar de su fecha de emisión.
+La fecha de inicio del estudio será en el mes de marzo del año 2027, considerando las condiciones de temporada alta establecidas para los meses de diciembre 2026, enero y febrero de 2027, con la finalidad de garantizar la participación ciudadana de los actores correspondiente.
+Nota: La entrega de los servicios quedará sujeta a modificaciones, ya sea por cambio en la cobertura de los servicios en caso de que la Municipalidad lo estime necesario y conveniente para el éxito de las actividades programadas, como también a causa de las condiciones meteorológicas desfavorables, desastres naturales, alertas sanitarias, motivos de fu e r z a mayor o c aso f or t u i t o c ali f i c a d o p or l a autoridad , no siendo estos últimos responsabilidad del municipio.
+En este sentido la Inspección Técnica del Servicio, notificará y coordinará con el adjudicatario, a los mecanismos de contacto indicados en el Formulario Anexo N°1.
+8.- DE LA PARTICIPACIÓN
+Podrán participar en esta licitación, todas las personas naturales o jurídicas que sean proveedores de los servicios requeridos, que cumplan con los requisitos exigidos en las presentes Bases Administrativas Especiales y Bases Técnicas.
+De conformidad con lo establecido en el Capítulo XIII, Párrafo 2, artículos 180 a 184 del Reglamento de la Ley N° 19.886, los proveedores que deseen participar conjuntamente en una licitación pública deberán constituirse como Unión Temporal de Proveedores (UTP). El representante o apoderado común deberá acompañar, al momento de presentar la oferta, el instrumento que formaliza la unión, en el cual deberá constar la solidaridad de sus integrantes y el nombramiento del representante o apoderado común con poderes suficientes. La UTP deberá materializarse mediante escritura pública; sin embargo, cuando la contratación sea inferior a 1.000 UTM, podrá formalizarse mediante instrumento público o privado.
+La vigencia de esta unión Temporal de Proveedores, no podrá ser inferior al plazo contractual.
+El oferente que represente la Unión Temporal de Proveedores como apoderado designado, será quien deba presentar la totalidad de antecedentes en el portal www.mercadopubilco.cl , debiendo coincidir el RUT y Razón Social de la empresa apoderada, con el RUT y Razón Social de la empresa que ingresa la información al portal transaccional.
+En caso que la propuesta de una UTP sea ingresada a la plataforma www.mercadopublico.cl por un miembro distinto a la figura de apoderado, la oferta será declarada inadmisible.
+Adicionalmente, de conformidad con lo previsto en el artículo 48 del Reglamento de la Ley N°19.886 no podrán ofertar de manera individual en un mismo proceso licitatorio quienes participen de éste como integrantes de una Unión Temporal de Proveedores. En el evento que ello acaeciese, se declararán inadmisibles todas estas ofertas.
+8.1.- De los profesionales:
+Los oferentes deberán disponer de un equipo profesional multidisciplinario, cuyos integrantes deberán acreditar experiencia y competencias técnicas suficientes para el desarrollo integral del Plan de Desarrollo Turístico Comunal (PLADETUR) 2027–2032 y la confección de la carpeta oficial de postulación a Zona de Interés Turístico (ZOIT).
+El equipo profesional obligatorio y las especialidades condicionales serán los establecidos en los TDR y en el Formulario Nº5. El oferente deberá declarar en su oferta todos los profesionales identificados como obligatorios.
+El consultor deberá contar con un equipo de mínimo de profesionales universitarios de al menos 10 semestres, los cuales estarán vinculados y asociados a las siguientes áreas:
+En caso de que un mismo profesional sea propuesto para desempeñar dos (2) cargos o especialidades, el oferente deberá acreditar su idoneidad mediante certificados de experiencia independientes y diferenciados para cada uno de los roles a asumir, no siendo válido utilizar un mismo certificado para respaldar ambos perfiles."
+Para Jefatura de Proyecto
+1. Turismo
+2. Geografía
+3. Ingeniería
+4. Arquitectura
+5. Administración Pública
+6. Economía
+7. Sociología
+8. Deseable Magíster en Turismo, Desarrollo Territorial, Planificación territorial u otro afín
+Otros profesionales
+1. Ingeniería en Geomensura
+2. Ingeniería Forestal
+3. Sociología
+4. Antropología
+5. Trabajo Social
+6. Ingeniería comercial
+7. Economista
+8. Ingeniería Civil Industrial
+9. Otras profesiones afines y con conocimientos en SIG
+El equipo podrá incorporar otros profesionales especialistas en patrimonio, medio ambiente, economía, comunicaciones, marketing territorial u otras disciplinas, cuando ello contribuya al cumplimiento de los objetivos del estudio.
+Un mismo profesional podrá asumir un máximo de dos cargos o especialidades, siempre que estos sean técnicamente compatibles y vinculados entre sí, y que acredite para cada uno los títulos, experiencia, licencias y registros exigidos. La Municipalidad podrá rechazar fundadamente una acumulación incompatible con la correcta prestación de los servicios.
+Requisitos generales:
+Todos los profesionales deberán acreditar:
+• Título profesional otorgado por una institución de educación superior reconocida por el Estado de Chile o, tratándose de títulos obtenidos en el extranjero, debidamente convalidados conforme a la legislación vigente.
+• Currículum vitae actualizado.
+• Certificados de título.
+• Certificados, contratos, órdenes de compra, certificados de recepción conforme u otros documentos que acrediten la experiencia declarada.
+• Disponibilidad para participar en las actividades de terreno, reuniones técnicas, talleres participativos y presentaciones requeridas durante la ejecución de la consultoría.
+8.1.- Inhabilidades para participar: no podrán participar en la presente licitación las personas naturales o jurídicas que cuenten con inhabilidades para pertenecer al Registro de Proveedores, según señala el Capítulo X, Artículos contenidos en el Párrafo 7 del Decreto 661 que aprueba el Reglamento de la Ley 19.886.
+Por el solo hecho de presentar una oferta, se entenderá que el oferente declara que al momento de la presentación de la propuesta no se encuentra afecto a alguna de éstas.
+9.- CALENDARIO DE LA LICITACIÓN
+ETAPA
+PLAZO
+Fecha de Publicación
+Dentro de 01 día hábil contado desde la total tramitación del decreto que aprueba el llamado de la presente licitación pública, en el portal www.mercadopublico.cl
+Plazo para iniciar consultas sobre la licitación
+Los interesados en participar en la presente licitación podrán formular consultas y solicitar aclaraciones a través del sistema www.mercadopublico.cl , 2 días corridos posteriores a la publicación del llamado en el portal.
+Plazo final para realizar consultas sobre la licitación
+Los interesados en participar en la presente licitación podrán formular consultas y solicitar aclaraciones a través del sistema www.mercadopublico.cl , hasta 2 días corridos posteriores al inicio de consultas.
+Plazo para publicar respuestas a las consultas
+La entidad licitante pondrá las referidas preguntas y sus respuestas en conocimiento de todos los interesados, a través de su publicación en www.mercadopublico.cl , sin indicar el autor de las preguntas, en el plazo de 2 días corridos posteriores al vencimiento del plazo para realizar consultas.
+En el caso de que el número de preguntas que se reciba sea superior a:
+50, la entidad licitante podrá aumentar el plazo de publicación de respuestas hasta por 3 días hábiles;
+100, la entidad licitante podrá aumentar el plazo de publicación de respuestas hasta por 5 días hábiles.
+En cualquier caso, la nueva fecha de publicación de respuestas será informada en el portal www.mercadopublico.cl , en el ID de la licitación.
+Fecha de cierre para presentar Ofertas
+10 días desde el momento de la publicación del llamado. En todo caso, el plazo de cierre para la recepción de ofertas no podrá vencer en días inhábiles ni en un lunes o en un día siguiente a un día inhábil, antes de las 15:00 horas.
+Se deja expresa constancia que los plazos indicados deben cumplir con lo establecido en el artículo 46 del reglamento de la Ley N°19.886.
+Fecha de apertura automática de ofertas
+El mismo día en que se produzca el cierre de recepción de ofertas.
+Fecha de Adjudicación
+Dentro de 10 días hábiles posteriores a la fecha del acto de apertura de las ofertas en el portal www.mercadopublico.cl
+Si por causas no imputables a la Entidad compradora, las que serán oportunamente informadas, no se puede cumplir con la fecha indicada, la Entidad compradora publicará una nueva fecha en el portal www.mercadopublico.cl en los términos indicados en el artículo 58 del Reglamento de la ley 19.886
+Ingreso Garantía de Fiel y Oportuno Cumplimiento de contrato
+Dentro de 7 días hábiles posteriores a la fecha de notificación de resolución de adjudicación totalmente tramitada.
+Plazo para firma de contrato
+Dentro de 10 días hábiles posteriores a la fecha de notificación de resolución de adjudicación totalmente tramitada.
+Se entiende por días hábiles, los días comprendidos entre lunes y viernes, ambos inclusive, con excepción de los festivos de carácter nacional, salvo aquellos plazos en los que expresamente se señale que se tratarán de días corridos.
+10.- PREGUNTAS
+Se establecerá un plazo de consultas sobre la documentación y proceso de licitación. Estas consultas, deberán ser formuladas, a través del portal www.mercadopublico.cl, según calendario expuesto por el mismo medio y cláusula N°9 de las presentes BAE.
+Los interesados en participar en la respectiva licitación podrán formular consultas y solicitar aclaraciones respecto de las bases y sus anexos dentro de los plazos señalados en la cláusula N°9 “Calendario de la licitación” de estas bases.
+Las preguntas deberán formularse a través de la plataforma www.mercadopublico.cl, en el ID de la licitación respectiva. La entidad licitante dispondrá las preguntas y sus respuestas para conocimiento de todos los interesados, a través de su publicación en www.mercadopublico.cl, sin indicar el autor de las preguntas, dentro del plazo señalado en la cláusula citada.
+11.- RESPUESTAS A LAS CONSULTAS
+Las referidas respuestas del foro se entenderán formar parte integral de las presentes bases de licitación y deberán ser aprobadas mediante el correspondiente acto administrativo dictado por la autoridad competente. Dicho acto administrativo se publicará en el Sistema de Información, en el ID de la licitación, en los plazos dispuestos para ello de acuerdo con lo señalado en la cláusula N° 9 de estas bases de licitación.
+Asimismo, el mandante se reserva el derecho de hacer de oficio, aclaraciones, enmiendas o rectificaciones a las bases administrativas de la presente propuesta, las que serán adjuntadas en el portal, a través del documento denominado “Aclaraciones”, considerando el mismo calendario de las aclaraciones a las consultas efectuadas por los oferentes.
+De igual modo, la municipalidad podrá solicitar por el portal, con posterioridad al acto de apertura, las aclaraciones o informaciones que considere oportunas y que no alteren o modifiquen sustancialmente los antecedentes de la licitación, el principio de igualdad entre los proponentes y que no signifiquen alteración de la oferta. Las respuestas deberán ser igualmente, a través del portal y se deberán limitar a los puntos solicitados.
+La Municipalidad de Quillón, podrá a su propia iniciativa o en respuesta a consultas realizadas por los oferentes a través del portal www.mercadopublico.cl, realizar aclaraciones, con el sentido de enmendar, rectificar o complementar las presentes Bases de licitación.
+De modificarse las Bases mediante Decreto Alcaldicio se podrá postergar la fecha de apertura de las mismas y ampliar el plazo para consultas y respuestas, con el objeto de dar un plazo razonable a los oferentes para el estudio de las modificaciones, se comunicará mediante la emisión del correspondiente acto administrativo totalmente tramitado, el cual deberá publicarse oportunamente en el portal www.mercadopublico.cl.
+12.- PRESENTACIÓN DE LA OFERTA
+La Propuesta a Suma Alzada se deberá efectuar en portal www.mercadopublico.cl, antes de las fechas y horarios definidos en el cronograma de licitación. En tal sentido, se debe adjuntar archivo con formularios y documentos solicitados a continuación en formatos Word, Excel, Jpg o Pdf (no se aceptará otro tipo de formato, lo que permitirá a la municipalidad para dejar fuera de bases al proponente).
+Todos los Formularios deberán ser firmados por el o la representante legal de la empresa.
+12.1 Carpeta documentación administrativa, deberá incluir:
+a) Formulario Anexo N°1 Identificación del Oferente
+b) Formulario Anexo N°2 Declaración Jurada simple
+c) Patente municipal vigente.
+d) Certificado de Iniciación de actividades u otro documento del SII que acredite el rubro o giro específico al que se dedica la empresa.
+e) Programa de Integridad y Ética empresarial conocido y aplicado por el personal
+f) Formulario Anexo N°8 Declaración para Uniones Temporales de Proveedores
+12.2 Carpeta documentación técnica, deberá incluir:
+a) Formulario Anexo N°3 Experiencia del Oferente
+b) Formulario Anexo N°4 Calidad de la Oferta (cantidad de iniciativas)
+c) Formulario Anexo N°5 Composición del equipo técnico
+d) Formulario Anexo N°6 Programa de Trabajo (carta Gantt detallada que considere: Hitos del proyecto, cronograma de actividades, productos esperados y entregables por etapa).
+12.3 Carpeta Propuesta Económica, deberá incluir:
+a) Formulario Anexo N°7 Oferta Económica
+DISPOSICIONES ESPECÍFICAS PARA OFERTAS REALIZADAS POR UNIONES TEMPORALES DE PROVEEDORES (UTP):
+Solo en el caso de que la oferta sea presentada por una unión temporal de proveedores, deberá presentarse adicionalmente de forma obligatoria, la siguiente documentación en su totalidad:
+o Formulario Anexo N°8: Declaración para Uniones Temporales de Proveedores: El representante o apoderado común de la UTP, deberá completar y adjuntar a la oferta este anexo. En caso de que, adicionalmente, un integrante de la UTP oferte en el mismo proceso licitatorio de manera individual, todas las ofertas de los integrantes de la UTP presentadas de manera individual y la de la UTP serán declaradas inadmisibles.
+o El instrumento público o privado, a través del cual se materializó el acuerdo de unión temporal de proveedores.
+Los anexos y documentos referidos deben ser ingresados a través del Sistema de Información, www.mercadopublico.cl, en la sección Anexos Administrativos.
+12.4.- Observaciones
+Se considerará que el oferente, antes de presentar su oferta, está en conocimiento de todos los riesgos, contingencias y demás factores de todo tipo y financiamiento requerido para cubrir todas las obligaciones en las condiciones establecidas en estas bases.
+Además, los errores u omisiones de tipo aritmético que pudiere contener la oferta que efectúe el oferente en el estudio de la propuesta, no alterarán la suma alzada indicada en ella.
+Para el llenado de los documentos se deberán utilizar métodos mecanizados de escritura y no podrán presentar enmendaduras de ninguna clase y deberán ser firmados por el representante legal, en el caso de los formatos oficiales.
+Los anexos arriba singularizados deberán ser suscritos por los oferentes, ya sea por sí mismo, en el caso de que sean personas naturales, o por los representantes legales de éstos en el caso de que sean personas jurídicas. En el caso de que la oferta sea presentada por una Unión Temporal de Proveedores, esta deberá contar con un apoderado, quien deberá ser un integrante de dicha UTP con poder suficiente para representarla, especialmente, respecto de la presentación y suscripción de los anexos técnicos y económicos.
+De conformidad con lo previsto en el artículo 51 de la Ley N°19.886 la Unión Temporal de Proveedores se deberá constituir exclusivamente por empresas de menor tamaño, sea que se trate de personas naturales o jurídicas.
+Los oferentes deberán presentar su oferta a través de su cuenta en el Sistema de Información www.mercadopublico.cl. En los anexos que forman parte de la oferta se debe identificar correctamente al proveedor oferente, sea persona natural, persona jurídica o UTP, debiendo existir coincidencia entre los datos de identificación del oferente que consten en la cuenta de usuario del Sistema de Información, por un lado, y los datos de identificación del oferente que consten en los respectivos anexos y documentos de la oferta, por otro. En caso de existir discordancia insalvable de identidad, la respectiva oferta será declarada inadmisible.
+Las únicas ofertas válidas serán las presentadas a través del portal www.mercadopublico.cl, en la forma en que se solicita en estas bases. No se aceptarán ofertas que se presenten por un medio distinto al establecido en estas bases, a menos que se acredite la indisponibilidad técnica del sistema, de conformidad con el artículo 115, numeral 3 del Reglamento de la Ley N°19.886.
+Los oferentes deben constatar que el envío de su oferta a través del portal www.mercadopublico.cl haya sido realizado con éxito, incluyendo el previo ingreso de todos los formularios y anexos requeridos completados de acuerdo con lo establecido en las presentes bases. Asimismo, deben verificar que los archivos que se ingresen contengan efectivamente los anexos solicitados en estas bases. Será responsabilidad de los oferentes adoptar las precauciones necesarias para ingresar oportuna y adecuadamente sus ofertas.
+Asimismo, se debe comprobar siempre, luego de que se finalice la última etapa de ingreso de la oferta respectiva, que se produzca el despliegue automático del “Comprobante de Envío de Oferta” que se entrega en dicho Sistema, el que, únicamente acreditará el envío de ésta a través del Sistema, pero en ningún caso certificará la integridad o la completitud de ésta.
+En caso de que, antes de la fecha de cierre de la licitación, un proponente edite una oferta ya enviada, deberá asegurarse de enviar nuevamente la oferta una vez haya realizado los ajustes que estime, debiendo descargar un nuevo “Comprobante de envío de oferta”.
+La municipalidad se reserva el derecho de poder ampliar el plazo de cierre de la licitación, en el portal www.mercadopublico.cl, lo cual será informado, a través del mismo medio.
+13.- APERTURA DE LA LICITACIÓN
+El acto de apertura electrónica de la presente licitación se realizará en una sola etapa, esto es, se procederá a abrir tanto la oferta técnica, la oferta económica y anexos exigidos. Dicho proceso se efectuará a través del Sistema de Información.
+Se deja expresamente establecido que frente a situaciones técnicas que afecten la plataforma electrónica del Sistema de Información, impidiendo el desarrollo de la apertura electrónica, el Servicio estará facultado para interrumpir la continuidad administrativa de tal proceso y disponer su prosecución el día hábil siguiente, previa confirmación de indisponibilidad técnica del portal Mercado Público.
+14.- ERRORES U OMISIONES DETECTADOS DURANTE LA EVALUACIÓN
+La entidad licitante podrá solicitar a los oferentes que salven errores u omisiones formales, siempre y cuando las rectificaciones de dichos vicios u omisiones no les confieran a esos oferentes una situación de privilegio respecto de los demás competidores, esto es, en tanto no se afecten los principios de estricta sujeción a las bases y de igualdad de los oferentes, y se informe de dicha solicitud al resto de los oferentes a través del Sistema de Información.
+La entidad licitante podrá permitir la presentación de certificaciones o antecedentes que los oferentes hayan omitido presentar al momento de efectuar la oferta, siempre que dichas certificaciones o antecedentes se hayan producido u obtenido con anterioridad al vencimiento del plazo para presentar ofertas o se refieran a situaciones no mutables entre el vencimiento del plazo para presentar ofertas y período de evaluación.
+No se considerará error formal, errores en el precio de la oferta, como aquellos documentos que son sujetos a evaluación.
+El plazo para la corrección de estas omisiones será de 48 horas corridas, contadas desde el día y hora del requerimiento en el sistema de información. La responsabilidad de revisar oportunamente dicho sistema durante el período de evaluación recae exclusivamente en los respectivos oferentes.
+15.- GARANTÍAS
+Generalidades
+Para garantizar el fiel y oportuno cumplimiento del contrato en las contrataciones iguales o superiores a 1.000 UTM o que, en virtud del riesgo involucrado en la contratación la entidad licitante fundadamente requiera su presentación, acorde lo dispuesto en el Art. N°61 del reglamento que aprueba la ley de compras públicas.
+De conformidad con lo dispuesto, la exigencia de una garantía de fiel y oportuno cumplimiento del contrato se fundamenta en la necesidad de caucionar la correcta ejecución técnica y administrativa de la consultoría de diseño del PLADETUR Quillón 2027-2032, resguardando el patrimonio municipal ante eventuales incumplimientos, retrasos o deficiencias en los productos entregables, y asegurando asimismo el cabal cumplimiento de las obligaciones laborales y previsionales de los trabajadores del adjudicatario, dada la relevancia estratégica de este instrumento para la gestión y desarrollo turístico de la comuna.
+Se aceptará cualquier tipo de instrumento de garantía, ya sea en soporte físico o electrónico, que asegure su cobro de manera rápida y efectiva, pagadera a la vista y con el carácter de irrevocable, y siempre que cumpla con los requisitos dispuestos por el artículo 121 del Reglamento de la Ley N° 19.886. Como ejemplos de garantías se pueden mencionar los siguientes instrumentos: Boleta de Garantía, Certificado de Fianza a la Vista, Vale Vista o Póliza de Seguro, entre otros. No se aceptarán cheques como instrumento de garantía.
+El adjudicatario podrá constituir la garantía en uno o más instrumentos financieros de la misma naturaleza que, en su conjunto, representen el monto o porcentaje por caucionar.
+Las garantías podrán ser tomada por el adjudicatario por sí mismo o mediante un tercero a nombre de éste; en este último caso, lo señalado deberá quedar explicitado por parte del tercero en el mismo documento de garantía o mediante un documento anexo el que deberá ser adjuntado al momento de presentar la caución.
+Las garantías se deberán enviar a través del correo electrónico oficinadepartes@quillon.cl, con copia a apoyoabastecimiento@quillon.cl y secretariasecplan@quillon.cl, si fuera en soporte de papel, en horario de lunes a viernes de 08:30 a 13:30 horas, por medio de la OIRS de la Municipalidad de Quillón,
+15.1.- Garantía de fiel y oportuno cumplimiento de contrato
+Para garantizar el fiel y oportuno cumplimiento del contrato, el adjudicatario deberá presentar una o más garantías de la misma naturaleza, cuyo monto total deberá ser equivalente al 5% del precio final neto ofertado.
+Documentos Electrónicos, Firma Electrónica y Servicios de Certificación de dicha firma, y su reglamento.
+15.2.- Disposiciones para la presentación de la garantía de fiel y oportuno cumplimiento de contrato
+La garantía deberá ser extendida a la I. Municipalidad de Quillón, Rut 69.141.400-0, dentro de los 7 días hábiles contados desde la notificación de la adjudicación.
+El instrumento deberá incluir una glosa que señale “Para garantizar el Fiel cumplimiento de contrato del Servicio de consultoría para la confección del Plan de Desarrollo Turístico Comunal (PLADETUR) 2027 – 2032”
+En caso de que el instrumento no permita la inclusión de la glosa señalada, el oferente deberá dar cumplimiento a la incorporación de ésta en forma manuscrita en el mismo instrumento, o bien, mediante un documento anexo a la garantía.
+15.3.- Ejecución y reposición de la garantía de fiel y oportuno cumplimiento de contrato
+En caso de cobro de esta garantía, derivado del incumplimiento de las obligaciones contractuales del adjudicatario indicadas en las presentes bases, éste deberá reponer la garantía por igual monto y por el mismo plazo de vigencia que la que reemplaza en un plazo de 5 días hábiles, contados desde la notificación de la resolución que dispuso la aplicación de la medida de cobro de la garantía o de la resolución que se rechace el recurso de reposición eventualmente deducido por el proveedor en contra de la resolución que dispuso el cobro de la garantía.
+En caso de existir aumento de plazo superior al de la cobertura, la garantía de fiel cumplimiento del contrato, deberá reemplazarse o renovarse contemplándose y respetando el plazo estipulado en el Art. 122 del Decreto 661. En tal sentido, la empresa contratista deberá ingresar la nueva boleta con al menos 3 días hábiles de anticipación a la expiración al plazo original.
+Será responsabilidad del adjudicatario mantener vigente la garantía de fiel cumplimiento, al menos hasta 60 días hábiles después de culminado el contrato, según lo dispuesto previamente. Mientras se encuentre vigente el contrato, las reposiciones que procedan producto de la ejecución de esta caución, así como las renovaciones de esta garantía serán de exclusiva responsabilidad del proveedor.
+15.4.- Restitución de la garantía de fiel y oportuno cumplimiento de contrato
+La garantía de fiel y oportuno cumplimiento de contrato se devolverá al adjudicatario a su solicitud por escrito, a través de oficina de partes de la municipalidad, previa presentación de informe favorable por parte de la ITS.
+Finalmente, cabe señalar que toda clase de garantías o cauciones que se constituyan en el contexto de esta cláusula, se enmarcan de acuerdo con lo dispuesto por el artículo 11 de la Ley N° 19.886, a partir de lo cual se asegurará el fiel y oportuno cumplimiento del contrato, el pago de las obligaciones laborales y sociales con los trabajadores de los contratantes, y permanecerán vigentes hasta 60 días hábiles después de culminado el contrato. Asimismo, con cargo a estas mismas cauciones podrán hacerse efectivas las multas y demás sanciones que afecten a los contratistas adjudicados.
+16.- COMISIÓN EVALUADORA
+Los integrantes de la comisión de evaluación, serán sujetos pasivos según los dispuesto en la Ley N°20.730, que Regula el Lobby y las gestiones que representen intereses particulares ante las autoridades y funcionarios, por el período que dure el proceso de evaluación y estará constituida por los siguientes funcionarios:
+NOMBRE
+CARGO
+Daniel Arriagada Jara
+Director de Desarrollo Comunitario
+Teresa Silva Pradenas
+Secretaria Oficina de Turismo y Cultura
+Nicole Sepúlveda Valdebenito
+Coordinadora ODEL
+Edgardo Carlos Hidalgo Varela
+Secretario Municipal, Ministro de Fe
+Los cuales verificarán en detalle el cumplimiento de las ofertas y los requerimientos establecidos en las bases de licitación.
+Para todos los efectos legales, en caso de ausencia de algún integrante titular, pasa a formar parte de la comisión respectiva quien corresponda, o quienes los subroguen o designen. De no poder conformarse dicha comisión por falta de más de la mitad de los integrantes, será quien determine el señor Alcalde mediante Decreto Alcaldicio, los cuales verificarán en detalle el cumplimiento de las ofertas y los requerimientos establecidos en las bases de licitación.
+Los miembros de la Comisión Evaluadora no podrán :
+Tener contactos con los oferentes, en los términos dispuestos en el artículo 35 ter de la ley N° 19.886.
+Aceptar solicitudes de reunión, de parte de terceros, sobre asuntos vinculados directa o indirectamente con esta licitación, mientras integren la Comisión Evaluadora.
+Aceptar donativos de parte de terceros.
+Vale decir que, de acuerdo a lo establecido en el artículo 54 del Reglamento de la Ley N°19.886, los miembros de la comisión evaluadora no podrán tener conflictos de intereses con los oferentes, debiendo cumplir con las exigencias y requisitos establecidos en la ley y su reglamento.
+Sólo serán consideradas en el proceso de evaluación de las ofertas las propuestas que fueron declaradas admisibles , esto es, que hayan cumplido con el 100% de los requerimientos dispuestos en estas bases de licitación para declarar la admisibilidad de las ofertas y, por ende, procede su evaluación.
+Durante el proceso de evaluación la comisión podrá requerir aclaraciones a los oferentes respecto de errores formales en sus respectivas propuestas o solicitar antecedentes omitidos, en los términos del artículo 56 del Reglamento de la Ley N°19.886. Al ejercer esta facultad, la comisión evaluadora no podrá propiciar que los oferentes alteren la esencia de sus ofertas, ni violar los principios de igualdad entre los oferentes y sujeción estricta a las bases de licitación.
+17.- EVALUACIÓN DE LAS OFERTAS
+La evaluación de las ofertas que resultaron admisibles se realizará en una etapa, considerando los siguientes criterios de evaluación y sus ponderaciones:
+CRITERIO
+DISTRIBUCIÓN
+PUNTAJE
+Administrativo
+a) Cumplimiento de los requisitos Formales
+5%
+b) Programa de integridad y Ética empresarial
+5%
+Técnico
+c) Experiencia del Oferente (empresa)
+20%
+d) Experiencia y calificación del Equipo de Trabajo
+20%
+e) Calidad de la oferta (cantidad de iniciativas)
+10%
+f) Metodología y Plan de Trabajo
+10%
+Económico
+g) Oferta económica
+30%
+a) Cumplimiento de los requisitos formales (5%)
+ÍTEM
+CONSIDERACIONES
+PUNTAJE
+Para la presentación de documentos omitidos en la cláusula 12.1 letras a), b), c), d) y f) al momento de efectuar la oferta, la Unidad mandante podrá solicitarlos a través del portal www.mercadopublico.cl , siempre y cuando no otorguen al oferente una situación de privilegio. No afectando la igualdad de participación de los mismos. Los que deberán ser adjuntos a la plataforma en un plazo fatal de 48 horas.
+Presenta todos los documentos solicitados en la cláusula 12.
+100
+Presenta documentación solicitada a través de foro inverso, en forma incompleta.
+50
+Presenta documentación fuera del plazo primitivo.
+No presenta la documentación solicitada a través foro inverso.
+Documentación presentada a través de foro inverso emitida posterior al cierre de recepción de las ofertas.
+Documentación presentada se encuentra sin vigencia.
+Fuera de Bases
+b) Programa de integridad y Ética empresarial (5%)
+El oferente deberá incluir en su propuesta administrativa un Programa de Integridad y la certificación que es conocido por todo su personal (Dictamen CGR N°E370752 de 2023) y será evaluado según el siguiente detalle:
+ÍTEM
+PUNTAJE
+El oferente cuenta con un programa de integridad y ética empresarial que incluye su política de integridad, los protocolos y canales de denuncias existentes y acredita que es conocido por su personal, de acuerdo a la cláusula 12.1, letra e).
+100
+El oferente NO cuenta con un programa de integridad (compliance) y ética empresarial, no es conocido por el personal o no lo presenta.
+0
+NOTA: Se considerará como personal al representante legal de la empresa y todos los trabajadores atingentes a la presente licitación.
+c) Experiencia del Oferente “Empresa” (ponderación 20%)
+Será evaluado con mayor puntaje aquella oferta que presente mayor experiencia en servicios de similares características a las requeridas en las Bases Técnicas que acompañar la presente licitación, ejecutados durante los últimos 4 años (desde la publicación del llamado a licitación), cuya información será respaldada con Certificados emitidos por los mandantes, facturas u órdenes de compra en estado de recepción conforme. Formulario Anexo N°3
+Los documentos podrán ser emitidos por diferentes organismos públicos y empresas privadas.
+CARACTERÍSTICAS DE LA OFERTA
+PUNTAJE
+6 o más servicios de similares características
+100
+4 a 5 servicios de similares características
+80
+2 a 3 servicios de similares características
+50
+0 a 1 servicios de similares características
+10
+d) Experiencia y Calificación del Equipo de Trabajo (ponderación 20%)
+Se evaluará el currículum de los profesionales indicados en el numeral 8.1, considerando años de experiencia por sobre el mínimo exigido en las Bases Técnicas y cantidad de instrumentos de planificación estratégica local similares, ejecutados por cada profesional (Pladetur, Planes de Acción de ZOIT, planificación turística o instrumentos de gestión turística territorial), respaldado mediante el Formulario Anexo N°5 . Se dará especial consideración a la experiencia específica del Jefe/a de Proyecto , Especialista en Turismo y Especialista en Ordenamiento Territorial SIG, de acuerdo a la siguiente tabla:
+CARACTERÍSTICAS DEL EQUIPO DE TRABAJO
+PUNTAJE
+El profesional Jefe/a de Proyecto, Especialista en Turismo y Especialista en Ordenamiento Territorial SIG, en conjunto acreditan 3 o más instrumentos de planificación similares y experiencia individual de 3 o 5 años respectivamente, según el mínimo exigido en las Bases Técnicas.
+100
+Acreditan 2 instrumentos de planificación similares y/o experiencia individual, según el mínimo exigido en las Bases Técnicas.
+70
+Acreditan 1 instrumento de planificación similar y/o experiencia individual según el mínimo exigido en las Bases Técnicas.
+40
+Cumplen únicamente con los años mínimos exigidos en las Bases Técnicas, sin instrumentos de planificación similares acreditados.
+10
+e) Calidad de la oferta “Cantidad de iniciativas” (ponderación 10%)
+Los oferentes deberán cumplir al 100% con los requerimientos técnicos descritos en estas bases. La falta de cumplimiento estricto a lo señalado en las bases técnicas facultará a la comisión evaluadora para declarar inadmisible la propuesta. Será evaluada con el mayor puntaje aquella oferta que en su Formulario Anexo N°4 contenga la mayor cantidad de iniciativas compatibles con postulación FNDR.
+ÍTEM
+PUNTAJE
+Presenta entre 5 o más iniciativas compatibles con futuras postulaciones a FNDR
+100
+Presenta entre 3 a 4 iniciativas compatibles con futuras postulaciones a FNDR
+50
+Presenta entre 1 a 2 iniciativas compatibles con futuras postulaciones a FNDR
+20
+No presenta iniciativas compatibles con futuras postulaciones a FNDR
+0
+f) Metodología, Plan de Trabajo y Carta Gantt (ponderación 10%)
+Se evaluará la coherencia, claridad y nivel de detalle de los Hitos del proyecto, cronograma de actividades, productos esperados y entregables por etapa , considerando las cuatro etapas, los 120 días de ejecución directa, los 82 días para el período de revisión y subsanación que contemplan un plazo total estimado de 202 días. La propuesta se presentará mediante el Formulario Anexo N°6 y podrá acompañarse en formato propio.
+CARACTERÍSTICAS DE LA METODOLOGÍA, PLAN DE TRABAJO Y CARTA GANTT
+PUNTAJE
+Presenta metodología, plan de trabajo y carta Gantt coherente con las 4 etapas y los plazos de revisión y subsanación por parte de la Unidad Ejecutora Municipal (UEM), detallando de forma minuciosa la planificación estratégica que orientará el desarrollo turístico comunal.
+100
+Presenta metodología, plan de trabajo y carta Gantt coherente con las 4 etapas y los plazos de revisión y subsanación por parte de la Unidad Ejecutora Municipal (UEM), detallando de en términos generales la planificación estratégica que orientará el desarrollo turístico comunal.
+60
+Presenta metodología, plan de trabajo y/o carta Gantt genérica, sin relación explícita con las etapas o plazos establecidos en las Bases Técnicas.
+20
+No presenta metodología, plan de trabajo o carta Gantt, o esta es manifiestamente incompleta.
+0
+g) Oferta económica (p o n d er a c ión 30 %)
+Para la evaluación, se considerará información entregada en el Formulario Anexo N°7 Oferta Económica, donde se indicará el valor total con impuestos incluidos.
+Fórmula: (Menor precio ofertado) * 100 = Puntaje a ponderar
+(Precio de oferta evaluada)
+Co n j u n t am e n t e c on la a p licación d e l os c ri t eri o s d escri t os e n los p ár ra f os p r e c e d e n t es, e l ma nd a nt e, a t ravés d e l a c omisi ó n n o m b r a d a p or D ecr e t o Alcal d i c i o , q u e d a f acul t a d a p ara a n ali z ar o t r os a n t ece d e n t es d el o f er e n t e qu e p e r mi t an d e t er m i n ar, q u e el requerimiento licitado , será e j ec u t a d o c orr e c t a me n t e.
+17.1.- Foro Inverso
+La municipalidad, podrá realizar preguntas al proveedor en relación a la oferta que éste presentó durante el proceso de licitación. Como no debe existir contacto directo entre ambas partes, la instancia oficial será en www.mercadopublico.cl, con el fin de resguardar la transparencia en el proceso.
+Es importante señalar, se podrá solicitar a los oferentes que accedan a corregir errores u omisiones formales en un plazo no superior a 48 horas, siempre y cuando las rectificaciones de dichos vicios u omisiones no les confieran a esos oferentes una situación de privilegio respecto de los demás. Tal es el caso de los antecedentes señalados en la cláusula 12.1, letras a), b), c), d) y f).
+Se exceptúa la solicitud de los antecedentes indicados en la cláusula 12.1 letra e).
+En el caso de ausencia de los antecedentes solicitados en la cláusula 12.2 letra a), b), c) y d) y 12.3 letra a), materia de evaluación, el oferente quedará fuera de bases.
+18.- MECANISMO DE RESOLUCIÓN DE EMPATES
+En caso de empate por parte de dos o más oferentes, se priorizará aquel que posea el mayor puntaje en el criterio Oferta económica. En caso de persistir el empate, se priorizará al oferente que posea mayor puntaje en el criterio Experiencia del Oferente (empresa), de persistir el empate se priorizará al oferente que posea mayor puntaje en el criterio Experiencia y calificación del equipo de trabajo, de persistir el empate se priorizará al oferente que posea mayor puntaje en el criterio Metodología, Plan de Trabajo y Carta Gantt y por último, de persistir el empate se priorizará al oferente que posea mayor puntaje en el criterio Calidad de la oferta (cantidad de iniciativas).
+Lo anterior, reserva al mandante el derecho de solicitar información adicional, para efecto de realizar la evaluación de la oferta y comprobación de los antecedentes señalados en la propuesta.
+La comisión emitirá un informe de evaluación, que será suscrito por todos los miembros de la comisión y propondrán al alcalde un adjudicatario si corresponde.
+19.- ADJUDICACIÓN
+Se adjudicará a un único oferente en el respectivo proceso licitatorio, adjudicando al oferente que obtenga el mayor puntaje en la evaluación de las propuestas en los términos descritos en las presentes bases, y teniendo en consideración lo dispuesto en la cláusula N°18 “Mecanismo de resolución de empates” en caso de que dos o más oferentes se encuentren en condiciones de adjudicar.
+La presente licitación se adjudicará a través de una resolución dictada por la autoridad competente, la que será publicada en www.mercadopublico.cl, una vez que se encuentre totalmente tramitada.
+Las consultas sobre la adjudicación deberán realizarse dentro del plazo fatal de 5 días hábiles administrativos contados desde la publicación en el Sistema de Información www.mercadopublico.cl, a través del correo electrónico encargadadeabastecimiento@quillon.cl
+La municipalidad dispondrá del mismo tiempo indicado precedentemente para responder, contados desde el vencimiento del plazo para presentar estas consultas. Este plazo no afectará la vigencia de contratación.
+El acto administrativo de adjudicación se entenderá notificado transcurridas 24 horas contadas desde su publicación en el portal www.mercadopublico.cl.
+19.1.- Re Adjudicación
+La readjudicación podrá ser ejercida por la entidad licitante cuando el proveedor adjudicado incurra en alguna de las siguientes causales:
+9. Se desiste de su oferta, o se entiende desistimiento de ésta según lo señalado en la cláusula N°19, (de la adjudicación).
+10. Incurre en alguna causal de inhabilidad legal para contratar con el Estado.
+11. No entregue la documentación requerida para contratar, de conformidad con lo dispuesto en la cláusula N°12 de las presentes bases.
+12. De conformidad con lo señalado en la cláusula N°20.1 de estas bases, si no firma el contrato que procede como consecuencia de su adjudicación en esta licitación.
+13. Si el producto o servicio adjudicado perdió la certificación, registro, autorización u otro antecedente exigido en estas bases de licitación. En este caso operará la readjudicación cuando se produzca la situación anteriormente señalada.
+14. No cumple con las demás condiciones y requisitos establecidos en las presentes bases para la respectiva contratación.
+15. Si el proveedor no mantiene las condiciones originalmente ofertadas, producto de las cuales, resultó adjudicado.
+En caso de concurrir a alguna de las causales señaladas, la entidad licitante podrá dejar sin efecto la adjudicación original y, dentro del plazo de 10 días hábiles administrativos contados desde la publicación de la adjudicación original, adjudicar al oferente que le seguía en puntaje, o bien, a los que le sigan sucesivamente, según las readjudicaciones que se lleven a cabo en dicho plazo.
+La readjudicación procederá a menos que, de acuerdo con los intereses de la entidad licitante se estime conveniente declarar desierta la licitación.
+19.2 Consideraciones Generales
+La oferta económica debe ser presentada en valores netos sin decimales.
+Serán descartados de la evaluación:
+ Las ofertas completas de los proveedores que no presenten junto con su oferta una patente comercial, conforme a las condiciones establecidas en las presentes bases, sin perjuicio de lo dispuesto en el artículo 56 del Reglamento de la Ley N°19.886, si correspondiere.
+ Las ofertas completas de las UTP que no presenten junto con su oferta, escritura pública o instrumento público o privado cuando se trate de adquisiciones inferiores a 1.000 UTM.
+ Las ofertas de los proveedores que no indiquen el plazo de entrega (ejecución).
+ Cualquier producto o servicio cuyo precio corresponda a un error evidente (en que el precio incluya signos, errores de tipeo o digitación, valores 0, 1, 99999999, 1111111, o cualquier otro monto que refleje un valor evidentemente erróneo).
+ Anomalías, falsificaciones o de adulteración de la documentación presentada.
+20.- CONDICIONES CONTRACTUALES
+20.1.- Documentos integrantes
+La relación contractual que se genere entre la entidad licitante y el adjudicatario se ceñirá a los siguientes documentos:
+a. Ley N° 19.886 y su Reglamento, así como sus modificaciones.
+b. Bases de licitación y sus anexos.
+c. Aclaraciones, respuestas y modificaciones a las bases, si las hubiere.
+d. Resolución de adjudicación.
+e. Oferta adjudicada.
+f. Contrato definitivo suscrito entre las partes.
+g. Orden de compra emitida.
+Los documentos antes mencionados forman un todo integrado y se complementan recíprocamente, en especial respecto de las obligaciones que aparezcan en uno u otro. Sin embargo, lo indicado en las bases de licitación prevalecerá respecto de lo señalado en los demás documentos, con salvedad de la legislación indicada en el literal a) precedente u otra que resulte aplicable a este proceso.
+Posterior a la notificación efectuada por el portal www.mercadopublico.cl. Respecto de la adjudicación del servicio, se deberá firmar el contrato dentro de un plazo de 10 días hábiles a contar de la adjudicación en el portal www.mercadopublico.cl, de no poder cumplirse dicho plazo será facultad de municipio evaluar las situaciones que dieron origen al no cumplimiento, pudiendo ser mayor por causas justificadas, como por ejemplo que la contratación deba ser aprobada por concejo municipal.
+Para la firma del contrato, el adjudicatario deberá presentar los siguientes documentos:
+• Fotocopia Cédula Identidad Representante Legal de la empresa
+• Fotocopia Cédula Identidad apoderado designado de Unión Temporal de Proveedores (si corresponde)
+• Escritura protocolizada de una Unión Temporal de Proveedores (si corresponde).
+Si el oferente no suscribe el contrato en el plazo señalado, la Municipalidad podrá adjudicar el servicio a otro de los oferentes que hayan sido evaluados con un tope de 70 puntos o llamar a nueva licitación, según lo estime conveniente la Municipalidad.
+Si por cualquier causa que sea imputable al adjudicatario el contrato no se suscribe dentro de dicho plazo, se entenderá el desistimiento de la oferta, pudiendo la entidad licitante readjudicar la licitación al oferente que le seguía en puntaje, o a los que le sigan sucesivamente, de conformidad con la cláusula N°19.1 “Readjudicación”.
+Si durante el plazo del contrato del servicio, la Municipalidad requiere contratar servicios conexos, siempre que el monto de dicha contratación no supere el 30% del monto previamente contratado y si la empresa proveedora manifieste estar de acuerdo, se podrá realizar, formalizando la relación contractual de ésta, a través de la emisión de un anexo de contrato y posterior emisión de orden de compra, según sea la necesidad del servicio.
+20.2.- Contrato
+Posterior a la notificación efectuada por el portal , respecto de la adjudicación del servicio, se deberá firmar el contrato dentro de un plazo de 10 días hábiles a contar de la adjudicación en el portal www.mercadopublico.cl, de no poder cumplirse dicho plazo será facultad de municipio evaluar las situaciones que dieron origen al no cumplimiento, pudiendo ser mayor por causas justificadas, como por ejemplo que la contratación deba ser aprobada por concejo municipal.
+20.3.- Orden de Compra
+La licitación contempla emisión de orden de compra, posterior a la total tramitación del acto administrativo que aprueba la relación contractual.
+Dicha notificación, será efectuada por el portal www.mercadopublico.cl, quedará supeditado en su validez, el hecho que dentro de un plazo no superior a 2 días hábiles desde la emisión de la orden de compra esta sea aceptada por el proveedor.
+21.- PROHIBICIÓN DE CEDER O TRANSFERIR EL CONTRATO
+El Proveedor no podrá ceder o transferir el contrato en cuanto a las obligaciones por él contraídas, a persona natural o jurídica alguna. Sin embargo, y previa autorización municipal podrá subcontratar servicios contenidos en la presente licitación, entendiéndose no obstante como responsable directo ante la Municipalidad.
+El incumplimiento de cualquiera de las obligaciones que para el “Proveedor” se establecen en el presente artículo, facultará a la “Municipalidad” para poner término anticipado al contrato.
+Previa autorización municipal, el Proveedor podrá subcontratar parcialmente el contrato hasta un máximo del 30% del monto total del mismo, únicamente respecto de aquellas especialidades que la Municipalidad autorice expresamente, entendiéndose el Proveedor como responsable directo ante la Municipalidad por su ejecución. El Proveedor no podrá subcontratar cuando la persona del subcontratista o sus socios estén afectos a alguna causal de inhabilidad o incapacidad conforme a la normativa vigente.
+No se considerará subcontratación la contratación individual de especialistas declarados en el equipo. Sí lo será encomendar a una persona jurídica o tercero una parte autónoma. Revisores, laboratorios y certificadores serán servicios técnicos externos informados al Coordinador.
+21.1.- Reproducción del Estudio
+En las reproducciones que la Municipalidad de Quillón efectúe del estudio contratado o de los resultados de cualquiera de sus etapas, se indicará, si los suscritos así lo requieren, el nombre del Consultor, quien cede desde ya a la Municipalidad sus derechos de reproducción de los instrumentos que resulten del estudio, así como sus modificaciones o reproducciones parciales, para fines de gestión, postulación a financiamiento, entre otros. Si el proveedor quisiera reproducir total o parcialmente estos productos para fines propios, deberá previamente solicitar autorización expresa a la Municipalidad.
+21.2.- Cláusula de Confidencialidad de la Información
+El proveedor acepta y declara que todos los datos, documentos, registros, resultados, informes, comunicaciones y demás información que se adquiera o desarrolle en el curso del cumplimiento del presente contrato se tratará como información confidencial, particularmente aquella referida a la elaboración y resultado final del Expediente Oficial de Postulación ZOIT y las Iniciativas de Inversión, hasta que no haya sido oficial en el documento respectivo. Asimismo, se obliga a que todos los integrantes de su equipo de trabajo y/o subcontratistas guarden igual reserva respecto de estas materias.
+22.- SUPERVISIÓN
+La adquisición y entrega del servicio será supervisada por una contraparte técnica ITS, cuya responsabilidad recaerá en un (a) funcionario (a) de la Dirección de Fomento Productivo y Turismo, que será definida en el acto de adjudicación, quien tendrá la función de revisar los procesos y/o actividades y exigir al proveedor las correcciones que procedan.
+23.- PROCEDIMIENTO DE ENTREGA DEL SERVICIO
+Se detalla en las respectivas Bases Técnicas que forman parte de la presente licitación.
+24.- ESTADOS DE PAGOS
+El precio del Contrato se liquidará mediante estados de pago por cada etapa finalizada (4 en total) y se cursarán según el siguiente desglose:
+Etapa
+Al término de:
+Respaldos que acompañan el estado de pago
+% del valor contratado
+I
+Informe Etapa N°1 Aprobado
+Indicados en Bases Técnicas
+10% del monto del estudio
+II
+Informe Etapa N°2 Aprobado
+Indicados en Bases Técnicas
+20% del monto del estudio
+III
+Informe Etapa N°3 Aprobado
+Indicados en Bases Técnicas
+30% del monto del estudio
+IV
+Informe Etapa N°4 Aprobado
+Indicados en Bases Técnicas
+40% del monto del estudio
+Una vez validado el ingreso de antecedentes de cada estado de Pago por la UEM, la Inspección Técnica del Servicio emitirá el respectivo informe que acredite la conformidad de dicha recepción.
+En el último estado de pago, el proveedor deberá adjuntar como requisito obligado:
+Declaración Jurada Simple de Originalidad y Cesión de Derechos Patrimoniales, suscrita por el representante legal o el Jefe de Proyecto, mediante la cual certifique que todos los productos entregados son originales, cumplen la normativa vigente sobre propiedad intelectual, no infringen derechos de terceros y ceden a la Ilustre Municipalidad de Quillón la totalidad de los derechos patrimoniales sobre los productos desarrollados en el marco de la presente consultoría
+Datos para emisión de Guías de Despacho y Facturas:
+El Documento Tributario Electrónico (DTE), debe indicar ID de orden de compra y detalle del servicio.
+Ilustre Municipalidad de Quillón
+RUT: 69.141.400-0
+Giro: Servicios
+18 de septiembre N.º 250, Quillón
+Una vez autorizado el estado de pago, el proveedor tendrá la posibilidad de factorizar las facturas, siempre y cuando el ITS hubiere acreditado la recepción conforme al 100% y dentro del plazo correspondiente, dándose cumplimiento a las disposiciones establecidas por la Superintendencia de Bancos e Instituciones Financieras, y, especialmente, a lo prescrito por el Artículo 127 del Reglamento de la ley 19.886: “Las Entidades deberán cumplir con lo establecido en los contratos de factoring suscritos por sus proveedores, siempre y cuando se le notifique oportunamente dicho contrato y no existan obligaciones pendientes ”.
+OBSERVACIÓN : La Municipalidad sólo pagará las facturas debidamente cursadas, en un plazo de 30 días posterior al ingreso de la factura por oficina de partes.
+25.- OBLIGACIONES Y RESPONSABILIDADES DEL PROVEEDOR
+El proveedor, deberá entregar el servicio de acuerdo a la propuesta presentada en su oferta y a la calidad de servicio exigida en estas bases. En caso de duda primará el criterio de la Municipalidad.
+Será responsabilidad del proveedor, cumplir con el 100% de lo estipulado en el servicio de “SERVICIO DE CONSULTORÍA PARA LA CONFECCIÓN DEL PLAN DE DESARROLLO TURÍSTICO COMUNAL (PLADETUR) 2027 – 2032”. Por lo que, ante cualquier eventualidad o percance para la ejecución del servicio, será el proveedor el encargado de su restitución y solución de problemas, según corresponda y siempre que la causa del inconveniente sea ajena a la Municipalidad.
+Se deja en claro que el Proveedor es el único responsable del personal contratado y de velar por su correcto desempeño. En tal sentido, debe mantener los contratos del personal vigente, sus remuneraciones canceladas y sus cotizaciones previsionales y de salud; en general, debe dar cumplimiento a todas las leyes laborales, previsionales, de seguridad y tributarias vigentes.
+26.- DE LAS MODIFICACIONES
+Las condiciones del servicio que se estipula en las bases técnicas y en la hoja de oferta son inamovibles, la oferta es a precio fijo y no corresponderá pagar mayores servicios ejecutados por el Proveedor, aun cuando exista cualquier error en los estudios realizados.
+27.- DE LAS MULTAS
+La Municipalidad de Quillón estará facultada para aplicar multas, en caso que el oferente incumpliera con las siguientes causales:
+CAUSAL
+MONTO
+Por atraso en la entrega de una etapa
+0,5% del monto total del contrato por cada día corrido de atraso.
+Atraso en el ingreso de la corrección de observaciones
+0,5 % del monto total del contrato, por cada día corrido de atraso.
+Incumplimiento de la calidad técnica ofertada, falta de respuesta a observaciones o incumplimiento de instrucciones escritas de la ITS.
+3 UTM por hecho
+Entrega productos elaborados previamente para otros organismos públicos o privados, aún cuando hayan sido objeto de modificaciones menores o superficiales.
+20 UTM por hecho
+Presenta instrumento cuyas etapas de avance y/o versión final, evidencia plagio de otras comunas.
+40 UTM por hecho
+El valor UTM, corresponderá al día en que sea notificada la aplicación de multa.
+Las multas establecidas según tabla se descontarán del estado de pago en curso.
+Será la ITS, quien se encargue de emitir el informe correspondiente a la notificación de multas, razón por la cual deberá considerar los plazos de entrega, la calidad, totalidad y condición del servicio al momento de realizar la recepción.
+Las multas que se apliquen a la empresa adjudicada, no podrán exceder el 30% del valor total del contrato.
+Será facultad del Sr. alcalde, aplicar, rebajar o desestimar el cobro de la multa
+En el caso donde las multas superen el margen indicado, la Municipalidad estará facultada para dar término anticipado al contrato.
+Procedimiento de multas:
+Emisión de informe por el incumplimiento en la entrega del servicio emitido por la ITS y/o quien le subrogue o designe.
+Notificación al oferente vía correo electrónico (al contacto de compra indicado en formulario anexo N°1) quien tendrá 5 días corridos para efectuar sus descargos.
+Entrega de antecedentes a la Dirección de Asesoría Jurídica, que contenga los respaldos indicados en los puntos 1 y 2, para análisis y resolución del proceso.
+Emisión de Decreto Alcaldicio con resolución en caso de no tener respuesta y/o de no ser considerada válida la justificación de proveedor, según criterio profesional y técnico.
+Notificación al oferente vía correo electrónico (al contacto de compra indicado en formulario anexo N°1), acerca de la resolución de la multa.
+28.- TÉRMINO ANTICIPADO DEL CONTRATO
+Los contratos administrativos regulados por la Ley de Compras y su reglamento podrán terminarse anticipadamente por las siguientes causas:
+1. La muerte o incapacidad sobreviniente de la persona natural, o la extinción de la personalidad jurídica de la sociedad contratista.
+2.- La resciliación o mutuo acuerdo entre las partes, siempre que el Proveedor no se encuentre en mora de cumplir sus obligaciones.
+3.- El incumplimiento grave de las obligaciones contraídas por el Proveedor. Las Bases o el contrato deberán establecer de manera precisa, clara e inequívoca las causales que dan origen a esta medida.
+4.- El estado de notoria insolvencia del contratante, a menos que se mejoren las cauciones entregadas o las existentes sean suficientes para garantizar el cumplimiento del contrato.
+5.- La imposibilidad de ejecutar la prestación en los términos inicialmente pactados, cuando no sea posible modificar el contrato conforme al artículo 129 del reglamento de la Ley 19.886. En tal caso, la Entidad sólo pagará el precio por los bienes y/o servicios que efectivamente se hubieren entregado o prestado, según corresponda, durante la vigencia del contrato. Asimismo, en el evento que la imposibilidad de cumplimiento del contrato obedeciere a motivos imputables al Proveedor, procederá que se apliquen en su contra las medidas establecidas en el artículo 135 del Reglamento.
+6.- Si el incumplimiento presenta el tope máximo para la aplicación de multas, que no podrá superar el 30% del precio del contrato. Artículo 136 del Reglamento.
+7.- Por exigirlo el interés público o la seguridad nacional.
+8.- En caso de ser el adjudicatario de una Unión Temporal de Proveedores (UTP) y concurra alguna de las siguientes circunstancias:
+• Inhabilidad sobreviniente de uno de los integrantes de la UTP en el Registro de Proveedores, que signifique que la UTP no pueda continuar ejecutando el contrato con los restantes miembros en los mismos términos adjudicados.
+• De constatarse que los integrantes de la UTP constituyeron dicha figura con el objeto de vulnerar la libre competencia. En este caso, deberán remitirse los antecedentes pertinentes a la Fiscalía Nacional Económica.
+• Retiro de algún integrante de la UTP que hubiere reunido una o más características objeto de la evaluación de la oferta.
+• Cuando el número de integrantes de una UTP sea inferior a dos y dicha circunstancia ocurre durante la ejecución del contrato.
+• Disolución de la UTP.
+Lo dispuesto en este numeral, es sin perjuicio de lo establecido en el artículo 183 del Reglamento de la Ley N°19.886, sobre la posibilidad de reemplazar a un integrante de la Unión Temporal de Proveedores, en los términos que ahí se exponen.
+9.- Las demás establecidas en la ley, en la respectivas Bases de la licitación o en el contrato. Dichas Bases podrán establecer mecanismos de compensación y de indemnización a los contratantes.
+Resuelto el término anticipado, en virtud de las causales anteriormente señaladas, no operará indemnización alguna para el adjudicatario, debiendo la entidad licitante concurrir al pago de las obligaciones ya cumplidas que se encontraren insolutas a la fecha de liquidación del contrato.
+Resciliación o término de mutuo acuerdo
+Sin perjuicio de lo anterior, la entidad licitante y el respectivo adjudicatario podrán poner término al contrato en cualquier momento, de común acuerdo, sin constituir una medida por incumplimiento. En este caso, no aplicará el cobro de la garantía de fiel cumplimiento.
+Procedimiento para el término anticipado de contrato:
+1. Informe emitido por la ITS que dé cuenta el incumplimiento respecto a Bases, en un período no mayor a 10 días hábiles.
+2. Notificación al oferente vía correo electrónico (al contacto de compra indicado en formulario anexo N°1) quien tendrá 5 días corridos para efectuar sus descargos junto a los documentos que en su relato considere relevantes.
+3. La ITS revisará los antecedentes en conjunto al Asesor Jurídico, quienes analizarán el incumplimiento, las Bases y los descargos recibidos, apreciándose a conciencia y emitiendo un informe con la recomendación.
+4. Emisión de Decreto Alcaldicio que resuelve el proceso dictando la medida a aplicar o desestimar en un plazo no superior a 5 días hábiles.
+5. Publicar el acto administrativo en el sistema de información www.mercadopublico.cl.
+29.- DEL DOMICILIO Y JURIDICCIÓN APLICABLE
+Para todos los efectos derivados de la licitación a que se refieren estas bases, así como de los que se deriven del contrato, según corresponda, las partes fijan domicilio en la ciudad de Quillón y prorrogan la competencia ante sus Tribunales Ordinarios de Justicia.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

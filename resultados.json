@@ -1,164 +1,7 @@
 {
- "actualizado": "2026-12-22T14:18:26.237300-03:00",
- "activas_revisadas": 3765,
+ "actualizado": "2026-12-23T13:55:40.911629-03:00",
+ "activas_revisadas": 3847,
  "resultados": [
-  {
-   "codigo": "2667-98-LE26",
-   "nombre": "DIAGNÓSTICO INSTITUCIONAL ESTRATÉGICO Y PLAN DE DESARROLLO 2027 – 2030 PARA LICEOS BICENTENARIOS DE LA COMUNA",
-   "nivel": "alto",
-   "descripcion": "El objeto de la presente licitación es contratar a una persona natural o jurídica especializada en evaluación y gestión educacional para desarrollar un diagnóstico institucional estratégico y plan de desarrollo 2027 - 2030 para el Liceo Bicentenario Amanda Labarca y del Colegio Bicentenario Antártica Chilena.\r\n\r\nEl diagnóstico deberá contemplar como base los principios orientadores de los liceos bicentenarios: innovación educativa, integralidad, inclusión, colaboración, autonomía y confianza, para representar el resultado de la trayectoria y sentidos del programa, con metodologías cuantitativas y cualitativas validadas.\r\n\r\nEl servicio deberá concluir con un plan de desarrollo 2027 – 2030 que considere la identificación de fortalezas, brechas, riesgos y oportunidades de desarrollo y mejora, proponiendo recomendaciones y acciones con horizonte de corto, mediano y largo plazo, basado en evidencia y alineado con el sello de liceos bicentenarios, los Estándares Indicativos de Desempeño, la normativa educacional vigente y las prioridades estratégicas definidas por la Municipalidad de Vitacura. \r\n\r\nEl diagnóstico deberá contemplar como base los principios orientadores de los liceos bicentenarios: innovación educativa, integralidad, inclusión, colaboración, autonomía y confianza, para representar el resultado de la trayectoria y sentidos del programa, con metodologías cuantitativas y cualitativas validadas.\r\n\r\nEl servicio deberá concluir con un plan de desarrollo 2027 – 2030 que considere la identificación de fortalezas, brechas, riesgos y oportunidades de desarrollo y mejora, proponiendo recomendaciones y acciones con horizonte de corto, mediano y largo plazo, basado en evidencia y alineado con el sello de liceos bicentenarios, los Estándares Indicadores de Desempeño, la normativa educacional vigente y las prioridades estratégicas definidas por la Municipalidad de Vitacura. \r\n\r\nEl objeto definido deberá ser ejecutado conforme a lo indicado en las BA, BT y sus Anexos, Modificaciones y/o Aclaraciones (si correspondiere), Respuestas a Consultas y en el Contrato, así como en otros requerimientos consignados en los documentos de Licitación.",
-   "organismo": "I MUNICIPALIDAD DE VITACURA",
-   "unidad": "SECPLA",
-   "region": "Región Metropolitana de Santiago",
-   "monto": "$50.000.000",
-   "tipo": "LE",
-   "cierre": "22-12-2026 15:00",
-   "preguntas": "04-12-2026 12:00",
-   "publicacion": "30-11-2026 17:23",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2667-98-LE26",
-   "ficha": {
-    "descripcion": "El objeto de la presente licitación es contratar a una persona natural o jurídica especializada en evaluación y gestión educacional para desarrollar un diagnóstico institucional estratégico y plan de desarrollo 2027 - 2030 para el Liceo Bicentenario Amanda Labarca y del Colegio Bicentenario Antártica Chilena. El diagnóstico deberá contemplar como base los principios orientadores de los liceos bicentenarios: innovación educativa, integralidad, inclusión, colaboración, autonomía y confianza, para representar el resultado de la trayectoria y sentidos del programa, con metodologías cuantitativas y cualitativas validadas. El servicio deberá concluir con un plan de desarrollo 2027 – 2030 que considere la identificación de fortalezas, brechas, riesgos y oportunidades de desarrollo y mejora, proponiendo recomendaciones y acciones con horizonte de corto, mediano y largo plazo, basado en evidencia y alineado con el sello de liceos bicentenarios, los Estándares Indicativos de Desempeño, la normativa educacional vigente y las prioridades estratégicas definidas por la Municipalidad de Vitacura. El diagnóstico deberá contemplar como base los principios orientadores de los liceos bicentenarios: innovación educativa, integralidad, inclusión, colaboración, autonomía y confianza, para representar el resultado de la trayectoria y sentidos del programa, con metodologías cuantitativas y cualitativas validadas. El servicio deberá concluir con un plan de desarrollo 2027 – 2030 que considere la iden",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "30-11-2026 17:23:00",
-     "fin_preguntas": "04-12-2026 12:00:00",
-     "respuestas": "14-12-2026 21:00:00",
-     "cierre": "22-12-2026 15:00:00",
-     "adjudicacion": "16-02-2027 17:30:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "Adjuntar antecedentes Administrativos, según numeral 5 de las Bases Administrativas Especiales. Revisar archivo adjunto Anexos en Formato Editable.",
-     "Documentos Técnicos",
-     "Adjuntar antecedentes Técnicos, según numeral 5 de las Bases Administrativas Especiales. Revisar archivo adjunto Anexos en Formato Editable.",
-     "Documentos Económicos",
-     "Adjuntar antecedentes Económicos, según numeral 5 de las Bases Administrativas Especiales. Revisar archivo adjunto Anexos en Formato Editable."
-    ],
-    "criterios": [
-     {
-      "nombre": "Evaluación Equipo Profesional",
-      "peso": "30%",
-      "detalle": "Según el numeral 7.1.2 de las BA."
-     },
-     {
-      "nombre": "Alcance",
-      "peso": "10%",
-      "detalle": "Según el numeral 7.1.2 de las BA."
-     },
-     {
-      "nombre": "Políticas de Integridad",
-      "peso": "1%",
-      "detalle": "Según el numeral 7.1 de las BA."
-     },
-     {
-      "nombre": "Oferta Económica",
-      "peso": "42%",
-      "detalle": "Según el numeral 7.1.2 de las BA."
-     },
-     {
-      "nombre": "Experiencia de los Oferentes",
-      "peso": "15%",
-      "detalle": "Según el numeral 7.1.2 de las BA."
-     },
-     {
-      "nombre": "Cumplimiento de Requisitos Formales",
-      "peso": "2%",
-      "detalle": "Según el numeral 7.1.2 de las BA."
-     }
-    ],
-    "monto": "$50.000.000",
-    "estimacion": "Precio Referencial",
-    "duracion": "6 Meses",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Municipalidad de Vitacura Fecha de vencimiento: 26-11-2027 Monto: 5 % Descripción: Notificada la adjudicación a través del Portal, y dentro del mismo plazo otorgado para acompañar la documentación legal señalada en el Numeral 11.2 “Documentación para elaborar el contrato” de las presentes Bases Administrativas, el oferente adjudicado, deberá presentar una garantía de fiel cumplimiento del contrato y de las obligaciones laborales y previsionales del contratista, con el objeto de resguardar el correcto cumplimiento de las obligaciones emana",
-    "contacto": "nortiz@vitacura.cl",
-    "bases_boton": false
-   }
-  },
-  {
-   "codigo": "2342-53-LE26",
-   "nombre": "CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO",
-   "nivel": "alto",
-   "descripcion": "CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO",
-   "organismo": "I MUNICIPALIDAD DE SAN BERNARDO",
-   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
-   "region": "Región Metropolitana de Santiago",
-   "monto": "No informado",
-   "tipo": "LE",
-   "cierre": "28-12-2026 15:01",
-   "preguntas": "17-12-2026 09:00",
-   "publicacion": "14-12-2026 16:37",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2342-53-LE26",
-   "ficha": {
-    "descripcion": "CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "14-12-2026 16:37:00",
-     "fin_preguntas": "17-12-2026 9:00:00",
-     "respuestas": "23-12-2026 18:00:00",
-     "cierre": "28-12-2026 15:01:00",
-     "adjudicacion": "19-02-2027 20:00:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "De acuerdo a lo indicado en el punto 12.1 de las bases administrativas.",
-     "Documentos Técnicos",
-     "De acuerdo a lo indicado en el punto 12.2 de las bases administrativas.",
-     "Documentos Económicos",
-     "De acuerdo a lo indicado en el punto 12.3 de las bases administrativas."
-    ],
-    "criterios": [
-     {
-      "nombre": "Servicios Adicionales",
-      "peso": "30%",
-      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra c) de las bases administrativas."
-     },
-     {
-      "nombre": "Cumplimiento presentación de oferta",
-      "peso": "2%",
-      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra e) de las bases administrativas."
-     },
-     {
-      "nombre": "Experiencia",
-      "peso": "30%",
-      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra b) de las bases administrativas."
-     },
-     {
-      "nombre": "Cumplimiento programa de integridad",
-      "peso": "3%",
-      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra d) de las bases administrativas."
-     },
-     {
-      "nombre": "Oferta económica",
-      "peso": "35%",
-      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra a) de las bases administrativas."
-     }
-    ],
-    "monto": "No informado",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Ilustre Municipalidad de San Bernardo, RUT: 69.072.700-5 Fecha de vencimiento: 30-10-2027 Monto: 5 % Descripción: De acuerdo a lo indicado en el punto 18 letra b.1) de las bases administrativas. Glosa: De acuerdo a lo indicado en el punto 18 letra b.5) de las bases administrativas. Forma y oportunidad de restitución: De acuerdo a lo indicado en el punto 18 letra b.7) de las bases administrativas.",
-    "contacto": "jmartinez@sanbernardo.cl",
-    "bases_boton": false
-   }
-  },
   {
    "codigo": "4803-32-LE26",
    "nombre": "VALIDACION TÉCNICA GRADO DE CUMPLIMIENTO GESTIÓN",
@@ -181,7 +24,7 @@
     "fechas": {
      "publicacion": "16-12-2026 18:06:00",
      "fin_preguntas": "21-12-2026 16:00:00",
-     "respuestas": "22-12-2026 14:00:00",
+     "respuestas": "22-12-2026 16:00:00",
      "cierre": "28-12-2026 15:01:00",
      "adjudicacion": "30-12-2026 17:30:00"
     },
@@ -475,6 +318,82 @@
    }
   },
   {
+   "codigo": "2342-53-LE26",
+   "nombre": "CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO",
+   "nivel": "alto",
+   "descripcion": "CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO",
+   "organismo": "I MUNICIPALIDAD DE SAN BERNARDO",
+   "unidad": "SECRETARIA COMUNAL DE PLANIFICACION",
+   "region": "Región Metropolitana de Santiago",
+   "monto": "No informado",
+   "tipo": "LE",
+   "cierre": "04-01-2027 15:01",
+   "preguntas": "17-12-2026 09:00",
+   "publicacion": "14-12-2026 16:37",
+   "nueva": false,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2342-53-LE26",
+   "ficha": {
+    "descripcion": "CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "14-12-2026 16:37:00",
+     "fin_preguntas": "17-12-2026 9:00:00",
+     "respuestas": "23-12-2026 20:00:00",
+     "cierre": "04-01-2027 15:01:00",
+     "adjudicacion": "19-02-2027 20:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "De acuerdo a lo indicado en el punto 12.1 de las bases administrativas.",
+     "Documentos Técnicos",
+     "De acuerdo a lo indicado en el punto 12.2 de las bases administrativas.",
+     "Documentos Económicos",
+     "De acuerdo a lo indicado en el punto 12.3 de las bases administrativas."
+    ],
+    "criterios": [
+     {
+      "nombre": "Servicios Adicionales",
+      "peso": "30%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra c) de las bases administrativas."
+     },
+     {
+      "nombre": "Cumplimiento presentación de oferta",
+      "peso": "2%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra e) de las bases administrativas."
+     },
+     {
+      "nombre": "Experiencia",
+      "peso": "30%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra b) de las bases administrativas."
+     },
+     {
+      "nombre": "Cumplimiento programa de integridad",
+      "peso": "3%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra d) de las bases administrativas."
+     },
+     {
+      "nombre": "Oferta económica",
+      "peso": "35%",
+      "detalle": "De acuerdo a lo indicado en el punto 15.3 letra a) de las bases administrativas."
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Ilustre Municipalidad de San Bernardo, RUT: 69.072.700-5 Fecha de vencimiento: 30-10-2027 Monto: 5 % Descripción: De acuerdo a lo indicado en el punto 18 letra b.1) de las bases administrativas. Glosa: De acuerdo a lo indicado en el punto 18 letra b.5) de las bases administrativas. Forma y oportunidad de restitución: De acuerdo a lo indicado en el punto 18 letra b.7) de las bases administrativas.",
+    "contacto": "jmartinez@sanbernardo.cl",
+    "bases_boton": false
+   }
+  },
+  {
    "codigo": "2902-21-LE26",
    "nombre": "“SERVICIO DE AUDITORÍA FINANCIERA Y DE INVENTARIO DE BIENES MUEBLES DAEM MUNICIPALIDAD DE HUALAIHUÉ”.",
    "nivel": "medio",
@@ -711,7 +630,7 @@
    "cierre": "29-12-2026 10:00",
    "preguntas": "24-12-2026 13:29",
    "publicacion": "22-12-2026 09:45",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4589-32-LE26",
    "ficha": {
     "descripcion": "Las presentes Bases regulan la licitación pública denominada “Asesoría profesional en Gestión del Riesgo de Desastres y Gestión Territorial de la comuna de Torres del Paine”. Las Especificaciones Técnicas y anexos forman parte integrante de la licitación.",
@@ -798,7 +717,7 @@
    "cierre": "31-12-2026 11:00",
    "preguntas": "24-12-2026 19:30",
    "publicacion": "21-12-2026 17:45",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=835727-48-LE26",
    "ficha": {
     "descripcion": "CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS, PARA EL PRIMER SEMESTRE DEL AÑO 2027.-",
@@ -947,14 +866,14 @@
    "cierre": "05-01-2027 19:00",
    "preguntas": "28-12-2026 15:00",
    "publicacion": "22-12-2026 13:15",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1161266-7-LE26",
    "ficha": {
     "descripcion": "CONTRATAR EL SERVICIO DE CONSULTORÍA, SERVICIOS PROFESIONALES Y CAPACITACIÓN ESPECIALIZADA PARA EL DISEÑO, PLANIFICACIÓN Y EJECUCIÓN DE UN PLAN DE TRABAJO INTEGRAL DIRIGIDO A 60 EMPRENDEDORES Y EMPRENDEDORAS DE LA COMUNA DE TUCAPEL, MEDIANTE UN PROCESO INTEGRAL DE CAPACITACIÓN PRESENCIAL QUE CONTRIBUYA AL DESARROLLO, CONSOLIDACIÓN Y SOSTENIBILIDAD DE SUS EMPRENDIMIENTOS.",
     "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
     "etapas": "Una Etapa",
     "fechas": {
-     "publicacion": "22-12-2026 13:15:28",
+     "publicacion": "22-12-2026 13:15:00",
      "fin_preguntas": "28-12-2026 15:00:00",
      "respuestas": "30-12-2026 17:15:00",
      "cierre": "05-01-2027 19:00:00",
@@ -1098,6 +1017,169 @@
    }
   },
   {
+   "codigo": "3791-111-LE26",
+   "nombre": "Asesoría a la Inspección Proyecto Gimnasio Gala",
+   "nivel": "medio",
+   "descripcion": "Licitación Pública para la contratación del Servicio Profesional de Asesoría a la Inspección Técnica de Obras del Proyecto Reposición de Gimnasio de Puerto Gala, Comuna de Cisnes, Código BIP 40010857",
+   "organismo": "I MUNICIPALIDAD DE CISNES",
+   "unidad": "Finanzas",
+   "region": "Región Aysén del General Carlos Ibáñez del Campo",
+   "monto": "$52.229.000",
+   "tipo": "LE",
+   "cierre": "06-01-2027 15:30",
+   "preguntas": "26-12-2026 14:00",
+   "publicacion": "22-12-2026 17:41",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-111-LE26",
+   "ficha": {
+    "descripcion": "Licitación Pública para la contratación del Servicio Profesional de Asesoría a la Inspección Técnica de Obras del Proyecto Reposición de Gimnasio de Puerto Gala, Comuna de Cisnes, Código BIP 40010857",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "22-12-2026 17:41:26",
+     "fin_preguntas": "26-12-2026 14:00:00",
+     "respuestas": "29-12-2026 18:00:00",
+     "cierre": "06-01-2027 15:30:00",
+     "adjudicacion": "26-02-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "a) FORMATO 1, Identificación del Proponente: Completado y firmado por el profesional oferente.",
+     "b) FORMATO 2: Declaración Jurada Simple de Aceptación de Bases: Acreditando el conocimiento y aceptación íntegra de las Bases Administrativas Especiales, Términos de Referencia y condiciones del proyecto.",
+     "c) FORMATO 3: Declaración Jurada Simple de cumplimiento de requerimientos de los requisitos de la Ley de Compras Públicas, Acreditando no encontrarse afecto a las inhabilidades del artículo 4° inciso primero y de los artículos 35 quáter y 35 septies de la Ley N° 19.886, artículo 26 letra d) del D.F.L. N° 1 de 2004 ni artículo 33 de la Ley N° 21.595",
+     "d) Certificado de deuda de alimentos, emitido por el Registro Civil.",
+     "e) Cédula de Identidad: copia legible por ambos lados de la Cédula Nacional de Identidad vigente.",
+     "f) Patente Profesional al día: Comprobante de pago de la Patente Profesional correspondiente al semestre vigente (documento que permitirá verificar la residencia exigida en los Términos de Referencia).",
+     "Documentos Técnicos",
+     "a) Currículum Vitae del Profesional: Detallando formación académica, trayectoria profesional y funciones desempeñadas.",
+     "b) Certificado de Título Profesional: Copia legalizada o con código de verificación electrónica del Certificado de Título Profesional de Arquitecto, Ingeniero en Construcción o Constructor Civil, otorgado por Universidad o Instituto Profesional reconocido por el Estado, o título extranjero revalidado o reconocido en Chile; los más de cinco (5) años de ejercicio profesional se acreditarán con los certificados de experiencia acompañados en el Formato N° 4.",
+     "c) Formato N° 4 — Experiencia en Obras Asesoradas: Listado cronológico de obras de edificación o infraestructura pública o privada asesoradas por el oferente, respaldado obligatoriamente mediante certificados o resoluciones emitidas por el mandante respectivo que indiquen nombre de la obra, cargo/función desempeñada y período de ejecución.",
+     "d) Formato N° 5 — Experiencia en el Servicio Público (Municipalidades): Listado de contratos, nombramientos o prestaciones de servicios desempeñados en Municipalidades en unidades técnicas (Dirección de Obras o SECPLAN) o en la inspección de obras municipales, respaldado mediante certificados de experiencia laboral o decretos/contratos emitidos por los respectivos municipios que acrediten los años o meses de desempeño."
+    ],
+    "criterios": [
+     {
+      "nombre": "Precio",
+      "peso": "55%",
+      "detalle": "Menor Precio Ofertado X= Precio mínimo ofertado * 100 /Precio Oferta X"
+     },
+     {
+      "nombre": "Experiencia en Obras como Asesor",
+      "peso": "30%",
+      "detalle": "De acuerdo a lo señalado en Bases."
+     },
+     {
+      "nombre": "Experiencia en Servicio Público",
+      "peso": "10%",
+      "detalle": "De acuerdo a lo señalado en Bases"
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "De acuerdo a lo señalado en Bases."
+     }
+    ],
+    "monto": "$52.229.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "26 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "Pilar.Parra@municipalidadcisnes.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "1213301-21-LE26",
+   "nombre": "Consultoría confección PLADETUR 2027-2032",
+   "nivel": "medio",
+   "descripcion": "La Ilustre Municipalidad de Quillón requiere contratar el “Servicio de Consultoría para la Confección del Plan de Desarrollo Turístico”, cuyo objetivo es disponer de un instrumento de planificación estratégica que oriente el desarrollo turístico sustentable de la comuna, considerando sus características territoriales, patrimonio natural y cultural, oferta turística y potencialidades de desarrollo.\r\nEl servicio deberá contemplar un diagnóstico de la situación turística comunal, instancias de participación de actores públicos, privados y comunitarios, y la definición de objetivos, lineamientos estratégicos y un plan de acción con iniciativas priorizadas, plazos, responsables e indicadores de seguimiento, en concordancia con los instrumentos de planificación comunal vigentes.\r\nLa consultoría deberá ejecutarse conforme a los alcances, metodología, productos, plazos y demás condiciones establecidas en las Bases Técnicas de la presente licitación.\r\nLas propuestas deben contener la totalidad del requerimiento solicitado en las Bases Técnicas señaladas, de lo contrario será declarada Fuera de Bases.",
+   "organismo": "ILUSTRE MUNICIPALIDAD DE QUILLON",
+   "unidad": "OFICINA DE TURISMO Y CULTURA",
+   "region": "Región del Ñuble",
+   "monto": "$20.000.000",
+   "tipo": "LE",
+   "cierre": "08-01-2027 12:00",
+   "preguntas": "30-12-2026 15:00",
+   "publicacion": "23-12-2026 13:53",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1213301-21-LE26",
+   "ficha": {
+    "descripcion": "La Ilustre Municipalidad de Quillón requiere contratar el “Servicio de Consultoría para la Confección del Plan de Desarrollo Turístico”, cuyo objetivo es disponer de un instrumento de planificación estratégica que oriente el desarrollo turístico sustentable de la comuna, considerando sus características territoriales, patrimonio natural y cultural, oferta turística y potencialidades de desarrollo. El servicio deberá contemplar un diagnóstico de la situación turística comunal, instancias de participación de actores públicos, privados y comunitarios, y la definición de objetivos, lineamientos estratégicos y un plan de acción con iniciativas priorizadas, plazos, responsables e indicadores de seguimiento, en concordancia con los instrumentos de planificación comunal vigentes. La consultoría deberá ejecutarse conforme a los alcances, metodología, productos, plazos y demás condiciones establecidas en las Bases Técnicas de la presente licitación. Las propuestas deben contener la totalidad del requerimiento solicitado en las Bases Técnicas señaladas, de lo contrario será declarada Fuera de Bases.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "23-12-2026 13:53:19",
+     "fin_preguntas": "30-12-2026 15:00:00",
+     "respuestas": "04-01-2027 17:30:00",
+     "cierre": "08-01-2027 12:00:00",
+     "adjudicacion": "22-01-2027 16:30:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Punto 12.1 de las BAE",
+     "Documentos Técnicos",
+     "Punto 12.2 de las BAE",
+     "Documentos Económicos",
+     "Punto 12.3 de las BAE"
+    ],
+    "criterios": [
+     {
+      "nombre": "Programa de integridad y Ética empresarial",
+      "peso": "5%",
+      "detalle": "Punto 17 letra b) de las BAE"
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "Punto 17 letra a) de las BAE"
+     },
+     {
+      "nombre": "Experiencia de los Oferentes",
+      "peso": "20%",
+      "detalle": "Punto 17 letra c) de las BAE"
+     },
+     {
+      "nombre": "Experiencia y calificación del Equipo de Trabajo",
+      "peso": "20%",
+      "detalle": "Punto 17 letra d) de las BAE"
+     },
+     {
+      "nombre": "Calidad Técnica de los Bienes o Servicios",
+      "peso": "10%",
+      "detalle": "Punto 17 letra e) de las BAE"
+     },
+     {
+      "nombre": "Metodología",
+      "peso": "10%",
+      "detalle": "Punto 17 letra f) de las BAE"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "30%",
+      "detalle": "Punto 17 letra g) de las BAE"
+     }
+    ],
+    "monto": "$20.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "No permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: I.Municipalidad de Quillón Fecha de vencimiento: 23-10-2027 Monto: 5 % Descripción: No hay información Glosa: “Para garantizar el Fiel cumplimiento de contrato del Servicio de consultoría para la confección del Plan de Desarrollo Turístico Comunal (PLADETUR) 2027 – 2032” Forma y oportunidad de restitución: La garantía de fiel y oportuno cumplimiento de contrato se devolverá al adjudicatario a su solicitud por escrito, a través de oficina de partes de la municipalidad, previa presentación de informe favorable por parte de la ITS. Finalment",
+    "contacto": "finanzas@quillon.cl",
+    "bases_boton": false
+   }
+  },
+  {
    "codigo": "906816-27-LP26",
    "nombre": "DIAGNOSTICO Y ELABORACIÓN DEL PLAN DE ACCIÓN COMUN",
    "nivel": "medio",
@@ -1186,6 +1268,87 @@
     "subcontratacion": "Se permite subcontratación",
     "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: GOBIERNO REGIONAL DE ANTOFAGASTA Fecha de vencimiento: 03-04-2028 Monto: 5 % Descripción: No hay información Glosa: “Para garantizar el fiel y oportuno cumplimiento del contrato de la licitación Diagnóstico y Elaboración del Plan de Acción Comunal de Cambio Climático, comuna de Taltal, código BIP 40068368-0” Forma y oportunidad de restitución: La devolución de la garantía procederá una vez cumplidas las condiciones del apartado 12.2.4 y del contrato. La recepción final deberá constar en el acto administrativo correspondiente. La Inspecció",
     "contacto": "oosorio@goreantofagasta.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "1941-3-LE26",
+   "nombre": "Servicio de consultoría para D.R. Magallanes",
+   "nivel": "medio",
+   "descripcion": "Contratar un servicio de consultoría para la elaboración del estudio integral de la cadena de valor del sector construcción e infraestructura pública y privada en Magallanes: capacidades actuales, brechas críticas y demanda proyectada, y formular lineamientos de acción para el fortalecimiento del sector en un horizonte de diez años.",
+   "organismo": "CORPORACION DE FOMENTO DE LA PRODUCCION",
+   "unidad": "CORFO XII REGION - MAGALLANES",
+   "region": "Región de Magallanes y de la Antártica",
+   "monto": "$30.000.000",
+   "tipo": "LE",
+   "cierre": "21-01-2027 12:00",
+   "preguntas": "04-01-2027 10:00",
+   "publicacion": "22-12-2026 18:54",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1941-3-LE26",
+   "ficha": {
+    "descripcion": "Contratar un servicio de consultoría para la elaboración del estudio integral de la cadena de valor del sector construcción e infraestructura pública y privada en Magallanes: capacidades actuales, brechas críticas y demanda proyectada, y formular lineamientos de acción para el fortalecimiento del sector en un horizonte de diez años.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "22-12-2026 18:54:23",
+     "fin_preguntas": "04-01-2027 10:00:00",
+     "respuestas": "11-01-2027 18:00:00",
+     "cierre": "21-01-2027 12:00:00",
+     "adjudicacion": "04-03-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Segun lo establecido en el art. 9 item I de la Resolución exenta N° 100 que aprueba las bases de licitación pública",
+     "Documentos Técnicos",
+     "Segun lo establecido en el art. 9 item II de la Resolución exenta N° 100 que aprueba las bases de licitación pública",
+     "Documentos Económicos",
+     "Segun lo establecido en en el art. 9 item III de la Resolución exenta N° 100 que aprueba las bases de licitación pública"
+    ],
+    "criterios": [
+     {
+      "nombre": "Calidad de la Propuesta Técnica y Metodológica",
+      "peso": "45%",
+      "detalle": "Subfactor 2.1: Propuesta Metodológica Integral 15% del puntaje total Subfactor 2.2: Modelamiento Predictivo y Análisis de Brechas 15% del puntaje total Subfactor 2.3: Sistema de Datos, Dashboard y Análisis Territorial (SIG) 15% del puntaje total"
+     },
+     {
+      "nombre": "PRESENTACIÓN FORMAL DE LA PROPUESTA.",
+      "peso": "3%",
+      "detalle": "Cumple todos los requisitos formales de presentación de la oferta y acompaña todos los antecedentes requeridos. NOTA 10 No cumple todos los requisitos formales de presentación de la oferta y/o no acompaña todos los antecedentes requeridos. NOTA 1"
+     },
+     {
+      "nombre": "Programa de Integridad y Ética Empresarial.",
+      "peso": "5%",
+      "detalle": "Se evaluará en atención a lo informado por el oferente en el Anexo N° 3-A o en el Anexo N° 3-B, según corresponda, y a la documentación de respaldo acompañada,"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "10%",
+      "detalle": "Puntaje Oferta i = (Oferta más económica / Oferta i) * 10"
+     },
+     {
+      "nombre": "Sello empresa mujer",
+      "peso": "2%",
+      "detalle": "Posee Sello Empresa Mujer. NOTA 10 No posee Sello Empresa Mujer. NOTA 1"
+     },
+     {
+      "nombre": "Experiencia del Oferente y Equipo de Trabajo Propu",
+      "peso": "35%",
+      "detalle": "Subfactor 1.1: Cantidad de Estudios Similares de la Consultora 10% del puntaje total Subfactor 1.2: Años de Experiencia Acreditada de la Consultora 10% del puntaje total Subfactor 1.3: Equipo de Trabajo Propuesto 15% del puntaje total"
+     }
+    ],
+    "monto": "$30.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "5 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "No permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "khornig@corfo.cl",
     "bases_boton": false
    }
   },

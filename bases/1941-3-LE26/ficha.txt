@@ -1,0 +1,324 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1941-3-LE26
+Servicio de consultoría para D.R. Magallanes
+Responsable de esta licitación:
+CORPORACION DE FOMENTO DE LA PRODUCCION
+Fecha de Cierre: 21-01-2027 12:00:00
+Reclamos recibidos por incumplir plazo de pago:
+0
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+29
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Asesorías en gestión estratégica
+1
+Unidad
+Cod:
+80101505
+SERVICIO DE CONSULTORÍA PARA LA ELABORACIÓN DEL ESTUDIO INTEGRAL DE LA CADENA DE VALOR DEL SECTOR CONSTRUCCIÓN E INFRAESTRUCTURA PÚBLICA Y PRIVADA EN MAGALLANES: CAPACIDADES ACTUALES, BRECHAS CRÍTICAS Y DEMANDA PROYECTADA AL 2035.
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+Servicio de consultoría para D.R. Magallanes
+Estado:
+Publicada
+Descripción:
+Contratar un servicio de consultoría para la elaboración del estudio integral de la cadena de valor del sector construcción e infraestructura pública y privada en Magallanes: capacidades actuales, brechas críticas y demanda proyectada, y formular lineamientos de acción para el fortalecimiento del sector en un horizonte de diez años.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+CORPORACION DE FOMENTO DE LA PRODUCCION
+Unidad de compra:
+CORFO XII REGION - MAGALLANES
+R.U.T.:
+60.706.000-2
+Dirección:
+Moneda 921, oficina 216, Santiago Centro
+Comuna:
+Santiago Centro
+Región en que se genera la licitación:
+Región de Magallanes y de la Antártica
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+21-01-2027 12:00:00
+Fecha de Publicación:
+22-12-2026 18:54:23
+Fecha inicio de preguntas:
+23-12-2026 8:00:00
+Fecha final de preguntas:
+04-01-2027 10:00:00
+Fecha de publicación de respuestas:
+11-01-2027 18:00:00
+Fecha de acto de apertura técnica:
+21-01-2027 16:00:00
+Fecha de acto de apertura económica (referencial):
+21-01-2027 16:00:00
+Fecha de Adjudicación:
+04-03-2027 18:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+Segun lo establecido en el art. 9 item I de la Resolución exenta N° 100 que aprueba las bases de licitación pública
+Documentos Técnicos
+1.-
+Segun lo establecido en el art. 9 item II de la Resolución exenta N° 100 que aprueba las bases de licitación pública
+Documentos Económicos
+1.-
+Segun lo establecido en en el art. 9 item III de la Resolución exenta N° 100 que aprueba las bases de licitación pública
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Calidad de la Propuesta Técnica y Metodológica
+Subfactor 2.1: Propuesta Metodológica Integral
+15% del puntaje total
+Subfactor 2.2: Modelamiento Predictivo y Análisis de Brechas
+15% del puntaje total
+Subfactor 2.3: Sistema de Datos, Dashboard y Análisis Territorial (SIG)
+15% del puntaje total
+45%
+2
+PRESENTACIÓN FORMAL DE LA PROPUESTA.
+Cumple todos los requisitos formales de presentación de la oferta y acompaña todos los antecedentes requeridos. NOTA 10
+No cumple todos los requisitos formales de presentación de la oferta y/o no acompaña todos los antecedentes requeridos. NOTA 1
+3%
+3
+Programa de Integridad y Ética Empresarial.
+Se evaluará en atención a lo informado por el oferente en el Anexo N° 3-A o en el Anexo N° 3-B, según corresponda, y a la documentación de respaldo acompañada,
+5%
+4
+Precio
+Puntaje Oferta i = (Oferta más económica / Oferta i) * 10
+10%
+5
+Sello empresa mujer
+Posee Sello Empresa Mujer. NOTA 10
+No posee Sello Empresa Mujer. NOTA 1
+2%
+6
+Experiencia del Oferente y Equipo de Trabajo Propu
+Subfactor 1.1: Cantidad de Estudios Similares de la Consultora
+10% del puntaje total
+Subfactor 1.2: Años de Experiencia Acreditada de la Consultora
+10% del puntaje total
+Subfactor 1.3: Equipo de Trabajo Propuesto
+15% del puntaje total
+35%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+No hay información
+Monto Total Estimado:
+30000000
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+5 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Karla Hornig
+e-mail de responsable de pago:
+khornig@corfo.cl
+Prohibición de subcontratación:
+No permite subcontratación
+Segun lo indicado en articulo N 28 de la resolución exenta N 100 que aprueba bases de licitación
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+ARTÍCULO 1°: NORMATIVA Y TIPO DE LICITACIÓN.
+ARTÍCULO 1°: NORMATIVA Y TIPO DE LICITACIÓN SEGUN RESOLUCION N° 100
+ARTÍCULO 2°: COMUNICACIONES Y PLAZOS.
+ARTÍCULO 2°: COMUNICACIONES Y PLAZOS SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 3°: PARTICIPANTES.
+ARTÍCULO 3°: PARTICIPANTES, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 4°: INHABILIDADES Y PROHIBICIONES.
+ARTÍCULO 4°: INHABILIDADES Y PROHIBICIONES, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 5°: PLAZOS Y CRONOGRAMA DE LA LICITACIÓN.
+ARTÍCULO 5°: PLAZOS Y CRONOGRAMA DE LA LICITACIÓN, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 6°: CONSULTAS, ACLARACIONES Y MODIFICACIONES A LAS BASES.
+ARTÍCULO 6°: CONSULTAS, ACLARACIONES Y MODIFICACIONES A LAS BASES, , SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 7°: FORMA DE PRESENTACIÓN DE LAS OFERTAS.
+ARTÍCULO 7°: FORMA DE PRESENTACIÓN DE LAS OFERTAS, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 8°: PLAZO DE PRESENTACIÓN DE LAS OFERTAS.
+ARTÍCULO 8°: PLAZO DE PRESENTACIÓN DE LAS OFERTAS, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 9°: CONTENIDO DE LAS OFERTAS.
+ARTÍCULO 9°: CONTENIDO DE LAS OFERTAS, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 10: PACTO DE INTEGRIDAD.
+ARTÍCULO 10: PACTO DE INTEGRIDAD, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 11: DE LA VIGENCIA DE LAS OFERTAS.
+ARTÍCULO 11: DE LA VIGENCIA DE LAS OFERTAS, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 12: APERTURA DE LAS OFERTAS.
+ARTÍCULO 12: APERTURA DE LAS OFERTAS, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 13: REVISIÓN DE LAS OFERTAS Y SUBSANACIÓN DE ERRORES U OMISIONES.
+ARTÍCULO 13: REVISIÓN DE LAS OFERTAS Y SUBSANACIÓN DE ERRORES U OMISIONES, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 14: SOLICITUD DE ACLARACIONES A LAS OFERTAS.
+ARTÍCULO 14: SOLICITUD DE ACLARACIONES A LAS OFERTAS, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 15: EVALUACIÓN DE LAS OFERTAS.
+ARTÍCULO 15: EVALUACIÓN DE LAS OFERTAS, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 16: DE LA ADJUDICACIÓN Y READJUDICACIÓN.
+ARTÍCULO 16: DE LA ADJUDICACIÓN Y READJUDICACIÓN, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 17: DEL CONTRATO DE PRESTACIÓN DE SERVICIOS.
+ARTÍCULO 17: DEL CONTRATO DE PRESTACIÓN DE SERVICIOS, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 18: ANTECEDENTES A ENTREGAR PREVIO A LA FIRMA DEL CONTRATO Y CONDICIONES PARA LA ACEPTACIÓN DE LA ORDEN DE COMPRA.
+ARTÍCULO 18: ANTECEDENTES A ENTREGAR PREVIO A LA FIRMA DEL CONTRATO Y CONDICIONES PARA LA ACEPTACIÓN DE LA ORDEN DE COMPRA, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 19: MEDIDAS A APLICAR EN CASO DE INCUMPLIMIENTO.
+ARTÍCULO 19: MEDIDAS A APLICAR EN CASO DE INCUMPLIMIENTO, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 20: PLAZO DEL CONTRATO Y TERMINACIÓN ANTICIPADA.
+ARTÍCULO 20: PLAZO DEL CONTRATO Y TERMINACIÓN ANTICIPADA, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 21: PRECIO Y FORMA DE PAGO.
+ARTÍCULO 21: PRECIO Y FORMA DE PAGO, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 22: ACREDITACIÓN DE OBLIGACIONES LABORALES Y PREVISIONALES.
+ARTÍCULO 22: ACREDITACIÓN DE OBLIGACIONES LABORALES Y PREVISIONALES, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 23: FACTURACIÓN POR COBRO DEL SERVICIO.
+ARTÍCULO 23: FACTURACIÓN POR COBRO DEL SERVICIO, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 24: COMPORTAMIENTO ÉTICO DEL CONTRATISTA.
+ARTÍCULO 24: COMPORTAMIENTO ÉTICO DEL CONTRATISTA, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 25: INTEGRIDAD Y ÉTICA EMPRESARIAL.
+ARTÍCULO 25: INTEGRIDAD Y ÉTICA EMPRESARIAL, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 26: TITULARIDAD, TRANSFERENCIA Y PROPIEDAD INTELECTUAL.
+ARTÍCULO 26: TITULARIDAD, TRANSFERENCIA Y PROPIEDAD INTELECTUAL, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 27: CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS PERSONALES.
+ARTÍCULO 27: CONFIDENCIALIDAD Y PROTECCIÓN DE DATOS PERSONALES, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 28:SUBCONTRATACIÓN.
+ARTÍCULO 28:SUBCONTRATACIÓN, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 29: ADMINISTRACIÓN DEL CONTRATO.
+ARTÍCULO 29: ADMINISTRACIÓN DEL CONTRATO, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 30: PROHIBICIÓN DE CESIÓN DEL CONTRATO.
+ARTÍCULO 30: PROHIBICIÓN DE CESIÓN DEL CONTRATO, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 31: FACTORING.
+ARTÍCULO 31: FACTORING, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 32: MODIFICACIÓN DEL CONTRATO.
+ARTÍCULO 32: MODIFICACIÓN DEL CONTRATO, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 33: CASO FORTUITO O FUERZA MAYOR.
+ARTÍCULO 33: CASO FORTUITO O FUERZA MAYOR, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 34: INTERPRETACIÓN E INFORMACIÓN.
+ARTÍCULO 34: INTERPRETACIÓN E INFORMACIÓN, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+ARTÍCULO 35: RESOLUCIÓN DE CONTROVERSIAS.
+ARTÍCULO 35: RESOLUCIÓN DE CONTROVERSIAS, SEGUN RESOLUCIÓN EXENTA N° 100 QUE APRUEBA BASES DE LICITACIÓN.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x
