@@ -1,0 +1,271 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 730566-36-LE26
+SERVICIO DE CONSULTORÍA EN PROC. SELECCIÓN-LE-RMA
+Responsable de esta licitación:
+SUBSECRETARIA DE EVALUACION SOCIAL
+Fecha de Cierre: 04-01-2027 15:30:00
+Reclamos recibidos por incumplir plazo de pago:
+0
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+11
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Servicios de reclutamiento
+1
+Unidad
+Cod:
+93141802
+SEGÚN BASES ADJUNTAS
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+SERVICIO DE CONSULTORÍA EN PROC. SELECCIÓN-LE-RMA
+Estado:
+Publicada
+Descripción:
+Ejecutar técnicamente las etapas del proceso de concurso, definidas en las presentes bases “Admisibilidad”, “Evaluación de Estudios y Cursos de Formación EducacionalEspecialización y Capacitación”, “Evaluación de Experiencia Laboral”, “Presentación etapa de Evaluación de Conocimientos”, “Evaluación de Aptitudes Específicas para el Desempeño de la Función -Evaluación Psicolaboral-, entre otras, entendiendo la diversidad de las postulaciones y las exigencias del cargo, requisitos y las competencias técnicas y conductuales, en los plazos debidamente estipulados.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+SUBSECRETARIA DE EVALUACION SOCIAL
+Unidad de compra:
+Subsecretaría de Evaluación Social
+R.U.T.:
+61.980.240-3
+Dirección:
+Catedral 1575
+Comuna:
+Santiago
+Región en que se genera la licitación:
+Región Metropolitana de Santiago
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+04-01-2027 15:30:00
+Fecha de Publicación:
+23-12-2026 15:29:21
+Fecha inicio de preguntas:
+23-12-2026 15:31:00
+Fecha final de preguntas:
+28-12-2026 15:00:00
+Fecha de publicación de respuestas:
+29-12-2026 20:30:00
+Fecha de acto de apertura técnica:
+04-01-2027 15:31:00
+Fecha de acto de apertura económica (referencial):
+04-01-2027 15:31:00
+Fecha de Adjudicación:
+03-02-2027 20:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+05-03-2027
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+Según bases adjuntas
+Documentos Técnicos
+1.-
+Según bases adjuntas
+Documentos Económicos
+1.-
+Según bases adjuntas
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+ECONÓMICO: PRECIO
+SEGUN BASES ADJUNTAS
+28%
+2
+TÉCNICO: EXPERIENCIA DEL OFERENTE
+SEGUN BASES ADJUNTAS
+35%
+3
+TÉCNICO: EXPERIENCIA DEL EQUIPO DE TRABAJO
+SEGUN BASES ADJUNTAS
+25%
+4
+ADMINISTRATIVO: COMPRAS INCLUSIVAS
+SEGUN BASES ADJUNTAS
+5%
+5
+ADMINISTRATIVO: PROGRAMA DE INTEGRIDAD
+SEGUN BASES ADJUNTAS
+1%
+6
+ADMINISTRATIVO: CUMPLIMIENTO DE REQUISITOS FORMALE
+SEGUN BASES ADJUNTAS
+5%
+7
+ADMINISTRATIVO: SUSTENTABILIDAD
+SEGUN BASES ADJUNTAS
+1%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Precio Referencial
+Fuente de financiamiento:
+SEGUN BASES ADJUNTAS
+Monto Total Estimado:
+40000000
+Justificación del monto estimado
+SEGUN BASES ADJUNTAS
+Contrato con Renovación:
+SI
+Justificación Renovación:
+SEGUN BASES ADJUNTAS
+Observaciones
+SEGUN BASES ADJUNTAS
+Tiempo del Contrato
+24 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+SEGUN BASES ADJUNTAS
+e-mail de responsable de pago:
+dipresrecepcion@custodium.com
+Prohibición de subcontratación:
+No permite subcontratación
+SEGUN BASES ADJUNTAS
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+SEGÚN BASES ADJUNTAS
+Resolución de Empates
+SEGÚN PUNTO 6.2 DE BASES ADJUNTAS
+Mecanismo para solución de consultas respecto a la adjudicación
+SEGUN PUNTO 7.1 Publicación de la
+adjudicación, DE BASES ADJUNTAS
+Acreditación de cumplimiento de remuneraciones o cotizaciones de seguridad social
+SEGUN PUNTO 9.6. Obligaciones laborales y previsionales , DE BASES ADJUNTAS
+Presentación de antecedentes omitidos por los oferentes
+SEGUN PUNTO 6.3. Del proceso de evaluación de las ofertas , DE BASES ADJUNTAS
+Pacto de integridad
+SEGUN PUNTO 11. PACTO DE INTEGRIDAD , DE BASES ADJUNTAS
+9. MONTOS Y DURACIÓN DEL CONTRATO
+SEGUN BASES ADJUNTAS
+10. RESERVA DE DERECHOS
+SEGUN BASES ADJUNTAS
+12. OTRAS CLÁUSULAS
+SEGUN BASES ADJUNTAS
+CAPÍTULO II: BASES TÉCNICAS
+SEGUN BASES ADJUNTAS
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

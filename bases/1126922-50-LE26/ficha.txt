@@ -12,13 +12,13 @@ Licitación ID: 1126922-50-LE26
 CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE
 Responsable de esta licitación:
 SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE
-Fecha de Cierre: 28-12-2026 15:01:00
+Fecha de Cierre: 04-01-2027 15:01:00
 Reclamos recibidos por incumplir plazo de pago:
 15
 Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
 Descargar ficha
 Faltan
-5
+11
 días para que cierre esta licitación.
 Descarga los datos de esta licitación en formato CSV .
 Más información .
@@ -166,9 +166,9 @@ Región de los Lagos
 Subir
 3. Etapas y plazos
 Fecha de cierre de recepción de la oferta:
-28-12-2026 15:01:00
+04-01-2027 15:01:00
 Fecha de Publicación:
-15-12-2026 17:59:40
+15-12-2026 17:59:00
 Fecha inicio de preguntas:
 15-12-2026 18:01:00
 Fecha final de preguntas:
@@ -176,11 +176,11 @@ Fecha final de preguntas:
 Fecha de publicación de respuestas:
 21-12-2026 18:00:00
 Fecha de acto de apertura técnica:
-28-12-2026 15:05:00
+04-01-2027 15:05:00
 Fecha de acto de apertura económica (referencial):
-28-12-2026 15:05:00
+04-01-2027 15:05:00
 Fecha de Adjudicación:
-12-01-2027 18:00:00
+18-01-2027 18:00:00
 Fecha de entrega en soporte fisico
 No hay información
 Fecha estimada de firma de contrato

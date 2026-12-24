@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-23T13:55:40.911629-03:00",
- "activas_revisadas": 3847,
+ "actualizado": "2026-12-24T13:54:25.116872-03:00",
+ "activas_revisadas": 3790,
  "resultados": [
   {
    "codigo": "4803-32-LE26",
@@ -327,7 +327,7 @@
    "region": "Región Metropolitana de Santiago",
    "monto": "No informado",
    "tipo": "LE",
-   "cierre": "04-01-2027 15:01",
+   "cierre": "05-01-2027 15:01",
    "preguntas": "17-12-2026 09:00",
    "publicacion": "14-12-2026 16:37",
    "nueva": false,
@@ -339,8 +339,8 @@
     "fechas": {
      "publicacion": "14-12-2026 16:37:00",
      "fin_preguntas": "17-12-2026 9:00:00",
-     "respuestas": "23-12-2026 20:00:00",
-     "cierre": "04-01-2027 15:01:00",
+     "respuestas": "28-12-2026 20:00:00",
+     "cierre": "05-01-2027 15:01:00",
      "adjudicacion": "19-02-2027 20:00:00"
     },
     "persona_natural": true,
@@ -394,139 +394,69 @@
    }
   },
   {
-   "codigo": "2902-21-LE26",
-   "nombre": "“SERVICIO DE AUDITORÍA FINANCIERA Y DE INVENTARIO DE BIENES MUEBLES DAEM MUNICIPALIDAD DE HUALAIHUÉ”.",
-   "nivel": "medio",
-   "descripcion": "Servicio de auditoría financiera y de inventario de bienes muebles, del Departamento de Educación de la Municipalidad de Hualaihué.",
-   "organismo": "I MUNICIPALIDAD DE HUALAIHUE",
-   "unidad": "DEPARTAMENTO EDUCACION",
-   "region": "Región de los Lagos",
-   "monto": "$30.000.000",
-   "tipo": "LE",
-   "cierre": "24-12-2026 11:30",
-   "preguntas": "19-12-2026 12:00",
-   "publicacion": "15-12-2026 18:29",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2902-21-LE26",
-   "ficha": {
-    "descripcion": "Servicio de auditoría financiera y de inventario de bienes muebles, del Departamento de Educación de la Municipalidad de Hualaihué.",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "15-12-2026 18:29:00",
-     "fin_preguntas": "19-12-2026 12:00:00",
-     "respuestas": "22-12-2026 9:30:00",
-     "cierre": "24-12-2026 11:30:00",
-     "adjudicacion": "07-01-2027 11:35:00"
-    },
-    "persona_natural": false,
-    "docs_persona_natural": [],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "Anexos Administrativos",
-     "Documentos Técnicos",
-     "Nomina de Personal",
-     "Documentos Económicos",
-     "Formato Oficial de Oferta Económica"
-    ],
-    "criterios": [
-     {
-      "nombre": "Experiencia",
-      "peso": "55%",
-      "detalle": "Evaluación según tabla de subcriterios punto 10.4 bases administrativas generales"
-     },
-     {
-      "nombre": "Precio",
-      "peso": "15%",
-      "detalle": "Evaluación según lo establecido en el punto 10.3 de las bases administrativas generales"
-     },
-     {
-      "nombre": "Cumplimiento de Requisitos Formales",
-      "peso": "5%",
-      "detalle": "Evaluación según lo establecido en el punto 10.1 de las bases administrativas generales"
-     },
-     {
-      "nombre": "Plazo de Ejecución",
-      "peso": "15%",
-      "detalle": "Evaluación según lo establecido en el punto 10.2 de las bases administrativas generales"
-     },
-     {
-      "nombre": "Accesibilidad",
-      "peso": "10%",
-      "detalle": "Evaluación según lo establecido en el punto 10.5 de las bases administrativas generales"
-     }
-    ],
-    "monto": "$30.000.000",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Municipalidad de Hualaihué Fecha de vencimiento: 18-11-2027 Monto: 5 % Descripción: Una vez adjudicada la propuesta y dentro del término de cinco días corridos contados desde la fecha de notificación de la adjudicación de la propuesta, y antes de formalizar el contrato, el adjudicatario deberá presentar garantía, por fiel cumplimiento del contrato, equivalente al 5% del monto neto contratado, con una vigencia igual al plazo del contrato más 60 días corridos. Será obligación del proveedor mantener vigentes estas garantías durante todo el p",
-    "contacto": "daemh@gmail.com",
-    "bases_boton": false
-   }
-  },
-  {
-   "codigo": "1126922-50-LE26",
-   "nombre": "CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE",
-   "nivel": "medio",
-   "descripcion": "Conforme a la Ley N°19.886 de Compras Públicas, el Decreto Nº661 que fija el reglamento y sus modificaciones, el Servicio Local de Educación Pública de Llanquihue llama a licitación pública a personas naturales o jurídicas, empresas y/o proveedores del rubro, o unión temporal de proveedores, para suscribir un contrato para ejecutar el “CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO, BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE”, a fin de satisfacer su demanda de una manera eficiente y eficaz.",
-   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
-   "unidad": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
-   "region": "Región de los Lagos",
+   "codigo": "3498-29-L126",
+   "nombre": "CONSULTORIA PLAN DE MOVILIDAD Y ESPACIO PUBLICO.",
+   "nivel": "alto",
+   "descripcion": "Definir los procedimientos necesarios para generar el sustento técnico requerido para el adecuado desarrollo de los planes PIMEP, lo que supone la definición de sus etapas y tareas.",
+   "organismo": "I MUNICIPALIDAD DE COBQUECURA",
+   "unidad": "SECPLAN",
+   "region": "Región del Ñuble",
    "monto": "No informado",
-   "tipo": "LE",
-   "cierre": "28-12-2026 15:01",
-   "preguntas": "18-12-2026 20:00",
-   "publicacion": "15-12-2026 17:59",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1126922-50-LE26",
+   "tipo": "L1",
+   "cierre": "11-01-2027 15:08",
+   "preguntas": "04-01-2027 15:08",
+   "publicacion": "24-12-2026 12:14",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3498-29-L126",
    "ficha": {
-    "descripcion": "Conforme a la Ley N°19.886 de Compras Públicas, el Decreto Nº661 que fija el reglamento y sus modificaciones, el Servicio Local de Educación Pública de Llanquihue llama a licitación pública a personas naturales o jurídicas, empresas y/o proveedores del rubro, o unión temporal de proveedores, para suscribir un contrato para ejecutar el “CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO, BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE”, a fin de satisfacer su demanda de una manera eficiente y eficaz.",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "descripcion": "Definir los procedimientos necesarios para generar el sustento técnico requerido para el adecuado desarrollo de los planes PIMEP, lo que supone la definición de sus etapas y tareas.",
+    "tipo": "Pública-Licitación Pública inferior a 100 UTM (L1)",
     "etapas": "Una Etapa",
     "fechas": {
-     "publicacion": "15-12-2026 17:59:40",
-     "fin_preguntas": "18-12-2026 20:00:00",
-     "respuestas": "21-12-2026 18:00:00",
-     "cierre": "28-12-2026 15:01:00",
-     "adjudicacion": "12-01-2027 18:00:00"
+     "publicacion": "24-12-2026 12:14:20",
+     "fin_preguntas": "04-01-2027 15:08:00",
+     "respuestas": "06-01-2027 15:08:00",
+     "cierre": "11-01-2027 15:08:00",
+     "adjudicacion": "15-01-2027 15:09:00"
     },
     "persona_natural": true,
-    "docs_persona_natural": [],
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
     "antecedentes": [
      "Documentos Administrativos",
-     "El oferente debe completar y adjuntar Anexo N°1-4 y N°8",
+     "DECRETO QUE APRUEBA BASES",
      "Documentos Técnicos",
-     "El oferente debe completar y adjuntar Anexos N°5 y 6.",
+     "FORMATOS",
      "Documentos Económicos",
-     "El oferente debe completar y adjuntar Anexo N°7"
+     "TERMINOS DE REFERENCIA"
     ],
     "criterios": [
      {
-      "nombre": "Oferta Económica",
-      "peso": "50%",
-      "detalle": "Se clasificarán la sumatoria de los precios netos ofrecidos por los oferentes de menor a mayor, obteniendo el puntaje 100 el precio más bajo y porcentualmente se disminuirá el puntaje en la misma proporción que el aumento del precio. La información para evaluar este criterio es obtenido desde el Anexo N°7 Oferta Económica. Para la evaluación económica se considerará el valor total consignado en el Anexo Oferta Económica y sin decimales, por lo tanto, si existiera alguna diferencia en los valores ofertados en algún otro documento como por ejemplo cotización, o lo ingresado en el comprobante de ingreso de oferta, se privilegiará el Anexo N°7 “Oferta económica”. OFERTA ECONÓMICA Puntaje precio "
+      "nombre": "CUMPLIMIENTO REQUISITOS FORMALES",
+      "peso": "3%",
+      "detalle": "REMITIR A BAE"
      },
      {
-      "nombre": "Plazo de entrega",
-      "peso": "30%",
-      "detalle": "Se considerará en factor de evaluación el plazo de entrega ofertado en el Anexo N°6 “Plazo de Entrega”. El plazo debe ser expresado en días corridos y serán contabilizados desde la total tramitación de la Resolución que aprueba el contrato. Plazo de entrega (Días corridos) Puntaje Menor a 25 Inadmisible 25 a 30 100 puntos 31 a 35 70 puntos 36 a 40 40 puntos Mayor a 40 Inadmisible PLAZO DE ENTREGA Puntaje plazo de entrega 0.30* Puntaje obtenido Nota: Para el plazo de entrega debe considerarse el servicio completo Nota 2: El plazo mínimo a ofertar es de 25 días corridos y el máximo es de 40 días corridos."
+      "nombre": "OFERTA ECONOMICA",
+      "peso": "35%",
+      "detalle": "REMITIR A BAE"
      },
      {
-      "nombre": "Experiencia del Oferente",
-      "peso": "10%",
-      "detalle": "El oferente deberá declarar en el Anexo N°5 si posee o no experiencia en convenios con instituciones públicas o privadas ejecutados durante los años 2024, 2025 y 2026, por montos iguales o superiores a $5.000.000.- (cinco millones de pesos), correspondientes a servicios de similares características a la materia del encargo. En caso de declarar experiencia, deberá completar todos los datos solicitados en la tabla del Anexo N° 5 (Nombre de la Institución, servicio realizado, ID orden de compra o factura, monto del contrato ($), nombre de contacto, fono o celular, correo de contacto, mes y año del servicio), respaldando cada convenio con al menos uno de los siguientes documentos: 1.- Orden de c"
+      "nombre": "EXPERIENCIA EQUIPO PROFESIONAL",
+      "peso": "25%",
+      "detalle": "REMITIR A BAE"
      },
      {
-      "nombre": "Programa de Integridad",
-      "peso": "5%",
-      "detalle": "Para la evaluación de este criterio, se verificará que el oferente cuente con un programa de integridad que sea conocido por su personal —o, en el caso de personas naturales sin trabajadores dependientes, que disponga de mecanismos concretos de aplicación y difusión hacia terceros o colaboradores—.Se entenderá por programas de integridad cualquier sistema de gestión que tenga como objetivo prevenir ─y si resulta necesario, identificar y sancionar─ las infracciones de leyes, regulaciones, códigos o procedimientos internos que tienen lugar en una organización, promoviendo una cultura de cumplimiento, lo cual deberá acreditarse en el Anexo N°8."
+      "nombre": "PROGRAMA INTEGRIDAD",
+      "peso": "2%",
+      "detalle": "REMITIR A BAE"
      },
      {
-      "nombre": "Cumplimiento Requisitos Formales",
-      "peso": "5%",
-      "detalle": "Cumplimiento requisitos formales Puntaje Entrega todos los antecedentes en el acto de apertura administrativas de la forma solicitada, punto 6.5.1 de las Bases. 100 Entrega algún antecedente posterior a la realización del Acto de Apertura Administrativo, punto 6.5.1 de las Bases. 50 No realiza entrega de documento(s) solicitados. 0 CUMPLIMIENTO DE REQUISITOS Puntaje cumplimiento= 0.05 * Puntaje obtenido Nota: En el caso que las evaluaciones presenten decimales a nivel de criterios, se aproximará hacia arriba al entero más inmediato desde las 5 décimas, ejemplo 9,5 se aproximará a 10. Si las evaluaciones presentan decimales inferiores a 5 décimas se aproximará hacia abajo al entero más inmedi"
+      "nombre": "EXPERINECIA CONSULTORA",
+      "peso": "35%",
+      "detalle": "REMITIR A BAE"
      }
     ],
     "monto": "No informado",
@@ -535,7 +465,7 @@
     "pago": "30 días contra la recepción conforme de la factura",
     "subcontratacion": "Se permite subcontratación",
     "garantias": "No hay información de Garantías",
-    "contacto": "eduardo.garcia@slepllanquihue.cl",
+    "contacto": "CARLOS.RODRIGUEZ@MUNICIPALIDADCOBQUECURA.CL",
     "bases_boton": false
    }
   },
@@ -724,7 +654,7 @@
     "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
     "etapas": "Una Etapa",
     "fechas": {
-     "publicacion": "21-12-2026 17:45:34",
+     "publicacion": "21-12-2026 17:45:00",
      "fin_preguntas": "24-12-2026 19:30:00",
      "respuestas": "25-12-2026 19:35:00",
      "cierre": "31-12-2026 11:00:00",
@@ -781,75 +711,238 @@
    }
   },
   {
-   "codigo": "5067-241-LP25",
-   "nombre": "CDP 87783 CC 31 Gestión y control de activos fijos",
+   "codigo": "1126922-50-LE26",
+   "nombre": "CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE",
    "nivel": "medio",
-   "descripcion": "La Universidad de Santiago de Chile requiere contratar un servicio integral de levantamiento, conciliación, valoración y etiquetado físico de activos fijos, de acuerdo con las Normas Internacionales de Información Financiera IFRS, particularmente NIC 16 activos tangibles y NIC 38 intangibles. El servicio deberá asegurar trazabilidad, seguridad y confiabilidad de la información contable, de manera que se refleje adecuadamente en los Estados Financieros de la Universidad.",
-   "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
-   "unidad": "Universidad de Santiago de Chile",
-   "region": "Región Metropolitana de Santiago",
-   "monto": "$220.000.000",
-   "tipo": "LP",
+   "descripcion": "Conforme a la Ley N°19.886 de Compras Públicas, el Decreto Nº661 que fija el reglamento y sus modificaciones, el Servicio Local de Educación Pública de Llanquihue llama a licitación pública a personas naturales o jurídicas, empresas y/o proveedores del rubro, o unión temporal de proveedores, para suscribir un contrato para ejecutar el “CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO, BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE”, a fin de satisfacer su demanda de una manera eficiente y eficaz.",
+   "organismo": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+   "unidad": "SERVICIO LOCAL DE EDUCACION PUBLICA DE LLANQUIHUE",
+   "region": "Región de los Lagos",
+   "monto": "No informado",
+   "tipo": "LE",
    "cierre": "04-01-2027 15:01",
-   "preguntas": "21-12-2026 15:00",
-   "publicacion": "15-12-2026 18:29",
+   "preguntas": "18-12-2026 20:00",
+   "publicacion": "15-12-2026 17:59",
    "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5067-241-LP25",
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1126922-50-LE26",
    "ficha": {
-    "descripcion": "La Universidad de Santiago de Chile requiere contratar un servicio integral de levantamiento, conciliación, valoración y etiquetado físico de activos fijos, de acuerdo con las Normas Internacionales de Información Financiera IFRS, particularmente NIC 16 activos tangibles y NIC 38 intangibles. El servicio deberá asegurar trazabilidad, seguridad y confiabilidad de la información contable, de manera que se refleje adecuadamente en los Estados Financieros de la Universidad.",
-    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "descripcion": "Conforme a la Ley N°19.886 de Compras Públicas, el Decreto Nº661 que fija el reglamento y sus modificaciones, el Servicio Local de Educación Pública de Llanquihue llama a licitación pública a personas naturales o jurídicas, empresas y/o proveedores del rubro, o unión temporal de proveedores, para suscribir un contrato para ejecutar el “CONTRATACIÓN DE SERVICIO DE LEVANTAMIENTO DE INVENTARIOS DE BIENES MUEBLES DE USO, BIENES MUEBLES FUNGIBLES Y ACTIVOS BIOLÓGICOS EN ESTABLECIMIENTOS EDUCACIONALES DEL SERVICIO DE EDUCACIÓN PÚBLICA DE LLANQUIHUE”, a fin de satisfacer su demanda de una manera eficiente y eficaz.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
     "etapas": "Una Etapa",
     "fechas": {
-     "publicacion": "15-12-2026 18:29:50",
-     "fin_preguntas": "21-12-2026 15:00:00",
-     "respuestas": "23-12-2026 18:00:00",
+     "publicacion": "15-12-2026 17:59:00",
+     "fin_preguntas": "18-12-2026 20:00:00",
+     "respuestas": "21-12-2026 18:00:00",
      "cierre": "04-01-2027 15:01:00",
-     "adjudicacion": "14-01-2027 18:00:00"
+     "adjudicacion": "18-01-2027 18:00:00"
     },
     "persona_natural": true,
     "docs_persona_natural": [],
     "antecedentes": [
      "Documentos Administrativos",
-     "según bases",
+     "El oferente debe completar y adjuntar Anexo N°1-4 y N°8",
      "Documentos Técnicos",
-     "según bases",
+     "El oferente debe completar y adjuntar Anexos N°5 y 6.",
      "Documentos Económicos",
-     "según bases"
+     "El oferente debe completar y adjuntar Anexo N°7"
     ],
     "criterios": [
      {
-      "nombre": "Calidad Técnica de los Bienes o Servicios",
-      "peso": "35%",
-      "detalle": "según bases"
+      "nombre": "Oferta Económica",
+      "peso": "50%",
+      "detalle": "Se clasificarán la sumatoria de los precios netos ofrecidos por los oferentes de menor a mayor, obteniendo el puntaje 100 el precio más bajo y porcentualmente se disminuirá el puntaje en la misma proporción que el aumento del precio. La información para evaluar este criterio es obtenido desde el Anexo N°7 Oferta Económica. Para la evaluación económica se considerará el valor total consignado en el Anexo Oferta Económica y sin decimales, por lo tanto, si existiera alguna diferencia en los valores ofertados en algún otro documento como por ejemplo cotización, o lo ingresado en el comprobante de ingreso de oferta, se privilegiará el Anexo N°7 “Oferta económica”. OFERTA ECONÓMICA Puntaje precio "
      },
      {
-      "nombre": "Cumplimiento de los requisitos",
+      "nombre": "Plazo de entrega",
+      "peso": "30%",
+      "detalle": "Se considerará en factor de evaluación el plazo de entrega ofertado en el Anexo N°6 “Plazo de Entrega”. El plazo debe ser expresado en días corridos y serán contabilizados desde la total tramitación de la Resolución que aprueba el contrato. Plazo de entrega (Días corridos) Puntaje Menor a 25 Inadmisible 25 a 30 100 puntos 31 a 35 70 puntos 36 a 40 40 puntos Mayor a 40 Inadmisible PLAZO DE ENTREGA Puntaje plazo de entrega 0.30* Puntaje obtenido Nota: Para el plazo de entrega debe considerarse el servicio completo Nota 2: El plazo mínimo a ofertar es de 25 días corridos y el máximo es de 40 días corridos."
+     },
+     {
+      "nombre": "Experiencia del Oferente",
+      "peso": "10%",
+      "detalle": "El oferente deberá declarar en el Anexo N°5 si posee o no experiencia en convenios con instituciones públicas o privadas ejecutados durante los años 2024, 2025 y 2026, por montos iguales o superiores a $5.000.000.- (cinco millones de pesos), correspondientes a servicios de similares características a la materia del encargo. En caso de declarar experiencia, deberá completar todos los datos solicitados en la tabla del Anexo N° 5 (Nombre de la Institución, servicio realizado, ID orden de compra o factura, monto del contrato ($), nombre de contacto, fono o celular, correo de contacto, mes y año del servicio), respaldando cada convenio con al menos uno de los siguientes documentos: 1.- Orden de c"
+     },
+     {
+      "nombre": "Programa de Integridad",
       "peso": "5%",
-      "detalle": "según bases"
+      "detalle": "Para la evaluación de este criterio, se verificará que el oferente cuente con un programa de integridad que sea conocido por su personal —o, en el caso de personas naturales sin trabajadores dependientes, que disponga de mecanismos concretos de aplicación y difusión hacia terceros o colaboradores—.Se entenderá por programas de integridad cualquier sistema de gestión que tenga como objetivo prevenir ─y si resulta necesario, identificar y sancionar─ las infracciones de leyes, regulaciones, códigos o procedimientos internos que tienen lugar en una organización, promoviendo una cultura de cumplimiento, lo cual deberá acreditarse en el Anexo N°8."
      },
      {
-      "nombre": "Experiencia de los Oferentes",
-      "peso": "20%",
-      "detalle": "según bases"
-     },
-     {
-      "nombre": "Precio",
-      "peso": "35%",
-      "detalle": "según bases"
-     },
-     {
-      "nombre": "Programa de integridad y cumplimiento",
+      "nombre": "Cumplimiento Requisitos Formales",
       "peso": "5%",
-      "detalle": "según bases"
+      "detalle": "Cumplimiento requisitos formales Puntaje Entrega todos los antecedentes en el acto de apertura administrativas de la forma solicitada, punto 6.5.1 de las Bases. 100 Entrega algún antecedente posterior a la realización del Acto de Apertura Administrativo, punto 6.5.1 de las Bases. 50 No realiza entrega de documento(s) solicitados. 0 CUMPLIMIENTO DE REQUISITOS Puntaje cumplimiento= 0.05 * Puntaje obtenido Nota: En el caso que las evaluaciones presenten decimales a nivel de criterios, se aproximará hacia arriba al entero más inmediato desde las 5 décimas, ejemplo 9,5 se aproximará a 10. Si las evaluaciones presentan decimales inferiores a 5 décimas se aproximará hacia abajo al entero más inmedi"
      }
     ],
-    "monto": "$220.000.000",
+    "monto": "No informado",
     "estimacion": "Presupuesto Disponible",
-    "duracion": "24 Meses",
+    "duracion": "",
     "pago": "30 días contra la recepción conforme de la factura",
     "subcontratacion": "Se permite subcontratación",
-    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Universidad de Santiago de Chile Fecha de vencimiento: 23-04-2029 Monto: 5 % Descripción: No hay información Glosa: Glosa: “Para garantizar el fiel y oportuno cumplimiento de la contratación del servicio integral de levantamiento, conciliación, valoración, etiquetado y software de gestión de activo fijo, destinado a la Dirección de Gestión Financiera de la Universidad de Santiago de Chile”, o similar, indicando el ID asignado a la licitación en el portal www.mercadopublico.cl. Forma y oportunidad de restitución: La garantía de fiel y opor",
-    "contacto": "ximena.acevedo@usach.cl",
+    "garantias": "No hay información de Garantías",
+    "contacto": "eduardo.garcia@slepllanquihue.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "1057417-281-LP26",
+   "nombre": "ESTUDIO HISTOPATOLOGICO IHQ HQ MARCADORES TUMORALES Y INF. DIAGNOSTICO",
+   "nivel": "medio",
+   "descripcion": "EL COMPLEJO ASISTENCIAL VICTOR RIOS RUIZ REQUIERE LA CONTRATACIÓN DE ESTUDIO HISTOPATOLOGICO (IHQ, HQ, MARCADORES TUMORALES Y INF. DIAGNOSTICO)",
+   "organismo": "COMPLEJO ASISTENCIAL DR.VICTOR RIOS RUIZ",
+   "unidad": "Bienes y Servicios",
+   "region": "Región del Biobío",
+   "monto": "No informado",
+   "tipo": "LP",
+   "cierre": "04-01-2027 15:30",
+   "preguntas": "27-12-2026 18:00",
+   "publicacion": "24-12-2026 09:58",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057417-281-LP26",
+   "ficha": {
+    "descripcion": "EL COMPLEJO ASISTENCIAL VICTOR RIOS RUIZ REQUIERE LA CONTRATACIÓN DE ESTUDIO HISTOPATOLOGICO (IHQ, HQ, MARCADORES TUMORALES Y INF. DIAGNOSTICO)",
+    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "24-12-2026 9:58:10",
+     "fin_preguntas": "27-12-2026 18:00:00",
+     "respuestas": "29-12-2026 18:00:00",
+     "cierre": "04-01-2027 15:30:00",
+     "adjudicacion": "03-02-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "- FORMULARIO 1",
+     "-Fotocopia Cédula de Identidad del Oferente / Representante Legal / Apoderado de UTP.",
+     "-Fotocopia del RUT de la Sociedad.",
+     "Escritura de la Sociedad + Modificaciones + Poderes Vigentes",
+     "-Documento Privado de Unión Temporal de Proveedores.",
+     "Documentos Técnicos",
+     "-Resolución de autorización sanitaria de funcionamiento",
+     "-Certificado de inscripción en la Superintendencia de la Salud del personal médico.",
+     "- FORMULARIO 2",
+     "FORMULARIO 3",
+     "FORMULARIO 4"
+    ],
+    "criterios": [
+     {
+      "nombre": "CRITERIOS DE INCLUSIÓN Y PROGRAMA DE INTEGRIDAD",
+      "peso": "2%",
+      "detalle": "VER ANEXOS"
+     },
+     {
+      "nombre": "CUMPLIMIENTO REQUISITOS FORMALES",
+      "peso": "3%",
+      "detalle": "VER ANEXOS"
+     },
+     {
+      "nombre": "CALIDAD TECNICA",
+      "peso": "55%",
+      "detalle": "VER ANEXOS"
+     },
+     {
+      "nombre": "PRECIO",
+      "peso": "40%",
+      "detalle": "VER ANEXOS"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "12 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Complejo Asistencial Dr. Víctor Ríos Ruíz, Los Ángeles. RUT 61.607.301-K. Fecha de vencimiento: 24-10-2028 Monto: 5 % Descripción: Una vez adjudicado el proceso licitatorio, la Unidad de Gestión de Contratos y Multas tomará contacto con el adjudicatario para solicitar el documento de garantía indicando las características del documento de garantía, el monto y la vigencia solicitada. La garantía deberá ser entregada en un sobre cerrado identificando el número y descripción de la Licitación, con un mensaje de “NO ABRIR: GARANTÍA DE FIEL CUM",
+    "contacto": "rodolfo.gonzalez@ssbiobio.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "730566-36-LE26",
+   "nombre": "SERVICIO DE CONSULTORÍA EN PROC. SELECCIÓN-LE-RMA",
+   "nivel": "medio",
+   "descripcion": "Ejecutar técnicamente las etapas del proceso de concurso, definidas en las presentes bases “Admisibilidad”, “Evaluación de Estudios y Cursos de Formación EducacionalEspecialización y Capacitación”, “Evaluación de Experiencia Laboral”, “Presentación etapa de Evaluación de Conocimientos”, “Evaluación de Aptitudes Específicas para el Desempeño de la Función -Evaluación Psicolaboral-, entre otras, entendiendo la diversidad de las postulaciones y las exigencias del cargo, requisitos y las competencias técnicas y conductuales, en los plazos debidamente estipulados.",
+   "organismo": "SUBSECRETARIA DE EVALUACION SOCIAL",
+   "unidad": "Subsecretaría de Evaluación Social",
+   "region": "Región Metropolitana de Santiago",
+   "monto": "$40.000.000",
+   "tipo": "LE",
+   "cierre": "04-01-2027 15:30",
+   "preguntas": "28-12-2026 15:00",
+   "publicacion": "23-12-2026 15:29",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=730566-36-LE26",
+   "ficha": {
+    "descripcion": "Ejecutar técnicamente las etapas del proceso de concurso, definidas en las presentes bases “Admisibilidad”, “Evaluación de Estudios y Cursos de Formación EducacionalEspecialización y Capacitación”, “Evaluación de Experiencia Laboral”, “Presentación etapa de Evaluación de Conocimientos”, “Evaluación de Aptitudes Específicas para el Desempeño de la Función -Evaluación Psicolaboral-, entre otras, entendiendo la diversidad de las postulaciones y las exigencias del cargo, requisitos y las competencias técnicas y conductuales, en los plazos debidamente estipulados.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "23-12-2026 15:29:21",
+     "fin_preguntas": "28-12-2026 15:00:00",
+     "respuestas": "29-12-2026 20:30:00",
+     "cierre": "04-01-2027 15:30:00",
+     "adjudicacion": "03-02-2027 20:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Según bases adjuntas",
+     "Documentos Técnicos",
+     "Según bases adjuntas",
+     "Documentos Económicos",
+     "Según bases adjuntas"
+    ],
+    "criterios": [
+     {
+      "nombre": "ECONÓMICO: PRECIO",
+      "peso": "28%",
+      "detalle": "SEGUN BASES ADJUNTAS"
+     },
+     {
+      "nombre": "TÉCNICO: EXPERIENCIA DEL OFERENTE",
+      "peso": "35%",
+      "detalle": "SEGUN BASES ADJUNTAS"
+     },
+     {
+      "nombre": "TÉCNICO: EXPERIENCIA DEL EQUIPO DE TRABAJO",
+      "peso": "25%",
+      "detalle": "SEGUN BASES ADJUNTAS"
+     },
+     {
+      "nombre": "ADMINISTRATIVO: COMPRAS INCLUSIVAS",
+      "peso": "5%",
+      "detalle": "SEGUN BASES ADJUNTAS"
+     },
+     {
+      "nombre": "ADMINISTRATIVO: PROGRAMA DE INTEGRIDAD",
+      "peso": "1%",
+      "detalle": "SEGUN BASES ADJUNTAS"
+     },
+     {
+      "nombre": "ADMINISTRATIVO: CUMPLIMIENTO DE REQUISITOS FORMALE",
+      "peso": "5%",
+      "detalle": "SEGUN BASES ADJUNTAS"
+     },
+     {
+      "nombre": "ADMINISTRATIVO: SUSTENTABILIDAD",
+      "peso": "1%",
+      "detalle": "SEGUN BASES ADJUNTAS"
+     }
+    ],
+    "monto": "$40.000.000",
+    "estimacion": "Precio Referencial",
+    "duracion": "24 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "No permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "dipresrecepcion@custodium.com",
     "bases_boton": false
    }
   },
@@ -1017,6 +1110,79 @@
    }
   },
   {
+   "codigo": "5067-241-LP25",
+   "nombre": "CDP 87783 CC 31 Gestión y control de activos fijos",
+   "nivel": "medio",
+   "descripcion": "La Universidad de Santiago de Chile requiere contratar un servicio integral de levantamiento, conciliación, valoración y etiquetado físico de activos fijos, de acuerdo con las Normas Internacionales de Información Financiera IFRS, particularmente NIC 16 activos tangibles y NIC 38 intangibles. El servicio deberá asegurar trazabilidad, seguridad y confiabilidad de la información contable, de manera que se refleje adecuadamente en los Estados Financieros de la Universidad.",
+   "organismo": "UNIVERSIDAD DE SANTIAGO DE CHILE",
+   "unidad": "Universidad de Santiago de Chile",
+   "region": "Región Metropolitana de Santiago",
+   "monto": "$220.000.000",
+   "tipo": "LP",
+   "cierre": "06-01-2027 15:01",
+   "preguntas": "21-12-2026 15:00",
+   "publicacion": "15-12-2026 18:29",
+   "nueva": false,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5067-241-LP25",
+   "ficha": {
+    "descripcion": "La Universidad de Santiago de Chile requiere contratar un servicio integral de levantamiento, conciliación, valoración y etiquetado físico de activos fijos, de acuerdo con las Normas Internacionales de Información Financiera IFRS, particularmente NIC 16 activos tangibles y NIC 38 intangibles. El servicio deberá asegurar trazabilidad, seguridad y confiabilidad de la información contable, de manera que se refleje adecuadamente en los Estados Financieros de la Universidad.",
+    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "15-12-2026 18:29:00",
+     "fin_preguntas": "21-12-2026 15:00:00",
+     "respuestas": "28-12-2026 18:00:00",
+     "cierre": "06-01-2027 15:01:00",
+     "adjudicacion": "28-01-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "según bases",
+     "Documentos Técnicos",
+     "según bases",
+     "Documentos Económicos",
+     "según bases"
+    ],
+    "criterios": [
+     {
+      "nombre": "Calidad Técnica de los Bienes o Servicios",
+      "peso": "35%",
+      "detalle": "según bases"
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "según bases"
+     },
+     {
+      "nombre": "Experiencia de los Oferentes",
+      "peso": "20%",
+      "detalle": "según bases"
+     },
+     {
+      "nombre": "Precio",
+      "peso": "35%",
+      "detalle": "según bases"
+     },
+     {
+      "nombre": "Programa de integridad y cumplimiento",
+      "peso": "5%",
+      "detalle": "según bases"
+     }
+    ],
+    "monto": "$220.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "24 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Universidad de Santiago de Chile Fecha de vencimiento: 23-04-2029 Monto: 5 % Descripción: No hay información Glosa: Glosa: “Para garantizar el fiel y oportuno cumplimiento de la contratación del servicio integral de levantamiento, conciliación, valoración, etiquetado y software de gestión de activo fijo, destinado a la Dirección de Gestión Financiera de la Universidad de Santiago de Chile”, o similar, indicando el ID asignado a la licitación en el portal www.mercadopublico.cl. Forma y oportunidad de restitución: La garantía de fiel y opor",
+    "contacto": "ximena.acevedo@usach.cl",
+    "bases_boton": false
+   }
+  },
+  {
    "codigo": "3791-111-LE26",
    "nombre": "Asesoría a la Inspección Proyecto Gimnasio Gala",
    "nivel": "medio",
@@ -1029,7 +1195,7 @@
    "cierre": "06-01-2027 15:30",
    "preguntas": "26-12-2026 14:00",
    "publicacion": "22-12-2026 17:41",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3791-111-LE26",
    "ficha": {
     "descripcion": "Licitación Pública para la contratación del Servicio Profesional de Asesoría a la Inspección Técnica de Obras del Proyecto Reposición de Gimnasio de Puerto Gala, Comuna de Cisnes, Código BIP 40010857",
@@ -1106,7 +1272,7 @@
    "cierre": "08-01-2027 12:00",
    "preguntas": "30-12-2026 15:00",
    "publicacion": "23-12-2026 13:53",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1213301-21-LE26",
    "ficha": {
     "descripcion": "La Ilustre Municipalidad de Quillón requiere contratar el “Servicio de Consultoría para la Confección del Plan de Desarrollo Turístico”, cuyo objetivo es disponer de un instrumento de planificación estratégica que oriente el desarrollo turístico sustentable de la comuna, considerando sus características territoriales, patrimonio natural y cultural, oferta turística y potencialidades de desarrollo. El servicio deberá contemplar un diagnóstico de la situación turística comunal, instancias de participación de actores públicos, privados y comunitarios, y la definición de objetivos, lineamientos estratégicos y un plan de acción con iniciativas priorizadas, plazos, responsables e indicadores de seguimiento, en concordancia con los instrumentos de planificación comunal vigentes. La consultoría deberá ejecutarse conforme a los alcances, metodología, productos, plazos y demás condiciones establecidas en las Bases Técnicas de la presente licitación. Las propuestas deben contener la totalidad del requerimiento solicitado en las Bases Técnicas señaladas, de lo contrario será declarada Fuera de Bases.",
@@ -1176,6 +1342,160 @@
     "subcontratacion": "No permite subcontratación",
     "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: I.Municipalidad de Quillón Fecha de vencimiento: 23-10-2027 Monto: 5 % Descripción: No hay información Glosa: “Para garantizar el Fiel cumplimiento de contrato del Servicio de consultoría para la confección del Plan de Desarrollo Turístico Comunal (PLADETUR) 2027 – 2032” Forma y oportunidad de restitución: La garantía de fiel y oportuno cumplimiento de contrato se devolverá al adjudicatario a su solicitud por escrito, a través de oficina de partes de la municipalidad, previa presentación de informe favorable por parte de la ITS. Finalment",
     "contacto": "finanzas@quillon.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "593951-64-LE26",
+   "nombre": "SERVICIOS DE ASESORÍA EN COMPLIANCE INSTITUCIONAL",
+   "nivel": "medio",
+   "descripcion": "Fundación Integra, requiere actualizar, diseñar e implementar un sistema de cumplimiento normativo, para asegurar que Fundación Integra, actúe de acuerdo con las leyes, normativas internas y principios éticos aplicables a su actividad, para identificar los riesgos legales y operativos a los que se enfrenta en su actividad de conforme a lo señalado en sus Bases Admin. Generales, Técnicas y Anexos",
+   "organismo": "FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ",
+   "unidad": "Departamento de Abastecimiento de Fundación Integra",
+   "region": "Región Metropolitana de Santiago",
+   "monto": "No informado",
+   "tipo": "LE",
+   "cierre": "12-01-2027 15:00",
+   "preguntas": "04-01-2027 10:00",
+   "publicacion": "24-12-2026 13:08",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=593951-64-LE26",
+   "ficha": {
+    "descripcion": "Fundación Integra, requiere actualizar, diseñar e implementar un sistema de cumplimiento normativo, para asegurar que Fundación Integra, actúe de acuerdo con las leyes, normativas internas y principios éticos aplicables a su actividad, para identificar los riesgos legales y operativos a los que se enfrenta en su actividad de conforme a lo señalado en sus Bases Admin. Generales, Técnicas y Anexos",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "24-12-2026 13:08:13",
+     "fin_preguntas": "04-01-2027 10:00:00",
+     "respuestas": "07-01-2027 18:00:00",
+     "cierre": "12-01-2027 15:00:00",
+     "adjudicacion": "01-02-2027 20:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Anexos Administrativos",
+     "Anexos Editables Administrativos",
+     "Anexos Editables Técnicos y Económicos",
+     "Documentos Técnicos",
+     "Anexos Técnicos",
+     "Documentos Económicos",
+     "Anexo Económico"
+    ],
+    "criterios": [
+     {
+      "nombre": "EXPERIENCIA DEL OFERENTE",
+      "peso": "20%",
+      "detalle": "SEGUN NUMERAL 5.2 LETRA b).1 DE BASES ADMINISTRATIVAS ESPECIALES"
+     },
+     {
+      "nombre": "Oferta económica",
+      "peso": "50%",
+      "detalle": "SEGUN NUMERAL 5.2 LETRA a) DE BASES ADMINISTRATIVAS ESPECIALES"
+     },
+     {
+      "nombre": "Cumplimiento de requisitos formales de presentació",
+      "peso": "3%",
+      "detalle": "SEGUN NUMERAL 5.2 letra c).1 DE BASES ADMINISTRATIVAS ESPECIALES"
+     },
+     {
+      "nombre": "Cumplimiento Programa de Integridad",
+      "peso": "2%",
+      "detalle": "SEGUN NUMERAL 5.2 LETRA c).2 DE BASES ADMINISTRATIVAS ESPECIALES"
+     },
+     {
+      "nombre": "Comportamiento Contractual",
+      "peso": "5%",
+      "detalle": "SEGUN NUMERAL 5.2 LETRA b).3 BASES ADMINISTRATIVAS ESPECIALES"
+     },
+     {
+      "nombre": "Experiencia del Equipo Consultor",
+      "peso": "20%",
+      "detalle": "SEGUN NUMERAL 5.2 LETRA b).2 DE BASES ADMINSTRATIVAS ESPECIALES"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "8 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "No permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "czuniga@integra.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "1398-143-LE26",
+   "nombre": "ASESORÍA FISCALIZACIÓN ASEGURAMIENTO CALIDAD H. PICHIDEGUA",
+   "nivel": "medio",
+   "descripcion": "SE REQUIERE LA ASESORÍA PARA LA FISCALIZACIÓN DE OBRA DE SALUD, ASEGURAIENTO CALIDAD, CONSERVACIÓN INFRAESTRUCTURA H. DE PICHIDEGUA. SE ADJUNTAN ANTECEDENTES TÉCNICOS Y ADMINISTRATIVOS",
+   "organismo": "SERVICIO DE SALUD LIBERTADOR BDO OHIGGINS",
+   "unidad": "Servicio de Salud Ohiggins",
+   "region": "Región del Libertador General Bernardo O´Higgins",
+   "monto": "No informado",
+   "tipo": "LE",
+   "cierre": "13-01-2027 15:00",
+   "preguntas": "02-01-2027 18:00",
+   "publicacion": "23-12-2026 16:56",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1398-143-LE26",
+   "ficha": {
+    "descripcion": "SE REQUIERE LA ASESORÍA PARA LA FISCALIZACIÓN DE OBRA DE SALUD, ASEGURAIENTO CALIDAD, CONSERVACIÓN INFRAESTRUCTURA H. DE PICHIDEGUA. SE ADJUNTAN ANTECEDENTES TÉCNICOS Y ADMINISTRATIVOS",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "23-12-2026 16:56:20",
+     "fin_preguntas": "02-01-2027 18:00:00",
+     "respuestas": "08-01-2027 18:00:00",
+     "cierre": "13-01-2027 15:00:00",
+     "adjudicacion": "15-03-2027 19:55:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "SEGÚN BAE",
+     "Documentos Técnicos",
+     "SEGÚN BAE",
+     "Documentos Económicos",
+     "SEGÚN BAE"
+    ],
+    "criterios": [
+     {
+      "nombre": "PROGRAMA DE INTEGRIDAD",
+      "peso": "1%",
+      "detalle": "PUNTO 6.5 BAE"
+     },
+     {
+      "nombre": "EVALUACIÓN ECONOMICA",
+      "peso": "50%",
+      "detalle": "PUNTO 6.5 BAE"
+     },
+     {
+      "nombre": "EVALAUCIÓN ADMINISTRATIVA",
+      "peso": "4%",
+      "detalle": "PUNTO 6.5 BAE"
+     },
+     {
+      "nombre": "EVALUACIÓN TÉCNICA",
+      "peso": "45%",
+      "detalle": "PUNTO 6.5 BAE"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "10 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: SERVICIO DE SALUD OHIGGINS Fecha de vencimiento: 30-03-2028 Monto: 5 % Descripción: SEGÚN PUNTO N° 9 DE LAS BAE Glosa: FIEL CUMPLIMIENTO DE CONTRATO \"ASESOR FISCALIZADOR DE OBRA DE SALUD, EN LA ESPECIALIDAD PROGRAMA DE ADEGURAMIENTO DE CALIDAD DE OBRA CONSERVACIÓN DE LA INFRASTUCTURA HOSPITAL DE PICHIDEGUA ID N° 1398-143-LE26 Forma y oportunidad de restitución: LA GARANTÍA SERÁ LIBERADA UNA VEZ TERMINADA LA ASESORÍA",
+    "contacto": "proveedores@saludohiggins.cl",
     "bases_boton": false
    }
   },
@@ -1284,7 +1604,7 @@
    "cierre": "21-01-2027 12:00",
    "preguntas": "04-01-2027 10:00",
    "publicacion": "22-12-2026 18:54",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1941-3-LE26",
    "ficha": {
     "descripcion": "Contratar un servicio de consultoría para la elaboración del estudio integral de la cadena de valor del sector construcción e infraestructura pública y privada en Magallanes: capacidades actuales, brechas críticas y demanda proyectada, y formular lineamientos de acción para el fortalecimiento del sector en un horizonte de diez años.",

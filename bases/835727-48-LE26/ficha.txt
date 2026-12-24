@@ -14,11 +14,11 @@ Responsable de esta licitación:
 I. Municipalidad de General Lagos
 Fecha de Cierre: 31-12-2026 11:00:00
 Reclamos recibidos por incumplir plazo de pago:
-1
+2
 Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
 Descargar ficha
 Faltan
-8
+7
 días para que cierre esta licitación.
 Descarga los datos de esta licitación en formato CSV .
 Más información .
@@ -84,7 +84,7 @@ Subir
 Fecha de cierre de recepción de la oferta:
 31-12-2026 11:00:00
 Fecha de Publicación:
-21-12-2026 17:45:34
+21-12-2026 17:45:00
 Fecha inicio de preguntas:
 21-12-2026 21:00:00
 Fecha final de preguntas:

@@ -12,7 +12,7 @@ Licitación ID: 2342-53-LE26
 CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO
 Responsable de esta licitación:
 I MUNICIPALIDAD DE SAN BERNARDO
-Fecha de Cierre: 04-01-2027 15:01:00
+Fecha de Cierre: 05-01-2027 15:01:00
 Reclamos recibidos por incumplir plazo de pago:
 91
 Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
@@ -82,7 +82,7 @@ Región Metropolitana de Santiago
 Subir
 3. Etapas y plazos
 Fecha de cierre de recepción de la oferta:
-04-01-2027 15:01:00
+05-01-2027 15:01:00
 Fecha de Publicación:
 14-12-2026 16:37:00
 Fecha inicio de preguntas:
@@ -90,11 +90,11 @@ Fecha inicio de preguntas:
 Fecha final de preguntas:
 17-12-2026 9:00:00
 Fecha de publicación de respuestas:
-23-12-2026 20:00:00
+28-12-2026 20:00:00
 Fecha de acto de apertura técnica:
-04-01-2027 15:30:00
+05-01-2027 15:30:00
 Fecha de acto de apertura económica (referencial):
-04-01-2027 15:30:00
+05-01-2027 15:30:00
 Fecha de Adjudicación:
 19-02-2027 20:00:00
 Fecha de entrega en soporte fisico

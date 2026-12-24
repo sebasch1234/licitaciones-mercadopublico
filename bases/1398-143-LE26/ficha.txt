@@ -1,0 +1,248 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1398-143-LE26
+ASESORÍA FISCALIZACIÓN ASEGURAMIENTO CALIDAD H. PICHIDEGUA
+Responsable de esta licitación:
+SERVICIO DE SALUD LIBERTADOR BDO OHIGGINS
+Fecha de Cierre: 13-01-2027 15:00:00
+Reclamos recibidos por incumplir plazo de pago:
+23
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+20
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Profesionales
+1
+Unidad
+Cod:
+80111715
+ASESORÍA FISCALIZADOR DE OBRAS DE SALUD ESPECIALIDAD PROGRAMA DE ASEGURAMIENTO DE LA CALIDAD CONSERVACIÓN INFRAESTRUCTURA HOSPITAL DE PICHIDEGUA
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+ASESORÍA FISCALIZACIÓN ASEGURAMIENTO CALIDAD H. PICHIDEGUA
+Estado:
+Publicada
+Descripción:
+SE REQUIERE LA ASESORÍA PARA LA FISCALIZACIÓN DE OBRA DE SALUD, ASEGURAIENTO CALIDAD, CONSERVACIÓN INFRAESTRUCTURA H. DE PICHIDEGUA. SE ADJUNTAN ANTECEDENTES TÉCNICOS Y ADMINISTRATIVOS
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+SERVICIO DE SALUD LIBERTADOR BDO OHIGGINS
+Unidad de compra:
+Servicio de Salud Ohiggins
+R.U.T.:
+61.606.800-8
+Dirección:
+Alameda N° 609 Rancagua
+Comuna:
+Rancagua
+Región en que se genera la licitación:
+Región del Libertador General Bernardo O´Higgins
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+13-01-2027 15:00:00
+Fecha de Publicación:
+23-12-2026 16:56:20
+Fecha inicio de preguntas:
+23-12-2026 20:12:00
+Fecha final de preguntas:
+02-01-2027 18:00:00
+Fecha de publicación de respuestas:
+08-01-2027 18:00:00
+Fecha de acto de apertura técnica:
+13-01-2027 15:01:00
+Fecha de acto de apertura económica (referencial):
+13-01-2027 15:01:00
+Fecha de Adjudicación:
+15-03-2027 19:55:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+SEGÚN BAE
+Documentos Técnicos
+1.-
+SEGÚN BAE
+Documentos Económicos
+1.-
+SEGÚN BAE
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+PROGRAMA DE INTEGRIDAD
+PUNTO 6.5 BAE
+1%
+2
+EVALUACIÓN ECONOMICA
+PUNTO 6.5 BAE
+50%
+3
+EVALAUCIÓN ADMINISTRATIVA
+PUNTO 6.5 BAE
+4%
+4
+EVALUACIÓN TÉCNICA
+PUNTO 6.5 BAE
+45%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+No hay información
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+10 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica, Cheque
+Nombre de responsable de pago:
+SERVICIO DE SALUD OHIGGINS
+e-mail de responsable de pago:
+proveedores@saludohiggins.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+SERVICIO DE SALUD OHIGGINS
+Fecha de vencimiento:
+30-03-2028
+Monto:
+5
+%
+Descripción:
+SEGÚN PUNTO N° 9 DE LAS BAE
+Glosa:
+FIEL CUMPLIMIENTO DE CONTRATO "ASESOR FISCALIZADOR DE OBRA DE SALUD, EN LA ESPECIALIDAD PROGRAMA DE ADEGURAMIENTO DE CALIDAD DE OBRA CONSERVACIÓN DE LA INFRASTUCTURA HOSPITAL DE PICHIDEGUA ID N° 1398-143-LE26
+Forma y oportunidad de restitución:
+LA GARANTÍA SERÁ LIBERADA UNA VEZ TERMINADA LA ASESORÍA
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Resolución de Empates
+SEGÚN BAE QUE REGULAN EL PROCESO
+Presentación de antecedentes omitidos por los oferentes
+SEGÚN BAE QUE REGULAN EL PROCESO
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x
