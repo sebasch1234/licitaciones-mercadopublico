@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-24T13:54:25.116872-03:00",
- "activas_revisadas": 3790,
+ "actualizado": "2026-12-25T13:55:50.739655-03:00",
+ "activas_revisadas": 3785,
  "resultados": [
   {
    "codigo": "4803-32-LE26",
@@ -406,7 +406,7 @@
    "cierre": "11-01-2027 15:08",
    "preguntas": "04-01-2027 15:08",
    "publicacion": "24-12-2026 12:14",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3498-29-L126",
    "ficha": {
     "descripcion": "Definir los procedimientos necesarios para generar el sustento técnico requerido para el adecuado desarrollo de los planes PIMEP, lo que supone la definición de sus etapas y tareas.",
@@ -796,7 +796,7 @@
    "cierre": "04-01-2027 15:30",
    "preguntas": "27-12-2026 18:00",
    "publicacion": "24-12-2026 09:58",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057417-281-LP26",
    "ficha": {
     "descripcion": "EL COMPLEJO ASISTENCIAL VICTOR RIOS RUIZ REQUIERE LA CONTRATACIÓN DE ESTUDIO HISTOPATOLOGICO (IHQ, HQ, MARCADORES TUMORALES Y INF. DIAGNOSTICO)",
@@ -873,7 +873,7 @@
    "cierre": "04-01-2027 15:30",
    "preguntas": "28-12-2026 15:00",
    "publicacion": "23-12-2026 15:29",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=730566-36-LE26",
    "ficha": {
     "descripcion": "Ejecutar técnicamente las etapas del proceso de concurso, definidas en las presentes bases “Admisibilidad”, “Evaluación de Estudios y Cursos de Formación EducacionalEspecialización y Capacitación”, “Evaluación de Experiencia Laboral”, “Presentación etapa de Evaluación de Conocimientos”, “Evaluación de Aptitudes Específicas para el Desempeño de la Función -Evaluación Psicolaboral-, entre otras, entendiendo la diversidad de las postulaciones y las exigencias del cargo, requisitos y las competencias técnicas y conductuales, en los plazos debidamente estipulados.",
@@ -1358,7 +1358,7 @@
    "cierre": "12-01-2027 15:00",
    "preguntas": "04-01-2027 10:00",
    "publicacion": "24-12-2026 13:08",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=593951-64-LE26",
    "ficha": {
     "descripcion": "Fundación Integra, requiere actualizar, diseñar e implementar un sistema de cumplimiento normativo, para asegurar que Fundación Integra, actúe de acuerdo con las leyes, normativas internas y principios éticos aplicables a su actividad, para identificar los riesgos legales y operativos a los que se enfrenta en su actividad de conforme a lo señalado en sus Bases Admin. Generales, Técnicas y Anexos",
@@ -1441,7 +1441,7 @@
    "cierre": "13-01-2027 15:00",
    "preguntas": "02-01-2027 18:00",
    "publicacion": "23-12-2026 16:56",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1398-143-LE26",
    "ficha": {
     "descripcion": "SE REQUIERE LA ASESORÍA PARA LA FISCALIZACIÓN DE OBRA DE SALUD, ASEGURAIENTO CALIDAD, CONSERVACIÓN INFRAESTRUCTURA H. DE PICHIDEGUA. SE ADJUNTAN ANTECEDENTES TÉCNICOS Y ADMINISTRATIVOS",
@@ -1496,6 +1496,83 @@
     "subcontratacion": "Se permite subcontratación",
     "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: SERVICIO DE SALUD OHIGGINS Fecha de vencimiento: 30-03-2028 Monto: 5 % Descripción: SEGÚN PUNTO N° 9 DE LAS BAE Glosa: FIEL CUMPLIMIENTO DE CONTRATO \"ASESOR FISCALIZADOR DE OBRA DE SALUD, EN LA ESPECIALIDAD PROGRAMA DE ADEGURAMIENTO DE CALIDAD DE OBRA CONSERVACIÓN DE LA INFRASTUCTURA HOSPITAL DE PICHIDEGUA ID N° 1398-143-LE26 Forma y oportunidad de restitución: LA GARANTÍA SERÁ LIBERADA UNA VEZ TERMINADA LA ASESORÍA",
     "contacto": "proveedores@saludohiggins.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "751-17-LP26",
+   "nombre": "SERVICIOS PROFESIONALES CONSULTORÍA",
+   "nivel": "medio",
+   "descripcion": "El Gobierno Regional de Atacama llama a licitación pública para la contratación de servicios profesionales consultoría para el desarrollo del expediente y de postulación para territorios de Atacama SIPANM FAO, de acuerdo con lo señalado en las especificaciones contenidas en las bases técnicas de la\r\npresente licitación pública.",
+   "organismo": "GOBIERNO REGIONAL DE ATACAMA",
+   "unidad": "Gobierno Regional de Atacama",
+   "region": "Región de Atacama",
+   "monto": "No informado",
+   "tipo": "LP",
+   "cierre": "13-01-2027 15:30",
+   "preguntas": "04-01-2027 23:59",
+   "publicacion": "24-12-2026 14:01",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=751-17-LP26",
+   "ficha": {
+    "descripcion": "El Gobierno Regional de Atacama llama a licitación pública para la contratación de servicios profesionales consultoría para el desarrollo del expediente y de postulación para territorios de Atacama SIPANM FAO, de acuerdo con lo señalado en las especificaciones contenidas en las bases técnicas de la presente licitación pública.",
+    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "24-12-2026 14:01:07",
+     "fin_preguntas": "04-01-2027 23:59:00",
+     "respuestas": "08-01-2027 23:59:00",
+     "cierre": "13-01-2027 15:30:00",
+     "adjudicacion": "25-01-2027 18:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Los oferentes deberán presentar los siguientes antecedentes en la carpeta anexos administrativos del portal www.mercadopublico.cl:",
+     "• Declaración jurada de requisitos para ofertar generada completamente por el sistema. Para efectos de acreditar que no se encuentran afectos a las inhabilidades señaladas en las bases y en la normativa de compras públicas, los proponentes deberán presentar una declaración jurada simple de requisitos para ofertar generada completamente en el Sistema de Información del portal.",
+     "• Anexo N°1: Identificación del oferente.",
+     "• Anexo N°2: Declaración jurada simple para ofertar (UTP). Cada uno de los integrantes de la UTP deberá presentar este anexo firmado por la persona natural o representante legal de la persona jurídica según corresponda, con salvedad del miembro de la UTP que presente la oferta, el cual deberá presentar la declaración generada completamente en el Sistema de Información del portal.",
+     "• Anexo N°4. Cumplimiento Programa de integridad. El programa de integridad de una empresa u organización se entiende como un conjunto de instrumentos o herramientas que fomentan entre sus integrantes un comportamiento apegado a determinados valores que contribuyan a instalar estándares de integridad, fortaleciendo una conciencia ética que permita combatir la corrupción.",
+     "Documentos Técnicos",
+     "La oferta técnica deberá contener una descripción detallada de los servicios ofertados, ajustándose - en todo caso - a lo establecido en las presentes bases de licitación y a las especificaciones técnicas requeridas.",
+     "Por el solo hecho de presentar ofertas, se da por entendido que los proponentes han estudiado personalmente todos los antecedentes de la licitación.",
+     "Los oferentes deberán presentar los siguientes antecedentes en la carpeta anexos técnicos del portal, utilizando para ello los formularios anexos a las presentes bases o los formatos propios en los casos en que proceda:",
+     "Anexo N°7: Oferta técnica. (Especificaciones técnicas). Incluye el plan de trabajo preliminar y el programa (carta Gantt) de ejecución de las actividades. La no presentación de este anexo o su presentación sin la forma requerida acarrea la inadmisibilidad de la oferta en la etapa indicada en el presente documento. Se entenderá presentado sin la forma requerida el Anexo N°7 que no incluya Plan de Trabajo Preliminar y Carta Gantt que abarquen todas las actividades de las bases técnicas.",
+     "Anexo N°8: Experiencia del oferente. El oferente deberá presentar en su oferta la nómina de los mandantes con los que tenga o haya tenido contratos en el mismo rubro del servicio requerido en la presente licitación, prestados en los últimos 5 años, tanto en el sector público como privado, indicando el nombre y los datos de contacto de cada mandante. El listado declarado deberá acompañarse con certificados de clientes con firma y timbre de quien suscribe, o con documentos que den cuenta de la efectividad de los trabajos realizados y/o su término conforme, otorgados por el mandante respectivo (por ejemplo, facturas, órdenes de compra o certificados de recepción conforme). La no presentación de este anexo o su presentación sin la forma requerida será evaluada con puntaje cero (0) en la etapa indicada en el presente documento."
+    ],
+    "criterios": [
+     {
+      "nombre": "Evaluación Técnica",
+      "peso": "60%",
+      "detalle": "Según lo indicado en el numeral 4.4 Criterios de Evaluación"
+     },
+     {
+      "nombre": "Cumplimiento de requisitos formales de presentació",
+      "peso": "5%",
+      "detalle": "Según lo indicado en el numeral 4.4 Criterios de Evaluación"
+     },
+     {
+      "nombre": "EVALUCION ECONOMICA",
+      "peso": "30%",
+      "detalle": "Según lo indicado en el numeral 4.4 Criterios de Evaluación"
+     },
+     {
+      "nombre": "Cumplimiento programa de integridad",
+      "peso": "5%",
+      "detalle": "Según lo indicado en el numeral 4.4 Criterios de Evaluación"
+     }
+    ],
+    "monto": "No informado",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "18 Meses",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: GOBIERNO REGIONAL DE ATACAMA Fecha de vencimiento: 30-11-2028 Monto: 5 % Descripción: Instrumento a elección del oferente, pagadero a la vista y de carácter irrevocable, siempre y cuando se asegure el cobro de la misma de manera rápida y efectiva debe ser a nombre Gobierno Regional de Atacama R.U.T. N° 72.232.200-2 (por ejemplo, pólizas de seguro sin liquidador ni cláusulas de arbitraje). La garantía puede constituirse por uno o varios instrumentos, las que podrán ser tomadas por el oferente o por un tercero a su nombre. Glosa: Garantizar",
+    "contacto": "cabarca@goreatacama.cl",
     "bases_boton": false
    }
   },
