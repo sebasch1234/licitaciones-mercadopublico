@@ -1,7 +1,7 @@
 # Licitaciones de Mercado Público que calzan con Seba
 
-Actualizado: 25-12-2026 13:55 (hora de Chile).
-Revisadas: 3785 licitaciones activas, todas, vía la API oficial. Candidatas por nombre: 23. En esta lista: 23. Nuevas desde la corrida anterior: 1.
+Actualizado: 26-12-2026 12:57 (hora de Chile).
+Revisadas: 3789 licitaciones activas, todas, vía la API oficial. Candidatas por nombre: 23. En esta lista: 23. Nuevas desde la corrida anterior: 0.
 
 Calce alto = levantamiento de procesos, manuales, gestión documental, control y validación de metas de gestión, modelos de gestión y diagnósticos organizacionales. Calce medio = otros trabajos para un ingeniero civil industrial generalista (inventarios, planes estratégicos, auditorías operativas, asesorías de gestión). El filtro es automático: revisa siempre la ficha antes de decidir.
 
@@ -38,7 +38,7 @@ Calce alto = levantamiento de procesos, manuales, gestión documental, control y
 |  | [1213301-21-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1213301-21-LE26) | Consultoría confección PLADETUR 2027-2032 | ILUSTRE MUNICIPALIDAD DE QUILLON | Región del Ñuble | $20.000.000 | 30-12-2026 15:00 | 08-01-2027 12:00 |
 |  | [593951-64-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=593951-64-LE26) | SERVICIOS DE ASESORÍA EN COMPLIANCE INSTITUCIONAL | FUNDACION EDUCACIONAL PARA EL DESAROLLO INTEGRAL DE LA NIÑEZ | Región Metropolitana de Santiago | No informado | 04-01-2027 10:00 | 12-01-2027 15:00 |
 |  | [1398-143-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1398-143-LE26) | ASESORÍA FISCALIZACIÓN ASEGURAMIENTO CALIDAD H. PICHIDEGUA | SERVICIO DE SALUD LIBERTADOR BDO OHIGGINS | Región del Libertador General Bernardo O´Higgins | No informado | 02-01-2027 18:00 | 13-01-2027 15:00 |
-| NUEVA | [751-17-LP26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=751-17-LP26) | SERVICIOS PROFESIONALES CONSULTORÍA | GOBIERNO REGIONAL DE ATACAMA | Región de Atacama | No informado | 04-01-2027 23:59 | 13-01-2027 15:30 |
+|  | [751-17-LP26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=751-17-LP26) | SERVICIOS PROFESIONALES CONSULTORÍA | GOBIERNO REGIONAL DE ATACAMA | Región de Atacama | No informado | 04-01-2027 23:59 | 13-01-2027 15:30 |
 |  | [906816-27-LP26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=906816-27-LP26) | DIAGNOSTICO Y ELABORACIÓN DEL PLAN DE ACCIÓN COMUN | I MUNICIPALIDAD DE TALTAL | Región de Antofagasta | $93.891.000 | 23-12-2026 23:59 | 20-01-2027 15:00 |
 |  | [1941-3-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1941-3-LE26) | Servicio de consultoría para D.R. Magallanes | CORPORACION DE FOMENTO DE LA PRODUCCION | Región de Magallanes y de la Antártica | $30.000.000 | 04-01-2027 10:00 | 21-01-2027 12:00 |
 |  | [1017312-25-LP26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1017312-25-LP26) | SERVICIO DE RESOLUCIÓN INTEGRAL DE CARDIOPATÍA CONGÉNITA EN MENORES DE 15 AÑOS MEDIANTE EL MECANISMO DE PAGO POR GRUPOS RELACIONADOS POR DIAGNÓSTICO GRD PARA EL SISTEMA DE SALUD NAVAL | DIRECCION DE ABASTECIMIENTO DE LA ARMADA | Región de Valparaíso | No informado | 30-12-2026 23:59 | 03-02-2027 16:00 |

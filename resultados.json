@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-25T13:55:50.739655-03:00",
- "activas_revisadas": 3785,
+ "actualizado": "2026-12-26T12:57:28.509552-03:00",
+ "activas_revisadas": 3789,
  "resultados": [
   {
    "codigo": "4803-32-LE26",
@@ -1512,7 +1512,7 @@
    "cierre": "13-01-2027 15:30",
    "preguntas": "04-01-2027 23:59",
    "publicacion": "24-12-2026 14:01",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=751-17-LP26",
    "ficha": {
     "descripcion": "El Gobierno Regional de Atacama llama a licitación pública para la contratación de servicios profesionales consultoría para el desarrollo del expediente y de postulación para territorios de Atacama SIPANM FAO, de acuerdo con lo señalado en las especificaciones contenidas en las bases técnicas de la presente licitación pública.",
