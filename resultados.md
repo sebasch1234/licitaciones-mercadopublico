@@ -1,7 +1,7 @@
 # Licitaciones de Mercado Público que calzan con Seba
 
-Actualizado: 26-12-2026 12:57 (hora de Chile).
-Revisadas: 3789 licitaciones activas, todas, vía la API oficial. Candidatas por nombre: 23. En esta lista: 23. Nuevas desde la corrida anterior: 0.
+Actualizado: 27-12-2026 13:43 (hora de Chile).
+Revisadas: 3792 licitaciones activas, todas, vía la API oficial. Candidatas por nombre: 23. En esta lista: 23. Nuevas desde la corrida anterior: 0.
 
 Calce alto = levantamiento de procesos, manuales, gestión documental, control y validación de metas de gestión, modelos de gestión y diagnósticos organizacionales. Calce medio = otros trabajos para un ingeniero civil industrial generalista (inventarios, planes estratégicos, auditorías operativas, asesorías de gestión). El filtro es automático: revisa siempre la ficha antes de decidir.
 
