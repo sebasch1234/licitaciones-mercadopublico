@@ -1,0 +1,1483 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1596-79-LP26
+CONSULTORÍA: DIAGNÓSTICO PLAN MARCO DE DESARROLLO
+Responsable de esta licitación:
+GOBIERNO REGIONAL VII REGION
+Fecha de Cierre: 18-01-2027 18:00:00
+Reclamos recibidos por incumplir plazo de pago:
+0
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+21
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Estudios de grupos sociales o servicios relacionados
+1
+Global
+Cod:
+93141511
+CONSULTORÍA: "DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE", CÓDIGO BIP N°40033116-0.
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+CONSULTORÍA: DIAGNÓSTICO PLAN MARCO DE DESARROLLO
+Estado:
+Publicada
+Descripción:
+El Gobierno Regional del Maule requiere contratar mediante licitación pública el servicio denominado Diagnóstico Plan Marco de Desarrollo Territorial Secano Maule Norte, código BIP N°40033116-0, orientado a formular el Plan Marco de Desarrollo Territorial PMDT del Territorio Secano Maule Norte y de sus ocho subterritorios, aplicando la Metodología para la Formulación y Evaluación de Planes Marco de Desarrollo Territorial PMDT de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia noviembre de 2021, las presentes Bases y los Términos Técnicos de Referencia contenidos en las Bases Técnicas.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+GOBIERNO REGIONAL VII REGION
+Unidad de compra:
+Gobierno Regional del Maule
+R.U.T.:
+72.227.000-2
+Dirección:
+1 NORTE #711, TALCA.
+Comuna:
+Talca
+Región en que se genera la licitación:
+Región del Maule
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+18-01-2027 18:00:00
+Fecha de Publicación:
+28-12-2026 12:42:40
+Fecha inicio de preguntas:
+28-12-2026 13:01:00
+Fecha final de preguntas:
+04-01-2027 23:59:00
+Fecha de publicación de respuestas:
+07-01-2027 23:59:00
+Fecha de acto de apertura técnica:
+18-01-2027 18:01:00
+Fecha de acto de apertura económica (referencial):
+18-01-2027 18:01:00
+Fecha de Adjudicación:
+22-02-2027 23:59:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+ANEXO 1
+2.-
+ANEXO 8
+3.-
+ANEXO 2
+Documentos Técnicos
+1.-
+ANEXO 4
+2.-
+ANEXO 5
+3.-
+ANEXO 6
+4.-
+ANEXO 7
+5.-
+ANEXO 9
+6.-
+BASES TECNICAS
+Documentos Económicos
+1.-
+ANEXO 3
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Precio
+SEGÚN PUNTO 23 DE LAS BASES DE LICITACIÓN
+10%
+2
+Propuesta técnica
+SEGÚN PUNTO 23 DE LAS BASES DE LICITACIÓN
+80%
+3
+Programa de integridad
+SEGÚN PUNTO 23 DE LAS BASES DE LICITACIÓN
+5%
+4
+Cumplimiento de los requisitos
+SEGÚN PUNTO 23 DE LAS BASES DE LICITACIÓN
+5%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+No hay información
+Monto Total Estimado:
+237699043
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+329 Días
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+FRANCISCA SAN MARTIN LANCTOT
+e-mail de responsable de pago:
+FSANMARTIN@GOREMAULE.CL
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+GOBIERNO REGIONAL VII REGION DEL MAULE
+Fecha de vencimiento:
+31-03-2028
+Monto:
+5
+%
+Descripción:
+No hay información
+Glosa:
+La garantía debe indicar: "Para garantizar el fiel y oportuno cumplimiento del contrato "DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE", ID [____], y el pago de las obligaciones laborales y sociales de los trabajadores del consultor".
+Forma y oportunidad de restitución:
+La garantía se devolverá mediante su entrega, y previo endoso al proveedor, una vez vencida su vigencia, previa recepción conforme del Informe Final y siempre que no existan obligaciones pendientes, a solicitud del contratista.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+BASES ADMINISTRATIVAS
+BASES ADMINISTRATIVAS Y TÉCNICAS
+CONSULTORÍA: "DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE".
+1.-ANTECEDENTES GENERALES Y OBJETO DE LA CONTRATACIÓN:
+El Gobierno Regional del Maule requiere contratar mediante licitación pública el servicio denominado "Diagnóstico Plan Marco de Desarrollo Territorial Secano Maule Norte", código BIP N°40033116-0, orientado a formular el Plan Marco de Desarrollo Territorial (PMDT) del Territorio Secano Maule Norte y de sus ocho subterritorios, aplicando la "Metodología para la Formulación y Evaluación de Planes Marco de Desarrollo Territorial (PMDT)" de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia (noviembre de 2021), las presentes Bases y los Términos Técnicos de Referencia contenidos en las Bases Técnicas.
+El estudio deberá identificar los focos de oportunidad de desarrollo productivo de cada subterritorio, levantar participativamente las inversiones en infraestructura rural y fomento productivo que los refuercen, y evaluar privada y socialmente la cartera resultante, dejándola en condiciones de postular al Sistema Nacional de Inversiones.
+1.1 ORGANISMO ADQUIRENTE
+Razón Social: Gobierno Regional del Maule.
+R.U.T.: 72.227.000-2
+Domicilio: 1 Norte N° 711, Talca
+Unidad de Compra: División de Administración y Finanzas – Unidad de Abastecimiento.
+Unidad Técnica Requirente: División de Infraestructura y Transportes.
+2. ANTECEDENTES ADMINISTRATIVOS
+Nombre del servicio : "DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE"
+Código BIP: 40033116-0.
+Tipo de contratación: Licitación Pública superior a 1.000 UTM e inferior a 5.000 UTM (LP), conforme al artículo 36 N°3 del Decreto N°661/2024 del Ministerio de Hacienda.
+Tipo de Convocatoria: Abierta.
+Moneda: peso chileno.
+Etapas del Proceso de Apertura: Una etapa. Las ofertas administrativas, técnicas y económicas se abrirán en un mismo acto.
+Tipo de Adjudicación: Simple, a un solo oferente, por la totalidad del servicio.
+Formalización de la Contratación: Contrato escrito, aprobado por resolución.
+Toma de Razón: No requiere toma de razón por Contraloría General de la República.
+Publicidad de las Ofertas Técnicas: Las ofertas técnicas serán de público conocimiento una vez realizada la apertura de las ofertas.
+3. ETAPAS Y PLAZOS
+Publicación: La Publicación de las Bases de Licitación se realizará dentro de los cinco (5) días hábiles siguientes a la total tramitación de la resolución que las apruebe.
+Preguntas Aclaración Bases: Los oferentes tendrán hasta el séptimo (7°) día corrido contado desde la fecha de publicación, para generar preguntas de aclaración de las Bases de Licitación. Asimismo, el Gobierno Regional tendrá hasta el tercer (3°) día hábil siguiente al término del periodo de consultas para responderlas y, en todo caso, a lo menos cinco (5) días corridos antes de la fecha de cierre de recepción de ofertas.
+Cierre de Recepción de Ofertas : Veinte (20) días corridos siguientes a la fecha de publicación, a las 15:00 horas. El plazo de cierre para la recepción de ofertas no podrá vencer en días inhábiles (sábado, domingo o festivo), en día lunes ni en un día siguiente a un día inhábil, antes de las 15:00 horas. Si el vigésimo día recayere en alguno de dichos días, el cierre se trasladará al día hábil siguiente que cumpla esta regla, a las 15:00 horas, lo que se indicará en la ficha de la licitación en el portal.
+Acto de Apertura Técnica y Económica: Este acto se realizará el mismo día del cierre de recepción de ofertas, a las 15:30 horas. Los oferentes podrán formular observaciones al acto de apertura a través del portal, dentro de las veinticuatro (24) horas siguientes.
+Evaluación de las Ofertas: La evaluación se realizará dentro del plazo de quince (15) días hábiles contados desde la apertura de las ofertas.
+Fecha de Adjudicación: La adjudicación se realizará dentro del plazo de veinticinco (25) días hábiles contados desde la apertura de las ofertas.
+Suscripción del Contrato: Dentro de los diez (10) días hábiles contados desde la notificación de la adjudicación.
+Los interesados en participar en la presente licitación podrán formular consultas o solicitar aclaraciones dentro de los plazos señalados en las presentes Bases.
+Las preguntas deberán formularse exclusivamente a través del foro del sistema www.mercadopublico.cl .
+Estas preguntas y sus respuestas se pondrán en conocimiento de todos los interesados a través de su publicación en www.mercadopublico.cl, sin indicar el autor de las preguntas, dentro de los plazos señalados en el formulario electrónico de bases de licitación, y formarán parte integrante de las presentes Bases.
+Queda prohibido todo contacto de los oferentes con funcionarios del Gobierno Regional del Maule respecto de la presente licitación, por medios distintos a los previstos en estas Bases, conforme a lo dispuesto en la Ley N°19.886.
+Para efectos de las presentes Bases, son días hábiles los de lunes a viernes, excluidos los festivos. Los demás plazos son de días corridos; si vencen en sábado, domingo o festivo, se entenderán prorrogados al día hábil siguiente.
+En caso de que la adjudicación no se realice dentro del plazo señalado, el Gobierno Regional informará en el Sistema de Información Mercado Público las razones que justifiquen el incumplimiento del plazo e indicará un nuevo plazo para la adjudicación, de conformidad al artículo 58 del Decreto N°661/2024 del Ministerio de Hacienda.
+4.- DE LOS OFERENTES.
+Podrán contratar con los organismos del Estado las personas naturales o jurídicas, chilenas o extranjeras, y las Uniones Temporales de Proveedores, que acrediten su situación financiera e idoneidad técnica conforme al reglamento, y se encuentren inscritas, con su información actualizada y en calidad de "hábil" en el Registro de Proveedores establecido en el artículo 16 de la Ley 19.886, cumpliendo con los demás requisitos que éste señale y con los que exige el derecho común.
+5.- DE LAS INHABILIDADES PARA PRESENTAR OFERTAS.
+El oferente, ya sea una persona natural, persona jurídica o Unión Temporal de Proveedores (UTP), incluidos cada uno de sus integrantes, deberá presentar una "Declaración jurada de requisitos para ofertar", la cual será generada completamente en línea a través de la plataforma www.mercadopublico.cl, en el módulo de presentación de las ofertas. Esta declaración contendrá aquellas inhabilidades y prohibiciones reguladas en la Ley N° 19.886 y en su reglamento, en el Decreto con Fuerza de Ley N°1, de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que Fija el texto refundido, coordinado y sistematizado del Decreto Ley N°211, en la Ley N°20.393, en la Ley N°21.595, en sus modificaciones, así como en otros cuerpos normativos, conforme a la legislación vigente.
+En caso de que no se presente la referida declaración, se presente de manera incompleta, o bien, se indique el incumplimiento de uno o más requisitos mínimos para participar de la oferta, se desestimará la propuesta en su totalidad, no será evaluada y será declarada inadmisible.
+Sin perjuicio de lo anterior, la entidad licitante podrá verificar la veracidad de la información entregada en la declaración, en cualquier momento, a través de los medios oficiales disponibles. En caso de que el oferente se trate de una Unión Temporal de Proveedores (UTP), se entenderá que quien ingresa la oferta a través del Sistema de Información está facultado por los demás integrantes para realizar tal declaración a favor de cada uno de ellos, sin perjuicio de que la entidad licitante podrá verificar la información para cada uno de los integrantes de la UTP.
+Debe tenerse presente que faltar a la verdad respecto de lo informado en una declaración jurada puede traducirse en la comisión del delito de perjurio, en virtud de lo dispuesto en el artículo 210 del Código Penal, que dispone que "el que ante la autoridad o sus agentes perjurare o diere falso testimonio en materia que no sea contenciosa, sufrirá las penas de presidio menor en sus grados mínimo a medio y multa de seis a diez unidades tributarias mensuales".
+Adicionalmente, de conformidad con lo previsto en el artículo 48 del Reglamento de la Ley N°19.886 no podrán ofertar de manera individual en un mismo proceso licitatorio quienes participen de este como integrantes de una Unión Temporal de Proveedores. En el evento que ello acaeciese, se declarará inadmisible la oferta presentada por la persona natural o jurídica en forma individual, evaluándose únicamente la oferta de la UTP de la que forme parte.
+5.1.- UNIÓN TEMPORAL DE PROVEEDORES (UTP)
+En caso de que el oferente sea una Unión Temporal de Proveedores, ésta deberá cumplir con las siguientes condiciones:
+a) Estar integrada por una o más empresas de menor tamaño. La oferta de una unión que no cumpla esta condición será declarada inadmisible, conforme a los artículos 180 y 182 del Decreto N°661/2024 del Ministerio de Hacienda.
+b) Al momento de ofertar, su representante deberá adjuntar al Anexo N°1 el documento que da cuenta del acuerdo para participar de esta forma, en el cual se designará un apoderado común con poderes suficientes.
+c) La oferta deberá ingresarse mediante la cuenta de usuario del portal del apoderado común.
+d) Cada uno de sus integrantes deberá encontrarse hábil en el Registro de Proveedores. Las inhabilidades afectarán a cada integrante individualmente considerado.
+e) En caso de resultar adjudicada, la UTP deberá formalizarse por escritura pública, estableciendo la solidaridad entre sus integrantes respecto de todas las obligaciones que se generen con el Gobierno Regional del Maule, y una vigencia no inferior a la del contrato.
+f) El reemplazo de alguno de sus integrantes durante la ejecución del contrato se regirá por lo dispuesto en el artículo 183 del Decreto N°661/2024 del Ministerio de Hacienda.
+6.- PRESENTACIÓN DE ANEXOS PARA PARTICIPAR EN LA LICITACIÓN
+Presentación de Anexos : Anexos Nº1 "Carta de presentación del oferente", N°2 "Declaración jurada aceptación de la propuesta", N°3 "Propuesta Económica", N°4 "Experiencia del oferente", N°5 "Experiencia del equipo técnico", N°6 "Oferta técnica", N°7 "Plan de trabajo, carta Gantt y programación financiera", N°8 "Carta de compromiso del equipo" y Anexo N°9 "Programa de integridad", todos debidamente firmados por el oferente, su representante legal, o por quien tenga poder suficiente para representarlo en la presentación de la oferta. Los Anexos N°5 y N°8 deberán ir firmados, además, por el profesional respectivo.
+IMPORTANTE: La no presentación de los Anexos N°2 "Declaración jurada aceptación de la propuesta" y N°3 "Propuesta Económica", N°6 "Oferta técnica" y N°7 "Plan de trabajo, carta Gantt y programación financiera", así como del Anexo N°5 correspondiente al jefe de proyecto o a alguno de los profesionales clave señalados en el punto 8 de las Bases Técnicas, tendrá como consecuencia que la oferta quedará fuera de bases y será declarada inadmisible, por tratarse de antecedentes esenciales cuya omisión alteraría la oferta. La omisión de los demás anexos podrá ser subsanada conforme a lo establecido en el numeral 13 de las presentes bases, con el descuento de puntaje que corresponda en el criterio de cumplimiento de requisitos formales, salvo el Anexo N°9, cuya omisión, sólo implicará la no asignación de puntaje en el criterio respectivo.
+De conformidad al N°5 y 21 letra a), la no presentación de la declaración jurada de requisitos para efectos también se sanciona con la inadmisibilidad de la propuesta.
+Detalle de Anexos
+a) Anexo Nº1 "Carta de Presentación del Oferente"
+Firmada por el oferente persona natural o por el (los) representante(s) legal(es) o personero dotado de facultades suficientes para representarla en la presentación de la oferta. En ella se consignará el correo electrónico para efectos de las notificaciones a que se refiere el numeral 47 de las presentes bases.
+Si el oferente es una Unión Temporal de Proveedores (UTP), por tratarse de adquisiciones superiores a 1000 UTM, el representante de la UTP, quien deberá suscribir el formulario, deberá adjuntar al Anexo N°1, el documento que da cuenta del acuerdo para participar en tal forma.
+b) Anexo N°2 "Declaración Jurada"
+Declaración jurada de aceptación de los antecedentes de la propuesta.
+c) Anexo N°3 "Propuesta Económica"
+Se consignará la información en la oferta económica, con cada una de las menciones exigidas, indicando el precio neto, el impuesto aplicable y el precio total, impuestos incluidos.
+d) Anexo N°4 "Experiencia del Oferente"
+Se consignará la información requerida sobre la experiencia del oferente para el desarrollo de la consultoría, considerando los trabajos iniciados desde el 1 de enero de 2016. En el caso de las UTP, se incorporará la de las personas naturales o jurídicas que la integran, que el oferente estime del caso incluir, indicando qué integrante ejecutó cada trabajo.
+Sólo se considerará la experiencia acreditada mediante certificado del mandante que indique el nombre del trabajo, sus fechas, la función desempeñada y su recepción o ejecución conforme, o mediante copia del respectivo contrato acompañada del acta o resolución de recepción. En caso de encontrarse publicado el respectivo estudio, servicio, consultoría o experiencia señalada en algún sitio web institucional de carácter público deberá indicarse en el formulario del anexo, sin que sea necesario acompañar en la propuesta los respaldos señalados anteriormente.
+e) Anexo N°5 "Experiencia del Equipo Técnico"
+Se consignará la información requerida sobre la formación académica y la experiencia del jefe de proyecto y de cada integrante del Equipo Técnico Permanente para el desarrollo de la consultoría, considerando los trabajos iniciados desde el 1 de enero de 2016.
+Para la Formación Académica, se requiere adjuntar al anexo el currículum vitae, el certificado de título y los certificados académicos que acrediten el grado, postítulo, diploma o especialización en la materia; para el caso de estudios en el extranjero, deben estar revalidados o reconocidos en Chile.
+Sólo se considerará la experiencia acreditada en la forma señalada en la letra d) precedente, debiendo constar expresamente la función desempeñada por el profesional.
+Se debe generar un anexo por Experiencia del Equipo Permanente por cada uno de los profesionales encargado por área de acuerdo a las bases técnicas, punto 8.
+Un mismo profesional, no puede asignarse más de una función en la consultoría.
+f) Anexo N°6 "Oferta Técnica"
+El oferente deberá describir y detallar la metodología de trabajo a utilizar para los ocho subterritorios del Secano Maule Norte, la cual deberá ser acorde y coherente con las actividades planteadas con el fin de dar cumplimiento a los objetivos y productos esperados y descritos en las bases técnicas, desarrollando en forma diferenciada los seis elementos señalados en el numeral 23.1 de las presentes bases.
+g) Anexo N°7 "Plan de Trabajo, Carta Gantt y Programación Financiera"
+El Plan de Trabajo, deberá ser coherente con la(s) metodología(s) y pertinente al desarrollo de la consultoría conforme a las Bases Técnicas de la consultoría.
+La Carta Gantt representa la programación semanal y duración de las actividades de la consultoría la que deberá ser coherente con el Plan de Trabajo, de acuerdo a las Bases Técnicas que forman parte integrante de estas bases. Se acompañará, además, la programación financiera por etapa y el cuadro de horas por profesional y por etapa.
+h) Anexo N°8 "Carta de Compromiso del Equipo"
+Se deberá presentar una carta compromiso firmada por cada uno de los integrantes del Equipo de Trabajo (incluye al jefe de proyecto, al Equipo Técnico Permanente y al complementario, en caso de considerarse) que indique expresamente el cargo y el número de horas que el respectivo integrante destinará a esta consultoría.
+i) Anexo N°9 "Programa de Integridad"
+Declaración del oferente sobre la existencia de un programa de integridad o código de ética, acompañada de los respaldos señalados en el numeral 23.8 de las presentes bases.
+Las ofertas deberán ser presentadas íntegramente en idioma español, pero se aceptarán documentos anexos en otro idioma siempre que se anexe su respectiva traducción al español, tales como prospectos, folletos, certificados, etc.
+7.- INSTRUCCIONES PARA LA PRESENTACIÓN DE OFERTAS
+Las propuestas se presentarán de acuerdo a los anexos señalados y adjuntos, en la modalidad de formato digital a través del portal www.mercadopublico.cl .
+Las ofertas deberán ser presentadas íntegramente en idioma español, pero se aceptarán documentos anexos en otro idioma siempre que se anexe su respectiva traducción al español, tales como prospectos, folletos, etc.
+Antecedentes Administrativos: Declaración jurada de requisitos para ofertar (en línea), Anexo N° 1 "Carta de presentación del oferente", Anexo Nº 2 "Declaración jurada aceptación de la propuesta", Anexo N°8 "Carta de compromiso del equipo" y, en su caso, el documento que da cuenta del acuerdo de la UTP.
+Antecedentes Económicos: Anexo N°3 "Propuesta Económica".
+Antecedentes Técnicos: Anexo N°4 "Experiencia del oferente", N°5 "Experiencia del equipo técnico", N°6 "Oferta técnica", N°7 "Plan de trabajo, carta Gantt y programación financiera" y Anexo N°9 "Programa de integridad".
+8.- DE LA FORMA DE PRESENTACIÓN DE LAS PROPUESTAS.
+Cada proponente deberá presentar su oferta a través del Portal, utilizando su propia cuenta de usuario, con arreglo a las condiciones de uso del mismo, disponibles en el sitio web www.mercadopublico.cl, dentro del plazo señalado en el calendario de la licitación, en formato electrónico o digital. Las propuestas presentadas a través de una cuenta de usuario del portal, que no corresponda a la persona identificada en el Anexo N°1, "Carta de presentación del oferente", serán declaradas inadmisibles, y no serán evaluadas en sus demás antecedentes, en razón de vulnerar las citadas condiciones de uso, sin perjuicio de las indagaciones que la Comisión Evaluadora pueda efectuar, en orden a verificar el cumplimiento por parte de los oferentes, de la demás normativa dictada por la Dirección de Compras y Contratación Pública en el ámbito de su competencia. En el caso de las UTP, sólo se aceptarán ofertas presentadas mediante la cuenta de usuario del Portal del apoderado común con poderes suficientes, nombrado en el documento que formalice la unión. En este caso, el oferente UTP deberá acompañar el documento que formalice su acuerdo. En caso de inconsistencia entre la información contenida en los Anexos y la señalada por el oferente en otros instrumentos o fichas del portal, primará la indicada en los Anexos o documentos señalados en el numeral 6 precedente "Presentación de anexos". En particular, si existiere discrepancia entre el Anexo N°3 y el precio ingresado en el formulario del portal, primará el Anexo N°3.
+El organismo licitante no se verá obligado por limitación, restricción u obligación alguna impuesta por los oferentes en sus propuestas, sino sólo por aquellas establecidas en las presentes bases, la Ley de Compras y su Reglamento. En consecuencia, cualquier documento acompañado a las ofertas que imponga algún tipo de restricción u obligación al licitante, no será considerado como parte de la oferta, debiendo el contratante cumplir igualmente el contrato en conformidad a lo establecido en las Bases de Licitación, en caso de resultar adjudicado. Es responsabilidad del oferente velar por la calidad del archivo electrónico elegido para anexar su propuesta en el Portal (formato PDF, Excel, Proyect o Word), y verificar el Comprobante de Ingreso de Oferta, debiendo respetar el tamaño del archivo máximo permitido por el sistema informático. En caso de que la propuesta no pueda ajustarse a dicho peso, el proponente tendrá que ingresarla dividida en tantos documentos como el Portal lo permita, debiendo numerarlos correlativamente. Será de exclusiva responsabilidad de los oferentes proporcionar en forma oportuna, clara y completa los documentos exigidos, velar por la exactitud y fidelidad de sus contenidos y la veracidad de lo que en ellos conste. Todos los gastos en que incurran los interesados para la preparación y presentación de sus ofertas serán de su exclusivo cargo y no tendrán derecho a reembolso alguno.
+9.- GARANTÍAS
+9.1.- Garantía de Seriedad de Oferta: Dado el monto estimado para la presente licitación y posterior contratación, inferior a 5.000 UTM, el Servicio, a través de la Jefatura de División de Administración y Finanzas, resolvió no requerir garantía de Seriedad de la Oferta, en conformidad con el artículo 11 de la Ley N°19.886 y el artículo 52 de su Reglamento.
+9.2.- Garantía de Fiel Cumplimiento de Contrato:
+Esta garantía tiene la finalidad de asegurar la adecuada prestación de los servicios licitados, el fiel y oportuno cumplimiento del contrato para la prestación de servicios, y las obligaciones laborales y sociales de los trabajadores, el oferente adjudicado deberá constituir y entregar al Gobierno Regional del Maule, en forma previa a la suscripción del contrato, un documento de garantía que cumpla con los siguientes requisitos:
+1. Debe ser constituida por el oferente o por un tercero a su nombre.
+2. Debe ser irrevocable.
+3. Debe ser pagadera a la vista.
+4. Debe ser pagadera a primer requerimiento.
+Tratándose de pólizas de seguro y de Certificados de Fianza, éstos deberán ser de ejecución inmediata, pagaderos al solo requerimiento de Gobierno Regional del Maule.
+Tipo de Documento
+Los permitidos por la normativa legal vigente, tales como boleta bancaria de garantía, póliza de seguro, vale vista, depósito a plazo, certificado de fianza, garantía electrónica o cualquiera que asegure el pago de la garantía de manera rápida y efectiva y cumpla con los requisitos indicados anteriormente. Podrá otorgarse en uno o varios instrumentos de la misma naturaleza.
+Beneficiario
+Gobierno Regional VII Región del Maule, RUT 72.227.000-2.
+Fecha de Vencimiento
+El plazo de vigencia de la garantía de fiel cumplimiento de contrato será por todo el período de vigencia del contrato aumentado en al menos 60 días hábiles, de conformidad al artículo 122 del Decreto N°661/2024 del Ministerio de Hacienda.
+Monto
+La garantía de fiel cumplimiento de contrato deberá extenderse por un valor equivalente al 5% (cinco por ciento) del precio final neto ofertado y expresarse en pesos chilenos.
+Entrega física
+La garantía deberá ser entregada en la Unidad de Gestión de Documentos (Ex Oficina de Partes) del Servicio de Gobierno Regional del Maule, ubicada en calle 1 Norte N° 711, de la ciudad de Talca
+La entrega deberá efectuarse con una carta conductora firmada por el oferente, donde se identifique el ID de la licitación y se indique que la entidad licitante es el Gobierno Regional del Maule.
+El horario de funcionamiento de la Unidad de Gestión de Documentos del Gobierno Regional del Maule es de lunes a viernes de 8:30 a 13:00 horas.
+En su caso, la garantía electrónica se presentará a través del Sistema, conforme a la Ley N°19.799.
+Glosa de la garantía
+La garantía debe indicar: "Para garantizar el fiel y oportuno cumplimiento del contrato "DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE", ID [____] , y el pago de las obligaciones laborales y sociales de los trabajadores del consultor".
+Forma y oportunidad de restitución
+La garantía se devolverá mediante su entrega, y previo endoso al proveedor, una vez vencida su vigencia, previa recepción conforme del Informe Final y siempre que no existan obligaciones pendientes, a solicitud del contratista.
+La garantía caucionará también el pago de las multas y las obligaciones laborales y sociales con los trabajadores del contratista. Toda ampliación de plazo o aumento del precio del contrato obligará a ajustar o reemplazar la garantía en la misma proporción. Si el adjudicatario no la entrega oportunamente, se entenderá que no acepta la adjudicación, aplicándose lo dispuesto en el numeral 27 de las presentes bases.
+10.- PRESUPUESTO DISPONIBLE
+El presupuesto disponible para la contratación del servicio que se licita asciende a la suma total de $237.699.043 (doscientos treinta y siete millones seiscientos noventa y nueve mil cuarenta y tres pesos), impuestos incluidos , con cargo al Programa 02, Subtítulo 31, Ítem 01 "Estudios Básicos", código BIP N°40033116-0, con cargo a la provisión del Programa de Infraestructura Rural, según en los Certificados de Disponibilidad Presupuestaria N°s 213 y 214, emitido por el Jefe de la División de Presupuesto e Inversión Regional del Gobierno Regional del Maule, ambos de fecha 26 de noviembre de 2026, considerando un plazo máximo de ejecución de 329 días corridos. Las ofertas que excedan dicho monto serán declaradas inadmisibles.
+A modo exclusivamente referencial, los Términos Técnicos de Referencia elaborados por la División de Infraestructura y Transportes, con valores UF al 31 de enero de 2024, estimaron el costo del estudio conforme al siguiente detalle, sin perjuicio de que cada oferente estructurará libremente su precio en el Anexo N°3 y en la programación financiera del Anexo N°7:
+ÍTEM
+MONTO REFERENCIAL
+A. Recursos humanos de la consultoría
+$181.843.043
+B. Plan de comunicación y difusión
+$47.056.000
+C. Gastos operacionales (alimentación de seminarios, talleres y jornadas; papelería e instrumentos)
+$8.800.000
+TOTAL
+$237.699.043
+11.-OFERTA
+Los proponentes deberán subir al portal www.mercadopublico.cl los antecedentes y especificaciones técnicas del servicio ofertado; ello, conforme al Anexo N°6 "Oferta Técnica" y al Anexo N°7 "Plan de trabajo, carta Gantt y programación financiera".
+12.-PROPUESTA ECONÓMICA
+Se refiere al precio total neto de los servicios solicitados, que el proponente debe ingresar en el portal www.mercadopublico.cl , expresado en pesos, sin incluir el IVA, ni reajuste alguno.
+El proveedor deberá indicar claramente en el anexo económico (Anexo N° 3) que se suba al portal, el precio neto, los impuestos que gravan su oferta (IVA, retención de honorarios o si está exento de impuesto) y el precio total, impuestos incluidos, el cual no podrá exceder el presupuesto disponible señalado en el numeral 10. Para efectos de la evaluación económica se considerará el precio total, impuestos incluidos, consignado en el Anexo N°3.
+13.- PRESENTACIÓN DE ANTECEDENTES OMITIDOS POR LOS OFERENTES
+Durante la etapa de evaluación el Gobierno Regional del Maule podrá solicitar a los oferentes, conforme al artículo 56 del Decreto N°661/2024 del Ministerio de Hacienda:
+Salvar los errores u omisiones formales en que ha incurrido. No se considerará error formal errores en el precio de la oferta.
+2. La presentación de certificaciones o antecedentes que hayan omitido presentar al momento de efectuarla la oferta, siempre que dichas certificaciones o antecedentes se hayan producido u obtenido con anterioridad al vencimiento del plazo para presentar ofertas; y,
+3. La presentación de certificaciones o antecedentes que se refieran a situaciones no mutables entre el vencimiento del plazo para presentar ofertas y el periodo de evaluación de éstas.
+Las rectificaciones de los errores u omisiones detectados por el Gobierno Regional del Maule que se solicitan y permiten salvar o subsanar a los oferentes, no podrán conferir una situación de privilegio respecto de los demás competidores, dado que se afectará el principio de igualdad de los oferentes.
+El Gobierno Regional del Maule solicitará estas rectificaciones o aclaraciones a través del sistema electrónico y los oferentes tendrán un plazo máximo de 48 horas, contado desde la publicación del requerimiento en el portal, para cumplir lo solicitado por el Gobierno Regional del Maule, a través del mismo medio. Si el oferente no responde dentro de dicho plazo, o lo hace en forma insuficiente, el antecedente se tendrá por no presentado, con las consecuencias previstas en el numeral 6 de las presentes bases. En ningún caso se podrá, mediante este procedimiento, subsanar la no presentación de los Anexos N°2, N°3, N°4, N°6, N°7 y N°8, ni agregar experiencia o profesionales que no hubieren sido declarados al cierre de recepción de ofertas. Toda subsanación será considerada en el criterio de evaluación "Cumplimiento de Requisitos Formales de Presentación".
+14.- PRESENTACIÓN Y RECEPCIÓN DE ANTECEDENTES
+Los plazos y antecedentes de esta licitación serán publicados en el portal www.mercadopublico.cl . En consecuencia, no se recepcionarán antecedentes enviados por correo electrónico. La presentación incompleta de antecedentes será motivo para declarar inadmisible la propuesta del oferente, sin perjuicio de lo establecido en el numeral 13 de las presentes bases.
+15.- PLAZO DE VALIDEZ DE LAS OFERTAS
+El plazo de validez de las ofertas será de noventa (90) días corridos contados desde el cierre de la recepción de las ofertas, a fin de cubrir los periodos de evaluación, adjudicación y eventual readjudicación.
+16.- COSTOS DE LA OFERTA
+Los costos en que el proponente deba incurrir como consecuencia de la formulación de su oferta serán de su exclusivo cargo, no dando origen a pago o indemnización alguna en caso de rechazarse la oferta.
+17.- MODIFICACIÓN DE LAS BASES
+El Gobierno Regional del Maule podrá modificar o aclarar algunos puntos de las Bases de la Licitación, ya sea por iniciativa propia, o en atención a una aclaración solicitada por alguno de los oferentes, hasta antes del cierre de la licitación, mediante resolución totalmente tramitada, otorgando un plazo prudencial, no inferior a cinco (5) días corridos, para que los oferentes puedan adecuar sus ofertas a los nuevos requerimientos, conforme al artículo 40 del Decreto N°661/2024 del Ministerio de Hacienda. Las modificaciones que se lleven a cabo serán informadas a través del sitio web www.mercadopublico.cl . Estas modificaciones formarán parte integrante de las presentes bases y obligarán a su cumplimiento por todos los proponentes.
+18.-ACEPTACIÓN DE LOS TÉRMINOS DE LAS BASES
+La participación en el proceso de licitación implica la total aceptación, por parte de los proponentes, de todos y cada uno de los términos y disposiciones contenidas en las presentes bases administrativas, especificaciones técnicas, anexos, aclaraciones y demás antecedentes de la propuesta, sin necesidad de declaración expresa del oferente.
+19.- INTERPRETACIÓN DE LAS BASES
+El Gobierno Regional del Maule se reserva la facultad de interpretar el sentido y alcance de todas aquellas materias relacionadas con las presentes Bases de Licitación, de acuerdo a criterios de ecuanimidad y racionalidad que estime convenientes, teniendo presente los principios de máxima eficacia, eficiencia y ahorro en la contratación objeto de este proceso licitatorio.
+Las Bases se interpretarán en forma armónica y conforme a los principios de estricta sujeción a las bases, igualdad de los oferentes, libre concurrencia y transparencia. Ninguna interpretación podrá alterar los criterios de evaluación ni las condiciones esenciales del contrato.
+20.- DE LA APERTURA DE LAS OFERTAS.
+La apertura de las ofertas se realizará en una etapa, en la cual se abrirán conjuntamente las ofertas, tanto técnicas como económicas. La apertura de las ofertas se efectuará en la fecha y a partir de la hora establecida en el calendario de la licitación, mediante la liberación automática de las mismas. Si una falla técnica del portal impidiere la apertura, ésta se realizará el día hábil siguiente. Las ofertas deberán ser enviadas por los Oferentes a través del Sistema de Información. Excepcionalmente, en los casos establecidos en el artículo 115 del Reglamento de la ley N°19.886, esto es, indisponibilidad técnica del Sistema certificada por la Dirección de Compras y Contratación Pública, se podrán recibir fuera de éste y en los plazos que correspondan. Sólo se procederá a revisar Ofertas Técnicas y Económicas de los proponentes que las hayan presentado utilizando su propia cuenta de usuario con arreglo a las condiciones de uso del Portal.
+21.- EXAMEN DE ADMISIBILIDAD
+Las ofertas ingresadas al Portal serán objeto de un examen de admisibilidad, y en caso de ser calificadas como admisibles por la Comisión Evaluadora, serán objeto de una posterior evaluación técnica y económica.
+En esta instancia la Comisión Evaluadora verificará la entrega en tiempo y forma de la totalidad de los Anexos indicados en el numeral 6, constatando que no concurra ninguna de las causales de inadmisibilidad que establecen las presentes Bases. Serán declaradas inadmisibles, mediante resolución fundada publicada en el portal, las ofertas que no se ajusten a los requerimientos señalados en las bases de licitación, la ley o el reglamento, y en especial aquellas que:
+a) No presenten la Declaración jurada de requisitos para ofertar generada en línea, o declaren incumplir alguno de ellos, o no presenten el Anexo N°2 "Declaración jurada aceptación de la propuesta".
+b) Omitan los Anexos N°3, N°6 o N°7, o no ingresen precio en el formulario del portal.
+c) Excedan el presupuesto disponible o propongan un plazo de ejecución superior al máximo establecido en las presentes bases.
+d) No propongan jefe de proyecto o alguno de los profesionales clave señalados en el punto 8 de las Bases Técnicas, o los propongan sin cumplir el título mínimo allí exigido.
+e) Asignen a un mismo profesional más de un cargo del equipo técnico permanente.
+f) Condicionen su oferta o alteren los términos de las presentes bases.
+g) Sean presentadas con una cuenta de usuario del portal ajena al oferente.
+h) Sean presentadas por una UTP que no cumpla lo dispuesto en el numeral 5.1, o por un integrante de una UTP que además oferte en forma individual.
+Asimismo, se declarará inadmisible una o más ofertas cuando se presentaren en un procedimiento de contratación, ofertas simultáneas respecto de un mismo bien o servicio por parte de empresas pertenecientes al mismo grupo empresarial o relacionadas entre sí.
+En este caso, la Comisión Evaluadora considerará para efectos de la evaluación de la licitación, solo la oferta más conveniente de los respectivos proveedores del mismo grupo empresarial o relacionadas entre sí, según los criterios establecidos en las Bases, y declarará inadmisibles las demás.
+22.- COMISIÓN DE EVALUACIÓN DE OFERTAS
+Le corresponde a la Comisión Evaluadora la evaluación de las ofertas presentadas.
+Las propuestas técnicas y económicas de los oferentes, declaradas admisibles, serán evaluadas por una Comisión de Evaluación, nombrada al efecto por medio de Resolución y conformada por tres funcionarios del Gobierno Regional del Maule, con sus respectivos suplentes, cuya integración se publicará en el portal antes de la apertura de las ofertas, de conformidad al artículo 54 del Decreto N°661/2024 del Ministerio de Hacienda.
+La Comisión de Evaluación, durante el proceso de evaluación de las propuestas, podrá solicitar aclaraciones a las personas naturales o jurídicas postulantes, sin perjuicio que será responsabilidad de los proponentes el proporcionar toda la información que permita efectuar una correcta evaluación de las ofertas, de acuerdo a lo solicitado en estas bases. Dichas aclaraciones no podrán modificar la oferta ni su precio.
+La Comisión podrá contar con la asesoría jurídica de un abogado del Servicio y con la asesoría técnica de un profesional del Ministerio de Desarrollo Social y Familia, quienes no tendrán derecho a voto. Asimismo, podrá fijar pautas internas para la aplicación de los criterios de evaluación, siempre dentro de lo dispuesto en las presentes Bases.
+Los miembros de la comisión evaluadora no podrán tener conflictos de intereses con los Oferentes, debiendo cumplir con las exigencias y requisitos establecidos en la ley y el Reglamento. En ese sentido, y conforme al artículo 35 nonies de la ley 19.886, toda persona que tenga por función calificar o evaluar procesos de licitación pública o privada deberá suscribir una declaración jurada, por cada procedimiento de contratación, en la que declare expresamente la ausencia de conflictos de intereses y se obligue a guardar confidencialidad sobre él. Los integrantes deberán abstenerse de intervenir si les afectare alguna de las causales del artículo 12 de la Ley N°19.880.
+Durante el periodo comprendido entre el cierre de recepción de ofertas y la fecha señalada en el calendario de la licitación para la adjudicación de cada proceso, uno o más integrantes de la Comisión Evaluadora realizarán la revisión pormenorizada de los antecedentes de cada uno de los oferentes. De dicha revisión se confeccionará una minuta o informe por cada propuesta examinada, la que será puesta a disposición de la Comisión Evaluadora. Dichas minutas formarán parte integrante del Acta de Evaluación.
+Durante el periodo de evaluación de las ofertas, la Comisión Evaluadora podrá sesionar las veces que estime pertinente, con el propósito de revisar la documentación presentada por cada oferente y las minutas o informes de evaluación confeccionadas por los revisores, a fin de asistir a un adecuado examen de las mismas. De cada sesión realizada, la Comisión podrá levantar un Acta de Sesión, en la que deberá exponer en forma resumida y clara lo tratado, o bien incluir dicho contenido en el Acta de Evaluación de las Propuestas que deberá levantar al finalizar el periodo de evaluación, con el contenido exigido por el artículo 57 del Decreto N°661/2024 del Ministerio de Hacienda, la que deberá ser suscrita por todos sus integrantes. El proceso de evaluación tendrá el carácter de confidencial durante su realización no pudiendo los oferentes mantener contacto con el licitante por medios distintos a los previstos en estas Bases.
+23.- CRITERIOS DE EVALUACIÓN DE LOS OFERENTES
+Las ofertas serán evaluadas técnica y económicamente por la Comisión Evaluadora, fundada en los siguientes criterios:
+PROPUESTA
+CRITERIOS
+PONDERACIÓN
+PROPUESTA TÉCNICA
+(80%)
+1.- Metodología
+25%
+2.- Plan de Trabajo, Carta Gantt y Programación Financiera
+10%
+3.- Experiencia acreditada del oferente
+15%
+4.- Experiencia acreditada del jefe de Proyecto
+15%
+5.- Experiencia de los integrantes del Equipo Técnico
+15%
+PROPUESTA
+ECONÓMICA
+6.- Oferta Económica
+10%
+CUMPLIMIENTO
+REQUISITOS
+7.- Cumplimiento Requisitos Formales de Presentación
+5%
+PROGRAMA DE
+INTEGRIDAD
+8.- Se concederá el puntaje completo a aquellas ofertas que acrediten la existencia de programas de integridad y ética empresarial
+5%
+TOTAL
+100%
+La oferta que logre en la evaluación el mayor puntaje final, como resultado de la suma de los puntajes obtenidos en cada uno de los criterios de evaluación, de acuerdo con las tablas siguientes, será considerada como la más conveniente para el interés del Servicio y por ende propuesta para su adjudicación.
+Cada criterio se calificará con un puntaje de 0 a 100 puntos, el que se multiplicará por su ponderación. El puntaje final de cada oferta se obtendrá de la siguiente forma:
+Puntaje final = (Metodología × 0,25) + (Plan de Trabajo × 0,10) + (Experiencia Oferente × 0,15) + (Experiencia Jefe de Proyecto × 0,15) + (Experiencia Equipo Técnico × 0,15) + (Oferta Económica × 0,10) + (Requisitos Formales × 0,05) + (Programa de Integridad × 0,05)
+El puntaje máximo para la presente licitación es de 100%.
+Propuesta Técnica:
+Para los medios de verificación se deberá considerar lo siguiente:
+Los medios de verificación deben ser entregados en un apartado anexo a la oferta, en los órdenes correlativos indicados en la columna Medio de Verificación, de las tablas del presente numeral 23 "Criterios de Evaluación de los Oferentes", individualizando los medios de verificación por cada subcriterio a evaluar: Experiencia, estudios del consultor y de cada uno de los integrantes del equipo.
+Trabajo válido: se considerará como tal el estudio, consultoría o plan contratado por un tercero, iniciado desde el 1 de enero de 2016, que se encuentre terminado, o en ejecución con a lo menos un informe aprobado.
+Materias propias de la presente licitación: (i) Planes Marco de Desarrollo Territorial (PMDT); (ii) planes de desarrollo territorial, rural, productivo o económico local; (iii) diagnósticos territoriales participativos que incluyan cartera de iniciativas de inversión; (iv) evaluación privada o social de proyectos o carteras bajo metodologías del Ministerio de Desarrollo Social y Familia; y (v) instrumentos de planificación, tales como ERD, PROT, PLADECO, planes de desarrollo turístico o silvoagropecuario.
+Cuando se trate de acreditar la experiencia del oferente, jefe de proyecto y equipo de trabajo, no basta con presentar documentos tales como Resoluciones de adjudicación, ordenes de compras, facturas o boletas de honorarios, las certificaciones deben indicar claramente el nombre del trabajo, sus fechas, la función desempeñada y que el servicio fue recepcionado conforme o se está ejecutando conforme a lo solicitado. Si el informe está publicado en un sitio institucional de carácter público, bastará indicar el enlace en el anexo respectivo.
+Cada contrato se contabilizará una sola vez, aunque contemple varios productos.
+La experiencia general de un profesional se computará en años completos desde la fecha de obtención de su título hasta la fecha de cierre de recepción de ofertas.
+La información proporcionada en el currículum vitae debe ser coherente con lo informado en los anexos respectivos y certificaciones de experiencia, para ser considerados como válidos en la evaluación.
+La información proporcionada por el oferente en los Anexos N°4 y N°5 deberá estar acreditada por los medios de verificación definidos en el presente numeral 23 "Criterios de Evaluación de los Oferentes", para ser considerados validos en la evaluación. Lo no acreditado no será puntuado.
+Cualquier documento que se presente en otro idioma, debe venir con su respectiva traducción al español.
+Se evaluará en base a los criterios que se expresan en el cuadro anterior, y se detalla en los cuadros siguientes.
+23.1 Criterio: Metodología (25%):
+La Comisión Evaluadora verificará en el Anexo N°6 la presencia de cada uno de los seis elementos siguientes. Un elemento se entenderá cumplido sólo si contiene todo lo que su descripción exige:
+ELEMENTO
+SE ENTIENDE CUMPLIDO CUANDO LA METODOLOGÍA…
+1. Pasos PMDT
+Describe métodos, técnicas y productos para cada uno de los nueve (9) pasos de la metodología del Ministerio de Desarrollo Social y Familia, aplicados a los ocho (8) subterritorios.
+2. Plan de participación
+Indica número, localización por subterritorio, público objetivo y forma de convocatoria de talleres, jornadas y seminarios, en cantidades iguales o superiores a las mínimas del punto 3.1 de las Bases Técnicas.
+3. Levantamiento de información
+Describe los instrumentos de levantamiento primario, el universo o muestra de productores por subterritorio y la estructura de la Base de Datos del Diagnóstico.
+4. Enfoque de género
+Señala acciones concretas de transversalización del enfoque de género, a lo menos, en el diagnóstico, en la participación y en la selección de la cartera.
+5. Roles del equipo
+Vincula a cada integrante del equipo con los pasos en que participa, sus funciones y su dedicación en horas.
+6. Comunicación y difusión
+Presenta un plan de comunicación con acciones, medios y calendario coherentes con el punto 5 de las Bases Técnicas.
+CRITERIO
+FORMA DE ASIGNACIÓN DE PUNTAJE
+MEDIOS DE VERIFICACIÓN
+Metodología
+100 puntos: La metodología cumple los seis (6) elementos.
+75 puntos: La metodología cumple cinco (5) elementos.
+50 puntos: La metodología cumple cuatro (4) elementos.
+25 puntos: La metodología cumple tres (3) elementos.
+0 puntos: La metodología cumple dos (2) elementos o menos, o se limita a reproducir el texto de las Bases sin agregar contenido.
+Anexo N°6
+23.2 Criterio: Plan de Trabajo, Carta Gantt y Programación Financiera (10%):
+La Comisión Evaluadora verificará en el Anexo N°7 la presencia de los siguientes cinco elementos:
+N°
+SE ENTIENDE CUMPLIDO CUANDO EL ANEXO N°7…
+1
+Contiene carta Gantt semanal con las cuatro (4) etapas y los nueve (9) pasos.
+2
+Fija la entrega de cada informe dentro de los plazos máximos establecidos en el numeral 29 de las presentes bases.
+3
+Presenta programación financiera por etapa, coincidente con los porcentajes de pago del numeral 30 de las presentes bases.
+4
+Asigna horas por profesional y por etapa, iguales o superiores a los mínimos establecidos en el punto 8 de las Bases Técnicas.
+5
+Es coherente con la metodología del Anexo N°6, de modo que toda actividad metodológica figura en la carta Gantt.
+CRITERIO
+FORMA DE ASIGNACIÓN DE PUNTAJE
+MEDIOS DE VERIFICACIÓN
+Plan de Trabajo
+100 puntos: El Plan de Trabajo cumple los cinco (5) elementos.
+70 puntos: El Plan de Trabajo cumple cuatro (4) elementos.
+40 puntos: El Plan de Trabajo cumple tres (3) elementos.
+0 puntos: El Plan de Trabajo cumple dos (2) elementos o menos.
+No se otorgará puntaje adicional por plazos menores al máximo, atendido que el proceso participativo requiere los tiempos fijados en las presentes bases.
+Anexo N°7
+23.3 Criterio: Experiencia acreditada del Oferente (15%):
+CRITERIO
+FORMA DE ASIGNACIÓN DE PUNTAJE
+MEDIOS DE VERIFICACIÓN
+Experiencia acreditada del oferente
+Experiencia acreditada del Oferente en las materias definidas en el punto 8.1 de las Bases Técnicas y en el presente numeral 23.
+15 puntos por cada Plan Marco de Desarrollo Territorial (PMDT) acreditado.
+8 puntos por cada otro trabajo válido acreditado en materias propias de la presente licitación.
+El puntaje resultante tendrá un tope de 100 puntos. En el caso de las UTP se sumará la experiencia de los integrantes que la oferta declare.
+Anexo N°4 y respaldos
+23.4 Criterio: Experiencia Acreditada del Jefe de Proyecto (15%):
+CRITERIO
+FORMA DE ASIGNACIÓN DE PUNTAJE
+MEDIOS DE VERIFICACIÓN
+Experiencia acreditada del jefe de proyecto
+Experiencia acreditada del Jefe de Proyecto en las materias definidas en las bases técnicas en el punto 8.2.
+20 puntos por cada PMDT en que el profesional se haya desempeñado como jefe de proyecto, coordinador general o director.
+10 puntos por cada otro trabajo válido en materias propias de la presente licitación, desempeñado en esa misma función.
+El puntaje resultante tendrá un tope de 100 puntos. La función directiva deberá constar expresamente en el certificado respectivo.
+1.- Anexo N°5
+2.- Anexo N°8
+23.5 Criterio Experiencia de los integrantes del Equipo Técnico (15%):
+SUB CRITERIO
+FORMA DE ASIGNACIÓN DE PUNTAJE
+PONDERACIÓN INDIVIDUAL
+MEDIOS DE VERIFICACIÓN
+Criterio Experiencia de los integrantes del Equipo Técnico
+COORDINADOR ÁREA SOCIAL
+Experiencia acreditada del profesional en las materias definidas en las bases técnicas en el punto 8.3
+100 puntos: Acredita 6 o más trabajos válidos en la materia de su cargo y 8 o más años de experiencia general.
+70 puntos: Acredita 4 o 5 trabajos válidos en la materia de su cargo y 5 o más años de experiencia general.
+40 puntos: Acredita 2 o 3 trabajos válidos en la materia de su cargo y 3 o más años de experiencia general.
+0 puntos: Acredita 0 o 1 trabajo válido, o menos de 3 años de experiencia general.
+20%
+1. Anexo N°5
+2. Anexo N°8
+COORDINADOR ÁREA INFRAESTRUCTURA
+Experiencia acreditada del profesional en las materias definidas en las bases técnicas en el punto 8.4
+100 puntos: Acredita 6 o más trabajos válidos en la materia de su cargo y 8 o más años de experiencia general.
+70 puntos: Acredita 4 o 5 trabajos válidos en la materia de su cargo y 5 o más años de experiencia general.
+40 puntos: Acredita 2 o 3 trabajos válidos en la materia de su cargo y 3 o más años de experiencia general.
+0 puntos: Acredita 0 o 1 trabajo válido, o menos de 3 años de experiencia general.
+20%
+COORDINADOR ÁREA AGROPECUARIA
+Experiencia acreditada del profesional en las materias definidas en las bases técnicas en el punto 8.5
+100 puntos: Acredita 6 o más trabajos válidos en la materia de su cargo y 8 o más años de experiencia general.
+70 puntos: Acredita 4 o 5 trabajos válidos en la materia de su cargo y 5 o más años de experiencia general.
+40 puntos: Acredita 2 o 3 trabajos válidos en la materia de su cargo y 3 o más años de experiencia general.
+0 puntos: Acredita 0 o 1 trabajo válido, o menos de 3 años de experiencia general.
+20%
+COORDINADOR ÁREA EJES PRODUCTIVOS
+Experiencia acreditada del profesional en las materias definidas en las bases técnicas en el punto 8.6
+100 puntos: Acredita 6 o más trabajos válidos en la materia de su cargo y 8 o más años de experiencia general.
+70 puntos: Acredita 4 o 5 trabajos válidos en la materia de su cargo y 5 o más años de experiencia general.
+40 puntos: Acredita 2 o 3 trabajos válidos en la materia de su cargo y 3 o más años de experiencia general.
+0 puntos: Acredita 0 o 1 trabajo válido, o menos de 3 años de experiencia general.
+20%
+EXPERTO EN EVALUACIÓN SOCIAL DE PROYECTOS
+Experiencia acreditada del profesional en las materias definidas en las bases técnicas en el punto 8.7
+100 puntos: Acredita 6 o más trabajos válidos en la materia de su cargo y 8 o más años de experiencia general.
+70 puntos: Acredita 4 o 5 trabajos válidos en la materia de su cargo y 5 o más años de experiencia general.
+40 puntos: Acredita 2 o 3 trabajos válidos en la materia de su cargo y 3 o más años de experiencia general.
+0 puntos: Acredita 0 o 1 trabajo válido, o menos de 3 años de experiencia general.
+20%
+Si un profesional cumple el número de trabajos de un tramo, pero no los años de experiencia general exigidos para éste, se le asignará el tramo inferior que cumpla ambos requisitos.
+El puntaje será el que resulte de sumar los puntajes individuales de cada uno de los integrantes del equipo técnico permanente, ponderado en la forma indicada.
+23.6 Criterio: Oferta Económica (10%):
+Se analizará el precio total, impuestos incluidos, que presenten las ofertas admisibles, según ANEXO N°3 "Propuesta Económica", otorgándole mayor puntaje al oferente que entregue el valor más económico, de acuerdo a la siguiente tabla:
+CRITERIO
+FORMA DE ASIGNACIÓN DE PUNTAJE
+PONDERACIÓN
+Oferta Económica
+Puntaje = (Precio mínimo ofertado / Precio de la oferta evaluada) × 100
+La oferta de menor precio obtendrá 100 puntos y las demás, un puntaje proporcional.
+10%
+23.7 Criterio: Cumplimiento de Requisitos Formales de Presentación (5%):
+Se concederá mayor puntaje a aquel oferente que no incurrió en la omisión de requisitos formales en la presentación de su oferta. Se concederá menor puntaje a aquel oferente que haya subsanado la omisión de requisitos formales, conforme al artículo 56 del Decreto N°661/2024 del Ministerio de Hacienda. Al efecto, se le descontarán puntos por cada certificación o antecedente omitido.
+Los puntajes se asignarán de la siguiente manera:
+ASPECTOS EVALUADOS
+PUNTAJE
+Oferente no omite requisitos, cumple con la totalidad de documentos.
+100
+Oferente omite un antecedente o certificación, que es subsanado.
+50
+Oferente omite dos o más antecedentes o certificaciones, que son subsanados.
+0
+23.8 Programa de integridad (5%)
+Los oferentes deberán declarar que su empresa cuenta con un Programa de Integridad , el cual debe ser conocido y comprendido por todo su personal. Para que el proveedor obtenga puntaje por este criterio, será necesario presentar documentación o antecedentes que respalden la existencia del programa y demuestren que este es efectivamente conocido por el personal de la empresa, mediante el Anexo N°9. La documentación proporcionada deberá incluir evidencia clara y verificable de la implementación del programa, así como de la conciencia y compromiso del personal en relación con dicho programa.
+El criterio se evaluará aplicando el siguiente cuadro:
+Cumple con el Criterio
+Descripción
+Puntaje
+Sí
+El oferente presenta programa de integridad o código de ética aprobado por la administración, canal de denuncias vigente, y evidencia de difusión o capacitación a su personal en los 24 meses anteriores al cierre de recepción de ofertas (registros de asistencia, constancias o certificados).
+100
+No
+El oferente no presenta evidencia suficiente de la existencia de un programa de integridad.
+0
+23.9 Requisitos:
+Para la evaluación se considerarán solamente las ofertas que cumplan las Bases administrativas y Técnicas y las aclaraciones, si las hubiere.
+El no cumplimiento de los requisitos antes solicitados producirá que la oferta será declarada inadmisible y, por lo tanto, no pasará al proceso de evaluación. Lo anterior, sin perjuicio de lo establecido en el numeral 13 de las presentes Bases.
+24.- CRITERIOS PARA DESEMPATE
+En caso que dos o más ofertas tengan igual puntaje final, la Comisión dirimirá el empate de acuerdo a los siguientes criterios, en estricto orden de prelación:
+1. Criterio Metodología;
+2. Criterio Experiencia del Equipo Técnico;
+3. Criterio Experiencia Acreditada del Jefe de Proyecto;
+4. Criterio Oferta Económica.
+De persistir el empate, se adjudicará a la oferta que haya sido ingresada primero al portal.
+25.- CONTACTOS DURANTE LA EVALUACIÓN
+Para la debida comprensión del contenido de las ofertas formuladas por los proponentes, el Gobierno Regional del Maule podrá solicitar por intermedio de foro inverso del Portal Mercado Público, durante el proceso de evaluación, aclaraciones técnicas y/o económicas y entrega de antecedentes complementarios, como asimismo la información necesaria para salvar errores de hecho u omisiones formales, observando siempre los términos de las presentes Bases y el principio de igualdad entre los oferentes.
+Las respuestas las deberá entregar el oferente por medio del foro inverso del Portal Mercado Público, referidas solamente a los puntos solicitados, hasta 48 horas posteriores al ingreso de la consulta en el Portal por parte del Gobierno Regional del Maule, según se dispone en el numeral 13 de las presentes bases.
+26.- ADJUDICACIÓN DE LA LICITACIÓN
+La Comisión de Evaluación recomendará adjudicar la licitación en favor de aquel oferente que haya obtenido el mayor puntaje por aplicación de lo establecido en el numeral 23 de las presentes Bases.
+El puntaje total de cada oferente se expresará con dos decimales.
+Estos elementos se incluirán en un cuadro comparativo que será parte del Informe de Evaluación.
+En caso debidamente justificado, la Comisión podrá recomendar declarar desierta la presente licitación cuando no se presenten ofertas, cuando ninguna resulte admisible o cuando ningún oferente garantice en forma satisfactoria cumplir en calidad y tiempo la provisión del servicio requerido, conforme al artículo 62 del Decreto N°661/2024 del Ministerio de Hacienda.
+La adjudicación de la licitación se hará, previa revisión jurídica de los antecedentes del oferente mejor evaluado, mediante resolución fundada de la autoridad facultada para ello, en la que se especificarán los criterios de evaluación que permitieron al adjudicatario obtener la calificación de oferta más conveniente, la que será debidamente notificada a través del Sistema de Información, junto con el Acta de Evaluación y el cuadro comparativo. No podrá adjudicarse una oferta que no cumpla las Bases, de un oferente inhábil o que no emane de quien tenga poder suficiente.
+26.1 Consultas sobre la adjudicación
+Los oferentes podrán formular consultas sobre la evaluación al correo electrónico compraspublicas@goremaule.cl dentro de los cinco (5) días hábiles siguientes a la notificación de la adjudicación, las que serán respondidas dentro de los cinco (5) días hábiles siguientes y publicadas en el portal. Lo anterior no suspende ni reemplaza los recursos establecidos en la Ley N°19.880, ni la acción de impugnación ante el Tribunal de Contratación Pública, que se rige por los artículos 24 y siguientes de la Ley N°19.886.
+27.- NOTIFICACIÓN DE LA ADJUDICACIÓN Y FORMALIZACIÓN DE LA CONTRATACIÓN
+La resolución que adjudique la Licitación será notificada al oferente que resulte adjudicado, a través de la página www.mercadopublico.cl
+Posteriormente el encargado de esta licitación en la Unidad de Abastecimiento del Departamento de Administración, enviará un correo electrónico al adjudicatario, comunicándole que debe presentar la garantía de fiel cumplimiento de contrato y los documentos para contratar, dentro de un plazo máximo de diez (10) días hábiles a contar de la notificación de la adjudicación, y que dispondrá del mismo plazo para suscribir el texto del contrato que será preparado por el Gobierno Regional del Maule.
+Si no constaren vigentes en el Registro de Proveedores, el adjudicatario deberá acompañar los siguientes documentos:
+Persona natural: copia de cédula de identidad.
+Persona jurídica: certificado de vigencia de la sociedad y certificado de vigencia del poder del representante legal, ambos con una antigüedad no superior a 60 días corridos.
+UTP: escritura pública de constitución, conforme al numeral 5.1 de las presentes bases.
+Certificado de cumplimiento de obligaciones laborales y previsionales (F30-1) de la Dirección del Trabajo, para los fines del numeral 38 de las presentes bases.
+El contrato contendrá las menciones exigidas por el artículo 118 del Decreto N°661/2024 del Ministerio de Hacienda, será aprobado por resolución y publicado en el Sistema de Información. Se emitirá una orden de compra por el total contratado, que el proveedor deberá aceptar.
+En caso de que el oferente adjudicado requiera realizar consultas, podrá dirigirlas al correo electrónico compraspublicas@goremaule.cl.
+En caso de que el adjudicatario incurra en cualquiera de las inhabilidades para contratar, no se encuentre hábil en el Registro Electrónico Oficial de Proveedores del Estado, no entregue las declaraciones juradas, no entregue la documentación señalada en el presente numeral, entregue documentos falsos, no presente la garantía de fiel cumplimiento de contrato, no suscriba el contrato dentro de plazo o no acepte la Orden de Compra emitida, se entenderá que éste no acepta la adjudicación.
+En esta situación el servicio licitante podrá readjudicar la propuesta dentro del plazo de sesenta (60) días corridos contados desde la publicación de la adjudicación original, y para ello la Comisión Evaluadora realizará el ofrecimiento al proponente cuya oferta le siga en puntaje, quien deberá pronunciarse en el plazo que al efecto se le indique.
+El acto administrativo que deje sin efecto la adjudicación respecto del adjudicado afectado, procederá también a readjudicar la licitación, o en su caso la declarará desierta.
+En caso de que se proceda a readjudicar al oferente que corresponda de acuerdo al orden establecido en el Acta de Evaluación, para proceder con la contratación, éste deberá hacer entrega de la documentación correspondiente, antes del envío de la Orden de Compra.
+28.- PROHIBICIÓN DE CESIÓN y SUBCONTRATACIÓN DE LA CONTRATACIÓN.
+El Oferente adjudicatario no podrá transferir los derechos y obligaciones que nacen del desarrollo de la contratación referida a la presente licitación, para resguardo del interés del Servicio. Lo anterior se entiende sin perjuicio que una norma legal especial permita expresamente la cesión de derechos y obligaciones.
+Los documentos justificativos de los créditos que de ellos emanen serán transferibles de acuerdo con las reglas del derecho común.
+El contratante podrá concertar con terceros la ejecución parcial del contrato (que no exceda un 30% del monto total del contrato), cumpliendo con los requisitos establecidos en el artículo 15 de la ley 19.886 y en el 128 del Decreto Hacienda N°661/2024, debiendo informar, antes de su inicio, la parte subcontratada, su monto y la individualización del subcontratista, quien deberá encontrarse hábil en el Registro de Proveedores.
+Por tratarse de tareas críticas contratadas en atención a la idoneidad del consultor, no podrán subcontratarse la jefatura del proyecto, el diseño metodológico, el diagnóstico de ejes productivos y de capital social, la evaluación privada y social, la matriz de marco lógico y la redacción de los informes. Podrán subcontratarse, entre otras, la logística de actividades, la aplicación de encuestas, el diseño gráfico y la producción audiovisual.
+Sin perjuicio de lo anterior, la responsabilidad y la obligación del cumplimiento del contrato permanecerá siempre en el contratista adjudicado.
+El contratista principal deberá notificar por escrito al órgano contratante de cualquier modificación en las prestaciones que deberá desarrollar el subcontratista, o en su identidad, con anterioridad a la materialización de estos cambios. En caso de un cambio en la identidad de un subcontratista, el contratista principal deberá acreditar que éste cumple con los requisitos señalados en el inciso anterior.
+29.- PLAZO DE VIGENCIA DEL SERVICIO LICITADO y VIGENCIA CONTRACTUAL:
+La prestación del servicio contratado regirá a contar de la fecha de total tramitación de la resolución que aprueba el contrato, y se mantendrá vigente hasta la aprobación del Informe Final, más los plazos de la garantía de fiel cumplimiento.
+La duración máxima de la ejecución o desarrollo de la consultoría será de 329 días corridos (47 semanas), contados desde el día hábil siguiente a la fecha del acta de la reunión de inicio, la que se celebrará dentro de los cinco (5) días hábiles siguientes a la total tramitación del acto administrativo que aprueba el contrato respectivo. Cada etapa comenzará el día hábil siguiente a la notificación de la aprobación del informe de la etapa anterior, conforme al siguiente detalle:
+ETAPA
+EJECUCIÓN (PLAZO MÁXIMO DE ENTREGA DEL INFORME)
+REVISIÓN CONTRAPARTE
+CORRECCIÓN CONSULTOR
+NUEVA REVISIÓN
+TOTAL REFERENCIAL
+1. Diagnóstico
+14 semanas (98 días corridos)
+10 días hábiles
+7 días corridos
+5 días hábiles
+18 semanas
+2. Planificación estratégica
+7 semanas (49 días corridos)
+10 días hábiles
+7 días corridos
+5 días hábiles
+11 semanas
+3. Cartera y evaluación
+15 semanas (105 días corridos)
+10 días hábiles
+7 días corridos
+5 días hábiles
+19 semanas
+4. Marco lógico y validación
+11 semanas (77 días corridos)
+10 días hábiles
+7 días corridos
+5 días hábiles
+15 semanas
+TOTAL
+47 semanas (329 días corridos)
+63 semanas (441 días)
+El plazo de ejecución de 329 días corridos es de cargo del consultor y comprende la elaboración y entrega de cada informe, incluidas la ejecución de los productos, prestaciones, reuniones de coordinación y cierre técnico de la iniciativa. Dicho plazo no incluye los plazos de revisión de la contraparte técnica ni los de corrección del consultor señalados en la tabla precedente, cuya duración referencial total alcanza a 441 días corridos.
+Los días de revisión de la contraparte técnica no se imputarán al plazo del consultor. En el caso que la Administración exceda los plazos de revisión, el exceso de plazo extenderá en igual medida el plazo de ejecución del consultor. Tampoco se imputarán al consultor las suspensiones por caso fortuito o fuerza mayor calificadas por resolución fundada, tales como paros, catástrofes, emergencias sanitarias o climáticas que impidan la ejecución de actividades en terreno.
+30.- FORMA DE PAGO.
+El valor del servicio contratado ascenderá al indicado en el contrato respectivo derivado de su oferta económica, por la ejecución completa de las actividades y entrega de los productos previstos para la consultoría, en tiempo y forma. El contrato será a suma alzada, expresado en pesos, impuestos incluidos, sin reajustes ni anticipos, y comprenderá todos los costos directos e indirectos, tales como honorarios, traslados, arriendo de recintos, alimentación de actividades, materiales, plan de comunicación, impresiones, seguros e impuestos.
+No obstante, se pagará en 4 cuotas, asociadas a la aprobación de los informes de cada una de las etapas de la consultoría, conforme a la tabla siguiente y hasta completar el monto máximo disponible de $237.699.043, impuestos incluidos.
+Lo precedente siempre que el oferente haya hecho entrega de los informes y/o productos requeridos por el Gobierno de Maule, en las condiciones exigidas en las Bases Técnicas y previa recepción conforme por parte de la contraparte técnica de la consultoría.
+ESTADO DE PAGO
+PLAZO MÁXIMO DE ENTREGA
+PRODUCTOS
+ACTIVIDADES (PASOS PMDT)
+ENTREGABLES
+VALOR CUOTA
+1
+14 semanas
+1. Diagnóstico de la situación actual
+1.1 Identificación y análisis de ejes productivos y oportunidades de negocio
+1.2 Diagnóstico del capital social e institucional
+Informe Etapa 1 – Diagnóstico
+30% del precio
+2
+7 semanas
+2. Planificación estratégica: visión compartida y situación deseada
+2.1 Visión compartida
+2.2 Situación deseada y brechas
+Informe Etapa 2 – Planificación estratégica
+20% del precio
+3
+15 semanas
+3. Definición de la cartera PMDT: evaluación privada y social
+3.1 Cartera preliminar
+3.2 Evaluación privada
+3.3 Evaluación social
+Informe Etapa 3 – Cartera PMDT y evaluación
+20% del precio
+4
+11 semanas
+4. Matriz de Marco Lógico y validación del PMDT
+4.1 Matriz de Marco Lógico y línea base
+4.2 Validación del PMDT
+Informe Etapa 4 – Informe Final y PMDT validado
+30% del precio
+Los pagos se realizarán dentro de los treinta (30) días corridos siguientes a la recepción de la factura, en la forma antes señalada, contra la presentación de la factura emitida a nombre del Gobierno Regional del Maule, RUT N° 72.227.000-2, domicilio 1 Norte N° 711, Talca, giro Administración Pública, previa recepción conforme por parte de la Contraparte Técnica y su registro en el Sistema de Información, de conformidad al artículo 133 del Decreto N°661/2024 del Ministerio de Hacienda.
+El informe recepcionado conforme por la Contraparte Técnica será entregado al Jefe de la División de Infraestructura y Transportes, quien, si comprueba la efectiva recepción a conformidad de los productos requeridos, lo firmará y enviará los documentos al Jefe de la División de Administración y Finanzas para su pago.
+En consecuencia, el Departamento de Finanzas del Gobierno del Maule deberá efectuar el pago que corresponda teniendo a la vista únicamente el contrato de servicio debidamente aprobado mediante resolución, la orden de compra emitida, la factura visada, la recepción conforme por parte de la contraparte técnica y el certificado F30-1 del mes respectivo u otro documento que acredite el cabal cumplimiento a las obligaciones previsionales, laborales y sociales del consultor para con sus trabajadores.
+El precio del contrato será el que se indique en la resolución que aprueba el Contrato, producto de la oferta seleccionada; se expresará en pesos, moneda nacional e incluirá todos los gastos en los términos señalados precedentemente, impuestos incluidos.
+El proveedor no emitirá factura antes de la recepción conforme por parte de la Contraparte Técnica de los productos indicados en las presentes bases de licitación, en el caso de emitirla será rechazada para todos los efectos legales.
+31.-PROCEDIMIENTO DE PRESENTACIÓN Y APROBACIÓN DE INFORMES
+a) Procedimiento de presentación de Informes
+Para todos los efectos se considerará como fecha de entrega aquella recepción de los informes directamente a la Oficina de Gestión de Documentos del Gobierno del Maule, ubicada en 1 Norte 711, edificio Gobierno del Maule en Talca, en días hábiles, en horario de 8:30 a 13:00 hrs., o su ingreso en la casilla electrónica oficial de dicha Unidad, mediante carta conductora dirigida al Gobernador Regional.
+b) Forma de Entrega:
+Cada informe o documento solicitado debe ser entregado en una copia impresa y una copia digital, en formato editable (Word, Excel y capas SIG) y en formato pdf, con todos los anexos de respaldos respectivos. El formato del informe debe ser de tamaño carta, y las imágenes, gráficas, esquemas entre otros deben estar a color. Según especificaciones señaladas en punto 7 de Bases Técnicas.
+Procedimiento para aprobación de informes y/o servicios:
+Los informes deben ser presentados en los plazos señalados en el numeral 29 de las presentes bases y en el plan de trabajo, y cumplir las exigencias en las bases técnicas correspondiente al punto 7.
+Una vez recibido cada informe, la contraparte técnica dispondrá de 10 días hábiles para aprobarlo u observarlo por escrito, tiempo que comenzará a contabilizarse a partir del día hábil siguiente a la fecha de ingreso a la oficina de Gestión de Documentos.
+Si el informe cumple con los requisitos establecidos en el contrato, este será aprobado por la contraparte técnica, lo que se comunicará al consultor por escrito, junto con aprobar el pago asociado y señalar el plazo de entrega del siguiente informe, cuando corresponda. Dicha aprobación constituirá la recepción conforme del informe. Sí por el contrario el informe no cumple con los requisitos establecidos en el contrato, este será observado, situación que igualmente será comunicada formalmente por escrito al Consultor.
+Las observaciones de forma no constituirán causal de rechazo del informe, pero el consultor deberá subsanarlas dentro del plazo de cinco (5) días hábiles.
+Las observaciones de fondo deberán ser fundadas y comunicadas al adjudicatario mediante un informe de observaciones, conteniendo las observaciones que deban ser subsanadas para dar lugar a su aprobación. El adjudicado dispondrá de un plazo máximo de siete (7) días corridos para subsanar las observaciones y presentar una nueva versión del informe, y la contraparte técnica, de cinco (5) días hábiles para revisarla, sin perjuicio de las multas que por atraso correspondan.
+Una vez remitidos los informes corregidos al Gore, ésta emitirá una certificación de aprobación técnica si existiera conformidad con el producto entregado, y procederá a la tramitación del pago parcial asociado al producto.
+Si en dicha instancia el/la contratista no hubiere subsanado o corregido total o parcialmente las observaciones formuladas por el Gore a conformidad de esta, el informe se entenderá rechazado y se le otorgará una segunda oportunidad para adecuar el informe a lo requerido, para lo cual aquel/aquella contará con un plazo máximo de siete (7) días corridos, contado desde que se le comunique por correo electrónico este rechazo. Si el/la contratista cumple con lo ordenado por la contraparte técnica, ésta emitirá el respectivo certificado de aprobación técnica, sin perjuicio de las multas que correspondan conforme al numeral 32.
+En caso de que el informe no sea entregado o no se hayan subsanado las observaciones, el Gobierno Regional podrá poner término anticipado al contrato y cobrar la respectiva garantía.
+Al término del estudio, la contraparte técnica suscribirá el acta de aprobación del PMDT, para su remisión a la SEREMI de Desarrollo Social y Familia de la Región del Maule. Si alguno de los plazos anteriores se cumple en sábado, domingo o festivo, se entenderá que el respectivo informe puede ser presentado al día hábil siguiente. En el caso que la Administración exceda los plazos de revisión, el exceso de plazo no será imputado al plazo de ejecución del consultor.
+32.- MULTAS.
+Normas Generales
+El Servicio podrá aplicar, en forma administrativa, multas al proveedor contratado, cuando éste no cumpla con el servicio contratado, salvo caso fortuito o fuerza mayor que sean debidamente justificados por el proveedor ante la contraparte técnica y que esta lo acepte, conforme al artículo 13 ter de la Ley N°19.886 y a los artículos 135 y 136 del Decreto N°661/2024 del Ministerio de Hacienda. El tope de multa será del 20% del precio total del contrato.
+En caso de que no sean justificados y que el Servicio califique el incumplimiento respectivo, se notificará por escrito esta decisión al proveedor, indicando la causa y la multa a que da origen el incumplimiento, conforme al procedimiento establecido en el numeral 40 de las presentes bases.
+Las causas que harán procedente la aplicación de multa y los montos aplicables son los que se especifican a continuación:
+a.1 Falta Grave
+Se cobrará una multa ascendente a 2 UTM por cada día corrido de atraso en que incurra el consultor en la entrega del informe de etapa respectivo.
+Se cobrará una multa de 10 UTM por cada evento en que un mismo informe sea rechazado por segunda vez.
+Se cobrará una multa de 10 UTM por cada cambio de un integrante del equipo de trabajo (permanente o complementario, en su caso) sin previa autorización del Gobierno del Maule. En el caso de no subsanarse la objeción realizada por el Gobierno Regional y no aceptarse al nuevo integrante del equipo, el Gobierno Regional podrá poner término anticipado al contrato.
+a.2 Falta Moderada
+Se cobrará una multa ascendente a 1 UTM por cada día corrido de atraso en la entrega de un informe corregido o en la subsanación de observaciones de forma.
+Se cobrará una multa de 5 UTM por cada taller, jornada o seminario programado que el consultor no realice, sin haber dado aviso a la contraparte técnica con a lo menos 48 horas de anticipación.
+a.3 Falta Leve
+Se sancionará al consultor con una multa ascendente a 3 UTM por cada evento en que se cometiera la siguiente infracción:
+Inasistencia injustificada del jefe de proyecto a una reunión de trabajo convocada por la contraparte técnica con a lo menos tres (3) días hábiles de anticipación, salvo fuerza mayor o caso fortuito debidamente acreditado y aceptado por la contraparte técnica.
+a.4 Aplicación de Multas
+La UTM que se considerará será la del mes en que se aplique la multa. Las multas deberán pagarse dentro de los diez (10) días hábiles siguientes a la fecha en que quede firme la resolución que las aplique. En su defecto, se descontarán del estado de pago siguiente o se harán efectivas en la garantía de fiel cumplimiento, sujeto a la limitación del artículo 138 del Decreto N°661/2024 del Ministerio de Hacienda.
+Dichas multas se harán efectivas a través de un procedimiento administrativo, generando una resolución que aprueba las multas, dónde el consultor las podrá pagar de la siguiente manera:
+Pago en efectivo: generada la Resolución que aprueba la multa, esta debe adjuntarse a la generación de un estado de pago del Programa 01 por ingreso de dicha multa, y enviar al Departamento de Finanzas. El proveedor acude a Tesorería con el efectivo y se le otorga un comprobante de ingreso manual entregando copia al proveedor y con la otra copia y demás antecedentes se genera el respectivo comprobante contable de Sigfe.
+Pago por transferencia: generada la Resolución que aprueba la multa, esta debe adjuntarse a la generación de un estado de pago del Programa 01 por ingreso de dicha multa, y enviar al Departamento de Finanzas con el respectivo comprobante de transferencia a Tesorería, en esta Unidad se le otorgará un comprobante de ingreso manual entregando una copia al proveedor y con la otra copia y demás antecedentes se genera el respectivo comprobante contable en Sigfe.
+Nota: "El tope máximo para la aplicación de multas en el contrato será de un 20% del precio del contrato, si el proveedor adjudicado alcanza el porcentaje establecido como máximo de aplicación de multas, se configurará un incumplimiento grave y se podrá proceder al término anticipado de contrato".
+El proveedor deberá pagar la multa directamente en el Departamento de Finanzas del Servicio, debiendo otorgarse recibo para tal efecto.
+Se podrá realizar también un depósito en la Cuenta Corriente del Gobierno del Maule N°43509108936 del Banco Estado.
+Lo anterior, es sin perjuicio de la facultad del Servicio de poner término anticipado al contrato.
+33.- CONTRAPARTE TÉCNICA.
+La contraparte técnica estará a cargo de una comisión designada por Resolución, integrada por profesionales de la División de Infraestructura y Transportes, que la coordinará, de la División de Planificación y Desarrollo Regional, de la División de Fomento e Industria del Gobierno Regional del Maule y por un profesional de la SEREMI de Desarrollo Social y Familia. La misma resolución designará al Coordinador de Proyecto y a sus suplentes. Esta contraparte será responsable de organizar la prestación de la consultoría, supervisar su ejecución, convocar las reuniones de coordinación, evaluar su cumplimiento, e informar de ello al Jefe de la División de Infraestructura y Transportes proponiendo, en su caso, los documentos que hayan de dirigirse al consultor o a la División de Administración y Finanzas, velando por el eficiente desarrollo de la contratación.
+En particular corresponderá a la contraparte técnica desarrollar las siguientes funciones:
+a) Revisar, formular observaciones y, en su caso, dar visto bueno a los informes y actividades y efectuar la recepción conforme, cuando proceda, a los productos y servicios considerados en la consultoría e, informar por escrito al Jefe de División de Infraestructura y Transportes de las circunstancias que puedan dar origen a multas u otras medidas por incumplimiento, adjuntando, en su caso, la respectiva propuesta de oficio o memorando dirigido al Jefe de la División de Administración y Finanzas.
+El plazo para revisión de los respectivos informes y/o productos de la consultoría, estados de pago y otros que deba realizar la contraparte técnica, será de 10 días hábiles, a contar de la recepción completa de los antecedentes o productos, según corresponda. En caso de existir observaciones, se las informará por escrito al consultor, fijándole el plazo para subsanarlas conforme al numeral 31. Ingresado el o los documento (s) y/o productos, según corresponda, habiéndose subsanado las observaciones, la contraparte técnica dispondrá del plazo de cinco (5) días hábiles para pronunciarse, informando al consultor del resultado de la revisión.
+b) Supervisar, coordinar y fiscalizar el cumplimiento de los procedimientos establecidos en las presentes bases de licitación y en el contrato que al efecto se suscriba.
+c) Fiscalizar que la ejecución del servicio se ciña estrictamente a las exigencias establecidas en las presentes Bases, en las Bases Técnicas, en la metodología del Ministerio de Desarrollo Social y Familia y demás documentos complementarios.
+d) Velar por el correcto desarrollo del servicio informando formalmente al Jefe de la División de Infraestructura y Transportes y proponiéndole el documento pertinente, en su caso, en caso de incumplimiento para la eventual aplicación de multas.
+e) Validar el equipo de trabajo del consultor en la reunión de inicio y aprobar previamente los programas de las actividades participativas y las piezas comunicacionales.
+f) Suscribir el acta de aprobación del PMDT al término del estudio.
+g) Las demás que le encomienden las presentes bases y el contrato.
+El coordinador del estudio será designado por resolución antes de la reunión de inicio y será responsable de solicitar y gestionar las garantías asociadas a la presente contratación, tramitar los estados de pago y registrar la gestión del contrato en el Sistema de Información. Además, la contraparte técnica podrá requerir al consultor su disponibilidad para participar en reuniones y/o cualquier otro requerimiento generado por el Gobierno del Maule.
+34.- SOLUCIÓN DE CONTROVERSIAS
+Toda dificultad o controversia que se suscite durante la provisión del servicio serán presentadas a la contraparte técnica.
+La contraparte técnica deberá constatar la exactitud o veracidad del reclamo presentado, para lo cual puede abrir un periodo probatorio, de oficio o a petición de parte. Dicho periodo no podrá ser inferior a 10 días, ni superior a 30 días. Durante la tramitación del reclamo podrá solicitarse informes de especialistas, de acuerdo a la naturaleza del asunto debatido, los que podrán ser funcionarios del Gobierno Regional del Maule o externos.
+35.- OBLIGACIONES CONTRACTUALES DEL PROVEEDOR CON SUS TRABAJADORES
+El proveedor será, por los trabajadores que se desempeñen en los servicios que son objeto de las presentes Bases, directamente responsable ante las autoridades administrativas y del trabajo, tribunales de justicia, organismos previsionales y en general, ante cualquier tercero, del cumplimiento fiel y oportuno de todas las obligaciones legales y contractuales que le afecten en dicha calidad. De este modo, se deja expresa constancia que el Gobierno Regional del Maule se encuentra exento de toda responsabilidad que pudiere derivar de dicha relación laboral, como asimismo de cualquier hecho imputable al proveedor y a consecuencia del cual se produzcan lesiones o daños en las personas o bienes de los trabajadores del proveedor.
+36.- OBLIGACIONES DEL CONSULTOR
+El consultor deberá proveer los servicios para la ejecución de la consultoría "Diagnóstico Plan Marco de Desarrollo Territorial Secano Maule Norte", la que será validada y aprobada por la contraparte técnica, dando cumplimiento a las funciones de diagnóstico, planificación estratégica, definición y evaluación de la cartera, formulación de la Matriz de Marco Lógico, validación del PMDT y transferencia de información al Gobierno Regional del Maule, debiendo en especial:
+1. Ejecutar el estudio conforme a las presentes Bases, las Bases Técnicas, la metodología del Ministerio de Desarrollo Social y Familia y su oferta.
+2. Asesorar técnica y metodológicamente todas las etapas que comprende el presente estudio.
+3. Mantener el equipo ofertado con la dedicación comprometida, y al jefe de proyecto como único interlocutor ante la contraparte técnica.
+4. Proveer todos los servicios operacionales y logísticos, requeridos para el desarrollo de todo el proceso de elaboración de la consultoría, en especial los medios de las actividades participativas: recintos, traslados, alimentación, materiales y registros.
+5. Incorporar el enfoque territorial y de género en la metodología de trabajo utilizada.
+6. Elaborar informes y presentaciones de avance y gestión durante los hitos que contempla el proceso.
+7. Participar en las reuniones de coordinación que convoque la contraparte técnica, con a lo menos una reunión mensual de avance, y en nuevas instancias de trabajo que surjan en el desarrollo del estudio (reuniones, presentaciones, u otras).
+8. Generar instancias para el traspaso de conocimiento derivados del desarrollo del estudio al Gobierno del Maule (Ejecutivo y Consejo Regional).
+9. Resguardar la confidencialidad y los datos personales de productores y participantes.
+10. Cumplir sus obligaciones laborales y previsionales.
+11. Aplicar la imagen institucional del Gobierno Regional del Maule y del PIRDT en todo material, previa aprobación de la contraparte técnica.
+12. Otras obligaciones que se deriven para el total, eficiente y oportuno cumplimiento de la consultoría.
+37.- CAMBIO DE PROFESIONALES QUE POSTULARON EN LA LICITACION
+El equipo ofertado constituye parte esencial de la oferta. En el caso de que el proveedor adjudicado requiera hacer un cambio de algún miembro del equipo ofertado, sólo podrá hacerlo por causa justificada, tales como renuncia, enfermedad o fuerza mayor, y deberá ser autorizado expresamente y por escrito por la contraparte técnica. El nuevo profesional deberá cumplir como mínimo, con el perfil solicitado en las bases técnicas y obtener, en el criterio de experiencia del equipo técnico, un puntaje igual o superior al del profesional reemplazado. El reemplazo deberá concretarse dentro de quince (15) días hábiles y se formalizará mediante resolución de modificación de contrato. En el caso de que el consultor no logre completar el equipo con los profesionales indicados en las bases, el Gobierno regional podrá poner término anticipado al contrato.
+Los profesionales asistentes, encuestadores y personal administrativo se informarán a la contraparte técnica al inicio de la etapa respectiva, acompañando sus certificados de título o licencia, según corresponda.
+38.- SALDOS INSOLUTOS DE REMUNERACIONES O COTIZACIONES DE SEGURIDAD SOCIAL
+En cumplimiento de lo dispuesto en el artículo 41 N°10 del Reglamento de la Ley de Compras Públicas, el proveedor adjudicado deberá acompañar un Certificado de Cumplimiento de las Obligaciones Laborales y Previsionales respecto de su personal (F30-1), expedido por la Dirección del Trabajo, u otro documento idóneo, el cual será presentado al momento de la formalización de la contratación y con cada estado de pago.
+En caso de que la empresa adjudicataria registre saldos insolutos por concepto de remuneraciones o cotizaciones de seguridad social, ya sea respecto de trabajadores actuales o de trabajadores contratados en los últimos dos años, los primeros estados de pago se destinarán al pago de dichas obligaciones, debiendo la empresa acreditar que la totalidad de las obligaciones se encuentran liquidadas al cumplirse la mitad del periodo de ejecución del contrato, con un máximo de seis meses, conforme al artículo 4° de la Ley N°19.886. Para ello, la empresa deberá presentar los comprobantes, planillas u otros antecedentes que acrediten el cumplimiento íntegro de dichas obligaciones.
+El incumplimiento de esta exigencia facultará al Gobierno Regional del Maule para poner término anticipado al contrato, sin derecho a indemnización alguna para el proveedor.
+39.- TÉRMINO ANTICIPADO DE LA CONTRATACIÓN
+De acuerdo con el artículo 13 Bis de la Ley de Compras Públicas, el servicio contratado podrá terminarse anticipadamente, mediante resolución fundada que se publicará en el Sistema de Información dentro de las 24 horas siguientes a su dictación, por las siguientes causales:
+a) La muerte o incapacidad sobreviniente de la persona natural, o la extinción de la personalidad jurídica de la sociedad contratista.
+b) La resciliación o mutuo acuerdo entre las partes, siempre que el proveedor no se encuentre en mora de cumplir sus obligaciones.
+c) El incumplimiento grave de las obligaciones contraídas por el proveedor.
+d) El estado de notoria insolvencia del contratista, a menos que se mejoren las cauciones entregadas o las existentes sean suficientes para garantizar el cumplimiento del contrato.
+e) La imposibilidad de ejecutar la prestación en los términos inicialmente pactados, cuando no sea posible modificar el contrato de conformidad con el artículo 13 de la Ley de Compras Públicas. En tal caso, el Gobierno Regional del Maule sólo pagará el precio por los bienes o servicios que efectivamente se hubieren entregado o prestado, según corresponda, durante la vigencia del contrato. Asimismo, en el evento que la imposibilidad de cumplimiento del contrato obedezca a motivos imputables al proveedor, procederá que se apliquen en su contra las medidas establecidas en el artículo 13 ter de la ley 19.886.
+f) Por exigirlo el interés público o la seguridad nacional.
+g) Registrar el proveedor saldos insolutos de remuneraciones o cotizaciones de seguridad social con sus actuales trabajadores o con trabajadores contratados en los últimos dos años, sin acreditar su liquidación en los términos del numeral 38.
+h) En caso de disconformidad del servicio prestado según informe fundado de la contraparte técnica.
+i) Las demás causales establecidas en la ley, en las respectivas bases de la licitación o en el contrato.
+Para efectos de la aplicación de la causal de término anticipado indicada en la letra c) precedente, se entenderá como incumplimiento grave de las obligaciones del proveedor, lo siguiente:
+a) Que las multas aplicadas alcancen el 20% del precio del contrato, de acuerdo a lo establecido en el numeral 32.
+b) El atraso superior a 30 días corridos en la entrega de un informe de etapa.
+c) En el caso de que un mismo informe sea observado por tercera vez se considerará este hecho como incumplimiento grave de las obligaciones del contrato y podrá dar lugar al término anticipado de éste, haciendo efectiva la garantía de fiel y oportuno cumplimiento del contrato, además de cobrar las multas mencionadas anteriormente.
+d) No responder los requerimientos formales de la contraparte técnica durante 30 días corridos, lo que se tendrá como abandono del contrato.
+e) En el caso de que durante la ejecución de la consultoría el consultor cambie los profesionales sin autorización del Gobierno Regional en forma reiterada, o bien no mantenga completo el equipo técnico permanente con los profesionales indicados en las bases por un periodo mayor a 30 días corridos.
+f) Presentar antecedentes falsos en la oferta o durante la ejecución del contrato.
+g) En caso de que el contenido de los informes parciales o final no se ajuste a la normativa, requisitos o técnicas aplicables a los respectivos productos de la consultoría, excedan los márgenes aceptables de transcripción de documentos disponibles en internet, o contengan transcripciones parciales o totales de textos o documentos electrónicos y/o disponibles en internet, sin que se consignen las citas o referencia pertinentes.
+h) Infringir la obligación de confidencialidad establecida en el numeral 45.
+i) Ceder el contrato o subcontratar las tareas críticas señaladas en el numeral 28.
+En los casos de las letras c) y g) del primer inciso del presente numeral, y en el caso de la letra e) cuando la imposibilidad sea imputable al consultor, se hará efectiva la garantía de fiel cumplimiento. En todos los casos se pagará sólo lo efectivamente recibido conforme.
+De acuerdo con lo dispuesto en el artículo 13 ter de la Ley de Compras Públicas, en caso de incumplimiento por parte de los proveedores de una o más obligaciones establecidas en las bases, el Gobierno Regional del Maule podrá aplicar multas, cobrar la garantía de fiel cumplimiento, terminar anticipadamente el contrato o adoptar otras medidas que se determinen, y ser proporcionales a la gravedad del incumplimiento.
+40.- PROCEDIMIENTO EN CASO DE APLICACIÓN DE MEDIDAS FRENTE A INCUMPLIMIENTOS.
+Detectada una situación susceptible de aplicación de las medidas frente a incumplimientos de los numerales 32 y/o 39 de las presentes Bases, la contraparte técnica informará al administrador del contrato, y conforme al artículo 140 del reglamento de la ley 19.886, el Gobierno Regional notificará al adjudicatario al correo electrónico fijado en el anexo N°1, indicando los hechos que ameritan la aplicación de una medida, la medida que se propone y adjuntando los antecedentes que se estimen pertinentes. A contar de esa fecha, el adjudicatario tendrá un plazo de cinco (5) días hábiles para efectuar sus descargos, acompañando todos los antecedentes que estime pertinentes y pudiendo solicitar diligencias probatorias. Se deja expresa constancia que es responsabilidad de los proveedores mantener dicha dirección de correo electrónico actualizada e informar cualquier cambio al Gobierno Regional del Maule.
+Vencido el plazo sin presentar descargos, el Gobierno Regional del Maule dictará un acto administrativo aplicando la medida que corresponda.
+Si el adjudicatario hubiera presentado descargos en tiempo y forma, el Gobierno Regional, tendrá un plazo de hasta treinta (30) días hábiles a contar de la recepción de los mismos, para rechazarlas o acogerlos total o parcialmente, lo que se determinará mediante un acto administrativo fundado, que se notificará al correo electrónico señalado anteriormente y se publicará oportunamente en el Sistema de Información y Gestión de Compras y Contrataciones del Estado, conforme al artículo 137 del Decreto N°661/2024 del Ministerio de Hacienda.
+Cuando las medidas aplicadas no cubran los daños causados al Gobierno Regional del Maule por el incumplimiento del contrato, éste estará facultado para demandar la respectiva indemnización por daños y perjuicios.
+41.- RECURSOS
+En contra de la resolución señalada en el numeral anterior, procederán los recursos que dispone la Ley N°19.880 de Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado, entre ellos el de reposición, dentro del plazo de cinco (5) días hábiles.
+El Gobierno Regional resolverá dentro de los treinta (30) días hábiles siguientes, acogiendo o rechazando total o parcialmente el recurso.
+42.- LEGISLACIÓN SUPLETORIA DE LAS BASES.
+El proceso licitatorio y el contrato que de él derive se regirán, en el siguiente orden de prelación, por la Ley N°19.886, el Decreto N°661/2024 del Ministerio de Hacienda, las presentes Bases Administrativas, las Bases Técnicas, las respuestas y aclaraciones, la oferta adjudicada y el contrato.
+Las presentes Bases de Licitación, en todo aquello que no se encuentre expresamente regulado, se entenderán complementadas por las disposiciones establecidas en la Ley N° 19.886 y su reglamento, el Decreto N°661/2024 del Ministerio de Hacienda, y supletoriamente, por las normas de derecho público y, en su defecto, por las de derecho privado.
+En caso de contradicción o discrepancias entre las presentes Bases de Licitación, con lo dispuesto en la Ley N° 19.886, y el Decreto N°661/2024 del Ministerio de Hacienda, prevalecerán las estipulaciones contenidas en dicha Ley y Decreto.
+43.- MODIFICACIÓN DEL CONTRATO
+El contrato podrá modificarse durante su vigencia, conforme al artículo 13 de la Ley N°19.886 y al artículo 129 del Decreto N°661/2024 del Ministerio de Hacienda, cuando se dé alguno de los siguientes supuestos:
+1. Modificaciones previstas en las presentes Bases. En casos muy calificados y debidamente fundados, se podrá convenir de común acuerdo con el proveedor una modificación de los servicios contratados, en los siguientes casos:
+a) Ampliación del plazo de ejecución por causas no imputables al consultor, hasta un 30% del plazo de ejecución.
+b) Aumento o disminución de prestaciones de la misma naturaleza, tales como talleres adicionales o el levantamiento complementario de un subterritorio, valorizadas según la programación financiera de la oferta y sujeto a disponibilidad presupuestaria.
+c) Ajuste del orden de las actividades dentro de una etapa, sin alterar los productos ni el plazo total.
+En tales casos, no podrá alterarse la aplicación de los principios de estricta sujeción a las bases, igualdad de los oferentes, el equilibrio financiero ni dar como resultado un contrato de naturaleza diferente.
+2. Las modificaciones no previstas en las Bases de licitación solo podrán realizarse cuando cumpla los siguientes requisitos:
+(i) Que se encuentre en una situación de caso fortuito o fuerza mayor, debidamente calificada por la Entidad contratante.
+(ii) Que el cambio de contratista generara inconvenientes significativos o un aumento sustancial de costos para el órgano de contratación.
+(iii) Que se limite introducir las variaciones estrictamente indispensables para responder a la causa objetiva que la haga necesaria.
+(iv) Que se respete el equilibrio financiero del contrato.
+La Entidad estará facultada para aumentar el plazo de ejecución del contrato o la Orden de Compra mientras dure el impedimento. Asimismo, podrá realizar una modificación a los bienes y/o servicios comprometidos en el contrato o la Orden de Compra, siempre y cuando existieren razones de interés público, y que esta permita satisfacer de igual o mejor forma la necesidad pública que hubiere dado origen al procedimiento de contratación.
+En ningún caso, el monto de estas modificaciones podrá exceder, independientemente o en su conjunto con las demás modificaciones realizadas a este durante su vigencia, el equivalente al 30% del monto originalmente convenido entre el Proveedor y el organismo del Estado, siempre que este último cuente con disponibilidad presupuestaria para ello. Toda modificación exigirá ajustar la garantía de fiel cumplimiento.
+Cualquier modificación de aquellas señaladas en el presente artículo, deberá aprobarse mediante acto administrativo fundado en el que se consignen las razones que justifiquen las modificaciones efectuadas al contrato o la orden de compra, y deberá ser publicado en el Sistema de Información y Gestión de Compras y Contrataciones del Estado.
+44.-PROPIEDAD INTELECTUAL
+Los informes, bases de datos, cartografía, fotografías, material audiovisual y demás productos generados en la consultoría serán de propiedad del Gobierno Regional del Maule. El Consultor, así como los profesionales que formen parte de su equipo de trabajo, concederá al Gobierno Regional del Maule la facultad de utilizar, directa y personalmente, el estudio contratado, informes y en general cualquier otro documento preparado para la consultoría objeto de estas Bases de Licitación. Asimismo, otorgarán al Gore la facultad de transferir, total o parcialmente, sus derechos sobre él y de autorizar su utilización por terceros.
+Lo anterior comprenderá los derechos de publicación, reproducción, adaptación, ejecución y distribución al público de la obra individual, colectiva o en colaboración, fruto de esta licitación, en o por cualquier medio de comunicación, por un período no inferior a diez años contados desde la total tramitación del acto administrativo que apruebe el contrato, sin limitación de reproducciones, tanto en el territorio nacional como en el extranjero. Esta autorización no reconocerá mayores derechos que los explicitados, salvo los inherentes a la naturaleza misma de la obra.
+La remuneración correspondiente a los derechos de propiedad intelectual se comprenderá en el monto final adjudicado, y su forma de pago se determinará de acuerdo con lo establecido en el punto 30 de estas bases.
+Asimismo, el consultor velará porque el personal de su dependencia y aquel que contrate y se vincule a este contrato, dé cumplimiento a lo establecido precedentemente, garantizando contar con las autorizaciones de su equipo y de terceros para ello. La emisión de una propuesta presupone que el Contratista ha informado a sus dependientes y colaboradores de los términos aquí descritos.
+La firma contratada podrá conservar copia de dichos documentos, con excepción de aquellos que contengan datos personales.
+45.-CONFIDENCIALIDAD
+El consultor no podrá utilizar para ninguna finalidad ajena a la ejecución de los servicios licitados, la documentación, los antecedentes, y, en general, cualquier información, que haya conocido o a la que haya accedido, en virtud de la ejecución del contrato, o de cualquier actividad relacionada con éste.
+El consultor, así como sus consultores y personal dependiente que de una u otra manera se hayan vinculado a la ejecución de los servicios licitados, en cualquiera de sus etapas, deberán guardar confidencialidad sobre los antecedentes vinculados con el desarrollo de dichos servicios, durante la vigencia del contrato y después de su término.
+Los datos personales de productores y participantes sólo podrán ser tratados para los fines del estudio, previo consentimiento informado de sus titulares, conforme a la Ley N°19.628 y, desde su entrada en vigencia, a la Ley N°21.719, y deberán ser entregados íntegramente al Gobierno Regional del Maule al término del contrato, sin que el consultor conserve copia de ellos.
+La responsabilidad del/la respectivo/a contratista en este ámbito será solidaria respecto de la de sus administradores, representantes, personeros, empleados, consultores o subcontratistas.
+El/la contratista debe dar garantías respecto al resguardo de la confidencialidad de la información, reservándose el Gobierno Regional del Maule el derecho de ejercer las acciones legales que correspondan, de acuerdo con las normas legales vigentes y sin perjuicio de lo que establece la Ley Nº 20.285, sobre transparencia y acceso a la información pública.
+46.- INTEGRIDAD
+El oferente, por el solo hecho de participar en la presente licitación, se obliga a no ofrecer ni conceder beneficios a funcionarios ni a terceros que puedan influir en el proceso; a no concertarse con otros oferentes; a entregar información veraz; y a hacer cumplir estas obligaciones a su personal y subcontratistas. Cualquier persona podrá denunciar irregularidades a través del canal de denuncia reservada de la Dirección de Compras y Contratación Pública.
+47.- NOTIFICACIONES
+Las comunicaciones del proceso licitatorio se efectuarán a través del Sistema de Información. Durante la ejecución del contrato, las notificaciones al consultor se harán al correo electrónico registrado en el Sistema de Información, conforme al artículo 140 del Decreto N°661/2024 del Ministerio de Hacienda, y al indicado en el Anexo N°1, entendiéndose practicadas el día hábil siguiente a su envío. El consultor deberá mantener dichos correos actualizados.
+BASES TECNICAS
+BASES TÉCNICAS
+"DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE".
+Tipo de contratación: Consultoría "Diagnóstico Plan Marco de Desarrollo Territorial Secano Maule Norte".
+Código BIP: 40033116-0.
+Mandante: Gobierno Regional del Maule, a través de la División de Infraestructura y Transportes.
+Programa: Programa de Infraestructura Rural para el Desarrollo Territorial (PIRDT), SUBDERE.
+Metodología obligatoria: "Metodología para la Formulación y Evaluación de Planes Marco de Desarrollo Territorial (PMDT)", Ministerio de Desarrollo Social y Familia, noviembre de 2021 (disponible en sni.gob.cl).
+Duración de la Consultoría: 329 días corridos (47 semanas); vigencia referencial de 441 días, incluidas las revisiones.
+Tipo de Adjudicación: Simple.
+Presupuesto total disponible: $237.699.043, impuestos incluidos.
+Productos: Cuatro (4) informes de etapa; el cuarto corresponde al Informe Final con el PMDT validado.
+1. ANTECEDENTES
+El Gobierno Regional del Maule, a través de la División de Infraestructura y Transportes, requiere contratar una consultoría especializada orientada a formular el Plan Marco de Desarrollo Territorial (PMDT) del Territorio Secano Maule Norte, en el marco del Programa de Infraestructura Rural para el Desarrollo Territorial (PIRDT).
+El PIRDT es un instrumento de inversión regional que busca potenciar el desarrollo productivo y social sostenible de comunidades rurales de bajos ingresos, con media o baja concentración poblacional y déficit de infraestructura. Financia agua potable y saneamiento, electrificación, conectividad vial, telecomunicaciones, obras portuarias menores y preinversión en fomento productivo.
+La cartera del PIRDT se identifica mediante un PMDT, instrumento de planificación participativo y paritario que detecta oportunidades de negocio asociadas a uno o más ejes productivos de un subterritorio y define las inversiones en infraestructura y fomento necesarias para desarrollarlas. Las iniciativas de un PMDT aprobado se postulan al Sistema Nacional de Inversiones sin evaluarse individualmente con la metodología sectorial, pero deben cumplir las Normas de Inversión Pública (NIP) de su tipología y adjuntar el acta de aprobación del PMDT, su versión final, la ficha IDI vinculada y su presupuesto detallado.
+1.1 Problema y usuarios
+Las localidades del Secano Maule Norte presentan actividades productivas con potencial de crecimiento que no logran desarrollarse por brechas de infraestructura, en especial de conectividad vial y digital, agua potable y saneamiento. Dichas brechas limitan el acceso a mercados y tecnologías, y se traducen en bajos ingresos y segregación socioeconómica y geográfica.
+Según registros PRODESAL de INDAP, en el territorio predominan la producción animal (588 personas), los cultivos vegetales (384), el turismo y la artesanía (58) y la pesca y recolección de algas (37), además de la extracción artesanal de sal en Vichuquén Costa. Los usuarios del estudio son los productores, productoras y emprendedores del territorio. El territorio contaba con 3.810 habitantes según el Censo 2017, cifra que el consultor deberá actualizar con la información censal más reciente disponible.
+1.2 Territorio y subterritorios
+El territorio comprende 61 localidades rurales de las comunas de Curepto (provincia de Talca), Hualañé, Licantén y Vichuquén (provincia de Curicó), agrupadas en ocho subterritorios validados con los municipios y actores locales. El PMDT se formulará para el territorio y para cada uno de sus subterritorios:
+N°
+SUBTERRITORIO
+COMUNA
+LOCALIDADES
+1
+Curepto Costa y Cuenca del Mataquito
+Curepto
+Colín de Limávida, Constantué, Paula, Maquehua, Docamávida, Paraguay, Calpún, Depún, El Rodeo, Huelón, Huenchullami, La Orilla, Las Lomas (13)
+2
+Curepto Secano Interior 1
+Curepto
+Higuerilla, El Guindo, Tabunco, Gualleco, Quebrada de Reyes, Quebrada Los Guindos, Deuca, Lien, El Queñe, Hornillos Alto, Hornillos Bajo, Domulgo, El Membrillo, El Manzano (14)
+3
+Curepto Secano Interior 2
+Curepto
+Estancilla, Huaquén, Limávida, Hualmapu, Población, Rapilermo Alto, Rapilermo Capilla, Rapilermo Centro, Quebrada de Rojas (9)
+4
+Hualañé Cuenca del Mataquito
+Hualañé
+La Huerta, Mira Río, Barandica, Peralillo, Parronal, O. Navarro (6)
+5
+Hualañé Secano 1
+Hualañé
+Espinalillo, Los Sauces, Quilico (3)
+6
+Hualañé Secano 2
+Hualañé
+Alto Caone, Barba Rubia, Caone, Camarico, El Cobre (5)
+7
+Licantén Cuenca del Mataquito
+Licantén
+Huapi, Idahue, Leonera, Los Cristales, Los Junquillos, Placilla, Quelmen (7)
+8
+Vichuquén Costa
+Vichuquén
+Boyeruca, Lipimávida, Llico, Yoncavén (4)
+La cartografía del territorio y el listado preliminar de productores PRODESAL se publicarán como antecedentes de la licitación y serán entregados al adjudicatario en la reunión de inicio.
+2. OBJETIVOS
+2.1 Objetivo General
+Contar con un Plan Marco de Desarrollo Territorial para el Territorio Secano Maule Norte y sus ocho subterritorios, con carteras de iniciativas de infraestructura básica y fomento productivo a nivel de perfil, que respondan a las oportunidades socioproductivas de sus habitantes y puedan postular al Sistema Nacional de Inversiones.
+2.2 Objetivos Específicos
+a. Diagnosticar la situación actual de cada subterritorio: ejes productivos, oportunidades de negocio, capital social e institucional, brechas y potencialidades.
+b. Construir participativamente una visión compartida y la situación deseada de los ejes productivos, identificando las brechas para alcanzarla.
+c. Identificar la cartera PMDT y evaluarla privada y socialmente, determinando la cartera socialmente óptima y su cronograma.
+d. Formular la Matriz de Marco Lógico y la línea base del PMDT, y validarlo con la comunidad, los productores y las autoridades mediante un Pacto Territorial.
+Todos los objetivos incorporarán transversalmente el enfoque de género, mediante el análisis de las implicancias diferenciadas para mujeres y hombres, la participación paritaria y la consideración de sus necesidades prácticas y estratégicas.
+3. METODOLOGIA DE TRABAJO
+Consideraciones Generales
+La metodología deberá ser propuesta por el oferente y deberá asegurar consistencia técnica, trazabilidad de datos, participación paritaria de la comunidad, productores e instituciones, y coherencia con la "Metodología para la Formulación y Evaluación de Planes Marco de Desarrollo Territorial (PMDT)" del Ministerio de Desarrollo Social y Familia (2021).
+a. El consultor aplicará los nueve (9) pasos de la metodología del Ministerio de Desarrollo Social y Familia, organizados en cuatro (4) etapas secuenciales. En caso de discrepancia entre las presentes Bases y dicha metodología en materias técnicas, primará la metodología, sin perjuicio de los productos adicionales aquí exigidos.
+b. El levantamiento de información primaria deberá cubrir los ocho (8) subterritorios, combinando revisión documental (ERD, PROT, PLADECO, catastros sectoriales, información de INDAP, SERNAPESCA, SERNATUR, MOP, DOH, entre otros), encuestas a productores, entrevistas a actores clave y talleres participativos.
+c. Toda la información se registrará en una Base de Datos del Diagnóstico , editable y georreferenciada, que se actualizará en cada etapa.
+d. Las iniciativas de la cartera deberán corresponder a tipologías financiables por el PIRDT u otras fuentes identificadas, y describirse a nivel de perfil con presupuesto estimado.
+e. La evaluación privada utilizará flujos de caja por unidad productiva tipo; la evaluación social aplicará los precios sociales vigentes del Ministerio de Desarrollo Social y Familia.
+f. El consultor coordinará con los municipios de Curepto, Hualañé, Licantén y Vichuquén (SECPLAN, DIDECO y PRODESAL), las SEREMI sectoriales y los servicios pertinentes, a través de la contraparte técnica.
+3.1 Participación ciudadana: actividades mínimas exigidas
+El consultor deberá realizar, a lo menos, las siguientes actividades presenciales, cuyos costos (recinto, traslado de participantes cuando se requiera, alimentación, materiales y registros) serán de cargo del precio del contrato:
+ACTIVIDAD
+CANTIDAD MÍNIMA
+PARTICIPANTES REFERENCIALES
+DISTRIBUCIÓN
+Seminario de lanzamiento y seminario de cierre del PMDT
+2
+100 por seminario
+Territorial
+Talleres participativos
+30
+20 por taller
+Al menos 3 por subterritorio (24) y 6 temáticos por eje productivo
+Jornadas de trabajo (mesa territorial, planificación estratégica, validación)
+9
+40 por jornada
+Al menos 1 por subterritorio y 1 territorial
+Constitución y cierre de la mesa de trabajo territorial
+2 actas
+Instituciones indicadas por el Gobierno Regional
+Territorial
+Cada actividad se convocará con al menos siete (7) días corridos de anticipación, previa aprobación del programa por la contraparte técnica, y se procurará la participación paritaria. Los horarios y lugares considerarán la realidad rural del territorio. Las instituciones que se convoquen a la mesa de trabajo y a las jornadas serán indicadas por el Gobierno Regional; los recintos y su logística serán de cargo del consultor.
+4. PRODUCTOS, ACTIVIDADES Y ENTREGABLES
+Disponer de un Plan Marco de Desarrollo Territorial del Territorio Secano Maule Norte, formulado conforme a los nueve pasos de la metodología del Ministerio de Desarrollo Social y Familia, organizados en cuatro productos o etapas secuenciales, cada uno de los cuales concluye con un informe sujeto a la aprobación de la contraparte técnica.
+El PMDT deberá constituirse en una herramienta de gestión territorial, que permita al Gobierno Regional y a las instituciones vinculadas postular la cartera resultante al Sistema Nacional de Inversiones y monitorear sus efectos.
+4.1 PRODUCTO 1: DIAGNÓSTICO DE LA SITUACIÓN ACTUAL (ETAPA 1; 14 SEMANAS; 30% DEL PRECIO)
+Actividad 1.1. Identificación y análisis de ejes productivos y oportunidades de negocio (Paso 1).
+Esta actividad tiene por finalidad diagnosticar el estado actual de los ejes productivos de cada subterritorio, analizar la viabilidad de sus negocios e identificar el mapa de oportunidades. Deberá considerar, entre otros, los siguientes aspectos:
+Diagnóstico de ejes productivos por subterritorio: negocios, unidades productivas tipo, procesos productivos (tecnología, productos, capacidad y tamaño) y comercialización (mercados, distribución y precios).
+Análisis de experto de la viabilidad de los negocios, según factores productivos y demanda potencial.
+Mapa de oportunidades de negocio por eje productivo.
+Constitución de la mesa de trabajo territorial, con individualización de la institución, cargo y compromisos de cada integrante.
+Actividad 1.2. Diagnóstico del capital social e institucional (Paso 2).
+Esta actividad tiene por finalidad determinar la capacidad de la comunidad, los productores y las instituciones para implementar las intervenciones. Deberá considerar, entre otros, los siguientes aspectos:
+Diagnóstico del capital social e institucional, con evaluación de capacidades y aspectos a reforzar.
+Análisis de competitividad de cada subterritorio, que concluya si los factores productivos, la demanda y el capital social permiten desarrollar las oportunidades identificadas.
+Construcción de la Base de Datos del Diagnóstico (versión 1).
+Entregable 1
+Informe Etapa 1 – Diagnóstico, con respaldos de:
+Informe de diagnóstico de ejes productivos por subterritorio y mapa de oportunidades de negocio por eje.
+Acta de constitución de la mesa de trabajo territorial.
+Informe de diagnóstico del capital social e institucional.
+Informe de Competitividad de cada subterritorio.
+Base de Datos del Diagnóstico (versión 1), en formato editable y georreferenciado.
+4.2 PRODUCTO 2: PLANIFICACIÓN ESTRATÉGICA: VISIÓN COMPARTIDA Y SITUACIÓN DESEADA (ETAPA 2; 7 SEMANAS; 20% DEL PRECIO)
+Actividad 2.1. Visión compartida (Paso 3).
+Esta actividad tiene por finalidad definir participativamente la orientación productiva de largo plazo, seleccionar las oportunidades de negocio y su sello de desarrollo, y constituir el Núcleo Gestor. Deberá considerar, entre otros, los siguientes aspectos:
+Documento de visión compartida por subterritorio.
+Documentos de Acuerdo y Pactos Territoriales firmados por la mesa de trabajo y el Núcleo Gestor, incluida el acta del taller de planificación estratégica.
+Propuesta de oficio de constitución del Núcleo Gestor.
+Plan de trabajo del Núcleo Gestor y plan de fortalecimiento de sus capacidades.
+Actividad 2.2. Situación deseada y brechas (Paso 4).
+Esta actividad tiene por finalidad definir la situación deseada de los negocios seleccionados e identificar sus brechas. Deberá considerar, entre otros, los siguientes aspectos:
+Diagrama Proveedor–Proceso–Cliente de cada unidad productiva tipo en la situación deseada.
+Diagrama del proceso productivo en la situación deseada.
+Identificación de brechas en infraestructura, capital humano, tecnología, institucionalidad y financiamiento.
+Informe de competitividad en la situación deseada (por ejemplo, diamante de Porter).
+Entregable 2
+Informe Etapa 2 – Planificación estratégica, que incluya los productos de las actividades 2.1 y 2.2 y la Base de Datos del Diagnóstico actualizada.
+4.3 PRODUCTO 3: DEFINICIÓN DE LA CARTERA PMDT: EVALUACIÓN PRIVADA Y SOCIAL (ETAPA 3; 15 SEMANAS; 20% DEL PRECIO)
+Actividad 3.1. Cartera preliminar (Paso 5).
+Esta actividad tiene por finalidad identificar la situación base proyectada y la cartera que cubre las brechas. Deberá considerar, entre otros, los siguientes aspectos:
+Listado de inversiones de fomento, infraestructura y capital social en ejecución o financiadas (situación base) y de aquellas necesarias para cubrir las brechas (cartera preliminar).
+Análisis del aporte de cada iniciativa a la situación deseada.
+Análisis de consistencia con la ERD, el PROT, los PLADECO y las políticas vigentes.
+Actividad 3.2. Evaluación privada (Paso 6).
+Esta actividad tiene por finalidad determinar la rentabilidad privada de los negocios y el aumento de ingreso de los productores. Deberá considerar, entre otros, los siguientes aspectos:
+Informe de evaluación privada por unidad productiva tipo: VAN, TIR, unidades para las que el negocio es rentable, propuesta de fortalecimiento para las demás y beneficios intangibles.
+Planilla electrónica editable de escenarios (base, con proyecto, ajustes de plazo, optimista, pesimista, cambios de oferta, demanda y costos).
+Estimación del aumento del ingreso neto anual por escenario.
+Actividad 3.3. Evaluación social (Paso 7).
+Esta actividad tiene por finalidad establecer la cartera socialmente óptima y programar su ejecución. Deberá considerar, entre otros, los siguientes aspectos:
+Informe de evaluación social: indicadores de rentabilidad social, externalidades, efectos intangibles y recomendaciones.
+Cartera definitiva del PMDT.
+Perfiles de las iniciativas que ingresarán al Sistema Nacional de Inversiones, con presupuesto estimado.
+Cronograma de ejecución de la cartera.
+Entregable 3
+Informe Etapa 3 – Cartera PMDT y evaluación, que incluya los productos de las actividades 3.1, 3.2 y 3.3, la planilla editable de evaluación y la Base de Datos del Diagnóstico actualizada.
+4.4 PRODUCTO 4: MATRIZ DE MARCO LÓGICO Y VALIDACIÓN DEL PMDT (ETAPA 4; 11 SEMANAS; 30% DEL PRECIO)
+Actividad 4.1. Matriz de Marco Lógico y línea base (Paso 8).
+Esta actividad tiene por finalidad disponer del diseño lógico del PMDT y de los indicadores para monitorear sus efectos. El consultor deberá elaborar la Matriz de Marco Lógico del PMDT, con línea base a nivel de propósito, y el Informe del PMDT que sistematice los pasos 1 a 8, con los siguientes capítulos:
+a) Caracterización de subterritorios, ejes y línea base productiva y de infraestructura;
+b) Redes sociales, productivas e institucionales;
+c) Visión estratégica y proceso participativo;
+d) Situación deseada, brechas y cartera;
+e) Evaluación privada;
+f) Evaluación social y optimización;
+g) Descripción y presupuesto de cada iniciativa;
+h) Matriz de Marco Lógico; e
+i) Cronograma de la cartera.
+Actividad 4.2. Validación del PMDT (Paso 9).
+Esta actividad tiene por finalidad transformar el PMDT en una estrategia apropiada por la comunidad y sus autoridades. Deberá considerar, entre otros, los siguientes aspectos:
+Presentación ejecutiva editable para el trabajo con actores locales.
+Documento del PMDT validado, con la estructura señalada en la actividad 4.1.
+Pacto Territorial firmado por la comunidad, las autoridades y los productores.
+Plan de Gestión de la ejecución de la cartera de los ocho subterritorios.
+Línea base geoespacial y línea base visual (fotografías y entrevistas a actores clave).
+Acta de cierre de la mesa de trabajo territorial.
+Borrador del acta de aprobación del PMDT para la firma de la contraparte técnica.
+Entregable 4
+Informe Etapa 4 – Informe Final y PMDT validado, que deberá incluir:
+Matriz de Marco Lógico con línea base a nivel de propósito.
+Informe del PMDT y documento del PMDT validado.
+Pacto Territorial firmado y Plan de Gestión de la cartera.
+Línea base geoespacial y visual.
+Acta de cierre de la mesa de trabajo y borrador del acta de aprobación del PMDT.
+Informe Ejecutivo y Presentación Ejecutiva.
+Base de Datos del Diagnóstico y repositorio digital en su versión final.
+Los informes deberán incluir como anexos los instrumentos utilizados, registros de participación, bases de información sistematizadas, respaldo de fuentes consultadas, medios de verificación y versión editable de las bases de datos, entre otros, considerando resguardos de confidencialidad cuando corresponda.
+5. COMUNICACIÓN Y DIFUSIÓN DE LA INICIATIVA
+La comunicación y difusión constituirá una actividad transversal de la consultoría y deberá estar orientada a informar adecuadamente sobre la iniciativa, sus objetivos, actividades y resultados.
+El consultor deberá ejecutar un plan de comunicación coordinado con la contraparte técnica y ajustado a la imagen institucional del Gobierno Regional del Maule y del PIRDT, que comprenda a lo menos: material gráfico de difusión; campaña radial en emisoras locales de las cuatro comunas; difusión en plataformas digitales; material audiovisual del proceso y de los resultados; propuesta de imagen, sello o marca del territorio; y apoyo logístico a los hitos comunicacionales (lanzamiento, validación y cierre), conforme al siguiente detalle:
+ÍTEM SOLICITADO
+CANTIDAD
+1. Material gráfico de difusión
+Pendones Roller / 80 x 200 cms / Estructura Aluminio / 1440 DPI resolución Full Color / Bolso Transportable.
+8
+Pasacalles / 6,00 x 1,00 mts / Tela PVC con bolsillos laterales / Impresión digital 1440 DPI Full Color / Sellado Perimetral / Ojillos.
+8
+Pendones Arañas / 3 cuerpos / 2,30 alto x 2,25 ancho / Estructura Aluminio / Tela Impresa por Sublimación / 1440 DPI Resolución Full Color / Caja o Baúl Transportable.
+2
+Dípticos con información y la cartografía temática del Territorio Secano Maule Norte / Papel Estándar Horizontal A4 210 x 297 mm 175 gr. / 4 Caras Full Color.
+4.500
+Trípticos con información y la cartografía temática del Territorio Secano Maule Norte / Papel Estándar Horizontal A4 210 x 297 mm 175 gr. / Seis Caras Full Color.
+4.500
+Posters de difusión con cartografía temática del territorio Secano Maule Norte / Papel Couche 200 gr. / 60,92 x 91,44 cm / Full Color / 3600 x 5400 píxeles.
+700
+Libro del Territorio y su PMDT / 100 Páginas / 21 x 28 cm. Cerrado / Papel Couche Mate 150 gr. anv/rev, impresión full color / Tapa Papel Couche 350 gr. anv/rev, plastificado mate sectorizado brillo full color.
+600
+2. Campaña radial de carácter local
+Cápsulas radiales y espacio informativo en torno a la elaboración del PMDT / Emisora de cobertura Provincial - Comunal / 30 minutos de duración.
+8
+Emisión semanal de cápsula radial respectiva a la etapa del PMDT / Emisora de cobertura Provincial - Comunal / 30 segundos de duración.
+52
+3. Desarrollo de plataformas digitales
+Elaboración y administración de redes sociales (Instagram, Facebook, X, TikTok).
+52
+Elaboración de página web.
+1
+Mantención mensual de página web / Soporte web WordPress / Actualizaciones del tema / Actualizaciones de plugins / Actualización del sistema de seguridad / Respaldo periódico de archivos y base de datos.
+12
+4. Elaboración de material videográfico
+Microcápsulas informativas / Material audiovisual / Duración 30 a 40 segundos / Formato .mov o .mp4 / Alta calidad para redes sociales y sitio web.
+10
+Videos promocionales del territorio / Material audiovisual / Duración 7 minutos / 4K Formato .mov o .mp4 / Alta calidad para redes sociales y sitio web.
+8
+5. Desarrollo de imagen corporativa, sello o marca del territorio
+Elaboración de imagen corporativa y contenidos del Libro, Dípticos y Trípticos.
+1
+6. Apoyo logístico para el desarrollo de hitos comunicacionales
+Hitos comunicacionales.
+24
+Las acciones de comunicación deberán coordinarse previamente con la contraparte técnica y respetar las directrices de imagen institucional del Gobierno Regional del Maule y del PIRDT. Toda pieza requerirá aprobación previa de la contraparte técnica.
+6. REPOSITORIO DIGITAL Y RESPALDO
+El consultor deberá implementar y mantener actualizados durante toda la ejecución del contrato los siguientes productos transversales, los que estarán disponibles durante todo el proceso para la contraparte técnica:
+a) Base de Datos del Diagnóstico: en formato editable (Excel o base de datos relacional), con diccionario de variables, actualizada en cada informe.
+b) Información geoespacial: capas en formato shapefile o geopackage, con sistema de referencia SIRGAS-Chile o WGS84 UTM huso 19S, y archivos KMZ, que incluyan localidades, unidades productivas, infraestructura existente e iniciativas de la cartera.
+c) Registros de participación: listas de asistencia desagregadas por sexo, actas, fotografías y consentimientos informados de cada actividad.
+d) Repositorio digital: carpeta compartida con la contraparte técnica, actualizada durante toda la ejecución, con versiones históricas de cada documento.
+El repositorio deberá contar con un índice general, organizado de acuerdo con los productos y actividades establecidos en las presentes bases, que permita identificar y acceder fácilmente a cada documento, indicando, cuando corresponda, su fecha y número de versión.
+Los documentos que sean modificados o actualizados deberán incorporarse como nuevas versiones, manteniendo disponibles las versiones históricas previamente entregadas, sin que estas sean reemplazadas o eliminadas.
+La información que contenga datos personales deberá ser gestionada conforme a la normativa vigente y a las medidas de seguridad necesarias para evitar su pérdida, uso, divulgación o acceso no autorizado.
+Al término de la consultoría, el consultor deberá entregar el repositorio digital completo y actualizado al Gobierno Regional del Maule, con los accesos correspondientes, junto con un dispositivo de almacenamiento que contenga una copia íntegra del repositorio, incluyendo su índice y las versiones históricas de los documentos.
+7. PRODUCTOS, CONTENIDOS, PLAZOS DE ENTREGA Y PROCEDIMIENTO DE REVISIÓN
+7.1 Los productos y actividades comprometidos en la presente consultoría deberán ser entregados mediante carta u oficio conductor dirigido al Gobernador Regional, en la Unidad de Gestión de Documentos del Gobierno Regional del Maule o en su casilla electrónica oficial, conforme al numeral 31 de las Bases Administrativas, y cumplir las siguientes especificaciones:
+a) Entrega: una copia impresa y una copia digital por informe. Los archivos digitales se entregarán en formato editable (Word, Excel, capas SIG) y en PDF, en dispositivo de almacenamiento rotulado con el nombre del estudio, código BIP, contenido, versión y fecha.
+b) Formato: tamaño carta; fuente Trebuchet MS 11 (las tablas pueden usar un tamaño menor); interlineado 1,5; márgenes superior e inferior de 2 cm, izquierdo y derecho de 3 cm; imágenes y gráficos a color. Citas y bibliografía según normas APA vigentes.
+c) Firmas: cada informe será firmado por el jefe de proyecto y los profesionales que intervinieron en la etapa, en forma manuscrita o con firma electrónica conforme a la Ley N°19.799.
+d) Nombre de archivos: código BIP sin guion, informe y etapa, nombre resumido y fecha. Ejemplo: 400331160_InformeEtapa1_Diagnostico_30.04.2027.docx.
+e) Contenido mínimo de cada informe: índice; resumen ejecutivo; desarrollo de los pasos de la etapa; productos señalados en el punto 4; anexos con instrumentos, bases de datos, registros de participación, fotografías y respaldos; y una matriz que indique cómo se atendió cada observación de la contraparte técnica.
+f) Imágenes y video: imágenes JPEG o TIFF de 300 dpi como mínimo; video MP4, MOV o AVI de 1920×1080 como mínimo.
+A continuación, se indican los productos y actividades a desarrollar en los 329 días corridos de duración de la consultoría, la que comenzará a contar del día hábil siguiente a la fecha del acta de la reunión de inicio, y en relación con el punto 9 de las bases técnicas (programación estimada).
+Nombre del producto
+Actividades
+Entregables
+Plazo Semanas
+1. Diagnóstico de la situación actual
+1.1 Identificación y análisis de ejes productivos y oportunidades de negocio
+Informe Etapa 1 – Diagnóstico
+14
+1.2 Diagnóstico del capital social e institucional
+2. Planificación estratégica: visión compartida y situación deseada
+2.1 Visión compartida
+Informe Etapa 2 – Planificación estratégica
+7
+2.2 Situación deseada y brechas
+3. Definición de la cartera PMDT: evaluación privada y social
+3.1 Cartera preliminar
+Informe Etapa 3 – Cartera PMDT y evaluación
+15
+3.2 Evaluación privada
+3.3 Evaluación social
+4. Matriz de Marco Lógico y validación del PMDT
+4.1 Matriz de Marco Lógico y línea base
+Informe Etapa 4 – Informe Final y PMDT validado
+11
+4.2 Validación del PMDT
+Los plazos señalados en el cuadro anterior corresponden al tiempo de ejecución asignado a cada producto, el que comenzará a correr el día hábil siguiente a la notificación de la aprobación del informe del producto anterior.
+Para todos los efectos administrativos, el plazo máximo para la ejecución total de la consultoría será de trescientos veintinueve (329) días corridos .
+Asimismo, el Gobierno Regional podrá, de común acuerdo con el proveedor adjudicado, ajustar el orden de las actividades dentro de una misma etapa, manteniendo inalterables los productos y contenidos técnicos comprometidos en las presentes bases.
+Dichas modificaciones deberán formalizarse mediante resolución fundada del Gobierno Regional, previo informe que justifique la necesidad del ajuste, conforme al numeral 43 de las Bases Administrativas.
+7.2 Plazos y Revisiones
+El plazo máximo de ejecución de esta consultoría es de 329 días corridos y no incluye los plazos de revisión de la contraparte técnica ni los de corrección de los informes de cada una de las etapas del proyecto, cuya duración referencial total, sumada a la ejecución, alcanza a 441 días corridos; por tanto, el consultor deberá considerar los siguientes plazos de revisión y corrección de los productos/informes tanto parciales como el final, y que son los siguientes:
+El plazo para la revisión de los informes asociados a un estado de pago será de un máximo de diez (10) días hábiles contados desde el día hábil siguiente a la fecha de su recepción en la Oficina de Unidad de Gestión de Documento.
+Las observaciones de forma no serán causal de rechazo, pero el consultor deberá subsanarlas en el plazo de cinco (5) días hábiles.
+En el caso de que existieren observaciones de fondo al Informe, el Gobierno Regional emitirá un Informe de observaciones que le notificará al consultor vía correo electrónico, en este caso el consultor deberá corregir y/o subsanar las observaciones en el plazo máximo de siete (7) días corridos, desde la notificación, sin perjuicio de las multas que por atraso correspondan. La contraparte técnica dispondrá de cinco (5) días hábiles para revisar la versión corregida.
+Una vez remitidos los informes corregidos al Gore, ésta emitirá una certificación de aprobación técnica si existiera conformidad con el producto entregado, y procederá a la tramitación del pago parcial asociado al producto.
+Si en dicha instancia el/la contratista no hubiere subsanado o corregido total o parcialmente las observaciones formuladas por el Gore a conformidad de esta, ésta le otorgará una segunda oportunidad para adecuar el informe a lo requerido, para lo cual aquel/aquella contará con un plazo máximo de siete (7) días corridos, contado desde que se le comunique por correo electrónico este rechazo. Si el/la contratista cumple con lo ordenado por la contraparte técnica, ésta emitirá el respectivo certificado de aprobación técnica, sin perjuicio de las multas que correspondan.
+En caso de que el informe no sea entregado o no se hayan subsanado las observaciones, el Gobierno Regional podrá poner término anticipado al contrato y cobrar la respectiva garantía.
+Si alguno de los plazos anteriores se cumple en sábado, domingo o festivo, se entenderá que el respectivo informe puede ser presentado al día hábil siguiente.
+Los días de revisión de la contraparte técnica no se imputarán al plazo de ejecución del consultor. En el caso que la Administración exceda los plazos de revisión, el exceso de plazo extenderá en igual medida el plazo de ejecución del consultor.
+8. PERFIL DE LOS OFERENTES
+El oferente deberá ser una empresa, consultora, universidad, centro de estudios, institución de investigación u otra entidad legalmente habilitada para contratar con organismos públicos, que cuente con experiencia demostrable en la formulación de Planes Marco de Desarrollo Territorial, planes de desarrollo territorial, rural, productivo o económico local, diagnósticos territoriales participativos, evaluación privada y social de proyectos o carteras de inversión, instrumentos de planificación territorial o materias afines al objeto de la presente licitación.
+El consultor deberá contar con un equipo técnico permanente compuesto, a lo menos, por un jefe de proyecto y seis profesionales clave distintos, además del equipo de apoyo señalado en el punto 8.9, quienes deberán apoyar el desarrollo de los productos, actividades y entregables establecidos en las presentes Bases Técnicas. El jefe de proyecto será el único interlocutor ante la contraparte técnica y responsable de dirigir el equipo y del cumplimiento contractual. Un mismo profesional no podrá desempeñar más de una función dentro del equipo técnico permanente. Las horas indicadas son mínimas; el consultor podrá ofrecer una dedicación mayor.
+Salvo el jefe de proyecto, cuyo título se rige por el punto 8.2, los títulos de los profesionales clave requieren una carrera universitaria de 10 semestres o más. Los títulos obtenidos en el extranjero deberán estar revalidados o reconocidos en Chile. Para cada integrante clave se acompañará currículum (nombre, cédula de identidad, residencia, título e institución, años de experiencia y hasta diez trabajos relevantes), certificado de título y certificados de experiencia. La validación del equipo corresponde a la contraparte técnica en la reunión de inicio.
+La experiencia del oferente y de los profesionales deberá acreditarse mediante antecedentes verificables, de conformidad con los anexos y medios de verificación establecidos en el numeral 23 de las Bases Administrativas.
+8.1) Oferente: Entidad con experiencia general en la ejecución de estudios, consultorías, programas o planes en materias propias de la presente licitación, esto es, Planes Marco de Desarrollo Territorial; planes de desarrollo territorial, rural, productivo o económico local; diagnósticos territoriales participativos que incluyan cartera de iniciativas de inversión; evaluación privada o social de proyectos o carteras bajo metodologías del Ministerio de Desarrollo Social y Familia; e instrumentos de planificación tales como ERD, PROT, PLADECO, planes de desarrollo turístico o silvoagropecuario.
+8.2) Jefe/a de Proyecto: Profesional con título de ingeniero comercial, ingeniero civil industrial, ingeniero civil o economista, de una carrera de 10 semestres o más. Deberá acreditar experiencia en dirección, coordinación o jefatura de trabajos en materias propias de la presente licitación. Será responsable de dirigir el equipo, coordinar la ejecución de las cuatro etapas y actuar como único interlocutor ante la contraparte técnica. Dedicación mínima: 1.800 horas, etapas 1, 2, 3 y 4.
+Se valorará contar con posgrado en gestión de proyectos o curso de formulación y evaluación social de proyectos del Ministerio de Desarrollo Social y Familia.
+8.3) Coordinador/a Área Social: Profesional con título de sociólogo/a, trabajador/a social o antropólogo/a. Deberá acreditar experiencia en diagnóstico de capital social, participación ciudadana, facilitación de talleres o desarrollo comunitario rural. Será responsable del diagnóstico del capital social e institucional y del proceso participativo. Dedicación mínima: 800 horas, etapas 1 y 2.
+8.4) Coordinador/a Área Infraestructura: Profesional con título de ingeniero civil, arquitecto o ingeniero constructor. Deberá acreditar experiencia en formulación, diseño o evaluación de proyectos de infraestructura rural (agua potable, saneamiento, caminos, electrificación o telecomunicaciones). Será responsable de la identificación de brechas y de los perfiles de iniciativas de infraestructura de la cartera. Dedicación mínima: 600 horas, etapas 2 y 3.
+8.5) Coordinador/a Área Agropecuaria: Profesional con título de ingeniero agrónomo, ingeniero forestal o ingeniero ambiental. Deberá acreditar experiencia en estudios, asistencia técnica o proyectos silvoagropecuarios o de pesca artesanal. Será responsable del análisis técnico de los ejes productivos silvoagropecuarios y pesqueros. Dedicación mínima: 920 horas, etapas 2, 3 y 4.
+8.6) Coordinador/a Área Ejes Productivos: Profesional con título de ingeniero comercial o ingeniero civil industrial. Deberá acreditar experiencia en estudios de mercado, cadenas de valor, planes de negocio o fomento productivo. Será responsable del análisis de oportunidades de negocio, comercialización y competitividad. Dedicación mínima: 560 horas, etapas 2 y 3.
+8.7) Experto/a en Evaluación Social de Proyectos: Profesional con título de ingeniero comercial o economista, con curso de preparación y evaluación social de proyectos del Ministerio de Desarrollo Social y Familia. Deberá acreditar experiencia en formulación y evaluación privada o social de proyectos o carteras con metodología del Ministerio de Desarrollo Social y Familia, incluido marco lógico. Será responsable de las evaluaciones privada y social y de la Matriz de Marco Lógico. Dedicación mínima: 600 horas, etapas 2 y 3.
+8.8) Coordinador/a Área Turismo: Profesional con título de ingeniero en turismo o afín con formación acreditada en turismo. Este cargo es exigido para efectos de admisibilidad y no es objeto de puntaje en el criterio de experiencia del equipo técnico. Dedicación mínima: 800 horas, etapas 1, 2 y 3.
+8.9) Equipo de apoyo: El consultor deberá contar, además, con el siguiente equipo de apoyo, que no es objeto de puntaje, y que se informará a la contraparte técnica al inicio de la etapa respectiva, con sus certificados de título o licencia:
+CARGO
+TÍTULO MÍNIMO
+ETAPAS
+HORAS MÍNIMAS
+Profesional asistente de infraestructura
+Arquitecto, constructor civil o ingeniero constructor
+2-3
+600
+Profesional asistente agropecuario
+Ingeniero agrónomo, ingeniero forestal o ingeniero ambiental
+3
+320
+Encuestadores y gestores territoriales (10)
+Licencia de enseñanza media, con experiencia en recolección de datos
+1
+640 cada uno
+Apoyo administrativo contable
+Contador auditor
+1-2-3-4
+1.800
+Apoyo secretarial y documental
+Técnico en secretariado o gestión documental
+1-2-3-4
+1.800
+9. PROGRAMACIÓN ESTIMADA
+La programación referencial de la consultoría, expresada en meses de ejecución del consultor, es la siguiente:
+Período de ejecución en meses
+Contratación
+Productos
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+CONSULTORÍA: "DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE"
+1. Diagnóstico de la situación actual (semanas 1 a 14)
+x
+2. Planificación estratégica (semanas 15 a 21)
+x
+3. Cartera y evaluación (semanas 22 a 36)
+x
+4. Marco lógico y validación (semanas 37 a 47)
+x
+La programación supone que la revisión y aprobación de cada informe no excede los plazos del numeral 29 de las Bases Administrativas; considerando dichas revisiones, la vigencia referencial alcanza a 63 semanas. El plan de comunicación, el repositorio digital y los registros de participación son transversales a las cuatro etapas.
+ANEXOS
+ANEXO Nº1
+CARTA DE PRESENTACIÓN DEL OFERENTE
+NOMBRE LICITACIÓN: DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE
+CODIGO LICITACIÓN: [____]
+I.-IDENTIFICACION DEL OFERENTE:
+1.- NOMBRE O RAZÓN SOCIAL: .....................................................................
+2.- R.U.T.: ....................................................................................................
+3.- TIPO DE OFERENTE (persona natural / persona jurídica / UTP): .................
+4.- TAMAÑO DE EMPRESA (grande / mediana / pequeña / micro): ...................
+5.- DOMICILIO (calle, número, comuna, región): ............................................
+6.- CASILLA Y FONO: ....................................................................................
+7.- Correo electrónico para realizar notificaciones (numeral 47 de las Bases): ..
+8.- En caso de UTP, integrantes, R.U.T. y apoderado común: ..........................
+__________________________________________________
+Firma del Oferente (Persona natural)
+II.- IDENTIFICACION REPRESENTANTE(S) LEGAL(ES) :
+(Sólo si el proponente es persona jurídica. Si la representación corresponde a dos o más socios en conjunto, deberán individualizarse todos ellos.)
+1.- Nombre: .................................................................................................
+R.U.T.: ................................................................................................
+Profesión u oficio: ................................................................................
+Correo electrónico para realizar notificaciones: .....................................
+________________________________________________
+Firma del Representante Legal Individualizado
+2.- Nombre: .................................................................................................
+R.U.T.: ................................................................................................
+Profesión u oficio: ................................................................................
+Correo electrónico para realizar notificaciones: .....................................
+__________________________________________________
+Firma del Representante Legal Individualizado
+Nota: Si el oferente es una Unión Temporal de Proveedores, deberá adjuntar a este anexo el documento que da cuenta del acuerdo para participar en tal forma, en el que conste la designación del apoderado común (numeral 5.1 de las Bases Administrativas).
+ANEXO Nº 2
+LICITACIÓN PÚBLICA
+ID [____]
+DECLARACIÓN JURADA SIMPLE
+ACEPTACIÓN DE LA PROPUESTA
+Por la Presente
+Yo: ________________________________________________
+Rut: _____________________
+(Nombre completo del firmante)
+Representante Legal de: ________________________________
+Rut: ____________________
+(Si el oferente es persona Jurídica)
+De nacionalidad: __________________________________________
+De Profesión u oficio: ______________________________________
+Con domicilio en: _________________________________________
+(Dirección, ciudad y región del Oferente)
+Vengo a declarar lo siguiente:
+1
+Que, conozco y acepto las condiciones establecidas en las Bases Administrativas, las Bases Técnicas, Anexos y todos los demás documentos integrantes de la licitación.
+2
+Haber estudiado, analizado y comprendido todos los antecedentes de la Propuesta, las Bases Administrativas, las Bases Técnicas, los Anexos, las consultas, respuestas y aclaraciones si las hubiere y demás documentos integrantes de la licitación y verificado su concordancia entre sí; y conocer las normas legales vigentes al respecto.
+3
+Haber tomado razón y estar en absoluto conocimiento de las respuestas entregadas a las preguntas y consultas realizadas, de las aclaraciones de oficio, si ellas existieren, y su relación con los cambios, agregaciones y/o modificaciones u otros que tengan correspondencia con las Bases Administrativas, los Antecedentes Técnicos y Anexos relacionados con la materia de esta licitación.
+4
+Haber considerado en la Oferta Económica, todos los gastos directos e indirectos, impuestos relacionados , de acuerdo a las Bases Administrativas, Bases Técnicas, Anexos y otros antecedentes técnicos, si existiesen, incluidos en la Propuesta, y otros que sean necesarios para la adecuada oferta que se entrega.
+5
+Que la información contenida en mi oferta es fidedigna y que autorizo al Gobierno Regional del Maule a verificarla.
+6
+Que conozco las obligaciones de integridad establecidas en el numeral 46 de las Bases Administrativas.
+TIMBRE Y FIRMA
+REPRESENTANTE LEGAL
+FECHA
+ANEXO Nº3
+PROPUESTA ECONÓMICA
+I. IDENTIFICACION DE LICITACIÓN:
+LICITACIÓN: DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE
+CODIGO LICITACIÓN: [____]
+II.- IDENTIFICACION DEL OFERENTE:
+1.- NOMBRE COMPLETO DEL OFERENTE Y REPRESENTANTE LEGAL EN SU CASO:
+2.- R.U.T.: ....................................................................................................
+III.- OFERTA ECONOMICA:
+CONCEPTO
+MONTO ($)
+1.- Valor en pesos sin impuesto (precio neto) por servicio solicitado
+2.- Impuesto aplicable (IVA 19% / retención de honorarios / exento: indicar)
+3.- Valor en pesos con impuestos (precio total) por servicio solicitado
+4.- Plazo de ejecución ofertado
+329 días corridos (no superior al máximo)
+El precio total no podrá exceder la suma de $237.699.043, impuestos incluidos. El presente anexo primará sobre el monto ingresado en el formulario del portal, conforme al numeral 8 de las Bases Administrativas. En la presente licitación no se exige garantía de seriedad de la oferta.
+IV.- FIRMA Y TIMBRE DE OFERENTE:
+Fecha,……………………………………
+___________________________________________________
+Firma del Oferente
+ANEXO N°4
+EXPERIENCIA DEL OFERENTE
+EXPERIENCIA DEL OFERENTE EN SERVICIOS SIMILARES.
+NOMBRE : ...................................................................................................
+RAZÓN SOCIAL : .........................................................................................
+RUT : ...........................................................................................................
+Utilizando el formato que sigue, proporcionar información sobre cada uno de los trabajos válidos ejecutados a partir del 1 de enero de 2016, conforme al numeral 23 de las Bases Administrativas. Se debe anexar el formato siguiente por cada experiencia que se desea acreditar, numerándolas correlativamente. En el caso de las UTP, indicar qué integrante ejecutó el trabajo.
+Nombre del servicio realizado:
+Nombre del Contratante:
+Dirección: (Incluir País y lugar dentro del país)
+Fecha de inicio (mes/año):
+Fecha de término (mes/año):
+Valor aproximado de los Servicios (en pesos chilenos):
+Tipo de materia (PMDT / otra materia propia: indicar cuál, i a v):
+Estado (terminado / en ejecución con informe aprobado):
+Función desempeñada (indicar si fue jefe o director del trabajo):
+Datos contactos de referencia (nombre, cargo, fono y mail):
+Descripción del trabajo y principales productos:
+Medio de verificación adjunto o enlace público:
+Nota: Se deberán adjuntar los certificados o antecedentes emitidos por el contratante, dónde se acredite que los servicios prestados por el oferente fueron recepcionados conforme, los que deben ser coherentes con la información contenida en tabla.
+___________________________________________________
+Firma de persona natural o representante legal de persona jurídica
+ANEXO N°5
+EXPERIENCIA DEL EQUIPO TECNICO
+EXPERIENCIA ACREDITADA DE ACUERDO AL AREA: (Marque con una "X" al cargo que corresponde el Profesional)
+Jefe/a de Proyecto
+Coordinador/a Área Social
+Coordinador/a Área Infraestructura
+Coordinador/a Área Agropecuaria
+Coordinador/a Área Ejes Productivos
+Experto/a en Evaluación Social de Proyectos
+Coordinador/a Área Turismo
+NOMBRE : ...................................................................................................
+RUT : ...........................................................................................................
+PROFESION : ..............................................................................................
+INSTITUCIÓN Y FECHA DE TITULACIÓN : .................................................
+DURACIÓN DE LA CARRERA (SEMESTRES) : .............................................
+ESPECIALIZACIÓN Y POSGRADO : ............................................................
+AÑOS DE EXPERIENCIA GENERAL (desde el título al cierre de ofertas) : ....
+HORAS COMPROMETIDAS POR ETAPA : ....................................................
+(Se debe adjuntar curriculum, cedula de identidad, certificados de títulos, grados, perfeccionamiento, otros, no se considerarán estudios y especializaciones que no sean acreditados)
+Utilizando el formato que sigue, proporcionar información sobre cada uno de los trabajos válidos en la materia de su cargo, no serán considerados trabajos iniciados con anterioridad al 1 de enero de 2016. Se debe anexar el formato siguiente por cada experiencia que se desea acreditar.
+Nombre del servicio realizado:
+Nombre del Contratante:
+Dirección: (Incluir País y lugar dentro del país)
+Fecha de inicio (mes/año):
+Fecha de término (mes/año):
+Valor aproximado de los Servicios (en pesos chilenos):
+Tipo de materia (PMDT / otra materia propia: indicar cuál, i a v):
+Estado (terminado / en ejecución con informe aprobado):
+Función desempeñada (indicar si fue jefe o director del trabajo):
+Datos contactos de referencia (nombre, cargo, fono y mail):
+Descripción del trabajo y principales productos:
+Medio de verificación adjunto o enlace público:
+Nota: Se deberán adjuntar los certificados o antecedentes emitidos por el contratante, dónde se acredite que los servicios prestados por el profesional fueron recepcionados conforme y la función desempeñada, los que deben ser coherentes con la información contenida en tabla.
+Firma Profesional
+Firma Representante Legal
+ANEXO N°6
+OFERTA TÉCNICA
+Deberá incluir todos los detalles o especificaciones técnicas del servicio requerido y las condiciones particulares ofrecidas según lo estipulado en las presentes Bases de Licitación.
+El oferente deberá describir y detallar la metodología de trabajo a utilizar para los ocho subterritorios del Secano Maule Norte, la cual deberá ser acorde y coherente con las actividades planteadas con el fin de dar cumplimiento a los objetivos y productos esperados y descritos en las bases técnicas, desarrollando en forma diferenciada los seis elementos del criterio Metodología (numeral 23.1 de las Bases Administrativas): (1) pasos PMDT; (2) plan de participación; (3) levantamiento de información; (4) enfoque de género; (5) roles del equipo; y (6) comunicación y difusión.
+En este anexo se debe incorporar además un documento resumen con los hitos, elementos y aportes más importantes de la metodología propuesta, la cual deberá considerar, a lo menos, los siguientes aspectos:
+Etapa
+Paso
+Métodos y técnicas
+Actividades (lugar y subterritorio)
+Responsable
+Productos
+1
+2
+3
+2
+4
+3
+5
+3
+6
+3
+7
+4
+8
+4
+9
+Extensión máxima sugerida: 60 páginas, más anexos.
+___________________________________________________
+Firma de persona natural o representante legal de persona jurídica
+ANEXO N°7
+PLAN DE TRABAJO, CARTA GANTT Y PROGRAMACIÓN FINANCIERA
+El oferente deberá entregar Plan de Trabajo y Carta Gantt semanal, acorde y coherente a las cuatro etapas y nueve pasos propuestos en las especificaciones técnicas, con sus hitos de entrega, acompañado de la programación financiera por etapa y del cuadro de horas por profesional y por etapa.
+En este anexo se debe incorporar además un documento resumen identificando las etapas y actividades solicitadas en las especificaciones técnicas, el plan de trabajo que se utilizará para desarrollar las etapas propuestas y los plazos asociados por cada etapa.
+Identificación de actividades y etapas
+Plan de Trabajo
+Plazos Estipulados
+Programación financiera
+ETAPA
+MONTO ($, IMPUESTOS INCLUIDOS)
+% DEL PRECIO
+1
+30%
+2
+20%
+3
+20%
+4
+30%
+TOTAL
+100%
+Horas por profesional
+Cargo
+Nombre
+Etapa 1
+Etapa 2
+Etapa 3
+Etapa 4
+Total
+Jefe/a de Proyecto
+Coordinador/a Área Social
+Coordinador/a Área Infraestructura
+Coordinador/a Área Agropecuaria
+Coordinador/a Área Ejes Productivos
+Experto/a en Evaluación Social de Proyectos
+Coordinador/a Área Turismo
+(Equipo de apoyo, punto 8.9 Bases Técnicas)
+___________________________________________________
+Firma de persona natural o representante legal de persona jurídica
+ANEXO Nº8
+CARTAS DE COMPROMISO DEL EQUIPO
+Yo……………………………………………… de profesión……………………………………, cédula de identidad N°……………………, declaro conocer íntegramente el contenido de las Bases de Licitación del servicio denominado CONSULTORÍA: "DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE" , ID [____], y manifiesto mi compromiso de participar en su ejecución en el cargo de ……………………………………, con una dedicación de …………… horas en las etapas ……………, en caso de que …………………………………… (razón social del oferente) resulte adjudicado.
+Del mismo modo, declaro que la información suministrada en los anexos respectivos es fidedigna.
+FIRMA
+Profesional
+ANEXO Nº9
+PROGRAMA DE INTEGRIDAD
+Yo, ……………………………………………, cédula de identidad N°……………………, en representación de ……………………………………………, R.U.T. ……………………, declaro que mi representada sí / no (tachar lo que no corresponda) cuenta con un programa de integridad o código de ética, que acompaño con los siguientes respaldos (numeral 23.8 de las Bases Administrativas):
+ANTECEDENTE
+ADJUNTA (SÍ/NO)
+NOMBRE DEL DOCUMENTO
+Programa de integridad o código de ética y su acto de aprobación por la administración
+Canal de denuncias vigente (descripción y forma de acceso)
+Evidencia de difusión o capacitación al personal en los últimos 24 meses
+Fecha,……………………………………
+___________________________________________________
+Firma de persona natural o representante legal de persona jurídica
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

@@ -1,0 +1,303 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1606-40-LE26
+Servicio consultoría Estudio N.3
+Responsable de esta licitación:
+AGENCIA CHILENA DE COOPERACION INTERNACIONAL PARA EL DESARROLLO
+Fecha de Cierre: 11-01-2027 15:10:00
+Reclamos recibidos por incumplir plazo de pago:
+1
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+14
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Informes de investigación de mercado
+1
+Unidad
+Cod:
+80141511
+SERVICIO DE CONSULTORÍA PARA LA ELABORACIÓN DEL ESTUDIO: “ESTIMACIÓN DE LA BRECHA ENTRE OFERTA Y DEMANDA DE PROFESIONALES EN CIBERSEGURIDAD EN LATINOAMÉRICA” PARA EL PROYECTO “FORTALECIMIENTO DE LAS CAPACIDADES DE LATINOAMÉRICA Y EL CARIBE EN MATERIA DE C
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+Servicio consultoría Estudio N.3
+Estado:
+Publicada
+Descripción:
+Servicio de consultoría para la elaboración del Estudio N.° 3: "Estimación de la brecha entre oferta y demanda de profesionales en ciberseguridad en Latinoamérica" para el proyecto "Fortalecimiento de las capacidades de Latinoamérica y el Caribe en materia de ciberseguridad" financiado por la Unión Europea.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Euro
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+AGENCIA CHILENA DE COOPERACION INTERNACIONAL PARA EL DESARROLLO
+Unidad de compra:
+AGCID
+R.U.T.:
+60.108.000-1
+Dirección:
+Teatinos 180, piso 8
+Comuna:
+Santiago
+Región en que se genera la licitación:
+Región Metropolitana de Santiago
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+11-01-2027 15:10:00
+Fecha de Publicación:
+28-12-2026 16:59:44
+Fecha inicio de preguntas:
+28-12-2026 17:31:00
+Fecha final de preguntas:
+31-12-2026 17:30:00
+Fecha de publicación de respuestas:
+06-01-2027 20:00:00
+Fecha de acto de apertura técnica:
+11-01-2027 15:11:00
+Fecha de acto de apertura económica (referencial):
+11-01-2027 15:11:00
+Fecha de Adjudicación:
+01-02-2027 19:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+1.- Anexo N.°1. Declaración jurada simple para ofertar (No haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador o por los delitos concursales establecidos en el Código Penal, dentro de los dos años anteriores a la fecha de presentación de la oferta, sin perjuicio de las facultades de AGCID para verificar esta información en cualquier momento, a través de los medios que se encuentren a su disposición).
+2.- Anexo N.°2. Declaración jurada simple (Conflictos de interés), suscrita por el oferente, que acredite que no se encuentra afecto a ninguna de las inhabilidades contempladas en los artículos 4°, y 35 quater, ambos de la Ley Nº19.886.
+Todos los Anexos deben ser firmados por la persona natural o el representante legal de la persona jurídica, según corresponda.
+3.- Anexo N.°6. Declaración para Uniones Temporales de Proveedores, si corresponde.
+4.- Anexo N.°6.1. Documento público o privado que da cuenta del acuerdo para participar en Unión Temporal de Proveedores, si corresponde.
+5.- Anexo N.°8. “Programa de integridad”.
+Los anexos referidos deben ser ingresados a través del Sistema de Información (www.mercadopublico.cl), en la sección Anexos Administrativos.
+En caso de que no se presenten los Anexos N°1, N°2 y N°8, y si corresponde, los anexos N°6 y N°6.1, la oferta será declarada inadmisible.
+En el caso de una unión temporal de proveedores, los Anexos N°1 y N°2 deberán ser completados por cada uno de los representantes legales de las personas jurídicas que la integren, respecto de la situación particular de su entidad.
+Documentos Técnicos
+1.-
+Anexo N°4. Oferta Técnica
+Propuesta Metodológica
+Presenta título profesional o grado académico equivalente, otorgado por una institución de educación superior chilena o extranjera, en alguna de las áreas de formación señaladas en el criterio de formación académica o en otra disciplina afín al objeto de la consultoría (Persona Responsable).
+El anexo referido debe ser ingresado a través del Sistema de Información (www.mercadopublico.cl), en la sección Anexos Técnicos.
+Si no se presenta el anexo N°4 la oferta será declarada inadmisible.
+Si no se presenta la Propuesta Metodológica la oferta será declarada inadmisible.
+Si no presenta título profesional o grado académico equivalente, la oferta será declarada inadmisible.
+Documentos Económicos
+1.-
+Anexo N.°5. Oferta económica
+El anexo referido debe ser ingresado a través del Sistema de Información (www.mercadopublico.cl), en la sección Anexos Económicos.
+En caso de que no se presente el Anexo Económico o que la oferta se presente en una moneda distinta a la requerida en dicho anexo, la oferta será declarada inadmisible.
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+a) Trayectoria profesional de la persona responsab
+Se evaluará la trayectoria profesional de la Persona Responsable en la dirección o coordinación de proyectos, estudios o consultorías vinculados con mercado laboral, capital humano, educación y formación, análisis cuantitativo o empírico, ciberseguridad, políticas públicas u otras materias directamente relacionadas con el objeto de la consultoría
+15%
+2
+Formación Académica de la Persona Responsable. (15
+Formación Académica de la Persona Responsable. (15%)
+15%
+3
+Experiencia en organismos internacionales (10%)
+10%
+4
+Experiencia en estudios/proyectos y producción aca
+Experiencia en estudios/proyectos y producción académico-docente de la Persona Responsable (15 %)
+15%
+5
+Evaluación de la oferta Económica
+La evaluación de las ofertas
+económicas será practicada
+mediante la aplicación de la
+siguiente fórmula:
+PEi = 100 x [ V min / Vi ].
+15%
+6
+Programas de integridad por parte de los proveed
+Para la evaluación de este criterio,
+se verificará si el oferente que tiene
+personal contratado posee un
+programa de integridad conocido
+por su personal, por cualquier
+medio idóneo, como correo
+electrónico dirigido al personal
+informando el programa, o
+constancia de capacitación sobre la
+materia o publicación en el sitio web
+del oferente, lo cual deberá ser
+declarado en el Anexo N.°8,
+adjuntando el respectivo respaldo
+firmado.
+1%
+7
+Criterio de equidad de Género
+Se comprobará en el Registro de
+Proveedores (Sello Empresa
+mujer).
+5%
+8
+Cumplimiento de Requisitos formales
+Documentación ingresada en
+Mercado Público.
+2%
+9
+Propuesta metodológica y enfoque de análisis (22%)
+22%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+Unión Europea
+Monto Total Estimado:
+31070
+Justificación del monto estimado
+Monto corresponde a saldo disponible con todos los impuestos incluidos.
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+55 Días
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Fabiola Rivas
+e-mail de responsable de pago:
+unidad_adquisiciones@agcid.gob.cl
+Prohibición de subcontratación:
+No permite subcontratación
+El adjudicatario no podrá ceder ni transferir en forma alguna, ni total ni parcialmente, los derechos y
+obligaciones que nacen del desarrollo de esta licitación, y, en especial, los establecidos en el respectivo
+contrato que se celebre.
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1.- El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo a los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+2.-El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3.- El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4.- El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+5.- El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+6.- El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7.- El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8.- El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9.- El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

@@ -1,243 +1,7 @@
 {
- "actualizado": "2026-12-27T13:43:07.844058-03:00",
- "activas_revisadas": 3792,
+ "actualizado": "2026-12-28T17:26:26.115570-03:00",
+ "activas_revisadas": 3320,
  "resultados": [
-  {
-   "codigo": "4803-32-LE26",
-   "nombre": "VALIDACION TÉCNICA GRADO DE CUMPLIMIENTO GESTIÓN",
-   "nivel": "alto",
-   "descripcion": "Las presentes Bases regulan la participación, adjudicación y contratación en el proceso de licitación pública del servicio de validación técnica externa del grado de cumplimiento de los objetivos de gestión del programa de mejoramiento de la gestión del Senado, año 2026, en la comuna de Valparaíso. La entidad licitante es el Senado, indistintamente en adelante La Corporación.",
-   "organismo": "SENADO DE LA REPUBLICA",
-   "unidad": "Senado de la República de Chile",
-   "region": "Región de Valparaíso",
-   "monto": "No informado",
-   "tipo": "LE",
-   "cierre": "28-12-2026 15:01",
-   "preguntas": "21-12-2026 16:00",
-   "publicacion": "16-12-2026 18:06",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4803-32-LE26",
-   "ficha": {
-    "descripcion": "Las presentes Bases regulan la participación, adjudicación y contratación en el proceso de licitación pública del servicio de validación técnica externa del grado de cumplimiento de los objetivos de gestión del programa de mejoramiento de la gestión del Senado, año 2026, en la comuna de Valparaíso. La entidad licitante es el Senado, indistintamente en adelante La Corporación.",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "16-12-2026 18:06:00",
-     "fin_preguntas": "21-12-2026 16:00:00",
-     "respuestas": "22-12-2026 16:00:00",
-     "cierre": "28-12-2026 15:01:00",
-     "adjudicacion": "30-12-2026 17:30:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "ANEXO N°1: IDENTIFICACIÓN DEL OFERENTE",
-     "ANEXO N°3: ACEPTACIÓN DE BASES",
-     "ANEXO N°4: HABILIDAD PARA CONTRATAR",
-     "ANEXO N°5: FORMULARIO DE EQUIDAD DE GÉNERO",
-     "Documentos Técnicos",
-     "ANEXO N°6: EXPERIENCIA DEL OFERENTE",
-     "ANEXO N°7: PARTICIPACIÓN DE ASESORES SENIOR",
-     "ANEXO N°8: EQUIPO DE TRABAJO",
-     "ANEXO N°9: METODOLOGÍA Y CRONOGRAMA DE TRABAJO",
-     "ANEXO N°10: CRITERIOS DE MATERIA DE ALTO IMPACTO SOCIAL",
-     "Documentos Económicos"
-    ],
-    "criterios": [
-     {
-      "nombre": "OFERTA TÉCNICA",
-      "peso": "48%",
-      "detalle": "el puntaje máximo asignado a este criterio es de cuarenta y ocho (48) puntos y se compone de los siguientes factores de evaluación:Experiencia del Oferente diez (10) puntos. Participación de Asesores Senior diez (10) puntos. Equipo de Trabajo catorce (14) puntos. Metodología y Cronograma de Trabajo catorce (14) puntos"
-     },
-     {
-      "nombre": "CRITERIO MATERIAS DE EQUIDAD DE GÉNERO",
-      "peso": "10%",
-      "detalle": "Documentos de Acreditación Tramos Puntaje El oferente deberá acreditar cada uno de los 3 criterios de equidad de género: 1) Sello Empresa Mujer; 2) Equipo de trabajo; y 3) Normativa interna con enfoque de género, debiendo completar el “Anexo formulario requisitos equidad de género” e incorporando los medios de verificación que correspondan en cada caso. Acredita todos requisitos de equidad de género 10 Acredita 2 de los requisitos de equidad de género 6 Acredita solo 1 requisito de equidad de género 3 No acredita requisitos, o sólo cumple con exigencias legales mínimas 0"
-     },
-     {
-      "nombre": "CUMPLIMIENTO DE REQUISITOS FORMALES",
-      "peso": "4%",
-      "detalle": "Criterio Tramos Puntaje Entrega de documentos formales, y sus respectivos adjuntos, a través del Portal: • Anexo N° 1 - Identificación del Oferente y sus anexos. • Anexo N° 2 - Oferta económica • Anexo N° 3 - Declaración de aceptación de las bases, • Anexo N° 4 - Declaración de habilidad para contratar. • Anexo N° 5 - Formulario cumplimiento equidad de género (solo si corresponde acreditar) • Anexo N° 6: Oferta Técnica/Experiencia del Oferente • Anexo N° 7: Oferta Técnica/Participación de Asesores Senior • Anexo N° 8: Oferta Técnica/Equipo de Trabajo. • Anexo N° 9: Metodología y cronograma de trabajo) • Anexo N°10: Declaración Jurada Simple (si corresponde para acreditar criterios de impacto"
-     },
-     {
-      "nombre": "OFERTA ECONÓMICA",
-      "peso": "35%",
-      "detalle": "[(Precio ofertado menor / monto ofertado) x 100] x 0,35"
-     },
-     {
-      "nombre": "CRITERIO MATERIA DE ALTO IMPACTO SOCIAL",
-      "peso": "3%",
-      "detalle": "Documentos de Acreditación Tramos Puntaje El oferente para acreditar cada uno de los 3 criterios de alto impacto: A) Flexibilidad horaria de los trabajadores/as; y B) Contratación de personas en situación de discapacidad. No ofrece o no certifica condiciones en materias de Alto Impacto Social. 0 Cumple con 1 condición en materias de Alto Impacto Social. 2 Cumple con 2 condiciones en materias de Alto Impacto Social. 3"
-     }
-    ],
-    "monto": "No informado",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "No hay información de Garantías",
-    "contacto": "lahumada@senado.cl",
-    "bases_boton": false
-   }
-  },
-  {
-   "codigo": "2591-228-LE26",
-   "nombre": "ACTUALIZ NORMATIVA Y REPOSITORIO DIGITAL MUNICIPAL",
-   "nivel": "alto",
-   "descripcion": "La Municipalidad regula su funcionamiento interno y su relación con la \r\ncomunidad a través de un conjunto disperso de Ordenanzas, Reglamentos Municipales, Manuales de Procedimientos, Protocolos e Instructivos, dictados en distintas épocas y bajo marco normativos sucesivos. SOL N 1797, CERT DE DISP N 902, CI N 127316",
-   "organismo": "ILUSTRE MUNICIPALIDAD DE POZO ALMONTE",
-   "unidad": "IMUNI_POZOALMONTE  ADQUISICIONES",
-   "region": "Región de Tarapacá",
-   "monto": "$20.000.000",
-   "tipo": "LE",
-   "cierre": "28-12-2026 15:30",
-   "preguntas": "21-12-2026 17:30",
-   "publicacion": "15-12-2026 12:24",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2591-228-LE26",
-   "ficha": {
-    "descripcion": "La Municipalidad regula su funcionamiento interno y su relación con la comunidad a través de un conjunto disperso de Ordenanzas, Reglamentos Municipales, Manuales de Procedimientos, Protocolos e Instructivos, dictados en distintas épocas y bajo marco normativos sucesivos. SOL N 1797, CERT DE DISP N 902, CI N 127316",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "15-12-2026 12:24:50",
-     "fin_preguntas": "21-12-2026 17:30:00",
-     "respuestas": "23-12-2026 17:41:00",
-     "cierre": "28-12-2026 15:30:00",
-     "adjudicacion": "22-01-2027 16:36:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "VER EN LA BASES ADMINISTRATIVAS",
-     "Documentos Técnicos",
-     "VER EN LA BASES ADMINISTRATIVAS",
-     "Documentos Económicos",
-     "VER EN LA BASES ADMINISTRATIVAS"
-    ],
-    "criterios": [
-     {
-      "nombre": "Cumplimiento de los requisitos",
-      "peso": "10%",
-      "detalle": "Da cumplimiento a la entrega de los antecedentes requeridos para ofertar dentro del plazo dispuesto y de acuerdo a las condiciones establecidas en las bases de Licitación. 100 Presenta antecedentes con errores u omisiones formales, pero los subsana dentro de cuarenta y ocho (48) horas desde el requerimiento por parte de la Municipalidad. 50 No subsana correctamente los errores u omisiones formales dentro del plazo de cuarenta y ocho (48) horas desde el requerimiento. 0"
-     },
-     {
-      "nombre": "PACTO DE INTEGRIDAD",
-      "peso": "3%",
-      "detalle": "• Acredita la existencia de un Programa de Integridad vigente mediante documento formal adjunto a la oferta. 100% del factor. • No acredita la existencia de un Programa de Integridad. Cero porcientos del factor (0%)"
-     },
-     {
-      "nombre": "Metodología",
-      "peso": "30%",
-      "detalle": "El oferente deberá adjuntar su propuesta técnica y metodológica. Se evaluará conforme a la siguiente tabla: Dimensión: calidad y valor estratégico de la propuesta Puntaje Propuesta sobresaliente: la propuesta cumple de manera sobresaliente con todos los elementos solicitados, exponiéndolos de manera precisa y con un desarrollo sin faltas ni omisiones. 100 Propuesta satisfactoria: la propuesta cumple correctamente con los elementos solicitados. Sin embargo, presenta menor nivel de desarrollo, detalle o articulación en uno o más de los elementos evaluados. 70 Propuesta suficiente: la propuesta cumple con los elementos solicitados. Solo presenta una descripción general de estos y/o reflexiones "
-     },
-     {
-      "nombre": "Experiencia de los Oferentes",
-      "peso": "10%",
-      "detalle": "El oferente deberá adjuntar a su propuesta certificados de experiencia y el resumen de antecedentes solicitados en el Anexo Nº 3, individualizando al equipo ejecutor y especificando asesorías afines ejecutadas relacionadas con la materia de la licitación. Se evaluará conforme a la siguiente tabla: Dimensión experiencia del oferente Puntaje Acredita experiencia en 5 contratos, servicios o asesorías relacionadas con la licitación en los se haya ejecutado la revisión, actualización, diseño o elaboración de ordenanzas, reglamentos, manuales de procedimiento, protocolos o instructivos en materia municipal. 100 Acredita experiencia en 2 contratos, servicios o asesorías relacionadas con la licitaci"
-     },
-     {
-      "nombre": "Equipo de trabajo",
-      "peso": "15%",
-      "detalle": "C.1 Formación del Equipo (40%) El equipo propuesto acredita pos títulos (Magíster o Diplomados) en materia municipal, derecho público o administrativo o gestión de al menos dos de sus integrantes. 100 El equipo propuesto acredita pos títulos (Magíster o Diplomados) en materia municipal, derecho público o administrativo o gestión de al menos 1 de sus integrantes. 70 El equipo propuesto no acredita pos títulos (Magíster o Diplomados) en materia municipal, derecho público o administrativo o gestión en sus integrantes. 0 C.2 Dedicación horaria comprometida (30%) Presenta dedicación horaria detallada por profesional. por fase y por producto, equilibrada entre los distintos perfiles y consistente "
-     },
-     {
-      "nombre": "Solución tecnológica propuesta",
-      "peso": "20%",
-      "detalle": "Solución sobresaliente: acredita el cumplimiento de la totalidad de los requisitos funcionales mínimos, describe la arquitectura y la forma concreta de integración con la plataforma municipal sin requerir licencias adicionales, detalla las medidas de ciberseguridad, respaldo y auditoría conforme a la Ley Nº 21.663. y propone un modelo de sostenibilidad y actualización posterior al contrato con roles y procedimientos definidos. 100 Solución satisfactoria: acredita el cumplimiento de la totalidad de los requisitos funcionales mínimos y describe la integración con la plataforma municipal, pero presenta menor desarrollo en materia de seguridad, respaldo o sostenibilidad posterior al contrato. 70"
-     },
-     {
-      "nombre": "Precio",
-      "peso": "10%",
-      "detalle": "Este criterio considera la propuesta económica por el costo total de la prestación del servicio, incluidos impuestos y cualquier otro gasto asociado a la oferta. A cada propuesta se le asignará un puntaje en una escala de 1 a 100, mediante la aplicación de la siguiente fórmula: POE = (valor oferta mínima/ valor oferente) x 100 Las ofertas no deberán sobrepasar el presupuesto máximo disponible; en caso contrario, la oferta quedará automáticamente inadmisible en el acto de apertura y no será evaluada. El puntaje obtenido se multiplicará por 0,10."
-     },
-     {
-      "nombre": "Cumplimiento variable de Género",
-      "peso": "2%",
-      "detalle": "• Empresa o sociedad con Sello Mujer. • Representante legal es mujer o el 50 % de trabajadoras son mujeres. • Mantiene vigentes protocolos de acoso laboral y violencia contra la mujer en el trabajo. Si acredita fechacientemente con documentación oficial o formal a lo menos 1 de estos criterios, 100% del factor (2%), de lo contrario cero porcientos (0%)."
-     }
-    ],
-    "monto": "$20.000.000",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "150 Días",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "No hay información de Garantías",
-    "contacto": "director.daf@impa.gob.cl",
-    "bases_boton": false
-   }
-  },
-  {
-   "codigo": "542429-14-LE26",
-   "nombre": "Evaluación de metas de desempeño TTA",
-   "nivel": "alto",
-   "descripcion": "Evaluación de metas de desempeño, resultados y calidad de los servicios prestados por los Tribunales Tributarios y Aduaneros durante el año 2026",
-   "organismo": "UNIDAD ADMINISTRADORA DE LOS TRIBUNALES TRIBUTARIOS Y ADUANEROS",
-   "unidad": "UNIDAD ADMINISTRADORA DE LOS TRIBUNALES TRIBUTARIOS Y ADUANEROS",
-   "region": "Región Metropolitana de Santiago",
-   "monto": "$14.000.000",
-   "tipo": "LE",
-   "cierre": "28-12-2026 15:30",
-   "preguntas": "21-12-2026 11:00",
-   "publicacion": "15-12-2026 17:04",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=542429-14-LE26",
-   "ficha": {
-    "descripcion": "Evaluación de metas de desempeño, resultados y calidad de los servicios prestados por los Tribunales Tributarios y Aduaneros durante el año 2026",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "15-12-2026 17:04:39",
-     "fin_preguntas": "21-12-2026 11:00:00",
-     "respuestas": "22-12-2026 18:00:00",
-     "cierre": "28-12-2026 15:30:00",
-     "adjudicacion": "07-01-2027 18:00:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "Según bases",
-     "Documentos Técnicos",
-     "Según bases",
-     "Documentos Económicos",
-     "Según bases"
-    ],
-    "criterios": [
-     {
-      "nombre": "Evaluación de la oferta económica",
-      "peso": "27%",
-      "detalle": "Según bases"
-     },
-     {
-      "nombre": "Evaluación de la oferta técnica",
-      "peso": "70%",
-      "detalle": "Según bases"
-     },
-     {
-      "nombre": "Evaluación cumplimiento de requisitos formales",
-      "peso": "3%",
-      "detalle": "Según bases"
-     }
-    ],
-    "monto": "$14.000.000",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "5 Meses",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "No hay información de Garantías",
-    "contacto": "yblanco@atta.gov.cl",
-    "bases_boton": false
-   }
-  },
   {
    "codigo": "1618-12-LP26",
    "nombre": "Servicios de Validación Técnica - Compromisos 2026",
@@ -466,6 +230,72 @@
     "subcontratacion": "Se permite subcontratación",
     "garantias": "No hay información de Garantías",
     "contacto": "CARLOS.RODRIGUEZ@MUNICIPALIDADCOBQUECURA.CL",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "619284-9-LR26",
+   "nombre": "Análisis y Diagnóstico Operación del Transporte Interurbano de Buses del Gran Santiago",
+   "nivel": "alto",
+   "descripcion": "El presente estudio tiene por objeto, por una parte, diagnosticar el desarrollo\r\ntecnológico, los procedimientos de reporte y gestión de información y las\r\ncondiciones de seguridad pública del sistema de transporte no urbano de\r\npasajeros mediante buses, considerado en su conjunto. Para ello, se examinarán\r\ntanto la operación de los servicios como el marco normativo e institucional y la\r\ninfraestructura asociada. Por otra parte, se busca levantar información y\r\ndiagnosticar y evaluar los impactos urbanos, operacionales, de movilidad y de\r\nseguridad asociados a la operación de los terminales de servicios no urbanos de\r\nbuses en el Gran Santiago, mediante un análisis en dos niveles: uno de carácter\r\ngeneral, que abarque el conjunto de terminales a escala metropolitana, y otro\r\nde mayor profundidad, centrado en los terminales localizados en la comuna de\r\nEstación Central y su entorno inmediato.",
+   "organismo": "SUBSECRETARIA DE TRANSPORTES",
+   "unidad": "Programa de Vialidad y Transporte Urbano - Sectra",
+   "region": "Región Metropolitana de Santiago",
+   "monto": "$580.000.000",
+   "tipo": "LR",
+   "cierre": "05-02-2027 11:00",
+   "preguntas": "07-01-2027 23:59",
+   "publicacion": "28-12-2026 10:40",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=619284-9-LR26",
+   "ficha": {
+    "descripcion": "El presente estudio tiene por objeto, por una parte, diagnosticar el desarrollo tecnológico, los procedimientos de reporte y gestión de información y las condiciones de seguridad pública del sistema de transporte no urbano de pasajeros mediante buses, considerado en su conjunto. Para ello, se examinarán tanto la operación de los servicios como el marco normativo e institucional y la infraestructura asociada. Por otra parte, se busca levantar información y diagnosticar y evaluar los impactos urbanos, operacionales, de movilidad y de seguridad asociados a la operación de los terminales de servicios no urbanos de buses en el Gran Santiago, mediante un análisis en dos niveles: uno de carácter general, que abarque el conjunto de terminales a escala metropolitana, y otro de mayor profundidad, centrado en los terminales localizados en la comuna de Estación Central y su entorno inmediato.",
+    "tipo": "Pública-Licitación Pública igual o superior a 5.000 UTM (LR)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "28-12-2026 10:40:00",
+     "fin_preguntas": "07-01-2027 23:59:00",
+     "respuestas": "28-01-2027 23:59:00",
+     "cierre": "05-02-2027 11:00:00",
+     "adjudicacion": "06-04-2027 23:59:00"
+    },
+    "persona_natural": false,
+    "docs_persona_natural": [
+     "Ver bases de licitación",
+     "I18n entry not found: Ver bases de licitación"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "Ver bases de licitación",
+     "Documentos Técnicos",
+     "Ver bases de licitación",
+     "Documentos Económicos",
+     "Ver bases de licitación"
+    ],
+    "criterios": [
+     {
+      "nombre": "Ponderador complementario",
+      "peso": "2%",
+      "detalle": "Ver bases de licitación"
+     },
+     {
+      "nombre": "Ponderador económico",
+      "peso": "10%",
+      "detalle": "Ver bases de licitación"
+     },
+     {
+      "nombre": "Ponderador técnico",
+      "peso": "88%",
+      "detalle": "Ver bases de licitación"
+     }
+    ],
+    "monto": "$580.000.000",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "1200 Días",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantías de Seriedad de Ofertas Beneficiario: Subsecretaría de Transportes, RUT N° 61.212.000-5 Fecha de vencimiento: 04-06-2027 Monto: 550000 Peso Chileno Descripción: Ver bases de licitación Glosa: «Garantía de Seriedad de la Oferta licitación pública para la contratación del estudio “Análisis y Diagnóstico Operación del Transporte Interurbano de buses del Gran Santiago”» o una redacción similar Forma y oportunidad de restitución: Ver bases de licitación Garantía fiel de Cumplimiento de Contrato Beneficiario: Subsecretaría de Transportes, RUT 61.212.000-5 Fecha de vencimiento: 01-01-2031 Mo",
+    "contacto": "jconstantinescug@mtt.gob.cl",
     "bases_boton": false
    }
   },
@@ -1346,6 +1176,108 @@
    }
   },
   {
+   "codigo": "1606-40-LE26",
+   "nombre": "Servicio consultoría Estudio N.3",
+   "nivel": "medio",
+   "descripcion": "Servicio de consultoría para la elaboración del Estudio N.° 3: \"Estimación de la brecha entre oferta y demanda de profesionales en ciberseguridad en Latinoamérica\" para el proyecto \"Fortalecimiento de las capacidades de Latinoamérica y el Caribe en materia de ciberseguridad\" financiado por la Unión Europea.",
+   "organismo": "AGENCIA CHILENA DE COOPERACION INTERNACIONAL PARA EL DESARROLLO",
+   "unidad": "AGCID",
+   "region": "Región Metropolitana de Santiago",
+   "monto": "$31.070",
+   "tipo": "LE",
+   "cierre": "11-01-2027 15:10",
+   "preguntas": "31-12-2026 17:30",
+   "publicacion": "28-12-2026 16:59",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1606-40-LE26",
+   "ficha": {
+    "descripcion": "Servicio de consultoría para la elaboración del Estudio N.° 3: \"Estimación de la brecha entre oferta y demanda de profesionales en ciberseguridad en Latinoamérica\" para el proyecto \"Fortalecimiento de las capacidades de Latinoamérica y el Caribe en materia de ciberseguridad\" financiado por la Unión Europea.",
+    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "28-12-2026 16:59:44",
+     "fin_preguntas": "31-12-2026 17:30:00",
+     "respuestas": "06-01-2027 20:00:00",
+     "cierre": "11-01-2027 15:10:00",
+     "adjudicacion": "01-02-2027 19:00:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "1.- Anexo N.°1. Declaración jurada simple para ofertar (No haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador o por los delitos concursales establecidos en el Código Penal, dentro de los dos años anteriores a la fecha de presentación de la oferta, sin perjuicio de las facultades de AGCID para verificar esta información en cualquier momento, a través de los medios que se encuentren a su disposición).",
+     "2.- Anexo N.°2. Declaración jurada simple (Conflictos de interés), suscrita por el oferente, que acredite que no se encuentra afecto a ninguna de las inhabilidades contempladas en los artículos 4°, y 35 quater, ambos de la Ley Nº19.886.",
+     "Todos los Anexos deben ser firmados por la persona natural o el representante legal de la persona jurídica, según corresponda.",
+     "3.- Anexo N.°6. Declaración para Uniones Temporales de Proveedores, si corresponde.",
+     "4.- Anexo N.°6.1. Documento público o privado que da cuenta del acuerdo para participar en Unión Temporal de Proveedores, si corresponde.",
+     "5.- Anexo N.°8. “Programa de integridad”.",
+     "Los anexos referidos deben ser ingresados a través del Sistema de Información (www.mercadopublico.cl), en la sección Anexos Administrativos.",
+     "En caso de que no se presenten los Anexos N°1, N°2 y N°8, y si corresponde, los anexos N°6 y N°6.1, la oferta será declarada inadmisible.",
+     "En el caso de una unión temporal de proveedores, los Anexos N°1 y N°2 deberán ser completados por cada uno de los representantes legales de las personas jurídicas que la integren, respecto de la situación particular de su entidad.",
+     "Documentos Técnicos",
+     "Anexo N°4. Oferta Técnica"
+    ],
+    "criterios": [
+     {
+      "nombre": "a) Trayectoria profesional de la persona responsab",
+      "peso": "15%",
+      "detalle": "Se evaluará la trayectoria profesional de la Persona Responsable en la dirección o coordinación de proyectos, estudios o consultorías vinculados con mercado laboral, capital humano, educación y formación, análisis cuantitativo o empírico, ciberseguridad, políticas públicas u otras materias directamente relacionadas con el objeto de la consultoría"
+     },
+     {
+      "nombre": "Formación Académica de la Persona Responsable. (15",
+      "peso": "15%",
+      "detalle": "Formación Académica de la Persona Responsable. (15%)"
+     },
+     {
+      "nombre": "Experiencia en organismos internacionales (10%)",
+      "peso": "10%",
+      "detalle": ""
+     },
+     {
+      "nombre": "Experiencia en estudios/proyectos y producción aca",
+      "peso": "15%",
+      "detalle": "Experiencia en estudios/proyectos y producción académico-docente de la Persona Responsable (15 %)"
+     },
+     {
+      "nombre": "Evaluación de la oferta Económica",
+      "peso": "15%",
+      "detalle": "La evaluación de las ofertas económicas será practicada mediante la aplicación de la siguiente fórmula: PEi = 100 x [ V min / Vi ]."
+     },
+     {
+      "nombre": "Programas de integridad por parte de los proveed",
+      "peso": "1%",
+      "detalle": "Para la evaluación de este criterio, se verificará si el oferente que tiene personal contratado posee un programa de integridad conocido por su personal, por cualquier medio idóneo, como correo electrónico dirigido al personal informando el programa, o constancia de capacitación sobre la materia o publicación en el sitio web del oferente, lo cual deberá ser declarado en el Anexo N.°8, adjuntando el respectivo respaldo firmado."
+     },
+     {
+      "nombre": "Criterio de equidad de Género",
+      "peso": "5%",
+      "detalle": "Se comprobará en el Registro de Proveedores (Sello Empresa mujer)."
+     },
+     {
+      "nombre": "Cumplimiento de Requisitos formales",
+      "peso": "2%",
+      "detalle": "Documentación ingresada en Mercado Público."
+     },
+     {
+      "nombre": "Propuesta metodológica y enfoque de análisis (22%)",
+      "peso": "22%",
+      "detalle": ""
+     }
+    ],
+    "monto": "$31.070",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "55 Días",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "No permite subcontratación",
+    "garantias": "No hay información de Garantías",
+    "contacto": "unidad_adquisiciones@agcid.gob.cl",
+    "bases_boton": false
+   }
+  },
+  {
    "codigo": "593951-64-LE26",
    "nombre": "SERVICIOS DE ASESORÍA EN COMPLIANCE INSTITUCIONAL",
    "nivel": "medio",
@@ -1573,6 +1505,83 @@
     "subcontratacion": "Se permite subcontratación",
     "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: GOBIERNO REGIONAL DE ATACAMA Fecha de vencimiento: 30-11-2028 Monto: 5 % Descripción: Instrumento a elección del oferente, pagadero a la vista y de carácter irrevocable, siempre y cuando se asegure el cobro de la misma de manera rápida y efectiva debe ser a nombre Gobierno Regional de Atacama R.U.T. N° 72.232.200-2 (por ejemplo, pólizas de seguro sin liquidador ni cláusulas de arbitraje). La garantía puede constituirse por uno o varios instrumentos, las que podrán ser tomadas por el oferente o por un tercero a su nombre. Glosa: Garantizar",
     "contacto": "cabarca@goreatacama.cl",
+    "bases_boton": false
+   }
+  },
+  {
+   "codigo": "1596-79-LP26",
+   "nombre": "CONSULTORÍA: DIAGNÓSTICO PLAN MARCO DE DESARROLLO",
+   "nivel": "medio",
+   "descripcion": "El Gobierno Regional del Maule requiere contratar mediante licitación pública el servicio denominado Diagnóstico Plan Marco de Desarrollo Territorial Secano Maule Norte, código BIP N°40033116-0, orientado a formular el Plan Marco de Desarrollo Territorial PMDT del Territorio Secano Maule Norte y de sus ocho subterritorios, aplicando la Metodología para la Formulación y Evaluación de Planes Marco de Desarrollo Territorial PMDT de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia noviembre de 2021, las presentes Bases y los Términos Técnicos de Referencia contenidos en las Bases Técnicas.",
+   "organismo": "GOBIERNO REGIONAL VII REGION",
+   "unidad": "Gobierno Regional del Maule",
+   "region": "Región del Maule",
+   "monto": "$237.699.043",
+   "tipo": "LP",
+   "cierre": "18-01-2027 18:00",
+   "preguntas": "04-01-2027 23:59",
+   "publicacion": "28-12-2026 12:42",
+   "nueva": true,
+   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1596-79-LP26",
+   "ficha": {
+    "descripcion": "El Gobierno Regional del Maule requiere contratar mediante licitación pública el servicio denominado Diagnóstico Plan Marco de Desarrollo Territorial Secano Maule Norte, código BIP N°40033116-0, orientado a formular el Plan Marco de Desarrollo Territorial PMDT del Territorio Secano Maule Norte y de sus ocho subterritorios, aplicando la Metodología para la Formulación y Evaluación de Planes Marco de Desarrollo Territorial PMDT de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia noviembre de 2021, las presentes Bases y los Términos Técnicos de Referencia contenidos en las Bases Técnicas.",
+    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+    "etapas": "Una Etapa",
+    "fechas": {
+     "publicacion": "28-12-2026 12:42:40",
+     "fin_preguntas": "04-01-2027 23:59:00",
+     "respuestas": "07-01-2027 23:59:00",
+     "cierre": "18-01-2027 18:00:00",
+     "adjudicacion": "22-02-2027 23:59:00"
+    },
+    "persona_natural": true,
+    "docs_persona_natural": [
+     "Fotocopia Legalizada de Cédula de Identidad",
+     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+    ],
+    "antecedentes": [
+     "Documentos Administrativos",
+     "ANEXO 1",
+     "ANEXO 8",
+     "ANEXO 2",
+     "Documentos Técnicos",
+     "ANEXO 4",
+     "ANEXO 5",
+     "ANEXO 6",
+     "ANEXO 7",
+     "ANEXO 9",
+     "BASES TECNICAS",
+     "Documentos Económicos"
+    ],
+    "criterios": [
+     {
+      "nombre": "Precio",
+      "peso": "10%",
+      "detalle": "SEGÚN PUNTO 23 DE LAS BASES DE LICITACIÓN"
+     },
+     {
+      "nombre": "Propuesta técnica",
+      "peso": "80%",
+      "detalle": "SEGÚN PUNTO 23 DE LAS BASES DE LICITACIÓN"
+     },
+     {
+      "nombre": "Programa de integridad",
+      "peso": "5%",
+      "detalle": "SEGÚN PUNTO 23 DE LAS BASES DE LICITACIÓN"
+     },
+     {
+      "nombre": "Cumplimiento de los requisitos",
+      "peso": "5%",
+      "detalle": "SEGÚN PUNTO 23 DE LAS BASES DE LICITACIÓN"
+     }
+    ],
+    "monto": "$237.699.043",
+    "estimacion": "Presupuesto Disponible",
+    "duracion": "329 Días",
+    "pago": "30 días contra la recepción conforme de la factura",
+    "subcontratacion": "Se permite subcontratación",
+    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: GOBIERNO REGIONAL VII REGION DEL MAULE Fecha de vencimiento: 31-03-2028 Monto: 5 % Descripción: No hay información Glosa: La garantía debe indicar: \"Para garantizar el fiel y oportuno cumplimiento del contrato \"DIAGNÓSTICO PLAN MARCO DE DESARROLLO TERRITORIAL SECANO MAULE NORTE\", ID [____], y el pago de las obligaciones laborales y sociales de los trabajadores del consultor\". Forma y oportunidad de restitución: La garantía se devolverá mediante su entrega, y previo endoso al proveedor, una vez vencida su vigencia, previa recepción conform",
+    "contacto": "FSANMARTIN@GOREMAULE.CL",
     "bases_boton": false
    }
   },
@@ -1830,11 +1839,6 @@
   {
    "codigo": "1393093-135-LR26",
    "nombre": "Suministro de combustible - año 2027",
-   "motivo": "SLEP Chiloé (revocó su levantamiento de procesos en nov-2026)"
-  },
-  {
-   "codigo": "1393093-136-LP26",
-   "nombre": "CONVENIO DEL SERVICIO DE LOGISTICA 2027 PARA ENTREGA Y RETIRO DE DIVERSOS PRODUCTOS A LOS ESTABLECIMIENTOS EDUCACIONALES DEPENDIENTES DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE CHILOÉ",
    "motivo": "SLEP Chiloé (revocó su levantamiento de procesos en nov-2026)"
   }
  ]
