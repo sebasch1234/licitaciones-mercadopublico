@@ -60,6 +60,7 @@ EXCLUIR = [
     r"comunicacion", r"marketing", r"propiedad intelectual", r"oficinas", r"edificio", r"conservacion",
     r"\bvias\b", r"revisor independiente", r"conectividad", r"explotacion sexual", r"programas? especializados?",
     r"\barq\b", r"disenos", r"reposicion", r"servidor", r"expediente tecnico", r"iniciativas? de inversion", r"contable",
+    r"cardiopat", r"histopatolog", r"tumoral",
 ]
 # Seguimiento especial: el SLEP de Chiloé revocó su levantamiento de procesos (1393093-126-LE26).
 VIGILAR_PREFIJOS = {"1393093-": "SLEP Chiloé (revocó su levantamiento de procesos en nov-2026)"}
@@ -74,10 +75,67 @@ def coincide(patrones, texto):
     return [p for p in patrones if re.search(p, texto)]
 
 
+# ---------------------------------------------------------------- criterios de Seba (pestaña «Qué busco»)
+CRITERIOS = {"interesan": [], "descartar": [], "regiones": [], "monto_min": 0}
+
+
+def cargar_criterios(ruta="criterios.json"):
+    """Lee lo que Seba escribió en la app. Si falta o está malo, se usan solo los criterios base."""
+    try:
+        with open(ruta, encoding="utf-8") as fh:
+            c = json.load(fh)
+        for k in ("interesan", "descartar", "regiones"):
+            v = c.get(k)
+            CRITERIOS[k] = [norm(str(x)).strip() for x in v if norm(str(x)).strip()] if isinstance(v, list) else []
+        CRITERIOS["monto_min"] = max(0, float(c.get("monto_min") or 0))
+    except FileNotFoundError:
+        pass
+    except (ValueError, TypeError, AttributeError) as e:
+        print(f"criterios.json no se pudo leer ({type(e).__name__}); uso los criterios base")
+
+
+def tiene_palabra(palabras, texto):
+    """Palabra o frase completa, sin distinguir tildes ni plural simple."""
+    return any(re.search(r"\b" + re.escape(p) + r"(s|es)?\b", texto) for p in palabras)
+
+
+def pasa_filtros(d):
+    """Región y monto mínimo. Si el organismo no informa el dato, la licitación se conserva."""
+    region = norm(d.get("region"))
+    if CRITERIOS["regiones"] and region and not any(r in region for r in CRITERIOS["regiones"]):
+        return False
+    monto = d.get("monto") or ""
+    if CRITERIOS["monto_min"] and monto.startswith("$"):
+        if int(re.sub(r"\D", "", monto) or 0) < CRITERIOS["monto_min"]:
+            return False
+    return True
+
+
+def valor_uf(anterior=None):
+    """UF del día desde mindicador.cl. Si no responde, conserva el último valor conocido."""
+    try:
+        req = urllib.request.Request("https://mindicador.cl/api/uf", headers={"User-Agent": "buscador-licitaciones-seba/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            serie = json.loads(r.read().decode("utf-8"))["serie"]
+        hoy = datetime.now(CHILE).strftime("%Y-%m-%d")
+        fecha_uf, valor = max((x["fecha"][:10], float(x["valor"])) for x in serie if x["fecha"][:10] <= hoy)
+        if 30000 < valor < 100000:
+            return {"valor": valor, "fecha": fecha_uf}
+        print("UF fuera de rango; conservo la anterior")
+    except Exception as e:  # la UF nunca debe detener la búsqueda
+        print(f"No pude leer la UF: {type(e).__name__}")
+    return anterior
+
+
 def clasificar(nombre, descripcion=""):
     """Devuelve 'alto', 'medio' o None según el nombre y, si existe, la descripción."""
     n = norm(nombre)
     todo = n + " " + norm(descripcion)
+    # lo que Seba escribe en la app manda sobre los criterios base
+    if tiene_palabra(CRITERIOS["descartar"], n):
+        return None
+    if tiene_palabra(CRITERIOS["interesan"], n):
+        return "alto"
     if coincide(EXCLUIR, n):
         return None
     if re.search(r"sistema (de )?gestion documental", n):
@@ -152,7 +210,14 @@ def main():
     if not TICKET:
         sys.exit("Falta el secreto TICKET_MP en el repositorio (Settings > Secrets and variables > Actions).")
 
+    cargar_criterios()
     ahora = datetime.now(CHILE)
+    try:
+        with open("resultados.json", encoding="utf-8") as fh:
+            uf_anterior = json.load(fh).get("uf")
+    except (OSError, ValueError):
+        uf_anterior = None
+    uf = valor_uf(uf_anterior)
     activas = pedir({"estado": "activas"})
     listado = activas.get("Listado") or []
     print(f"Licitaciones activas: {len(listado)}")
@@ -188,6 +253,8 @@ def main():
         if d:
             nivel = clasificar(c["nombre"], d.get("descripcion", ""))
             c["nivel"] = nivel or c["nivel"]
+            if not pasa_filtros(d):
+                continue
         c.update(d)
         c["nueva"] = (not primera_vez) and c["codigo"] not in vistos
         c["url"] = ("https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion="
@@ -209,7 +276,7 @@ def main():
     leer_fichas(resultados)
     escribir_md(resultados, vigiladas, len(listado), len(candidatas), ahora)
     with open("resultados.json", "w", encoding="utf-8") as fh:
-        json.dump({"actualizado": ahora.isoformat(), "activas_revisadas": len(listado),
+        json.dump({"actualizado": ahora.isoformat(), "activas_revisadas": len(listado), "uf": uf,
                    "resultados": resultados, "vigiladas": vigiladas}, fh, ensure_ascii=False, indent=1)
     with open("vistos.json", "w", encoding="utf-8") as fh:
         json.dump(vistos, fh, ensure_ascii=False, indent=0, sort_keys=True)
