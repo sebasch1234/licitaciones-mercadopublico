@@ -314,6 +314,11 @@ def leer_fichas(resultados):
             r["ficha"].pop("antecedentes", None)  # queda completo en bases/<código>/ficha.txt
         except Exception as e:  # una ficha que falla no detiene la corrida
             r["ficha_error"] = f"{type(e).__name__}: {str(e)[:150]}"
+    try:
+        import agil
+        agil.contar()
+    except Exception as e:  # el conteo de Compra Ágil nunca debe detener la búsqueda
+        print(f"Compra Ágil: {type(e).__name__}")
     subprocess.run(["git", "add", "bases"], check=False)
     # si alguien subió cambios mientras corría, nos ponemos al día para que el push no falle
     subprocess.run(["git", "pull", "--ff-only", "--quiet"], check=False)
