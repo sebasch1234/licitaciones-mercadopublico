@@ -1,137 +1,11 @@
 {
-"actualizado": "2026-12-29T10:36:45.534242-03:00",
-"activas_revisadas": 3273,
+"actualizado": "2026-12-29T12:05:38.351628-03:00",
+"activas_revisadas": 3291,
 "uf": {
 "valor": 41662.42,
 "fecha": "2026-12-29"
 },
 "resultados": [
-{
-"codigo": "744-8-LE26",
-"nombre": "SERVICIO DE ASEO OFICINA DE PROYECTOS INE VALPO",
-"nivel": "alto",
-"descripcion": "El Instituto Nacional de Estadísticas, en adelante el INE, requiere contratar el Servicio de Aseo para la oficina de proyecto del INE Dirección Regional Valparaíso, por un periodo de 13 Meses, dotada de los conocimientos, formación y comprobada experiencia, capaz de velar por el cumplimiento de las normas sanitarias de aseo.\r\nLas ofertas deberán estar basadas en el cumplimiento de las condiciones higiénicas y sanitarias de excelencia, demostrar experiencia en el rubro, así como contar con recursos humanos y materiales necesarios para desarrollar esta labor, y enfrentar situaciones excepcionales y de emergencia cuando aquello sea requerido.",
-"organismo": "INSTITUTO NACIONAL DE ESTADISTICAS",
-"unidad": "INE -  V Región",
-"region": "Región de Valparaíso",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "29-12-2026 15:00",
-"preguntas": "17-12-2026 15:00",
-"publicacion": "14-12-2026 12:30",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=744-8-LE26",
-"ficha": {
-"descripcion": "El Instituto Nacional de Estadísticas, en adelante el INE, requiere contratar el Servicio de Aseo para la oficina de proyecto del INE Dirección Regional Valparaíso, por un periodo de 13 Meses, dotada de los conocimientos, formación y comprobada experiencia, capaz de velar por el cumplimiento de las normas sanitarias de aseo. Las ofertas deberán estar basadas en el cumplimiento de las condiciones higiénicas y sanitarias de excelencia, demostrar experiencia en el rubro, así como contar con recursos humanos y materiales necesarios para desarrollar esta labor, y enfrentar situaciones excepcionales y de emergencia cuando aquello sea requerido.",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "14-12-2026 12:30:04",
-"fin_preguntas": "17-12-2026 15:00:00",
-"respuestas": "21-12-2026 15:00:00",
-"cierre": "29-12-2026 15:00:00",
-"adjudicacion": "29-01-2027 20:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "CRITERIO ADMINISTRATIVO",
-"peso": "5%",
-"detalle": "Cumplimiento de los Requisitos Formales (90 %) Programa de Integridad (10%)"
-},
-{
-"nombre": "CRITERIO TECNICO",
-"peso": "45%",
-"detalle": "Igualdad de género o Sello mujer (5%) Experiencia del Oferente (45%) Remuneración Bruta Mensual mínima para Personal de Aseo (45%) Convenios de reciclaje (5%):"
-},
-{
-"nombre": "CRITERIO ECONOMICO",
-"peso": "50%",
-"detalle": "Oferta Económica (100 %)"
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: INSTITUO NACIONAL DE ESTADISTICA Fecha de vencimiento: 31-03-2028 Monto: 5 % Descripción: Una vez notificado el oferente adjudicado, éste deberá presentar una Boleta de Garantía Bancaria, Vale Vista endosable, Certificado de Fianza o Póliza de Seguro, o cualquier otro instrumento que asegure el cobro de esta, de manera rápida y efectiva, con una vigencia que exceda en al menos 60 días hábiles a la época prevista para el término del contrato, al objeto de avalar el fiel y oportuno cumplimiento de las obligaciones contractuales. Esta caució",
-"contacto": "marojasl@ine.gob.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "840405-16-LE26",
-"nombre": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA ",
-"nivel": "alto",
-"descripcion": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA",
-"organismo": "I MUNICIPALIDAD DE RIO CLARO",
-"unidad": "SECPLAN",
-"region": "Región del Maule",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "30-12-2026 09:30",
-"preguntas": "24-12-2026 12:15",
-"publicacion": "22-12-2026 15:33",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=840405-16-LE26",
-"ficha": {
-"descripcion": "RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "22-12-2026 15:33:13",
-"fin_preguntas": "24-12-2026 12:15:00",
-"respuestas": "24-12-2026 18:00:00",
-"cierre": "30-12-2026 9:30:00",
-"adjudicacion": "31-12-2026 9:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Calidad Técnica de los Bienes o Servicios",
-"peso": "30%",
-"detalle": "DE ACUERDO A BASES ADMINISTRATIVAS PUNTO 12.1 CRITERIOS DE EVALUACION."
-},
-{
-"nombre": "Cumplimiento de los requisitos",
-"peso": "5%",
-"detalle": "DE ACUERDO A BASES ADMINISTRATIVAS PUNTO 12.1 CRITERIOS DE EVALUACION."
-},
-{
-"nombre": "Experiencia de los Oferentes",
-"peso": "20%",
-"detalle": "DE ACUERDO A BASES ADMINISTRATIVAS PUNTO 12.1 CRITERIOS DE EVALUACION."
-},
-{
-"nombre": "Plazo de Entrega",
-"peso": "35%",
-"detalle": "DE ACUERDO A BASES ADMINISTRATIVAS PUNTO 12.1 CRITERIOS DE EVALUACION."
-},
-{
-"nombre": "Precio",
-"peso": "10%",
-"detalle": "X= Precio mínimo ofertado * 100 /Precio Oferta X"
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "Garantías de Seriedad de Ofertas Beneficiario: I. MUNICIPALIDAD DE RIO CLARO Fecha de vencimiento: 04-01-2027 Monto: 500000 Peso Chileno Descripción: No hay información Glosa: Para garantizar la seriedad de la oferta del Proceso licitación “840405-20-LE225 \"RENOVACIÓN SERVICIO DE MANTECION Y SOPORTE DE PLATAFORMA DE GESTIÓN DOCUMENTAL CON FIRMA ELECTRÓNICA AVANZADA\" . Forma y oportunidad de restitución: DE ACUERDO A BASES ADMINISTRATIVAS SGD RIO CLARO PUNTO NUMERO 8 Garantía fiel de Cumplimiento de Contrato Beneficiario: I. MUNICIPALIDAD DE RIO CLARO Fecha de vencimiento: 31-03-2028 Monto: 5 %",
-"contacto": "surra@rioclaro.cl",
-"bases_boton": false
-}
-},
 {
 "codigo": "1618-12-LP26",
 "nombre": "Servicios de Validación Técnica - Compromisos 2026",
@@ -194,69 +68,6 @@
 "subcontratacion": "No permite subcontratación",
 "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Dirección de Presupuestos Fecha de vencimiento: 31-03-2028 Monto: 5 % Descripción: Esta garantía deberá cumplir con las siguientes condiciones: estar emitida por al menos el monto indicado precedentemente, ser pagadera a la vista, tener el carácter de irrevocable y a primer requerimiento, haber sido tomada en una institución financiera con agencia en Chile, a nombre de la Dirección de Presupuestos, RUT N°60.802.000-4, estar el monto expresado en la moneda en que se ejecutará el contrato, que en este caso corresponde a pesos chilenos, cump",
 "contacto": "proveedores@dipres.gob.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "1058558-7-LP26",
-"nombre": "SERVICIO DE GESTIÓN DE PROYECTOS Y TAREA DE DOBLE CAJÓN SIMILAR A SISTEMA KANBAN PARA EL HOSPITAL DEL SALVADOR E INSTITUTO NACIONAL DE GERIATRIA PRESIDENTE EDUARDO FREI MONTALVA.",
-"nivel": "alto",
-"descripcion": "Que, esta modalidad de contratación es la única que permite al Hospital del Salvador dar efectivo cumplimiento al imperativo constitucional consagrado en el Artículo 19º, numeral 9 de la Carta Fundamental;\r\n\r\nQue, Instituto Nacional del Geriatría, RUT N°61.608.403-8, a través del Ordinario N°648, de fecha 21 de octubre de 2026 mandata al Hospital del Salvador a realizar compra conjunta mediante licitación pública para la adquisición del Servicio de gestión de proyectos y tarea de doble cajón similar a sistema KANBAN para el Hospital del Salvador e Instituto Nacional de Geriatría Presidente Eduardo Frei Montalva, por un período de nueve (9) meses.\r\n\r\nQue, la permanente necesidad de gestión de insumos disponibles que requiere satisfacer la Unidad de Logística, ante las solicitudes de las demás unidades del Hospital;\r\n\r\nEsta adquisición de Servicio responde a la brecha crítica de capacidad de almacenamiento en las nuevas dependencias del Hospital Salvador INGER, y es una medida que permite asegurar la disponibilidad de insumos clínicos en los servicios del nuevo Hospital.\r\n\r\nQue, el Servicio de gestión de proyectos y tarea de doble cajón similar a sistema KANBAN para el Hospital del Salvador e Instituto Nacional de Geriatría Presidente Eduardo Frei Montalva, se encuentra vinculado al proyecto correspondiente al Plan Anual de Compras año 2026;\r\n\r\nQue, por la cuantía determinada, la presente licitación se ubica en el tramo para contrataciones iguales o superiores a 1.000 UTM e inferiores a 5.000 UTM, en conformidad al Artículo 36º del Reglamento de la Ley Nº19.886;\r\n\r\nQue, hechas las consultas respectivas, el Servicio de gestión de proyectos y tarea de doble cajón similar a sistema KANBAN para el Hospital del Salvador e Instituto Nacional de Geriatría Presidente Eduardo Frei Montalva no se encuentra disponible en el catálogo de bienes y servicios ofrecidos en el Sistema de Información de la Dirección de Compras www.mercadopublico.cl;",
-"organismo": "SERVICIO DE SALUD ORIENTE HOSPITAL DEL SALVADOR",
-"unidad": "Compra Conjunta SNSS",
-"region": "Región Metropolitana de Santiago",
-"monto": "$185.000.000",
-"tipo": "LP",
-"cierre": "04-01-2027 16:55",
-"preguntas": "23-12-2026 16:00",
-"publicacion": "15-12-2026 16:52",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1058558-7-LP26",
-"ficha": {
-"descripcion": "Que, esta modalidad de contratación es la única que permite al Hospital del Salvador dar efectivo cumplimiento al imperativo constitucional consagrado en el Artículo 19º, numeral 9 de la Carta Fundamental; Que, Instituto Nacional del Geriatría, RUT N°61.608.403-8, a través del Ordinario N°648, de fecha 21 de octubre de 2026 mandata al Hospital del Salvador a realizar compra conjunta mediante licitación pública para la adquisición del Servicio de gestión de proyectos y tarea de doble cajón similar a sistema KANBAN para el Hospital del Salvador e Instituto Nacional de Geriatría Presidente Eduardo Frei Montalva, por un período de nueve (9) meses. Que, la permanente necesidad de gestión de insumos disponibles que requiere satisfacer la Unidad de Logística, ante las solicitudes de las demás unidades del Hospital; Esta adquisición de Servicio responde a la brecha crítica de capacidad de almacenamiento en las nuevas dependencias del Hospital Salvador INGER, y es una medida que permite asegurar la disponibilidad de insumos clínicos en los servicios del nuevo Hospital. Que, el Servicio de gestión de proyectos y tarea de doble cajón similar a sistema KANBAN para el Hospital del Salvador e Instituto Nacional de Geriatría Presidente Eduardo Frei Montalva, se encuentra vinculado al proyecto correspondiente al Plan Anual de Compras año 2026; Que, por la cuantía determinada, la presente licitación se ubica en el tramo para contrataciones iguales o superiores a 1.000 UTM e inferiores a 5.000",
-"tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "15-12-2026 16:52:30",
-"fin_preguntas": "23-12-2026 16:00:00",
-"respuestas": "29-12-2026 16:00:00",
-"cierre": "04-01-2027 16:55:00",
-"adjudicacion": "30-04-2027 15:03:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Especificaciones técnicas",
-"peso": "36%",
-"detalle": "Para la verificación del cumplimiento de los requerimientos exigidos y establecidos en el Anexo N°7, deberá concluir una descripción detallada del cumplimiento cada punto incluido en ellas. • Cumple con todos los requisitos técnicos : 100 ptos • No cumple con uno de los requisitos técnicos : 50 ptos • No cumple con la totalidad de los requisitos técnicos : 0 ptos"
-},
-{
-"nombre": "Cumplimientos de requisitos formales de la oferta",
-"peso": "2%",
-"detalle": "Presentación de todos los antecedentes antes de la fecha de cierre de recepción de ofertas de la licitación, tiene una ponderación del 2% y se asignará el puntaje según la siguiente tabla: Nº SUB FACTORES DEL CRITERIO PORCENTAJE 1 Oferente cumple en tiempo y forma en la entrega de toda la documentación solicitada. 2 3 Oferente no cumple en tiempo y forma en la entrega de toda la documentación solicitada 0 Puntaje máximo en el criterio cumplimiento requisitos 2"
-},
-{
-"nombre": "Cumplimiento de Programa de Integridad y Complianc",
-"peso": "2%",
-"detalle": "El proveedor deberá contar con programas de integridad conocidos por sus dependientes, en los términos señalados en el Artículo 17° del Reglamento de la Ley N°19.886, pudiendo la contraparte técnica comprobar su existencia, difusión, conocimiento y aplicación por parte del personal, al inicio o durante la vigencia de la contratación. CRITERIO CUMPLIMIENTO PROGRAMA INTEGRIDAD Y COMPLIANCE PUNTAJE El Oferente cuenta con programa de integridad y Compliance, debiendo acreditar además el conocimiento y aplicación de este frente a su personal. 2% Oferente no cuenta con programa de integridad y compliance, o cuenta pero no acreditar el conocimiento y aplicación de este frente a su personal. 0 Nota:"
-},
-{
-"nombre": "Precio",
-"peso": "60%",
-"detalle": "La Oferta Económica presentada por cada proveedor será evaluada en relación a la oferta de menor valor recibida. Para ello se utilizará la siguiente tabla (Anexo N°6): Evaluación Precio Oferente = Precio Total Mínimo X 60 Precio Total Oferta i"
-}
-],
-"monto": "$185.000.000",
-"estimacion": "Presupuesto Disponible",
-"duracion": "9 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Hospital del Salvador Fecha de vencimiento: 23-03-2028 Monto: 5 % Descripción: “La fecha de vencimiento indicada es referencial. El plazo de vigencia de la garantía deberá calcularse conforme a lo establecido en las bases de licitación.” Deberá ser entregada física o electrónicamente a correo garantias@hsalvador.cl (de acuerdo a la naturaleza del instrumento), en original al Jefe de Departamento de Tesorería. Dicha garantía quedará en custodia en la Departamento de Tesorería, hasta su posterior devolución. Glosa: Garantizar el Fiel Cumpli",
-"contacto": "mgarcia@hsalvador.cl",
 "bases_boton": false
 }
 },
@@ -325,76 +136,6 @@
 "subcontratacion": "Se permite subcontratación",
 "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Ilustre Municipalidad de San Bernardo, RUT: 69.072.700-5 Fecha de vencimiento: 30-10-2027 Monto: 5 % Descripción: De acuerdo a lo indicado en el punto 18 letra b.1) de las bases administrativas. Glosa: De acuerdo a lo indicado en el punto 18 letra b.5) de las bases administrativas. Forma y oportunidad de restitución: De acuerdo a lo indicado en el punto 18 letra b.7) de las bases administrativas.",
 "contacto": "jmartinez@sanbernardo.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "229-136-LE26",
-"nombre": "ADQUISICIÓN YO CONTRATACIÓN DE PLATAFORMA WEB GESTIÓN DOCUMENTAL Y CONTROL DE FLUJO USO INSTITUCIONAL MUNICIPALIDAD DE COIHUECO",
-"nivel": "alto",
-"descripcion": "La presente licitación pública corresponde a la contratación del servicio de plataforma \r\nweb gestión documental y control de flujo, para uso institucional de la Municipalidad, \r\ncon la finalidad de mejorar la gestión interna y avanzar en la digitalización de la \r\ninstitución teniendo como marco de referencia la Ley N° 21.180 de Transformación Digital \r\ndel Estado. Se requiere una plataforma en su versión final y el almacenamiento de la \r\ninformación, probada en gestión dentro de instituciones, no la construcción o desarrollo \r\na la medida de ésta.",
-"organismo": "I MUNICIPALIDAD DE COIHUECO",
-"unidad": "Departamento de Administración y Finanzas",
-"region": "Región del Ñuble",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "11-01-2027 15:01",
-"preguntas": "31-12-2026 16:00",
-"publicacion": "17-12-2026 12:29",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=229-136-LE26",
-"ficha": {
-"descripcion": "La presente licitación pública corresponde a la contratación del servicio de plataforma web gestión documental y control de flujo, para uso institucional de la Municipalidad, con la finalidad de mejorar la gestión interna y avanzar en la digitalización de la institución teniendo como marco de referencia la Ley N° 21.180 de Transformación Digital del Estado. Se requiere una plataforma en su versión final y el almacenamiento de la información, probada en gestión dentro de instituciones, no la construcción o desarrollo a la medida de ésta.",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "17-12-2026 12:29:00",
-"fin_preguntas": "31-12-2026 16:00:00",
-"respuestas": "06-01-2027 18:00:00",
-"cierre": "11-01-2027 15:01:00",
-"adjudicacion": "18-01-2027 18:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [],
-"criterios": [
-{
-"nombre": "Comportamiento contractual anterior",
-"peso": "10%",
-"detalle": "Proveedor no registra multas, reclamos ni sanciones en Mercado Público durante los últimos 24 meses= 100 puntos. Proveedor registra multas y/o reclamos y/o sanciones en Mercado Público durante los últimos 24 meses= 0 puntos."
-},
-{
-"nombre": "Precio",
-"peso": "40%",
-"detalle": "(Valor menor / Valor evaluado)x100"
-},
-{
-"nombre": "Cumplimiento de los requisitos",
-"peso": "5%",
-"detalle": "Si cumple= 100 puntos. Si no cumple= 0 puntos."
-},
-{
-"nombre": "Pacto de Integridad",
-"peso": "5%",
-"detalle": "Si adjunta Declaración Jurada \"Pacto de Integridad\", según Formato N°4-A= 100 puntos. No adjunta Declaración Jurada \"Pacto de Integridad\", según Formato N°4-A= 0 puntos."
-},
-{
-"nombre": "Promoción de la Participación",
-"peso": "10%",
-"detalle": "Segun indicado en articulo 16, numero 16.1 letra b)"
-},
-{
-"nombre": "Experiencia del oferente (EO)",
-"peso": "30%",
-"detalle": "Segun indicado en articulo 16, numero 16.1 letra c)"
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "12 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "No permite subcontratación",
-"garantias": "No hay información de Garantías",
-"contacto": "hsaldias@municoihueco.cl",
 "bases_boton": false
 }
 },
@@ -1369,6 +1110,69 @@
 }
 },
 {
+"codigo": "1593-34-LE26",
+"nombre": "Estudio Determinación de Gastos y Otras Inversiones VIII Proceso de Fijación Tarifaria para las empresas Aguas del Altiplano Aguas Santiago Poniente y ESSSI – Huertos Familiares",
+"nivel": "amplio",
+"descripcion": "La Superintendencia de Servicios Sanitarios requiere el estudio de determinación del nivel de gastos eficientes y la valorización de las inversiones y recursos de apoyo requeridos por las empresas modelos en los procesos de fijación de tarifas de 3 empresas sanitarias, según bases adjuntas",
+"organismo": "SUPERINTENDENCIA DE SERVICIOS SANITARIOS",
+"unidad": "Superintendencia de Servicios Sanitarios - SISS",
+"region": "Región Metropolitana de Santiago",
+"monto": "$65.000.000",
+"tipo": "LE",
+"cierre": "29-12-2026 15:00",
+"preguntas": "14-12-2026 15:00",
+"publicacion": "04-12-2026 09:29",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1593-34-LE26",
+"ficha": {
+"descripcion": "La Superintendencia de Servicios Sanitarios requiere el estudio de determinación del nivel de gastos eficientes y la valorización de las inversiones y recursos de apoyo requeridos por las empresas modelos en los procesos de fijación de tarifas de 3 empresas sanitarias, según bases adjuntas",
+"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+"etapas": "Dos Etapas",
+"fechas": {
+"publicacion": "04-12-2026 9:29:27",
+"fin_preguntas": "14-12-2026 15:00:00",
+"respuestas": "21-12-2026 17:00:00",
+"cierre": "29-12-2026 15:00:00",
+"adjudicacion": "20-01-2027 18:00:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [
+"Fotocopia Legalizada de Cédula de Identidad",
+"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+],
+"criterios": [
+{
+"nombre": "Evaluación Técnica",
+"peso": "90%",
+"detalle": "Numeral 9.6.1 de las bases administrativas.-"
+},
+{
+"nombre": "Programas de integridad",
+"peso": "2%",
+"detalle": "Numeral 9.6.1 de las bases administrativas.-"
+},
+{
+"nombre": "Cumplimiento de requisitos formales",
+"peso": "2%",
+"detalle": "Numeral 9.6.1 de las bases administrativas.-"
+},
+{
+"nombre": "Evaluación Económica",
+"peso": "6%",
+"detalle": "Numeral 9.6.1 de las bases administrativas.-"
+}
+],
+"monto": "$65.000.000",
+"estimacion": "Presupuesto Disponible",
+"duracion": "18 Meses",
+"pago": "Otros",
+"subcontratacion": "No permite subcontratación",
+"garantias": "No hay información de Garantías",
+"contacto": "eduardo.cespedes@siss.gob.cl",
+"bases_boton": false
+}
+},
+{
 "codigo": "3510-30-LE26",
 "nombre": "Servicio Auditoría Traspado a SLEP",
 "nivel": "amplio",
@@ -1381,7 +1185,7 @@
 "cierre": "29-12-2026 17:00",
 "preguntas": "24-12-2026 20:00",
 "publicacion": "22-12-2026 09:41",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3510-30-LE26",
 "ficha": {
 "descripcion": "Servicio Auditoría Financiera e Inventario de Bienes Muebles para el Traspaso al Servicio Local de Educación Pública",
@@ -1454,7 +1258,7 @@
 "cierre": "31-12-2026 11:59",
 "preguntas": "18-12-2026 12:00",
 "publicacion": "15-12-2026 16:16",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1725-263-LE26",
 "ficha": {
 "descripcion": "SERVICIO DE ASISTENCIA TÉCNICA PARA LA ACTUALIZACIÓN DE CUATRO PLANES REGIONALES DE LECTURA, ESCRITURA Y ORALIDAD",
@@ -1516,30 +1320,30 @@
 }
 },
 {
-"codigo": "188-122-LP26",
-"nombre": "Servicio de apoyo a la gestión de agendamiento",
+"codigo": "3950-54-LP26",
+"nombre": "SERVICIO PROFESIONAL NUTRICIONISTA-T. SOCIAL Y KIN",
 "nivel": "amplio",
-"descripcion": "La Corporación Municipal de La Florida, en adelante también llamada “COMUDEF” o “LA CORPORACIÓN”, ha elaborado las presentes Bases Administrativas de Licitación Pública, Bases Técnicas y Anexos correspondientes, que contienen todas las condiciones y especificaciones técnicas que deberán cumplir los oferentes para materializar la contratación del “SERVICIO DE APOYO A LA GESTIÓN DE AGENDAMIENTO, CONFIRMACIÓN Y RECUPERACIÓN DE HORAS DE ATENCIÓN DE SALUD, PARA CENTROS DE SALUD DE LA CORPORACIÓN MUNICIPAL DE LA FLORIDA”. Lo anterior, con el objeto de brindar una atención más eficiente en nueve 9 Centros de Salud Familiar CESFAM, UAPO y Centros de Especialidades dependientes de la Dirección de Salud de la Corporación Municipal de La Florida COMUDEF.",
-"organismo": "CORP MUNICIPAL DE EDUC SALUD CULTURA Y RECREACION DE LA FLORIDA",
-"unidad": "Corporación Municipal de la Florida",
-"region": "Región Metropolitana de Santiago",
+"descripcion": "SERVICIO PROFESIONALES EN NUTRICIONISTA- TRABAJADOR SOCIAL Y KINESIÓLOGO (A) PARA RONDAS SANITARIAS DENTRO DE LA REGIÓN.",
+"organismo": "DIRECCION SALUD RURAL",
+"unidad": "Dirección de Salud Rural",
+"region": "Región Aysén del General Carlos Ibáñez del Campo",
 "monto": "No informado",
 "tipo": "LP",
-"cierre": "04-01-2027 15:01",
-"preguntas": "17-12-2026 17:00",
-"publicacion": "11-12-2026 13:49",
+"cierre": "11-01-2027 15:30",
+"preguntas": "31-12-2026 17:00",
+"publicacion": "29-12-2026 11:10",
 "nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=188-122-LP26",
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-54-LP26",
 "ficha": {
-"descripcion": "La Corporación Municipal de La Florida, en adelante también llamada “COMUDEF” o “LA CORPORACIÓN”, ha elaborado las presentes Bases Administrativas de Licitación Pública, Bases Técnicas y Anexos correspondientes, que contienen todas las condiciones y especificaciones técnicas que deberán cumplir los oferentes para materializar la contratación del “SERVICIO DE APOYO A LA GESTIÓN DE AGENDAMIENTO, CONFIRMACIÓN Y RECUPERACIÓN DE HORAS DE ATENCIÓN DE SALUD, PARA CENTROS DE SALUD DE LA CORPORACIÓN MUNICIPAL DE LA FLORIDA”. Lo anterior, con el objeto de brindar una atención más eficiente en nueve 9 Centros de Salud Familiar CESFAM, UAPO y Centros de Especialidades dependientes de la Dirección de Salud de la Corporación Municipal de La Florida COMUDEF.",
+"descripcion": "SERVICIO PROFESIONALES EN NUTRICIONISTA- TRABAJADOR SOCIAL Y KINESIÓLOGO (A) PARA RONDAS SANITARIAS DENTRO DE LA REGIÓN.",
 "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
 "etapas": "Una Etapa",
 "fechas": {
-"publicacion": "11-12-2026 13:49:18",
-"fin_preguntas": "17-12-2026 17:00:00",
-"respuestas": "23-12-2026 17:00:00",
-"cierre": "04-01-2027 15:01:00",
-"adjudicacion": "04-03-2027 17:00:00"
+"publicacion": "29-12-2026 11:10:20",
+"fin_preguntas": "31-12-2026 17:00:00",
+"respuestas": "04-01-2027 17:30:00",
+"cierre": "11-01-2027 15:30:00",
+"adjudicacion": "18-01-2027 16:17:00"
 },
 "persona_natural": true,
 "docs_persona_natural": [
@@ -1547,597 +1351,44 @@
 "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
 ],
 "criterios": [
-{
-"nombre": "Evaluación Administrativa",
-"peso": "5%",
-"detalle": "Según Resolución N°515-2026. Forma de Presentación de la Propuesta (4%). Cumplimiento Programa de Integridad (1%)."
-},
-{
-"nombre": "Evaluación Económica",
-"peso": "40%",
-"detalle": "Según Resolución N°515-2026. Oferta Económica (40%."
-},
 {
 "nombre": "Evaluación Técnica",
-"peso": "55%",
-"detalle": "Según Resolución N°515-2026. Experiencia del Oferente (15%).Plazo de Implementación y Puesta en Marcha (25%)."
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "24 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "No permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Corporación Municipal de La Florida Fecha de vencimiento: 30-05-2029 Monto: 5 % Descripción: Según Resolución N°515-2026, punto 5.6. de las bases administrativas. Glosa: Para Garantizar el Fiel y Oportuno Cumplimiento del Contrato de la propuesta pública denominada SERVICIO DE APOYO A LA GESTIÓN DE AGENDAMIENTO, CONFIRMACIÓN Y RECUPERACIÓN DE HORAS DE ATENCIÓN DE SALUD, PARA CENTROS DE SALUD DE LA CORPORACIÓN MUNICIPAL DE LA FLORIDA. Forma y oportunidad de restitución: Según Resolución N°515-2026, punto 5.6. de las bases administrativas.",
-"contacto": "mario.arancibia@comudef.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "2102-45-LE26",
-"nombre": "CONVENIO MP Y CERTIFICACION GABINETE BIOSEGURIDAD",
-"nivel": "amplio",
-"descripcion": "El Hospital Santa Isabel de Lebu, invita a los proveedores inscritos en el portal www.mercadopublico.cl a participar de la presente Licitación, con el fin de adquirir Convenio de Mantención Preventiva y Certificación Gabinete Bioseguridad.",
-"organismo": "SERVICIO NACIONAL DE SALUD HOSPITAL DE LEBU",
-"unidad": "Hospital Lebu",
-"region": "Región del Biobío",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "04-01-2027 15:02",
-"preguntas": "29-12-2026 09:00",
-"publicacion": "22-12-2026 12:11",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2102-45-LE26",
-"ficha": {
-"descripcion": "El Hospital Santa Isabel de Lebu, invita a los proveedores inscritos en el portal www.mercadopublico.cl a participar de la presente Licitación, con el fin de adquirir Convenio de Mantención Preventiva y Certificación Gabinete Bioseguridad.",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "22-12-2026 12:11:00",
-"fin_preguntas": "29-12-2026 9:00:00",
-"respuestas": "29-12-2026 20:00:00",
-"cierre": "04-01-2027 15:02:00",
-"adjudicacion": "21-01-2027 18:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Experiencia del oferente",
-"peso": "25%",
-"detalle": "SEGUN BASES ADJUNTA"
-},
-{
-"nombre": "Garantía de los trabajos ejecutados",
-"peso": "20%",
-"detalle": "SEGUN BASES ADJUNTA"
-},
-{
-"nombre": "Programa de integridad y ética empresarial",
-"peso": "5%",
-"detalle": "SEGUN BASES ADJUNTA"
-},
-{
-"nombre": "Cumplimiento de requisitos formales",
-"peso": "5%",
-"detalle": "SEGUN BASES ADJUNTA"
+"peso": "30%",
+"detalle": "SEGUN CRITERIOS Y PONDERACIONES DE EVALUACION PUNTO N° 12.2 DE LAS BASES ADJUNTAS"
 },
 {
 "nombre": "Oferta económica",
-"peso": "45%",
-"detalle": "SEGUN BASES ADJUNTA"
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "36 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Servicio Nacional de Salud Hospital de Lebu Fecha de vencimiento: 19-03-2029 Monto: 5 % Descripción: SEGUN BASES ADJUNTA Glosa: LA FECHA DE VENCIMIENTO DEL PORTAL MERCADO PUBLICO ES SOLO UNA REFERENCIA, SE RECALCULARA CUANDO LA LICITACION SEA ADJUDICADA GLOSA SEGUN BASES ADJUNTA Forma y oportunidad de restitución: SEGUN BASES ADJUNTA",
-"contacto": "JEFECONTABILIDAD@HOSPITALSANTAISABEL.CL",
-"bases_boton": false
-}
-},
-{
-"codigo": "1211839-96-LP26",
-"nombre": "PROGRAMA DE APOYO A LA GESTIÓN LOCAL AGL",
-"nivel": "amplio",
-"descripcion": "Contribuir a la recuperación y al mejoramiento de las condiciones de infraestructura, funcionamiento y seguridad del CESFAM Cardenal Raúl Silva Henríquez, favoreciendo la continuidad de la atención de salud mediante las intervenciones y suministros contemplados en el Programa de Apoyo a la Gestión Local AGL. Las presentes Especificaciones Técnicas establecen las condiciones mínimas de calidad, ejecución, control y recepción de las prestaciones contratadas.",
-"organismo": "CORP MUNIC EDUC SALUD Y ATENCION",
-"unidad": "DEPARTAMENTO DE ABASTECIMIENTO",
-"region": "Región Metropolitana de Santiago",
-"monto": "$82.950.000",
-"tipo": "LP",
-"cierre": "04-01-2027 15:05",
-"preguntas": "22-12-2026 17:00",
-"publicacion": "14-12-2026 18:22",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1211839-96-LP26",
-"ficha": {
-"descripcion": "Contribuir a la recuperación y al mejoramiento de las condiciones de infraestructura, funcionamiento y seguridad del CESFAM Cardenal Raúl Silva Henríquez, favoreciendo la continuidad de la atención de salud mediante las intervenciones y suministros contemplados en el Programa de Apoyo a la Gestión Local AGL. Las presentes Especificaciones Técnicas establecen las condiciones mínimas de calidad, ejecución, control y recepción de las prestaciones contratadas.",
-"tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "14-12-2026 18:22:52",
-"fin_preguntas": "22-12-2026 17:00:00",
-"respuestas": "29-12-2026 17:30:00",
-"cierre": "04-01-2027 15:05:00",
-"adjudicacion": "20-01-2027 19:57:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Cumplimiento de Requisitos Formales",
-"peso": "10%",
-"detalle": "SEGUN PUNTO 14.2 DE BASES ADMINISTRATIVAS"
-},
-{
-"nombre": "Oferta Económica",
-"peso": "80%",
-"detalle": "SEGUN PUNTO 14.2 DE BASES ADMINISTRATIVAS"
-},
-{
-"nombre": "PACTO DE INTEGRIDAD",
-"peso": "10%",
-"detalle": "SEGUN PUNTO 14.2 DE BASES ADMINISTRATIVAS"
-}
-],
-"monto": "$82.950.000",
-"estimacion": "Presupuesto Disponible",
-"duracion": "90 Días",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Corporación Municipal de Educación, Salud y Atención de Menores de Puente Alto, RUT: 70.856.400-1 Fecha de vencimiento: 16-11-2027 Monto: 5 % Descripción: No hay información Glosa: GARANTÍA DE FIEL CUMPLIMIENTO Y CORRECTA EJECUCIÓN DEL CONTRATO “PROGRAMA DE APOYO A LA GESTIÓN LOCAL (AGL) – RECUPERACIÓN CESFAM CARDENAL RAÚL SILVA HENRÍQUEZ”, ID ______”. Forma y oportunidad de restitución: .",
-"contacto": "ANTONIO.CAMPOS@CMPUENTEALTO.CL",
-"bases_boton": false
-}
-},
-{
-"codigo": "587-66-LE26",
-"nombre": "SELICO 681-202 Servicio Levantamiento Planimétrico",
-"nivel": "amplio",
-"descripcion": "Contar con planimetría actualizada de las citadas dependencias, y con esto, efectuar correctamente las mantenciones asociadas",
-"organismo": "SUBSECRETARIA DEL MINISTERIO DE LA VIVIENDA Y URBANISMO",
-"unidad": "Ministerio de Vivienda y Urbanismo(766)",
-"region": "Región Metropolitana de Santiago",
-"monto": "$40.000.000",
-"tipo": "LE",
-"cierre": "04-01-2027 15:10",
-"preguntas": "15-12-2026 12:00",
-"publicacion": "07-12-2026 17:06",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=587-66-LE26",
-"ficha": {
-"descripcion": "Contar con planimetría actualizada de las citadas dependencias, y con esto, efectuar correctamente las mantenciones asociadas",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "07-12-2026 17:06:02",
-"fin_preguntas": "15-12-2026 12:00:00",
-"respuestas": "23-12-2026 16:00:00",
-"cierre": "04-01-2027 15:10:00",
-"adjudicacion": "15-02-2027 19:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Propuesta Técnica",
-"peso": "45%",
-"detalle": "Ver descripción en el punto 1.9.3.1. \"PROPUESTA TÉCNICA\" de las Bases Administrativas."
-},
-{
-"nombre": "Propuesta Económica",
-"peso": "50%",
-"detalle": "Ver descripción en el punto 1.9.3.2. \"PROPUESTA ECONÓMICA\" de las Bases Administrativas."
-},
-{
-"nombre": "Propuesta Administrativa",
-"peso": "5%",
-"detalle": "Ver descripción en el punto 1.9.3.3. \"PROPUESTA ADMINISTRATIVA\" de las Bases Administrativas."
-}
-],
-"monto": "$40.000.000",
-"estimacion": "Precio Referencial",
-"duracion": "120 Días",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "No permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Subsecretaría de Vivienda y Urbanismo Fecha de vencimiento: 18-02-2028 Monto: 5 % Descripción: Ver punto 1.12.4.- \"GARANTÍA DE FIEL Y OPORTUNO CUMPLIMIENTO DEL CONTRATO\" de las Bases Administrativas. Glosa: Para garantizar el fiel y oportuno cumplimiento del contrato de la Licitación Pública ID 587-66-LE26 Forma y oportunidad de restitución: Ver punto 1.12.4.- \"GARANTÍA DE FIEL Y OPORTUNO CUMPLIMIENTO DEL CONTRATO\" de las Bases Administrativas.",
-"contacto": "lcuevas@minvu.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "1111432-108-CO26",
-"nombre": "“PROGRAMA DE APOYO A LA GESTIÓN EN EL NIVEL PRIMAR",
-"nivel": "amplio",
-"descripcion": "“PROGRAMA DE APOYO A LA GESTIÓN EN EL NIVEL PRIMARIO DE SALUD DEL CESFAM SAN FELIPE EL REAL”",
-"organismo": "CONSULTORIO GENERAL URBANO SAN FELIPE",
-"unidad": "BIENES Y SERVICIOS",
-"region": "Región de Valparaíso",
-"monto": "No informado",
-"tipo": "CO",
-"cierre": "04-01-2027 17:30",
-"preguntas": "26-12-2026 19:14",
-"publicacion": "23-12-2026 15:44",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1111432-108-CO26",
-"ficha": {
-"descripcion": "“PROGRAMA DE APOYO A LA GESTIÓN EN EL NIVEL PRIMARIO DE SALUD DEL CESFAM SAN FELIPE EL REAL”",
-"tipo": "Privada-Licitación Privada igual o superior a 100 UTM e inferior a 1000 UTM (CO).",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "23-12-2026 15:44:47",
-"fin_preguntas": "26-12-2026 19:14:00",
-"respuestas": "27-12-2026 19:14:00",
-"cierre": "04-01-2027 17:30:00",
-"adjudicacion": "07-01-2027 17:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "CUMPLIMIENTO DE REQUISITOS FORMALES",
-"peso": "5%",
-"detalle": "Entrega oportunamente las certificaciones o antecedentes. 100 Entrega las certificaciones o antecedentes dentro del plazo adicional otorgado en aclaración de ofertas 50 No entrega las certificaciones o antecedentes en el plazo original o adicional otorgado 0"
-},
-{
-"nombre": "PROGRAMA DE INTEGRIDAD",
-"peso": "5%",
-"detalle": "Condición Puntaje Acredita los antecedentes de integridad exigidos, según corresponda a su naturaleza jurídica. 100 puntos No presenta antecedentes o estos no permiten acreditar lo solicitado. 0 puntos"
-},
-{
-"nombre": "EXPERIENCIA EN TRABAJO DENTRO DEL PROGRAMA CARDIOV",
-"peso": "30%",
-"detalle": "Acredita trabajo en programa cardiovascular 100 No acredita 0"
-},
-{
-"nombre": "EXPERIENCIA PROFESIONAL EN APS COMO PROFESOR DE ED",
-"peso": "50%",
-"detalle": "de 0 a 06 meses 0 Desde 06 meses 1 día hasta 12 meses 25 Desde 12 meses 1 día hasta 18 meses 50 Desde 18 meses 1 día hasta 24 meses 75 Más de 24 meses 100"
-},
-{
-"nombre": "CAPACITACION EN RCP BÁSICO",
-"peso": "10%",
-"detalle": "Acredita curso RCP Básico 100 No acredita 0"
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "24 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "No hay información de Garantías",
-"contacto": "ADRIANOYANEDER.SILVA@REDSALUD.GOB.CL",
-"bases_boton": false
-}
-},
-{
-"codigo": "1469-444-LP26",
-"nombre": "SERVICIOS DE AUDITORÍA ESTADOS FINANCIEROS UTALCA",
-"nivel": "amplio",
-"descripcion": "La presente licitación tiene por objeto contratar la\r\nprestación de servicio “Servicios de Auditoría de Estados\r\nFinancieros – Universidad de Talca – Fondo Solidario\r\nCrédito Universitario F.S.C.U. y Bienestar del Personal de\r\nla Universidad de Talca Ejercicios 2027 – 2029”",
-"organismo": "UNIVERSIDAD DE TALCA",
-"unidad": "Universidad de Talca",
-"region": "Región del Maule",
-"monto": "$105.000.000",
-"tipo": "LP",
-"cierre": "04-01-2027 18:00",
-"preguntas": "18-12-2026 18:00",
-"publicacion": "11-12-2026 16:24",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1469-444-LP26",
-"ficha": {
-"descripcion": "La presente licitación tiene por objeto contratar la prestación de servicio “Servicios de Auditoría de Estados Financieros – Universidad de Talca – Fondo Solidario Crédito Universitario F.S.C.U. y Bienestar del Personal de la Universidad de Talca Ejercicios 2027 – 2029”",
-"tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "11-12-2026 16:24:01",
-"fin_preguntas": "18-12-2026 18:00:00",
-"respuestas": "23-12-2026 17:00:00",
-"cierre": "04-01-2027 18:00:00",
-"adjudicacion": "02-03-2027 19:55:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Precio",
-"peso": "30%",
-"detalle": "De acuerdo a lo contenido en bases de licitación"
-},
-{
-"nombre": "Cumplimiento de requisitos formales de presentació",
-"peso": "5%",
-"detalle": "De acuerdo a lo contenido en bases de licitación"
-},
-{
-"nombre": "Cumplimiento de programas de integridad y complian",
-"peso": "5%",
-"detalle": "De acuerdo a lo contenido en bases de licitación"
-},
-{
-"nombre": "Calidad técnica del servicio",
-"peso": "35%",
-"detalle": "De acuerdo a lo contenido en bases de licitación"
-},
-{
-"nombre": "Experiencia del oferente y equipo de trabajo",
-"peso": "25%",
-"detalle": "De acuerdo a lo contenido en bases de licitación"
-}
-],
-"monto": "$105.000.000",
-"estimacion": "Precio Referencial",
-"duracion": "36 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "No permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Universidad de Talca - RUT N° 70.885.500-6 Fecha de vencimiento: 29-07-2030 Monto: 5 % Descripción: El oferente adjudicado deberá entregar uno o varios instrumentos financieros de la misma naturaleza, que en conjunto representen el monto o porcentaje a caucionar, a favor de organismos públicos a nombre de la Universidad de Talca, pagadera a la vista y a primer requerimiento, con carácter de irrevocable, expresada en pesos chilenos y con la glosa exigible respecto de los instrumentos que admiten la incorporación de estas, mencionándose a m",
-"contacto": "psamur@utalca.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "745712-28-LE26",
-"nombre": "SC 1062- CERTIFICACIÓN DE GABINETES CÁMARAS Y CAM",
-"nivel": "amplio",
-"descripcion": "El objetivo de las presentes bases es regular el proceso de licitación pública y las condiciones contractuales que regirán la contratación del servicio de certificación de gabinetes de bioseguridad, cámaras de flujo laminar y campanas de extracción de gases, pertenecientes a diversas secciones del Departamento RED SAG de Laboratorios, bajo la modalidad de suministro por 36 meses.",
-"organismo": "SERVICIO AGRICOLA Y GANADERO",
-"unidad": "SAG - Lo Aguirre",
-"region": "Región Metropolitana de Santiago",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "04-01-2027 20:00",
-"preguntas": "21-12-2026 20:00",
-"publicacion": "16-12-2026 09:01",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=745712-28-LE26",
-"ficha": {
-"descripcion": "El objetivo de las presentes bases es regular el proceso de licitación pública y las condiciones contractuales que regirán la contratación del servicio de certificación de gabinetes de bioseguridad, cámaras de flujo laminar y campanas de extracción de gases, pertenecientes a diversas secciones del Departamento RED SAG de Laboratorios, bajo la modalidad de suministro por 36 meses.",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "16-12-2026 9:01:50",
-"fin_preguntas": "21-12-2026 20:00:00",
-"respuestas": "28-12-2026 23:59:00",
-"cierre": "04-01-2027 20:00:00",
-"adjudicacion": "22-03-2027 20:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "ENTREGA OPORTUNA DE ANTECEDENTES",
-"peso": "2%",
-"detalle": "SEGÚN DETALLES EN BASES."
-},
-{
-"nombre": "PROGRAMA DE INTEGRIDAD Y ÉTICA EMPRESARIAL",
-"peso": "3%",
-"detalle": "SEGÚN DETALLES EN BASES."
-},
-{
-"nombre": "PRECIO",
-"peso": "30%",
-"detalle": "SEGÚN DETALLES EN BASES."
-},
-{
-"nombre": "CAPACITACIONES DEL PERSONAL TÉCNICO",
-"peso": "40%",
-"detalle": "SEGÚN DETALLES EN BASES."
-},
-{
-"nombre": "SUSTENTABILIDAD",
-"peso": "5%",
-"detalle": "SEGÚN DETALLES EN BASES."
-},
-{
-"nombre": "EXPERIENCIA",
 "peso": "20%",
-"detalle": "SEGÚN DETALLES EN BASES."
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "36 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "No permite subcontratación",
-"garantias": "No hay información de Garantías",
-"contacto": "jessica.valenzuela@sag.gob.cl",
-"bases_boton": false
-}
+"detalle": "SEGUN CRITERIOS Y PONDERACIONES DE EVALUACION PUNTO N° 12.2 DE LAS BASES ADJUNTAS."
 },
 {
-"codigo": "2410-134-L126",
-"nombre": "Servicio de estudio de radiación de salas de emisión de rayos X",
-"nivel": "amplio",
-"descripcion": "Se requiere servicio especializado para medir niveles de radiación ionizante en las salas de rayos X pertenecientes a la Dirección Comunal de Salud, para verificar las condiciones de seguridad radiológica y el cumplimiento de la normativa sanitaria vigente.",
-"organismo": "I MUNICIPALIDAD DE LOS ANGELES",
-"unidad": "MUNICIPALIDAD DE LOS ANGELES - SALUD",
-"region": "Región del Biobío",
-"monto": "$6.884.150",
-"tipo": "L1",
-"cierre": "05-01-2027 15:00",
-"preguntas": "28-12-2026 20:08",
-"publicacion": "22-12-2026 15:49",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2410-134-L126",
-"ficha": {
-"descripcion": "",
-"tipo": "",
-"etapas": "",
-"fechas": {
-"publicacion": "",
-"fin_preguntas": "",
-"respuestas": "",
-"cierre": "",
-"adjudicacion": ""
-},
-"persona_natural": false,
-"docs_persona_natural": [],
-"criterios": [],
-"monto": "No informado",
-"estimacion": "",
-"duracion": "",
-"pago": "",
-"subcontratacion": "",
-"garantias": "No informado",
-"contacto": "",
-"bases_boton": true
-}
-},
-{
-"codigo": "1388961-65-LE26",
-"nombre": "SERVICIO DE AUDITORÍA A LOS EE.FF. DE AMSZO",
-"nivel": "amplio",
-"descripcion": "Contratación de un servicio especializado de auditoría financiera externa de los Estados Financieros de AMSZO correspondientes al ejercicio 2026, destinado a examinar y evaluar la razonabilidad de la información financiera, de conformidad con el marco normativo contable y las normas de auditoría aplicables, incluyendo la emisión del correspondiente informe de auditoría.",
-"organismo": "ASOCIACION DE MUNICIPALIDADES PARA LA SEGURIDAD CIUDADANA EN LA ZONA ORIENTE",
-"unidad": "Asociación de Municipalidades para la Seguridad en la Zona Oriente",
-"region": "Región Metropolitana de Santiago",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "08-01-2027 12:00",
-"preguntas": "31-12-2026 11:00",
-"publicacion": "23-12-2026 11:18",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1388961-65-LE26",
-"ficha": {
-"descripcion": "Contratación de un servicio especializado de auditoría financiera externa de los Estados Financieros de AMSZO correspondientes al ejercicio 2026, destinado a examinar y evaluar la razonabilidad de la información financiera, de conformidad con el marco normativo contable y las normas de auditoría aplicables, incluyendo la emisión del correspondiente informe de auditoría.",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "23-12-2026 11:18:54",
-"fin_preguntas": "31-12-2026 11:00:00",
-"respuestas": "06-01-2027 20:00:00",
-"cierre": "08-01-2027 12:00:00",
-"adjudicacion": "18-01-2027 20:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Precio",
-"peso": "45%",
-"detalle": "X= Precio mínimo ofertado * 100 /Precio Oferta X"
-},
-{
-"nombre": "Metodología de Trabajo",
-"peso": "10%",
-"detalle": "Según tabla detallada en numeral 21 \"Criterios de Evaluación\" de las Bases Administrativas"
+"nombre": "Entrevista Personal",
+"peso": "30%",
+"detalle": "SEGUN CRITERIOS Y PONDERACIONES DE EVALUACION PUNTO N° 12.2 DE LAS BASES ADJUNTAS."
 },
 {
 "nombre": "Programa de Integridad",
 "peso": "5%",
-"detalle": "Según tabla detallada en numeral 21 \"Criterios de Evaluación\" de las Bases Administrativas"
+"detalle": "SEGUN CRITERIOS Y PONDERACIONES DE EVALUACION PUNTO N° 12.2 DE LAS BASES ADJUNTAS."
 },
 {
-"nombre": "Experiencia en el Rubro",
-"peso": "25%",
-"detalle": "Según tabla detallada en numeral 21 \"Criterios de Evaluación\" de las Bases Administrativas"
+"nombre": "Cumplimiento de los requisitos formales",
+"peso": "5%",
+"detalle": "SEGUN CRITERIOS Y PONDERACIONES DE EVALUACION PUNTO N° 12.2 DE LAS BASES ADJUNTAS."
 },
 {
-"nombre": "Años de Experiencia del Oferente",
-"peso": "15%",
-"detalle": "Según tabla detallada en numeral 21 \"Criterios de Evaluación\" de las Bases Administrativas"
+"nombre": "Comportamiento contractual anterior",
+"peso": "10%",
+"detalle": "SEGUN CRITERIOS Y PONDERACIONES DE EVALUACION PUNTO N° 12.2 DE LAS BASES ADJUNTAS."
 }
 ],
 "monto": "No informado",
 "estimacion": "Presupuesto Disponible",
-"duracion": "",
+"duracion": "12 Meses",
 "pago": "30 días contra la recepción conforme de la factura",
 "subcontratacion": "Se permite subcontratación",
 "garantias": "No hay información de Garantías",
-"contacto": "mjara@amszo.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "2675-175-L126",
-"nombre": "SERV. ESPECIALIZADO DE ESTUDIO EN ZONA DE RIESGO INICIATIVA EX CINE PEQUEÑAS LOCALIDADES",
-"nivel": "amplio",
-"descripcion": "SERVICIOS ESPECIALIZADOS DE ESTUDIO DE ZONA DE RIESGO PARA INICIATIVA EX CINE - PROGRAMA PARA PEQUEÑAS LOCALIDADES",
-"organismo": "I MUNICIPALIDAD DE MOSTAZAL",
-"unidad": "I MUNICIPALIDAD DE MOSTAZAL",
-"region": "Región del Libertador General Bernardo O´Higgins",
-"monto": "No informado",
-"tipo": "L1",
-"cierre": "11-01-2027 15:06",
-"preguntas": "04-01-2027 15:06",
-"publicacion": "28-12-2026 12:46",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2675-175-L126",
-"ficha": {
-"descripcion": "SERVICIOS ESPECIALIZADOS DE ESTUDIO DE ZONA DE RIESGO PARA INICIATIVA EX CINE - PROGRAMA PARA PEQUEÑAS LOCALIDADES",
-"tipo": "Pública-Licitación Pública inferior a 100 UTM (L1)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "28-12-2026 12:46:00",
-"fin_preguntas": "04-01-2027 15:06:00",
-"respuestas": "07-01-2027 15:06:00",
-"cierre": "11-01-2027 15:06:00",
-"adjudicacion": "22-01-2027 15:07:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Experiencia de los Oferentes",
-"peso": "30%",
-"detalle": "SEGÚN BASES ADMINISTRATIVAS NUMERAL 15"
-},
-{
-"nombre": "Precio",
-"peso": "40%",
-"detalle": "SEGÚN BASES ADMINISTRATIVAS NUMERAL 15"
-},
-{
-"nombre": "METODOLOGIA, PLAN DE TRABAJO, CARTA GANTT",
-"peso": "20%",
-"detalle": "SEGÚN BASES ADMINISTRATIVAS NUMERAL 15"
-},
-{
-"nombre": "PROGRAMA DE INTEGRIDAD",
-"peso": "5%",
-"detalle": "SEGÚN BASES ADMINISTRATIVAS NUMERAL 15"
-},
-{
-"nombre": "CUMPLIMIENTO REQUISITOS FORMALES",
-"peso": "5%",
-"detalle": "SEGÚN BASES ADMINISTRATIVAS NUMERAL 15"
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "No hay información de Garantías",
-"contacto": "daf@mostazal.cl",
+"contacto": "delriocla@saludaysen.cl",
 "bases_boton": false
 }
 },
@@ -2154,7 +1405,7 @@
 "cierre": "11-01-2027 16:00",
 "preguntas": "28-12-2026 17:00",
 "publicacion": "15-12-2026 11:36",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=709603-14-LE26",
 "ficha": {
 "descripcion": "Contratación del servicio de tarjado de documentación para la Superintendencia de Educación, con el objeto de dar un correcto tratamiento de la información personal yo sensible, que se encuentre en poder del Servicio, en aquellos casos en que esta deba ser puesta en conocimiento de la ciudadanía.",
@@ -2214,7 +1465,7 @@
 "cierre": "12-01-2027 14:00",
 "preguntas": "28-12-2026 10:00",
 "publicacion": "23-12-2026 12:43",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2794-39-LP26",
 "ficha": {
 "descripcion": "Estudio de Transporte y Movilidad Urbana,Comuna de Los Andes",
@@ -2255,144 +1506,6 @@
 }
 },
 {
-"codigo": "4023-42-LE26",
-"nombre": "ESTUDIO PREFACTIBILIDAD Y FACTIBILIDAD SSR SAXAMAR",
-"nivel": "amplio",
-"descripcion": "Contratar una consultoría especializada para desarrollar los estudios de prefactibilidad y factibilidad del Servicio Sanitario Rural de Saxamar, comuna de Putre, considerando los estudios técnicos, económicos, sociales, legales y ambientales necesarios para determinar la alternativa de solución de abastecimiento de agua potable más conveniente y consolidar el expediente requerido para la postulación a la etapa de diseño ante el Sistema Nacional de Inversiones SNI, conforme a los Requisitos de Información Sectorial RIS y la metodología vigente de formulación y evaluación de proyectos de Agua Potable Rural.",
-"organismo": "ILUSTRE MUNICIPALIDAD DE PUTRE",
-"unidad": "Secoplac",
-"region": "Región de Arica y Parinacota",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "14-01-2027 18:41",
-"preguntas": "05-01-2027 23:59",
-"publicacion": "24-12-2026 18:24",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4023-42-LE26",
-"ficha": {
-"descripcion": "Contratar una consultoría especializada para desarrollar los estudios de prefactibilidad y factibilidad del Servicio Sanitario Rural de Saxamar, comuna de Putre, considerando los estudios técnicos, económicos, sociales, legales y ambientales necesarios para determinar la alternativa de solución de abastecimiento de agua potable más conveniente y consolidar el expediente requerido para la postulación a la etapa de diseño ante el Sistema Nacional de Inversiones SNI, conforme a los Requisitos de Información Sectorial RIS y la metodología vigente de formulación y evaluación de proyectos de Agua Potable Rural.",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "24-12-2026 18:24:16",
-"fin_preguntas": "05-01-2027 23:59:00",
-"respuestas": "07-01-2027 23:59:00",
-"cierre": "14-01-2027 18:41:00",
-"adjudicacion": "28-01-2027 18:42:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "PLAZO",
-"peso": "15%",
-"detalle": "2.3.3.1. Criterios de evaluación"
-},
-{
-"nombre": "PROGRAMA DE INTEGRIDAD",
-"peso": "5%",
-"detalle": "2.3.3.1. Criterios de evaluación"
-},
-{
-"nombre": "PRECIO",
-"peso": "15%",
-"detalle": "2.3.3.1. Criterios de evaluación"
-},
-{
-"nombre": "EXPERIENCIA DEL OFERENTE",
-"peso": "15%",
-"detalle": "2.3.3.1. Criterios de evaluación"
-},
-{
-"nombre": "CALIDAD TECNICA",
-"peso": "45%",
-"detalle": "2.3.3.1. Criterios de evaluación"
-},
-{
-"nombre": "CUMPLIMIENTOS DE LOS REQUISITOS FORMALES",
-"peso": "5%",
-"detalle": "2.3.3.1. Criterios de evaluación"
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: IM PUTRE Fecha de vencimiento: 20-05-2027 Monto: 5 % Descripción: No hay información Glosa: Glosa: El instrumento deberá indicar expresamente: “Para garantizar el fiel, íntegro y oportuno cumplimiento del contrato del proyecto “Estudio de Pre-factibilidad – Factibilidad del servicio sanitario rural de Saxamar, comuna de putre”. Forma y oportunidad de restitución: 3.3. Garantía de Fiel y Oportuno Cumplimiento",
-"contacto": "LUISA.PINTO@IMPUTRE.CL",
-"bases_boton": false
-}
-},
-{
-"codigo": "1170507-6-LR26",
-"nombre": "Contratación Servicio de Infraestructura Cloud AWS y Servicios Profesionales para sistema de cómputos del Servicio Electoral para actos electorales años 2028 y 2029",
-"nivel": "amplio",
-"descripcion": "Con el objetivo de dar cumplimiento a la obligación legal citada para los Procesos Eleccionarios de los años 2028 y 2029, de acuerdo con las fechas definidas en el cronograma electoral y con el fin de disponer de la infraestructura cloud y de los servicios profesionales requeridos para el cómputo y la publicación de los Resultados Preliminares y de los Resultados Provisorios generados por los Colegios Escrutadores, el Servicio Electoral convoca a Propuesta Pública para la ejecución del proyecto \"Servicio de Infraestructura Cloud AWS y Servicios Profesionales\".\r\nLa participación en el proceso de licitación implica la aceptación, por parte de los proponentes, de todos y cada uno de los términos y disposiciones contenidas en las Bases, sin necesidad de declaración expresa del oferente.",
-"organismo": "SERVICIO ELECTORAL",
-"unidad": "SERVEL",
-"region": "Región Metropolitana de Santiago",
-"monto": "$1.694.697.700",
-"tipo": "LR",
-"cierre": "18-01-2027 15:00",
-"preguntas": "28-12-2026 15:00",
-"publicacion": "18-12-2026 16:26",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1170507-6-LR26",
-"ficha": {
-"descripcion": "Con el objetivo de dar cumplimiento a la obligación legal citada para los Procesos Eleccionarios de los años 2028 y 2029, de acuerdo con las fechas definidas en el cronograma electoral y con el fin de disponer de la infraestructura cloud y de los servicios profesionales requeridos para el cómputo y la publicación de los Resultados Preliminares y de los Resultados Provisorios generados por los Colegios Escrutadores, el Servicio Electoral convoca a Propuesta Pública para la ejecución del proyecto \"Servicio de Infraestructura Cloud AWS y Servicios Profesionales\". La participación en el proceso de licitación implica la aceptación, por parte de los proponentes, de todos y cada uno de los términos y disposiciones contenidas en las Bases, sin necesidad de declaración expresa del oferente.",
-"tipo": "Pública-Licitación Pública igual o superior a 5.000 UTM (LR)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "18-12-2026 16:26:45",
-"fin_preguntas": "28-12-2026 15:00:00",
-"respuestas": "04-01-2027 15:00:00",
-"cierre": "18-01-2027 15:00:00",
-"adjudicacion": "19-02-2027 17:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [],
-"criterios": [
-{
-"nombre": "4. Cumplimiento Requisitos formales",
-"peso": "3%",
-"detalle": "Ver Punto N°16 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
-},
-{
-"nombre": "1. Oferta Técnica",
-"peso": "20%",
-"detalle": "Ver Punto N°16 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
-},
-{
-"nombre": "2. Oferta Económica",
-"peso": "25%",
-"detalle": "Ver Punto N°16 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
-},
-{
-"nombre": "3. Experiencia del Oferente, Equipo de Trabajo y C",
-"peso": "50%",
-"detalle": "Ver Punto N°16 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
-},
-{
-"nombre": "5. Cumplimiento Programa de Integridad",
-"peso": "2%",
-"detalle": "Ver Punto N°16 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
-}
-],
-"monto": "$1.694.697.700",
-"estimacion": "Precio Referencial",
-"duracion": "38 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "No permite subcontratación",
-"garantias": "Garantías de Seriedad de Ofertas Beneficiario: Servicio Electoral - RUT 60.504.000-4 Fecha de vencimiento: 09-07-2027 Monto: 50000000 Peso Chileno Descripción: Ver Punto N°11 GARANTÍA DE SERIEDAD DE LA OFERTA en bases administrativas. Glosa: Ver Punto N°11 GARANTÍA DE SERIEDAD DE LA OFERTA en bases administrativas. Forma y oportunidad de restitución: Ver Punto N°11 GARANTÍA DE SERIEDAD DE LA OFERTA en bases administrativas. Garantía fiel de Cumplimiento de Contrato Beneficiario: Servicio Electoral - RUT 60.504.000-4 Fecha de vencimiento: 01-07-2030 Monto: 5 % Descripción: Ver Punto N°23 GARANT",
-"contacto": "uadquisiciones@servel.cl",
-"bases_boton": false
-}
-},
-{
 "codigo": "1593-37-LE26",
 "nombre": "Estudio de Determinación de Precios Unitarios Empresas Grupo 1 2027-2028",
 "nivel": "amplio",
@@ -2405,7 +1518,7 @@
 "cierre": "19-01-2027 15:00",
 "preguntas": "05-01-2027 15:00",
 "publicacion": "28-12-2026 08:44",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1593-37-LE26",
 "ficha": {
 "descripcion": "La Superintendencia de Servicios Sanitarios requiere contratar el Elaboración del estudio de determinación de precios unitarios para las empresas: Aguas Santiago Poniente, Empresa de Servicios Sanitarios San Isidro ESSSI- Huertos Familiares y Aguas Altiplano. Según bases adjuntas.",
@@ -2468,7 +1581,7 @@
 "cierre": "19-01-2027 15:00",
 "preguntas": "05-01-2027 15:00",
 "publicacion": "28-12-2026 09:11",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1593-38-LE26",
 "ficha": {
 "descripcion": "La Superintendencia de Servicios Sanitarios requiere contratar el estudio de Proyección de la demanda de agua potable y aguas servidas de las concesiones atendidas por las empresas: Aguas Santiago Poniente, Empresa de Servicios Sanitarios San Isidro ESSSI- Huertos Familiares y Aguas Altiplano, según bases adjuntas.",
@@ -2531,7 +1644,7 @@
 "cierre": "21-01-2027 15:00",
 "preguntas": "28-12-2026 15:00",
 "publicacion": "22-12-2026 13:43",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1261-45-LE26",
 "ficha": {
 "descripcion": "ESTUDIO DE DIAGNÓSTICO PARA LA ATENCIÓN PÚBLICA VETERINARIA EN LA REGIÓN METROPOLITANA Levantar unestudio parael desarrollo deun diagnóstico quepermita caracterizar el mercado delas atenciones veterinarias públicas en sus distintos niveles primario, secundario y terciario técnico, jurídico y financiero, con el fin de generar los insumos necesarios para la formulación deun modelo de negocio regina.",
@@ -2597,340 +1710,6 @@
 }
 },
 {
-"codigo": "1782-26-LE26",
-"nombre": "ESTUDIO PREFACTIBILIDAD MACROURBANIZACION LA NEGRA",
-"nivel": "amplio",
-"descripcion": "El Gobierno Regional de Antofagasta, requiere contratar el “ESTUDIO DE PREFACTIBILIDAD, CONSTRUCCION MACRO URBANIZACIÓN SECTOR LA NEGRA, ANTOFAGASTA”, para cuyos efectos invita a personas naturales, jurídicas y uniones temporales de proveedores a formular ofertas conforme a lo dispuesto en las presentes Bases Administrativas y Técnicas.",
-"organismo": "GOBIERNO REGIONAL DE ANTOFAGASTA",
-"unidad": "GORE ANTOFAGASTA PROGRAMA 02 FNDR",
-"region": "Región de Antofagasta",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "21-01-2027 15:00",
-"preguntas": "04-01-2027 16:00",
-"publicacion": "16-12-2026 12:48",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1782-26-LE26",
-"ficha": {
-"descripcion": "El Gobierno Regional de Antofagasta, requiere contratar el “ESTUDIO DE PREFACTIBILIDAD, CONSTRUCCION MACRO URBANIZACIÓN SECTOR LA NEGRA, ANTOFAGASTA”, para cuyos efectos invita a personas naturales, jurídicas y uniones temporales de proveedores a formular ofertas conforme a lo dispuesto en las presentes Bases Administrativas y Técnicas.",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "16-12-2026 12:48:00",
-"fin_preguntas": "04-01-2027 16:00:00",
-"respuestas": "07-01-2027 16:00:00",
-"cierre": "21-01-2027 15:00:00",
-"adjudicacion": "15-02-2027 15:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Precio",
-"peso": "30%",
-"detalle": "X= Precio mínimo ofertado * 100 /Precio Oferta X"
-},
-{
-"nombre": "Experiencia del oferente",
-"peso": "30%",
-"detalle": "Experiencia del oferente acreditado PUNTAJE Sin certificaciones de experiencia 0 Entre 1 y 2 certificados y/o contratos 25 Entre 3 y 5 certificados y/o contratos 50 Entre 6 y 9 certificados y/o contratos 75 10 o más certificados. y/o contratos 100"
-},
-{
-"nombre": "Experiencia del Equipo Profesional",
-"peso": "30%",
-"detalle": "Experiencia del equipo de trabajo, acreditada mediante la presentación de certificados y/o contratos PUNTAJE Menos de 10 certificados y/o contratos 0 Entre 10 y 12 certificados y/o contratos 25 Entre 13 y 15 certificados y/o contratos 50 Entre 16 y 19 certificados y/o contratos 75 20 o más certificados y/o contratos 100"
-},
-{
-"nombre": "Puntaje máximo total 100",
-"peso": "5%",
-"detalle": ""
-},
-{
-"nombre": "Cumplimiento de los Requisitos Formales",
-"peso": "5%",
-"detalle": "Detalle del Cumplimiento Formal Puntaje El oferente presenta todos los antecedentes y Formularios solicitados de forma completa, legible y correcta al momento del cierre de la licitación, sin incurrir en omisiones ni requerir subsanaciones posteriores mediante el foro inverso. 100 ptos. El oferente omitió antecedentes de carácter formal no esenciales, errores de digitación o firmas menores, y estos fueron corregidos satisfactoriamente dentro del plazo legal otorgado por la entidad licitante a través de la herramienta de aclaración de ofertas. 50 ptos. El oferente no responde al requerimiento de aclaración dentro del plazo otorgado, o bien las aclaraciones presentadas no corrigen los errores "
-}
-],
-"monto": "No informado",
-"estimacion": "Precio Referencial",
-"duracion": "6 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: GOBIERNO REGIONAL ANTOFAGASTA Fecha de vencimiento: 22-10-2027 Monto: 5 % Descripción: No hay información Glosa: En garantía de fiel, íntegro y oportuno cumplimiento del contrato por la debida, correcta y completa ejecución del contrato del “ESTUDIO DE PREFACTIBILIDAD, CONSTRUCCION MACRO URBANIZACIÓN SECTOR LA NEGRA, ANTOFAGASTA”, y de las obligaciones laborales y previsionales y de las multas que se impusieren; siendo íntegramente exigible incluso ante el incumpliendo parcial, negligente o doloso, del contrato” Forma y oportunidad de res",
-"contacto": "smandiola@goreantofagasta.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "2216-28-O126",
-"nombre": "ESTUDIO DE ANTEPROYECTO TELEFÉRICO VALPARAÍSO",
-"nivel": "amplio",
-"descripcion": "El desarrollo de dichos estudios indicará los mejoramientos, complementos y obras nuevas que se requieran implementar para la materialización del proyecto de teleférico, para lo cual es necesario desarrollar una serie de estudios base referidos a Ingeniería, Demanda y Evaluación Social, Expropiaciones, Urbano - Territorial con Participación Ciudadana, Asuntos Indígenas, Ambiental, Modelo de Negocio y Jurídico",
-"organismo": "MOP Dirección General de Concesiones",
-"unidad": "MOP Dirección General de Concesiones",
-"region": "Región de Valparaíso",
-"monto": "No informado",
-"tipo": "O1",
-"cierre": "21-01-2027 15:00",
-"preguntas": "18-12-2026 23:59",
-"publicacion": "05-10-2026 08:40",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2216-28-O126",
-"ficha": {
-"descripcion": "El desarrollo de dichos estudios indicará los mejoramientos, complementos y obras nuevas que se requieran implementar para la materialización del proyecto de teleférico, para lo cual es necesario desarrollar una serie de estudios base referidos a Ingeniería, Demanda y Evaluación Social, Expropiaciones, Urbano - Territorial con Participación Ciudadana, Asuntos Indígenas, Ambiental, Modelo de Negocio y Jurídico",
-"tipo": "Licitación Pública de Obra",
-"etapas": "Dos Etapas",
-"fechas": {
-"publicacion": "05-10-2026 8:40:00",
-"fin_preguntas": "18-12-2026 23:59:00",
-"respuestas": "24-12-2026 13:00:00",
-"cierre": "21-01-2027 15:00:00",
-"adjudicacion": "29-04-2027 17:26:00"
-},
-"persona_natural": false,
-"docs_persona_natural": [],
-"criterios": [],
-"monto": "No informado",
-"estimacion": "",
-"duracion": "",
-"pago": "",
-"subcontratacion": "",
-"garantias": "No informado",
-"contacto": "",
-"bases_boton": false
-}
-},
-{
-"codigo": "2684-66-LP26",
-"nombre": "PP Nº68-2026 ESTUDIO DE GRABACIÓN EN CCGM DE VILLA ALEMANA",
-"nivel": "amplio",
-"descripcion": "El presente proyecto consiste en la habilitación de un recinto cerrado en el subterráneo del edificio del Centro Cultural Gabriela Mistral (CCGM) de la comuna de Villa Alemana, sin iluminación natural, de 40m2 y con un muro en el centro que divide parcialmente el recinto. Se realizará una intervención modificando ligeramente la geometría de la sala e incorporando nuevos elementos y materiales para mejorar la acústica y conseguir parámetros acordes a los requeridos en un estudio de grabación.\r\n\r\nLa estructura de la sala, compuesta por los muros perimetrales, el muro central y la gran viga que construye dos pórticos, articulan el orden, situación que establece las directrices de los recintos propuestos.\r\n\r\nPara lograr las condiciones acústicas proyectadas, la propuesta considera: red de ductos acústicos en base a fibra de vidrio y velo protector, además de cenefas de yeso-cartón para aislar los equipos, sobre tabiques perimetrales cielo-losa; yeso-cartón, terciado, membrana asfáltica.",
-"organismo": "I MUNICIPALIDAD DE VILLA ALEMANA",
-"unidad": "SECPLA",
-"region": "Región de Valparaíso",
-"monto": "No informado",
-"tipo": "LP",
-"cierre": "25-01-2027 15:30",
-"preguntas": "08-01-2027 17:00",
-"publicacion": "23-12-2026 12:00",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2684-66-LP26",
-"ficha": {
-"descripcion": "El presente proyecto consiste en la habilitación de un recinto cerrado en el subterráneo del edificio del Centro Cultural Gabriela Mistral (CCGM) de la comuna de Villa Alemana, sin iluminación natural, de 40m2 y con un muro en el centro que divide parcialmente el recinto. Se realizará una intervención modificando ligeramente la geometría de la sala e incorporando nuevos elementos y materiales para mejorar la acústica y conseguir parámetros acordes a los requeridos en un estudio de grabación. La estructura de la sala, compuesta por los muros perimetrales, el muro central y la gran viga que construye dos pórticos, articulan el orden, situación que establece las directrices de los recintos propuestos. Para lograr las condiciones acústicas proyectadas, la propuesta considera: red de ductos acústicos en base a fibra de vidrio y velo protector, además de cenefas de yeso-cartón para aislar los equipos, sobre tabiques perimetrales cielo-losa; yeso-cartón, terciado, membrana asfáltica.",
-"tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
-"etapas": "Dos Etapas",
-"fechas": {
-"publicacion": "23-12-2026 12:00:05",
-"fin_preguntas": "08-01-2027 17:00:00",
-"respuestas": "19-01-2027 18:00:00",
-"cierre": "25-01-2027 15:30:00",
-"adjudicacion": "09-04-2027 17:30:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "CORRECTA PRESENTACION DE LOS ANTECEDENTES",
-"peso": "2%",
-"detalle": "Conforme a lo requerido en el punto 25.2 letra F) de las Bases Administrativas."
-},
-{
-"nombre": "ANÁLISIS DE PRECIOS UNITARIOS",
-"peso": "5%",
-"detalle": "Conforme a lo requerido en el punto 25.2 letra C) de las Bases Administrativas."
-},
-{
-"nombre": "PRESUPUESTO POR PARTIDA Y COHERENCIA MONTO OFERTA",
-"peso": "5%",
-"detalle": "Conforme a lo requerido en el punto 25.2 letra D) de las Bases Administrativas."
-},
-{
-"nombre": "PROGRAMA DE INTEGRIDAD",
-"peso": "3%",
-"detalle": "Conforme a lo requerido en el punto 25.2 letra E) de las Bases Administrativas."
-},
-{
-"nombre": "OFERTA ECONOMICA",
-"peso": "80%",
-"detalle": "Conforme a lo requerido en el punto 25.2 letra A) de las Bases Administrativas."
-},
-{
-"nombre": "CARTA GANTT, FLUJO DE CAJA Y CURVA DE AVANCE",
-"peso": "5%",
-"detalle": "Conforme a lo requerido en el punto 25.2 letra B) de las Bases Administrativas."
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "120 Días",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: MUNICIPALIDAD DE VILLA ALEMANA Fecha de vencimiento: 09-12-2027 Monto: 5 % Descripción: Conforme a lo indicado en puntos 5 y 5.2 de las Bases Administrativas Glosa: Para garantizar el fiel cumplimiento de contrato y de obligaciones laborales y previsionales en el proyecto “ESTUDIO DE GRABACIÓN EN CCGM DE VILLA ALEMANA”, ID 2684-66-LP26 Forma y oportunidad de restitución: Conforme a lo indicado en punto 5.2 de las Bases Administrativas Otras Garantías Beneficiario: MUNICIPALIDAD DE VILLA ALEMANA Fecha de vencimiento: 15-06-2028 Monto: 3 % ",
-"contacto": "itosimva@villalemana.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "1070329-19-LE26",
-"nombre": "SERVICIOS PROFESIONALES DE TERAPEUTA OCUPACIONAL ",
-"nivel": "amplio",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1070329-19-LE26",
-"ficha": {
-"descripcion": "Cesfam Lirquén dependiente del Servicio de Salud Talcahuano requiere contratar SERVICIOS PROFESIONALES DE TERAPEUTA OCUPACIONAL EN MODALIDAD COMPRAS DE SERVICIOS para apoyar la gestión de la Unidad de Salud Mental del CESFAM LIRQUÉN.",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "17-12-2026 16:27:46",
-"fin_preguntas": "22-12-2026 15:00:00",
-"respuestas": "23-12-2026 15:00:00",
-"cierre": "29-12-2026 15:00:00",
-"adjudicacion": "11-01-2027 15:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Capacitaciones",
-"peso": "10%",
-"detalle": "Se medirá en relación a la cantidad de capacitaciones que haya cursado el y/o la profesional, de acuerdo a los cursos descritos en las Bases Técnicas para cada cargo. La información indicada en el Formulario N°4 deberá coincidir los certificados de las capacitaciones antes descritas."
-},
-{
-"nombre": "Entrevista Tecnica",
-"peso": "40%",
-"detalle": "Posterior al cierre de la recepción de las ofertas, se fijará fecha de entrevista técnica, para los oferentes cuyas ofertas sean admisibles. La entrevista será realizada por la REFERENTE TÉCNICA del área del Cesfam Lirquén"
-},
-{
-"nombre": "Pacto de integridad",
-"peso": "5%",
-"detalle": "PROGRAMA DE INTEGRIDAD: Conforme a Artículo 17, Decreto 661/2024.- Programas de integridad por parte de los proveedores. Los oferentes que contraten con las Entidades deberán acreditar la existencia de programas de integridad y ética empresarial, los cuales deben ser efectivamente conocidos y aplicados por su personal. Esta acreditación será considerada en un criterio de evaluación en las Bases de licitación. En el caso de Tratos Directos, dicha exigencia deberá incluirse en cláusulas específicas del contrato. El programa de integridad se entenderá un conjunto de políticas, procedimientos y herramientas diseñados para prevenir, detectar y responder a conductas irregulares, fraudes, corrupció"
-},
-{
-"nombre": "Experiencia de los Oferentes",
-"peso": "20%",
-"detalle": "Se medirá en relación a los meses y/o años de experiencia del profesional que desempeñará las funciones en relación a la prestación de servicios solicitados indicados expresamente en las EETT, en el área pública y/o privada, la experiencia debe ser acreditada, ya sea mediante certificados simples, emitidos por la institución pública o privada en la que prestó el servicio, firmados por el supervisor directo de los trabajos realizados o quienes los subrogan o reemplacen legalmente donde avalen la prestación; contratos; copia de contratos, ID de licitaciones adjudicadas, órdenes de compra de licitaciones y/o resoluciones de compra, que indiquen claramente la prestación y/o experiencia del profe"
-},
-{
-"nombre": "Precio",
-"peso": "20%",
-"detalle": "El monto será el establecido por cada oferente en la oferta presentada en el Portal de Mercado Publico, el cual será sometido al ejercicio de evaluación una vez que se le hubiese sumado el impuesto al valor agregado, según corresponda. El valor ofertado en el portal debe ser consistente con el valor informado en Formulario Económico N°5."
-},
-{
-"nombre": "Cumplimiento de los requisitos",
-"peso": "5%",
-"detalle": "Si el oferente ingresa al Portal www.mercadopublico.cl la totalidad de los documentos solicitados en el numerando 5. “DOCUMENTOS DE LA LICITACIÓN” de las presentes bases, a más tardar el día y hora de cierre de la presente licitación, será evaluado con nota 7 (siete). Pero si un oferente omite uno o más de los Antecedentes Administrativos o tienen errores de forma, la Comisión de Evaluación solicitará a través del portal (Foro Inverso) el ingreso de los antecedentes omitidos o la corrección de éstos, dando un nuevo plazo para subsanar, pudiendo optar a una nota de 4 (cuatro). En caso que el oferente no ingresa el o los documentos faltantes o no responde dentro del nuevo plazo la oferta será "
-}
-],
-"monto": "No informado",
-"estimacion": "Precio Referencial",
-"duracion": "6 Meses",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "No permite subcontratación",
-"garantias": "No hay información de Garantías",
-"contacto": "bastian.monsalve@redsalud.gob.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "1460570-2-LS26",
-"nombre": "Estudio de prefactibilidad técnica ",
-"nivel": "amplio",
-"descripcion": "APRUEBA BASES ADMINISTRATIVAS, BASES TÉCNICAS, FORMULARIOS, Y ANEXOS TÉCNICOS PARA CONTRATAR UN ESTUDIO DE PREFACTIBILIDAD TÉCNICA PARA LA EJECUCIÓN DEL PROYECTO REPOSICIÓN Y AMPLIACIÓN DEL ESTABLECIMIENTO PENITENCIARIO DE LA REGIÓN DE AYSÉN, CÓDIGO BIP 40069949-0, A TRAVÉS DE SERVICIOS PERSONALES ESPECIALIZADOS.E102RT9",
-"organismo": "DIRECCION GENERAL DE GENDARMERIA DE CHIL",
-"unidad": "Compras GORE Aysén",
-"region": "Región Aysén del General Carlos Ibáñez del Campo",
-"monto": "$715.702.000",
-"tipo": "LS",
-"cierre": "",
-"preguntas": "",
-"publicacion": "30-09-2026 17:13",
-"nueva": true,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1460570-2-LS26",
-"ficha": {
-"descripcion": "APRUEBA BASES ADMINISTRATIVAS, BASES TÉCNICAS, FORMULARIOS, Y ANEXOS TÉCNICOS PARA CONTRATAR UN ESTUDIO DE PREFACTIBILIDAD TÉCNICA PARA LA EJECUCIÓN DEL PROYECTO REPOSICIÓN Y AMPLIACIÓN DEL ESTABLECIMIENTO PENITENCIARIO DE LA REGIÓN DE AYSÉN, CÓDIGO BIP 40069949-0, A TRAVÉS DE SERVICIOS PERSONALES ESPECIALIZADOS.E102RT9",
-"tipo": "Pública-Licitación Pública Servicios personales especializados (LS)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "30-09-2026 17:13:02",
-"fin_preguntas": "7 días a partir de la notificación 16:00",
-"respuestas": "14 días a partir de la notificación 23:59",
-"cierre": "30 días a partir de la notificación 15:30",
-"adjudicacion": "150 días a partir de la notificación 23:59"
-},
-"persona_natural": true,
-"docs_persona_natural": [],
-"criterios": [
-{
-"nombre": "Cumplimiento oportuno en la presentación de certif",
-"peso": "13%",
-"detalle": "Cumplimiento oportuno en la presentación de certificaciones y/o antecedentes. Según lo dispuesto en el artículo 14, Res.6729"
-},
-{
-"nombre": "Plazo de entrega total del estudio",
-"peso": "20%",
-"detalle": "Según lo dispuesto en el artículo 14, Res.6729"
-},
-{
-"nombre": "Mejores condiciones de empleo y remuneración",
-"peso": "14%",
-"detalle": "Mejores condiciones de empleo y remuneración. Según lo dispuesto en el artículo 14, Res.6729"
-},
-{
-"nombre": "Implementación de políticas y/o programas de suste",
-"peso": "18%",
-"detalle": "Implementación de políticas y/o programas de sustentabilidad ambiental. Según lo dispuesto en el artículo 14, Res.6729"
-},
-{
-"nombre": "Precio",
-"peso": "25%",
-"detalle": "Según lo dispuesto en el artículo 14, Res.6729"
-},
-{
-"nombre": "Programas de integridad",
-"peso": "10%",
-"detalle": "Según lo dispuesto en el artículo 14, Res.6729"
-},
-{
-"nombre": "Estudios de postgrado o postítulos",
-"peso": "10%",
-"detalle": "Estudios de postgrado o postítulo de los profesionales. Según lo declarado en el Anexo Técnico N°3 y acreditado conforme con el numeral I letra d) y numeral III del artículo 6°, Res.6729"
-},
-{
-"nombre": "Años de experiencia de los profesionales",
-"peso": "25%",
-"detalle": "Años de experiencia de los profesionales. Según lo acreditado conforme con el numeral I letra c) y numeral III del artículo 6°, Res.6729"
-},
-{
-"nombre": "Contratos similares ejecutados por el oferente",
-"peso": "35%",
-"detalle": "Contratos similares ejecutados por el oferente en los últimos 10 años contados desde el cierre de recepción de antecedentes, o en actual ejecución. Según lo declarado en el anexo técnico N°1 y acreditado conforme con el numeral I letra a) y numeral III del artículo 6°, Res.6729"
-},
-{
-"nombre": "Experiencia especifica de los profesionales",
-"peso": "30%",
-"detalle": "Experiencia especifica de los profesionales en proyectos similares o penitenciarios/seguridad, según lo declarado en el anexo técnico N°2 y acreditado conforme con el numeral I letra b) y numeral III del artículo 6°, Res.6729"
-}
-],
-"monto": "$715.702.000",
-"estimacion": "Precio Referencial",
-"duracion": "",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "Garantías de Seriedad de Ofertas Beneficiario: Gobierno Regional de Aysén, R.U.T. N°72.222.000-5 Fecha de vencimiento: 13-06-2027 Monto: 7000000 Peso Chileno Descripción: Según lo indicado artículo 5°, Res. 6729 Glosa: “para garantizar seriedad de la oferta correspondiente a la propuesta ID N°1460570-2-LS26” Forma y oportunidad de restitución: Según lo indicado artículo 5°, Res. 6729 Garantía fiel de Cumplimiento de Contrato Beneficiario: Gobierno Regional de Aysén, R.U.T. N° 72.222.000-5 Fecha de vencimiento: 08-11-2028 Monto: 5 % Descripción: Según lo dispuesto en artículo 23, de Res. Ex. 67",
-"contacto": "dipresrecepcion@custodium.com",
-"bases_boton": false
-}
-},
-{
 "codigo": "425-26-LS25",
 "nombre": "Servicios Profesionales Especializados para Asesoramiento Técnico en Proyecto de Con-servación del Palacio de Tribunales",
 "nivel": "amplio",
@@ -2943,7 +1722,7 @@
 "cierre": "",
 "preguntas": "",
 "publicacion": "31-03-2025 16:31",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=425-26-LS25",
 "ficha": {
 "descripcion": "Servicios Profesionales Especializados para Asesoramiento Técnico en Proyecto de Conservación del Palacio de Tribunales",
@@ -3012,7 +1791,7 @@
 "codigo": "5394-37-LE26",
 "nombre": "SERVICIO DE APLICACIÓN DE ENCUESTA BARÓMETRO UMAG",
 "nivel": "amplio",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5394-37-LE26",
 "ficha": {
 "descripcion": "La Universidad de Magallanes, requiere el “SERVICIO DE APLICACIÓN DE ENCUESTA BARÓMETRO REGIONAL MAGALLANES 2026”, según las Solicitud de Disponibilidad Presupuestaria N° 161487, de fecha 02 de noviembre de 2026.",
