@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-29T12:05:38.351628-03:00",
-"activas_revisadas": 3291,
+"actualizado": "2026-12-29T14:36:47.055995-03:00",
+"activas_revisadas": 3336,
 "uf": {
 "valor": 41662.42,
 "fecha": "2026-12-29"
@@ -1122,7 +1122,7 @@
 "cierre": "29-12-2026 15:00",
 "preguntas": "14-12-2026 15:00",
 "publicacion": "04-12-2026 09:29",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1593-34-LE26",
 "ficha": {
 "descripcion": "La Superintendencia de Servicios Sanitarios requiere el estudio de determinación del nivel de gastos eficientes y la valorización de las inversiones y recursos de apoyo requeridos por las empresas modelos en los procesos de fijación de tarifas de 3 empresas sanitarias, según bases adjuntas",
@@ -1332,7 +1332,7 @@
 "cierre": "11-01-2027 15:30",
 "preguntas": "31-12-2026 17:00",
 "publicacion": "29-12-2026 11:10",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-54-LP26",
 "ficha": {
 "descripcion": "SERVICIO PROFESIONALES EN NUTRICIONISTA- TRABAJADOR SOCIAL Y KINESIÓLOGO (A) PARA RONDAS SANITARIAS DENTRO DE LA REGIÓN.",

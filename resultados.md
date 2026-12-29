@@ -1,7 +1,7 @@
 # Licitaciones de Mercado Público que calzan con Seba
 
-Actualizado: 29-12-2026 12:05 (hora de Chile).
-Revisadas: 3291 licitaciones activas, todas, vía la API oficial. Candidatas por nombre: 27. En esta lista: 27. Nuevas desde la corrida anterior: 2.
+Actualizado: 29-12-2026 14:36 (hora de Chile).
+Revisadas: 3336 licitaciones activas, todas, vía la API oficial. Candidatas por nombre: 27. En esta lista: 27. Nuevas desde la corrida anterior: 0.
 
 Calce alto = levantamiento de procesos, manuales, gestión documental, control y validación de metas de gestión, modelos de gestión y diagnósticos organizacionales. Calce medio = otros trabajos para un ingeniero civil industrial generalista (inventarios, planes estratégicos, auditorías operativas, asesorías de gestión). Por revisar = nombres genéricos: la mayoría no servirá y hay que leer la ficha.
 
@@ -39,10 +39,10 @@ Calce alto = levantamiento de procesos, manuales, gestión documental, control y
 
 | Nueva | Código | Nombre | Institución | Región | Monto | Fin de preguntas | Cierre |
 |---|---|---|---|---|---|---|---|
-| NUEVA | [1593-34-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1593-34-LE26) | Estudio Determinación de Gastos y Otras Inversiones VIII Proceso de Fijación Tarifaria para las empresas Aguas del Altiplano Aguas Santiago Poniente y ESSSI – Huertos Familiares | SUPERINTENDENCIA DE SERVICIOS SANITARIOS | Región Metropolitana de Santiago | $65.000.000 | 14-12-2026 15:00 | 29-12-2026 15:00 |
+|  | [1593-34-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1593-34-LE26) | Estudio Determinación de Gastos y Otras Inversiones VIII Proceso de Fijación Tarifaria para las empresas Aguas del Altiplano Aguas Santiago Poniente y ESSSI – Huertos Familiares | SUPERINTENDENCIA DE SERVICIOS SANITARIOS | Región Metropolitana de Santiago | $65.000.000 | 14-12-2026 15:00 | 29-12-2026 15:00 |
 |  | [3510-30-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3510-30-LE26) | Servicio Auditoría Traspado a SLEP | I MUNICIPALIDAD DE CALBUCO | Región de los Lagos | No informado | 24-12-2026 20:00 | 29-12-2026 17:00 |
 |  | [1725-263-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1725-263-LE26) | SERVICIO ASISTENCIA TÉCNICA PARA LA ACTUALIZACIÓN. | SUBSECRETARÍA DE LAS CULTURAS Y LAS ARTES | Región de Valparaíso | $60.000.000 | 18-12-2026 12:00 | 31-12-2026 11:59 |
-| NUEVA | [3950-54-LP26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-54-LP26) | SERVICIO PROFESIONAL NUTRICIONISTA-T. SOCIAL Y KIN | DIRECCION SALUD RURAL | Región Aysén del General Carlos Ibáñez del Campo | No informado | 31-12-2026 17:00 | 11-01-2027 15:30 |
+|  | [3950-54-LP26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3950-54-LP26) | SERVICIO PROFESIONAL NUTRICIONISTA-T. SOCIAL Y KIN | DIRECCION SALUD RURAL | Región Aysén del General Carlos Ibáñez del Campo | No informado | 31-12-2026 17:00 | 11-01-2027 15:30 |
 |  | [709603-14-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=709603-14-LE26) | SERVICIO DE TARJADO DE DOCUMENTACIÓN | SUPERINTENDENCIA DE EDUCACION ESCOLAR | Región Metropolitana de Santiago | $62.000.000 | 28-12-2026 17:00 | 11-01-2027 16:00 |
 |  | [2794-39-LP26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2794-39-LP26) | Estudio Trasporte y Movilidad Urbana Los Andes | MUNICIPALIDAD DE LOS ANDES | Región de Valparaíso | No informado | 28-12-2026 10:00 | 12-01-2027 14:00 |
 |  | [1593-37-LE26](https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1593-37-LE26) | Estudio de Determinación de Precios Unitarios Empresas Grupo 1 2027-2028 | SUPERINTENDENCIA DE SERVICIOS SANITARIOS | Región Metropolitana de Santiago | $46.000.000 | 05-01-2027 15:00 | 19-01-2027 15:00 |
