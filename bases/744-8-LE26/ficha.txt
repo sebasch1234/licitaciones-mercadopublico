@@ -1,0 +1,306 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 744-8-LE26
+SERVICIO DE ASEO OFICINA DE PROYECTOS INE VALPO
+Responsable de esta licitación:
+INSTITUTO NACIONAL DE ESTADISTICAS
+Reclamos recibidos por incumplir plazo de pago:
+8
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Servicios de limpieza de edificios
+1
+Unidad
+Cod:
+76111501
+Servicio de Aseo para la oficina de proyecto del INE Dirección Regional Valparaíso, por un periodo de 13 Meses, dotada de los conocimientos, formación y comprobada experiencia, capaz de velar por el cumplimiento de las normas sanitarias de aseo.
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+SERVICIO DE ASEO OFICINA DE PROYECTOS INE VALPO
+Estado:
+Publicada
+Descripción:
+El Instituto Nacional de Estadísticas, en adelante el INE, requiere contratar el Servicio de Aseo para la oficina de proyecto del INE Dirección Regional Valparaíso, por un periodo de 13 Meses, dotada de los conocimientos, formación y comprobada experiencia, capaz de velar por el cumplimiento de las normas sanitarias de aseo.
+Las ofertas deberán estar basadas en el cumplimiento de las condiciones higiénicas y sanitarias de excelencia, demostrar experiencia en el rubro, así como contar con recursos humanos y materiales necesarios para desarrollar esta labor, y enfrentar situaciones excepcionales y de emergencia cuando aquello sea requerido.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+INSTITUTO NACIONAL DE ESTADISTICAS
+Unidad de compra:
+INE - V Región
+R.U.T.:
+60.703.000-6
+Dirección:
+Calle 7 Norte N° 610.
+Comuna:
+Viña del Mar
+Región en que se genera la licitación:
+Región de Valparaíso
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+29-12-2026 15:00:00
+Fecha de Publicación:
+14-12-2026 12:30:04
+Fecha inicio de preguntas:
+14-12-2026 13:01:00
+Fecha final de preguntas:
+17-12-2026 15:00:00
+Fecha de publicación de respuestas:
+21-12-2026 15:00:00
+Fecha de acto de apertura técnica:
+29-12-2026 15:01:00
+Fecha de acto de apertura económica (referencial):
+29-12-2026 15:01:00
+Fecha de Adjudicación:
+29-01-2027 20:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+01-02-2027
+Tiempo estimado de evaluación de ofertas
+10 Días
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+ANEXO N° 1
+INDIVIDUALIZACIÓN DE UNIÓN TEMPORAL DE PROVEEDORES
+2.-
+ANEXO N° 2:
+PROGRAMAS DE INTEGRIDAD
+Documentos Técnicos
+1.-
+ANEXO N° 3
+IGUALDAD DE GENERO O LIDERAZGO DE MUJERES
+2.-
+ANEXO N° 4
+EXPERIENCIA DEL OFERENTE-CANTIDAD DE CONTRATOS EJECUTADOS
+3.-
+ANEXO N° 5
+NIVEL DE REMUNERACIÓN POR SOBRE EL INGRESO MÍNIMO MENSUAL
+4.-
+ANEXO N° 6
+CONVENIOS DE RECICLAJE
+Documentos Económicos
+1.-
+ANEXO N° 7
+OFERTA ECONÓMICA (OBLIGATORIO)
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+CRITERIO ADMINISTRATIVO
+Cumplimiento de los Requisitos Formales (90 %)
+Programa de Integridad (10%)
+5%
+2
+CRITERIO TECNICO
+Igualdad de género o Sello mujer (5%)
+Experiencia del Oferente (45%)
+Remuneración Bruta Mensual mínima para Personal de Aseo (45%)
+Convenios de reciclaje (5%):
+45%
+3
+CRITERIO ECONOMICO
+Oferta Económica (100 %)
+50%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+proyecto especiales
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+mario rojas Letelier
+e-mail de responsable de pago:
+marojasl@ine.gob.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+INSTITUO NACIONAL DE ESTADISTICA
+Fecha de vencimiento:
+31-03-2028
+Monto:
+5
+%
+Descripción:
+Una vez notificado el oferente adjudicado, éste deberá presentar una Boleta de Garantía Bancaria, Vale Vista endosable, Certificado de Fianza o Póliza de Seguro, o cualquier otro instrumento que asegure el cobro de esta, de manera rápida y efectiva, con una vigencia que exceda en al menos 60 días hábiles a la época prevista para el término del contrato, al objeto de avalar el fiel y oportuno cumplimiento de las obligaciones contractuales.
+Esta caución deberá ser extendida a nombre del Instituto Nacional de Estadísticas, por un monto igual al 5% del precio final neto ofertado por el adjudicatario, en pesos chilenos. La garantía de fiel y oportuno cumplimiento de la contratación será pagadera a la vista a solo requerimiento del INE, con carácter de irrevocable y tomada por el oferente adjudicado.
+En el caso que el oferente adjudicado presente una boleta bancaria, será necesario que en dicho documento indique su individualización.
+En el caso del vale vista, la glosa debe inscribirse al reverso del instrumento junto con la firma del otorgante o consignándola en una declaración jurada simple acompañada a tal instrumento, en la que señala el instrumento de garantía asociado.
+El plazo máximo que tiene el proveedor para entregar la garantía en tiempo y forma será de diez días hábiles desde la notificación de adjudicación. Si la garantía es emitida de manera física deberá entregarse en la Dirección Regional de Valparaíso, ubicada en Calle 7 norte 610, comuna de Viña del Mar, Valparaíso en horario de lunes a viernes de 10:00 a 15:00 horas. El documento debe entregarse en un sobre cerrado, señalando el ID de la licitación y la razón social del adjudicado, y debe dirigirse al Director Regional del INE de Valparaiso. Si la garantía es emitida en formato digital o electrónica, esta debe enviarse a ine.valparaiso@ine.gob.cl. De existir alguna inexactitud en el instrumento presentado, se le solicitará al proveedor enmendarlo en un plazo de 5 días hábiles contados desde que se le informa la inexactitud por parte de funcionario del INE, mediante correo electrónico. Si transcurrido este último plazo no se realiza la corrección, facultará al INE para proceder de acuerdo con la cláusula de readjudicación de oferta.
+Además, dicha garantía cubrirá el pago de las obligaciones laborales y previsionales con los trabajadores del adjudicado, de conformidad a lo señalado en el artículo 11 de la Ley N.º 19.886.
+Si la garantía de fiel y oportuno cumplimiento del contrato es otorgada en el extranjero, el emisor del documento respectivo debe estar representado en Chile o estar reconocido por un banco o institución financiera chilena.
+Glosa:
+“Garantía de fiel y oportuno cumplimiento del contrato y obligaciones laborales y previsionales en la contratación de servicio de aseo para la oficina de proyectos de INE Dirección Regional de Valparaíso”
+Forma y oportunidad de restitución:
+El INE hará la devolución de la garantía la que se realizará una vez cumplida todas las obligaciones contraídas por el proveedor en la presente contratación y luego de 60 (sesenta) días hábiles de terminada la adquisición contratada. La devolución se realizará a través de la Unidad de Administración y Finanzas del INE de Valparaíso (ubicado en Calle 7 Norte 610, Viña del Mar, Valparaíso), al proveedor respectivo. En caso de que el proveedor sea una persona jurídica será necesaria la presentación de un poder simple del Representante Legal. El INE procederá a devolver el documento de garantía dentro del plazo de 2 días hábiles contados desde la recepción de la solicitud efectuada por la contraparte técnica.
+La devolución del documento de garantía se hará mediante su endoso, en el caso que el documento sea endosable, o en caso de que no lo sea, estampando al dorso la leyenda “Devuelta al Tomador”, y se entregará directamente al representante legal del proveedor o contratante, debidamente identificado o a la persona mandatada especialmente para retirar tal documento, quien deberá identificarse presentando poder simple firmado por el representante legal. La entrega se efectuará previa firma del certificado de retiro y recepción pertinente.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+CESIÓN DEL CONTRATO.
+El adjudicatario no podrá ceder ni transferir en forma alguna, sea total o parcialmente, los derechos y obligaciones que nacen con ocasión de la presente licitación y del contrato que en definitiva se suscriba, salvo que norma legal especial permita las referidas cesiones.
+Lo anterior es sin perjuicio que los documentos justificativos de los créditos que emanen de estos contratos puedan transferirse a acuerdo a las normas de derecho común.
+PACTO DE INTEGRIDAD.
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo con las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1. El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo.
+Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo con los Principios Rectores de Derechos Humanos de Naciones Unidas.
+2. El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3. El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4. El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de esta.
+5. El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+6. El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7. El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8. El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9. El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+CONFIDENCIALIDAD, PROTECCIÓN Y CONSERVACIÓN DE DATOS
+Para los efectos del presente contrato, se entenderá por “Información Confidencial” a toda información, sea completa o parcial, verbal o escrita, independiente del medio en que conste o se transmita, que las partes reciban la una de la otra y que sea designada como tal.
+La Información Confidencial será mantenida en estricta reserva por las partes, quienes deberán mantener la debida confidencialidad de los datos, bases de datos, documentos y a todos los archivos informáticos a que tenga acceso con motivo del contrato, quedándole expresamente prohibido divulgarlos, publicarlos, fotocopiarlos, copiarlos o distribuirlos a terceros extraños a este contrato o hacer cualquier uso indebido de ellos.
+Estas informaciones y datos sólo podrán ser revelados por instrucción de la parte divulgadora.
+No se considerará Información Confidencial (1) la información que llegue a ser de dominio público sin que medie un incumplimiento de este contrato, (2) la información que la parte receptora reciba lícitamente de otra fuente sin una obligación de confidencialidad, (3) la información que se desarrolle de manera independiente, o (4) la información que constituya un comentario o sugerencia ofrecida voluntariamente acerca del negocio, los productos o servicios de la otra parte.
+El proveedor guardará especial atención y se obliga a mantener la confidencialidad de los datos a que pueda tener acceso en virtud del presente contrato. En este sentido, el proveedor no podrá recolectar, almacenar, transferir, transmitir, comunicar, tratar, ceder o usar, de cualquier forma, los datos indicados anteriormente, salvo que dichas acciones sean necesarias para el cumplimiento de las obligaciones consignadas en el presente contrato y/o que medie una autorización escrita por parte del representante legal del órgano contratante.
+En ningún caso se entenderá que el proveedor tiene algún derecho sobre datos personales que se le han entregado, ni se entenderá que su titular ha prestado su consentimiento para dicho tratamiento.
+El proveedor adoptará todas las medidas conducentes a resguardar la confidencialidad de la información por parte de su personal, incluyendo profesionales, consultores, contratistas o demás personas que deban tomar, hayan tomado o tengan conocimiento de la Información Confidencial del órgano contratante.
+Los consultores y personal dependiente del proveedor, que de una u otra manera se hayan vinculado a la ejecución de los servicios contratados, en cualquiera de sus etapas, deberán guardar confidencialidad de la misma forma aplicable al proveedor.
+Toda la Información Confidencial (incluyendo las copias tangibles y la almacenada por medios electrónicos y/o cualquier otro medio) proporcionada por el órgano contratante será devuelta a éste dentro de los 30 días corridos contados desde la recepción de un requerimiento escrito por el órgano contratante. Para dichos efectos, el proveedor entregará al órgano comprador todos los materiales que contengan o representen la Información Confidencial recibida. Hecho lo anterior, el proveedor no podrá mantener ninguna Información Confidencial del órgano contratante en su poder, debiendo eliminar de forma irreversible cualquier copia de dicha información que disponga en sus registros lógicos y físicos.
+En todo momento durante el periodo de vigencia del contrato, el órgano comprador tendrá el derecho de acceder a sus datos almacenados, así como tendrá también la capacidad de extraerlos, a su cuenta y riesgo. El proveedor conservará los datos de la entidad almacenados en éste, en una cuenta con funcionalidad limitada durante los 60 días siguientes a la expiración o terminación del contrato, de tal modo que la entidad pueda extraer los datos. Una vez que finalice el periodo de conservación de 60 días, el proveedor deshabilitará la cuenta del órgano comprador y eliminará sus datos.
+COMPORTAMIENTO ÉTICO DEL PROVEEDOR
+El proveedor deberá observar, durante toda la época de ejecución del contrato, el más alto estándar ético exigible a los funcionarios públicos. Tales estándares de probidad deben entenderse equiparados a aquellos exigidos a los funcionarios de la Administración Pública, en conformidad con el Título III de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado.
+AUDITORÍAS
+a) El proveedor podrá ser sometido a auditorías externas, contratadas por el INE a empresas auditoras independientes, con la finalidad de velar por el cumplimiento de las obligaciones contractuales y de las medidas de seguridad comprometidas por el proveedor en su oferta.
+b) Si el resultado de estas auditorías evidencia incumplimientos contractuales por parte del proveedor, el proveedor quedará sujeto a las medidas que corresponda aplicar la entidad licitante, según las presentes bases.
+INTERPRETACIÓN E INFORMACIÓN
+Las presentes Bases Administrativas, las Bases Técnicas y el contrato respectivo se interpretarán en forma armónica, de manera que exista entre todos ellos la debida correspondencia. Todos los documentos relativos a la licitación se interpretarán siempre en el sentido de la más perfecta elaboración y ejecución de la propuesta, de acuerdo con las reglas de la ciencia y la técnica aplicables según sea el caso particular de que se trate. En caso de discrepancia en la interpretación de lo señalado, primará lo dispuesto en las Bases Técnicas o Administrativas por sobre lo establecido en la oferta de la contratada.
+Cualquier falta u omisión de los oferentes o adjudicatario en la obtención de información y estudio de los documentos relativos al proceso de licitación, no los exime de la responsabilidad de apreciar adecuadamente los costos necesarios para la elaboración y desarrollo de su propuesta o prestación del servicio. Por lo tanto, serán de su cargo todos los costos en que incurran para corregir faltas, errores, descuidos u omisiones resultantes de su análisis e interpretación de la información disponible o que se obtenga.
+LIQUIDACIÓN DEL CONTRATO
+Para llevar a cabo la finalización de la relación contractual entre las partes, sea por término anticipado o no, el proveedor deberá:
+a) Acordar un calendario de cierre con la entidad licitante, en donde se establezca un evento o plazo prudencial a partir del cual se entiende que el contrato entre en etapa de cierre.
+b) Elaborar un protocolo de fin de contrato, que suscribirán ambas partes, y en donde se detallen todas las actividades a realizar y los responsables de cada una de ellas, para lograr un cierre de contrato ordenado. Este protocolo puede incluir, según el tipo de proyecto, elementos como la entrega de códigos fuente, licencias, datos, documentación, soporte técnico, parametrización de sistemas, transferencia de know how, destrucción de información de propiedad del contratante, entre otros.
+c) Si el INE así lo requiere, el adjudicatario deberá prestar colaboración y participar en forma coordinada con aquélla en labores de migración de sistemas u otras similares a un nuevo proveedor.
+RESPONSABILIDAD Y OBLIGACIONES DEL PROVEEDOR ADJUDICADO.
+i. Será responsabilidad del proveedor adjudicado velar por mantenerse habilitado en el Registro Electrónico Oficial de Contratistas de la Administración.
+ii. El proveedor adjudicado, liberará de toda responsabilidad al INE, en caso de acciones entabladas por terceros debido a transgresiones de derechos intelectuales, industriales, de patente, marca registrada y de diseños, como los indicados en la Ley N.º 17.336 sobre Propiedad Intelectual.
+iii. El proveedor será responsable, en forma exclusiva, y sin que la enumeración sea taxativa, del pago oportuno de las remuneraciones, honorarios, indemnizaciones, desahucios, gratificaciones, gastos de movilización, beneficios y, en general, de toda suma de dinero que, por cualquier concepto, deba pagar a sus trabajadores.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

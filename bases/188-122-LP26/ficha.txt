@@ -1,0 +1,249 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 188-122-LP26
+Servicio de apoyo a la gestión de agendamiento
+Responsable de esta licitación:
+CORP MUNICIPAL DE EDUC SALUD CULTURA Y RECREACION DE LA FLORIDA
+Fecha de Cierre: 04-01-2027 15:01:00
+Reclamos recibidos por incumplir plazo de pago:
+409
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+6
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Software de trámites fiscales
+1
+Unidad no definida
+Cod:
+43231603
+SERVICIO DE APOYO A LA GESTIÓN DE AGENDAMIENTO, CONFIRMACIÓN Y RECUPERACIÓN DE HORAS DE ATENCIÓN DE SALUD, PARA CENTROS DE SALUD DE LA CORPORACIÓN MUNICIPAL DE LA FLORIDA
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+Servicio de apoyo a la gestión de agendamiento
+Estado:
+Publicada
+Descripción:
+La Corporación Municipal de La Florida, en adelante también llamada “COMUDEF” o “LA CORPORACIÓN”, ha elaborado las presentes Bases Administrativas de Licitación Pública, Bases Técnicas y Anexos correspondientes, que contienen todas las condiciones y especificaciones técnicas que deberán cumplir los oferentes para materializar la contratación del “SERVICIO DE APOYO A LA GESTIÓN DE AGENDAMIENTO, CONFIRMACIÓN Y RECUPERACIÓN DE HORAS DE ATENCIÓN DE SALUD, PARA CENTROS DE SALUD DE LA CORPORACIÓN MUNICIPAL DE LA FLORIDA”. Lo anterior, con el objeto de brindar una atención más eficiente en nueve 9 Centros de Salud Familiar CESFAM, UAPO y Centros de Especialidades dependientes de la Dirección de Salud de la Corporación Municipal de La Florida COMUDEF.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+CORP MUNICIPAL DE EDUC SALUD CULTURA Y RECREACION DE LA FLORIDA
+Unidad de compra:
+Corporación Municipal de la Florida
+R.U.T.:
+70.933.700-9
+Dirección:
+Serafín Zamora N° 6600, La Florida
+Comuna:
+La Florida
+Región en que se genera la licitación:
+Región Metropolitana de Santiago
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+04-01-2027 15:01:00
+Fecha de Publicación:
+11-12-2026 13:49:18
+Fecha inicio de preguntas:
+11-12-2026 17:00:00
+Fecha final de preguntas:
+17-12-2026 17:00:00
+Fecha de publicación de respuestas:
+23-12-2026 17:00:00
+Fecha de acto de apertura técnica:
+04-01-2027 15:30:00
+Fecha de acto de apertura económica (referencial):
+04-01-2027 15:30:00
+Fecha de Adjudicación:
+04-03-2027 17:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+Según Resolución N°515-2026
+Documentos Técnicos
+1.-
+Según Resolución N°515-2026
+Documentos Económicos
+1.-
+Según Resolución N°515-2026
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Evaluación Administrativa
+Según Resolución N°515-2026. Forma de Presentación de la Propuesta (4%). Cumplimiento Programa de Integridad (1%).
+5%
+2
+Evaluación Económica
+Según Resolución N°515-2026. Oferta Económica (40%.
+40%
+3
+Evaluación Técnica
+Según Resolución N°515-2026. Experiencia del Oferente (15%).Plazo de Implementación y Puesta en Marcha (25%).
+55%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+No hay información
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+24 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Dirección de Administración y Finanzas
+e-mail de responsable de pago:
+mario.arancibia@comudef.cl
+Prohibición de subcontratación:
+No permite subcontratación
+Según Resolución N°515-2026, punto 19 de las bases administrativas.
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+Corporación Municipal de La Florida
+Fecha de vencimiento:
+30-05-2029
+Monto:
+5
+%
+Descripción:
+Según Resolución N°515-2026, punto 5.6. de las bases administrativas.
+Glosa:
+Para Garantizar el Fiel y Oportuno Cumplimiento del Contrato de la propuesta pública denominada SERVICIO DE APOYO A LA GESTIÓN DE AGENDAMIENTO, CONFIRMACIÓN Y RECUPERACIÓN DE HORAS DE ATENCIÓN DE SALUD, PARA CENTROS DE SALUD DE LA CORPORACIÓN MUNICIPAL DE LA FLORIDA.
+Forma y oportunidad de restitución:
+Según Resolución N°515-2026, punto 5.6. de las bases administrativas.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+Resolución de Empates
+Según Resolución N°515 - 2026.
+Mecanismo para solución de consultas respecto a la adjudicación
+Según Resolución N°515 - 2026.
+Acreditación de cumplimiento de remuneraciones o cotizaciones de seguridad social
+Según Resolución N°515 - 2026.
+Pacto de integridad
+Según Resolución N°515 - 2026.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

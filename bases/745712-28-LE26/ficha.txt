@@ -1,0 +1,256 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 745712-28-LE26
+SC 1062- CERTIFICACIÓN DE GABINETES CÁMARAS Y CAM
+Responsable de esta licitación:
+SERVICIO AGRICOLA Y GANADERO
+Fecha de Cierre: 04-01-2027 20:00:00
+Reclamos recibidos por incumplir plazo de pago:
+9
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+6
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Medidores de flujo
+1
+Unidad
+Cod:
+41101805
+CERTIFICACIÓN DE GABINETES DE SEGURIDAD, INGRESAR VALOR POR 1 UNIDAD. DETALLES EN BASES TÉCNICAS.
+2
+Medidores de flujo
+1
+Unidad
+Cod:
+41101805
+CERTIFICACIÓN DE CÁMARAS DE FLUJO LAMINAR, INGRESAR VALOR POR 1 UNIDAD. DETALLES EN BASES TÉCNICAS.
+3
+Medidores de flujo
+1
+Unidad
+Cod:
+41101805
+CERTIFICACIÓN DE CAMPANAS DE EXTRACCIÓN, INGRESAR VALOR POR 1 UNIDAD. DETALLES EN BASES TÉCNICAS.
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+SC 1062- CERTIFICACIÓN DE GABINETES CÁMARAS Y CAM
+Estado:
+Publicada
+Descripción:
+El objetivo de las presentes bases es regular el proceso de licitación pública y las condiciones contractuales que regirán la contratación del servicio de certificación de gabinetes de bioseguridad, cámaras de flujo laminar y campanas de extracción de gases, pertenecientes a diversas secciones del Departamento RED SAG de Laboratorios, bajo la modalidad de suministro por 36 meses.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+El contrato se formalizará con la orden de compra
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+SERVICIO AGRICOLA Y GANADERO
+Unidad de compra:
+SAG - Lo Aguirre
+R.U.T.:
+61.308.000-7
+Dirección:
+RUTA 68 #19100 PARCELA SAG, Lomas Lo Aguirre
+Comuna:
+Pudahuel
+Región en que se genera la licitación:
+Región Metropolitana de Santiago
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+04-01-2027 20:00:00
+Fecha de Publicación:
+16-12-2026 9:01:50
+Fecha inicio de preguntas:
+16-12-2026 9:05:00
+Fecha final de preguntas:
+21-12-2026 20:00:00
+Fecha de publicación de respuestas:
+28-12-2026 23:59:00
+Fecha de acto de apertura técnica:
+05-01-2027 10:00:00
+Fecha de acto de apertura económica (referencial):
+05-01-2027 10:00:00
+Fecha de Adjudicación:
+22-03-2027 20:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Extensión automática del plazo de ofertas:
+Se estableció para esta licitación que: "Si a la fecha de recepción de ofertas, se han recibido 2 o menos propuestas, el plazo de cierre se ampliará automáticamente en 2 días hábiles , por una sola vez, bajo las condiciones establecidas en el artículo 25, inciso octavo, del Reglamento de la ley 19.886."
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+RESOLUCIÓN APRUEBA BASES
+2.-
+SC
+No hay información de Antecedentes Técnicos
+Documentos Económicos
+1.-
+ANEXO ECONÓMICO, TÉCNICO Y ADMINISTRATIVO.
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Certificado de Vigencia de la Sociedad
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+ENTREGA OPORTUNA DE ANTECEDENTES
+SEGÚN DETALLES EN BASES.
+2%
+2
+PROGRAMA DE INTEGRIDAD Y ÉTICA EMPRESARIAL
+SEGÚN DETALLES EN BASES.
+3%
+3
+PRECIO
+SEGÚN DETALLES EN BASES.
+30%
+4
+CAPACITACIONES DEL PERSONAL TÉCNICO
+SEGÚN DETALLES EN BASES.
+40%
+5
+SUSTENTABILIDAD
+SEGÚN DETALLES EN BASES.
+5%
+6
+EXPERIENCIA
+SEGÚN DETALLES EN BASES.
+20%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+22.11.999.999 y 24.01.601
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+36 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica, Cheque
+Nombre de responsable de pago:
+JESSICA VALENZUELA
+e-mail de responsable de pago:
+jessica.valenzuela@sag.gob.cl
+Prohibición de subcontratación:
+No permite subcontratación
+El servicio requerido debe ser prestado por el personal capacitado de la empresa postulante, quienes presentaron todos los certificados requeridos.
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+DE LA LICITACIÓN
+Los detalles de la licitación son abordados en Bases Administrativas adjuntas. Resolución Exenta N° 12376/2026
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

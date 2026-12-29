@@ -1,0 +1,264 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1070329-19-LE26
+SERVICIOS PROFESIONALES DE TERAPEUTA OCUPACIONAL
+Responsable de esta licitación:
+CESFAM LIRQUEN
+Reclamos recibidos por incumplir plazo de pago:
+14
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Profesionales
+1
+Unidad
+Cod:
+80111715
+Cesfam Lirquén dependiente del Servicio de Salud Talcahuano requiere contratar SERVICIOS PROFESIONALES DE TERAPEUTA OCUPACIONAL EN MODALIDAD COMPRAS DE SERVICIOS para apoyar la gestión de la Unidad de Salud Mental del CESFAM LIRQUÉN.
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+SERVICIOS PROFESIONALES DE TERAPEUTA OCUPACIONAL
+Estado:
+Publicada
+Descripción:
+Cesfam Lirquén dependiente del Servicio de Salud Talcahuano requiere contratar SERVICIOS PROFESIONALES DE TERAPEUTA OCUPACIONAL EN MODALIDAD COMPRAS DE SERVICIOS para apoyar la gestión de la Unidad de Salud Mental del CESFAM LIRQUÉN.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+CESFAM LIRQUEN
+Unidad de compra:
+BIENES Y SERVICIOS
+R.U.T.:
+61.980.370-1
+Dirección:
+RUTA 150 S/N
+Comuna:
+Penco
+Región en que se genera la licitación:
+Región del Biobío
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+29-12-2026 15:00:00
+Fecha de Publicación:
+17-12-2026 16:27:46
+Fecha inicio de preguntas:
+17-12-2026 18:00:00
+Fecha final de preguntas:
+22-12-2026 15:00:00
+Fecha de publicación de respuestas:
+23-12-2026 15:00:00
+Fecha de acto de apertura técnica:
+29-12-2026 15:01:00
+Fecha de acto de apertura económica (referencial):
+29-12-2026 15:01:00
+Fecha de Adjudicación:
+11-01-2027 15:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+72 Horas
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+BASES ADMINISTRAVIAS
+Documentos Técnicos
+1.-
+FORMULARIO TECNICO
+Documentos Económicos
+1.-
+FORMULARIO ECONOMICOS
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Capacitaciones
+Se medirá en relación a la cantidad de capacitaciones que haya cursado el y/o la profesional, de acuerdo a los cursos descritos en las Bases Técnicas para cada cargo.
+La información indicada en el Formulario N°4 deberá coincidir los certificados de las capacitaciones antes descritas.
+10%
+2
+Entrevista Tecnica
+Posterior al cierre de la recepción de las ofertas, se fijará fecha de entrevista técnica, para los oferentes cuyas ofertas sean admisibles. La entrevista será realizada por la REFERENTE TÉCNICA del área del Cesfam Lirquén
+40%
+3
+Pacto de integridad
+PROGRAMA DE INTEGRIDAD:
+Conforme a Artículo 17, Decreto 661/2024.- Programas de integridad por parte de los proveedores. Los oferentes que contraten con las Entidades deberán acreditar la existencia de programas de integridad y ética empresarial, los cuales deben ser efectivamente conocidos y aplicados por su personal. Esta acreditación será considerada en un criterio de evaluación en las Bases de licitación. En el caso de Tratos Directos, dicha exigencia deberá incluirse en cláusulas específicas del contrato.
+El programa de integridad se entenderá un conjunto de políticas, procedimientos y herramientas diseñados para prevenir, detectar y responder a conductas irregulares, fraudes, corrupción y otros riesgos que puedan afectar la transparencia, legalidad y eficiencia en la gestión de los recursos públicos", de acuerdo a lo señalado por La Dirección de Compras y Contratación Pública en su sitio de ayuda.
+El Dictamen E586179/2024 de la CGR establece que en el caso de perso
+5%
+4
+Experiencia de los Oferentes
+Se medirá en relación a los meses y/o años de experiencia del profesional que desempeñará las funciones en relación a la prestación de servicios solicitados indicados expresamente en las EETT, en el área pública y/o privada, la experiencia debe ser acreditada, ya sea mediante certificados simples, emitidos por la institución pública o privada en la que prestó el servicio, firmados por el supervisor directo de los trabajos realizados o quienes los subrogan o reemplacen legalmente donde avalen la prestación; contratos; copia de contratos, ID de licitaciones adjudicadas, órdenes de compra de licitaciones y/o resoluciones de compra, que indiquen claramente la prestación y/o experiencia del profesional. Se admitirán finiquitos.
+20%
+5
+Precio
+El monto será el establecido por cada oferente en la oferta presentada en el Portal de Mercado Publico, el cual será sometido al ejercicio de evaluación una vez que se le hubiese sumado el impuesto al valor agregado, según corresponda. El valor ofertado en el portal debe ser consistente con el valor informado en Formulario Económico N°5.
+20%
+6
+Cumplimiento de los requisitos
+Si el oferente ingresa al Portal www.mercadopublico.cl la totalidad de los documentos solicitados en el numerando 5. “DOCUMENTOS DE LA LICITACIÓN” de las presentes bases, a más tardar el día y hora de cierre de la presente licitación, será evaluado con nota 7 (siete). Pero si un oferente omite uno o más de los Antecedentes Administrativos o tienen errores de forma, la Comisión de Evaluación solicitará a través del portal (Foro Inverso) el ingreso de los antecedentes omitidos o la corrección de éstos, dando un nuevo plazo para subsanar, pudiendo optar a una nota de 4 (cuatro). En caso que el oferente no ingresa el o los documentos faltantes o no responde dentro del nuevo plazo la oferta será evaluada con nota de 1 (uno). Sin embargo, si dentro de los documentos faltantes fuera uno o más de los antecedentes técnicos y económicos, la oferta se declarará Inadmisible en forma inmediata por ser imposible de evaluar. En el caso de presentar antecedentes técnicos o económicos, pero contengan errores de forma, se solicitará la aclaración a través del portal (foro inverso), la falta de aclaración será considerada como no presentación, declarándose la Inadmisibilidad de la Oferta presentada.
+5%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Precio Referencial
+Fuente de financiamiento:
+GASTOS OPERACIONALES 2027
+Contrato con Renovación:
+SI
+Justificación Renovación:
+La vigencia del contrato será por un periodo de 6 meses a contar de la total tramitación del acto administrativo que apruebe el contrato. Del mismo modo a los 3 meses proveedor será evaluado.
+Sin perjuicio de lo anterior, y por razones de buen servicio,
+Observaciones
+Servicios Profesionales de Terapeuta Ocupacional en modalidad Compras de Servicios para apoyar la gestión de la unidad de Salud Mental del CESFAM LIRQUEN. Las prestaciones ejecutadas serán contabilizadas mensualmente y se pagarán los servicios efectivame
+Tiempo del Contrato
+6 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Bastian Monsalve
+e-mail de responsable de pago:
+bastian.monsalve@redsalud.gob.cl
+Prohibición de subcontratación:
+No permite subcontratación
+El adjudicatario no podrá concretar con terceros la subcontratación parcial o total del presente contrato, atendida la naturaleza de los servicios y la necesidad de contar con una interacción eficaz e inmediata con el proveedor, salvo los documentos justificativos de los créditos, en favor del adjudicatario, para el pago de los servicios contratados, serán transferibles de acuerdo con las reglas de derecho común.
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+Resolución de Empates
+En caso de que exista empate entre dos o más oferentes, se privilegiará a quien haya obtenido el máximo puntaje hasta el máximo de decimales posibles durante la evaluación de las ofertas, se privilegiará a quien haya obtenido el máximo puntaje, en orden de prelación sucesiva y excluyente:
+- Primer lugar Entrevista Técnica .
+- Segundo lugar Experiencia en Funciones Similares del Profesional.
+- Tercer lugar Monto Total de la oferta.
+- Cuarto lugar Capacitaciones.
+- Quinto lugar Programa de Integridad.
+- Sexto lugar Cumplimiento de Documentación y Requisitos Formales.
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1.- El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo a los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+2.-El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3.- El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4.- El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+5.- El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+6.- El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7.- El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8.- El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9.- El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

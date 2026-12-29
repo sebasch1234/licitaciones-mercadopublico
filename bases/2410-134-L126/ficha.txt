@@ -1,0 +1,64 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 2410-134-L126
+Servicio de estudio de radiación de salas de emisión de rayos X
+Responsable de esta licitación:
+MUNICIPALIDAD DE LOS ANGELES AREA SALUD
+Fecha de Cierre: 05-01-2027 15:00:00
+Reclamos recibidos por incumplir plazo de pago:
+17
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descarga bases
+Faltan
+7
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Dosímetros de radiación médica
+1
+Global
+Cod:
+42203901
+Servicio de estudio de radiación de salas de emisión de rayos X, Según lo indicado en Bases Técnicas.
+Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+05-01-2027 15:00:00
+Fecha de Publicación:
+22-12-2026 15:49:33
+Fecha inicio de preguntas:
+22-12-2026 15:49:33
+Fecha final de preguntas:
+28-12-2026 20:08:00
+Fecha de publicación de respuestas:
+31-12-2026 17:08:00
+Fecha de acto de apertura técnica:
+05-01-2027 15:08:00
+Fecha de acto de apertura económica (referencial):
+05-01-2027 15:08:00
+Fecha de Adjudicación:
+23-02-2027 17:08:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+0 Días
+Subir
+Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

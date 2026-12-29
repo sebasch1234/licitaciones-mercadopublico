@@ -1,0 +1,269 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1211839-96-LP26
+PROGRAMA DE APOYO A LA GESTIÓN LOCAL AGL
+Responsable de esta licitación:
+CORP MUNIC EDUC SALUD Y ATENCION
+Fecha de Cierre: 04-01-2027 15:05:00
+Reclamos recibidos por incumplir plazo de pago:
+297
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+6
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Construcción de obras civiles
+1
+Unidad
+Cod:
+72131702
+"PROGRAMA DE APOYO A LA GESTIÓN LOCAL (AGL)- RECUPERACIÓN CESFAM CARDENAL RAUL SILVA HENRIQUEZ DE LA CORPORACIÓN MUNICIPAL DE EDUCACIÓN, SALUD Y ATENCIÓN DE MENORES DE PUENTE ALTO”
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+PROGRAMA DE APOYO A LA GESTIÓN LOCAL AGL
+Estado:
+Publicada
+Descripción:
+Contribuir a la recuperación y al mejoramiento de las condiciones de infraestructura, funcionamiento y seguridad del CESFAM Cardenal Raúl Silva Henríquez, favoreciendo la continuidad de la atención de salud mediante las intervenciones y suministros contemplados en el Programa de Apoyo a la Gestión Local AGL. Las presentes Especificaciones Técnicas establecen las condiciones mínimas de calidad, ejecución, control y recepción de las prestaciones contratadas.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Licitación de contrato de obra:
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+CORP MUNIC EDUC SALUD Y ATENCION
+Unidad de compra:
+DEPARTAMENTO DE ABASTECIMIENTO
+R.U.T.:
+70.856.400-1
+Dirección:
+Gandarillas 93
+Comuna:
+Puente Alto
+Región en que se genera la licitación:
+Región Metropolitana de Santiago
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+04-01-2027 15:05:00
+Fecha de Publicación:
+14-12-2026 18:22:52
+Fecha inicio de preguntas:
+14-12-2026 18:31:00
+Fecha final de preguntas:
+22-12-2026 17:00:00
+Fecha de publicación de respuestas:
+29-12-2026 17:30:00
+Fecha de acto de apertura técnica:
+04-01-2027 15:15:00
+Fecha de acto de apertura económica (referencial):
+04-01-2027 15:15:00
+Fecha de Adjudicación:
+20-01-2027 19:57:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+VISITA A TERRENO
+17-12-2026 10:00:00
+VISITA A TERRENO
+18-12-2026 10:00:00
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+RES. LLAMA Y APRUEBA BASES
+Documentos Técnicos
+1.-
+FORMULARIOS
+Documentos Económicos
+1.-
+CDP
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Cumplimiento de Requisitos Formales
+SEGUN PUNTO 14.2 DE BASES ADMINISTRATIVAS
+10%
+2
+Oferta Económica
+SEGUN PUNTO 14.2 DE BASES ADMINISTRATIVAS
+80%
+3
+PACTO DE INTEGRIDAD
+SEGUN PUNTO 14.2 DE BASES ADMINISTRATIVAS
+10%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+AGL RECUPERACION CESFAM CRSH
+Monto Total Estimado:
+82950000
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+90 Días
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica, Cheque
+Nombre de responsable de pago:
+ANTONIO CAMPOS
+e-mail de responsable de pago:
+ANTONIO.CAMPOS@CMPUENTEALTO.CL
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+Corporación Municipal de Educación, Salud y Atención de Menores de Puente Alto, RUT: 70.856.400-1
+Fecha de vencimiento:
+16-11-2027
+Monto:
+5
+%
+Descripción:
+No hay información
+Glosa:
+GARANTÍA DE FIEL CUMPLIMIENTO Y CORRECTA EJECUCIÓN DEL CONTRATO “PROGRAMA DE APOYO A LA GESTIÓN LOCAL (AGL) – RECUPERACIÓN CESFAM CARDENAL RAÚL SILVA HENRÍQUEZ”, ID ______”.
+Forma y oportunidad de restitución:
+.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+En caso de que el adjudicatario no se encuentre inscrito oportunamente en el Registro Electrónico Oficial de Proveedores del Estado; se desistiere de celebrar el contrato; no concurra a su suscripción; no entregue los antecedentes legales requeridos dentro de los plazos establecidos; se comprobare que se encuentra afecto a alguna de las inhabilidades para contratar previstas en el artículo 35 quáter de la Ley N.º 19.886 u otra disposición legal aplicable; hubiere presentado declaraciones o antecedentes falsos o inexactos; o no cumpliere las demás condiciones y requisitos establecidos en las presentes Bases para la suscripción del contrato, se entenderá que no acepta la adjudicación, pudiendo la Corporación adjudicar y suscribir el contrato respectivo con el oferente que hubiere ocupado el segundo lugar, el tercero o los siguientes en el orden de evaluación, si el anterior no aceptare la adjudicación, o bien declarar desierta la licitación, dentro del plazo de 60 días corridos contados desde la publicación de la adjudicación original.
+Ella oferente ubicadoa en segundo lugar, deberá cumplir las mismas condiciones y plazos que el original adjudicatarioa, contados desde la notificación de la readjudicación.
+Por su parte, en caso de que uno o más integrantes de una Unión Temporal de Proveedores no cumplan con la exigencia de encontrarse inscritos y hábiles en el Registro Electrónico Oficial de Proveedores del Estado, o se comprobare que les afecta alguna de las inhabilidades previstas en la Ley N.º 19.886, incluyendo las establecidas en su artículo 35 quáter, la Unión Temporal deberá comunicar a la Corporación, dentro del plazo de cinco 5 días corridos contados desde la notificación de la adjudicación, si continuará con el procedimiento de contratación con los restantes integrantes o si se desiste de su participación en el proceso.
+La posibilidad de elección prevista en el párrafo anterior no procederá en caso de que el integrante de la Unión Temporal de Proveed
+Resolución de Empates
+Si dos o más proponentes obtuvieran el mismo puntaje en el resultado final de la evaluación, se considerarán como criterios de desempate, en orden de prelación:
+● El Factor Oferta Económica: quedaría en primer lugar el oferente que obtuvo el mayor puntaje en este criterio.
+● El Factor Plazo de Ejecución: quedará en primer lugar quien obtuvo un mayor puntaje en este criterio.
+● El Factor Cumplimiento de Requisitos Formales: quedará en primer lugar quien obtuvo un mayor puntaje en este criterio.
+Habiéndose aplicado el método de resolución de empates, y persistiendo éste, se propondrá adjudicar al oferente que hubiere presentado primero su oferta en el portal de mercado público, según la información proporcionada por el mismo sistema
+Mecanismo para solución de consultas respecto a la adjudicación
+La notificación de la resolución de adjudicación se entenderá perfeccionada luego de transcurridas 24 horas desde su publicación en el portal www.mercadopublico.cl.
+Los oferentes podrán efectuar consultas respecto de la resolución de adjudicación, dentro de las 48 horas siguientes a la notificación de ésta en el portal www.mercadopublico.cl, o a través del correo electrónico licitaciones.abastecimiento@cmpuentealto.cl. Las consultas serán respondidas dentro de los 3 días hábiles siguientes por el mismo medio en que fueron efectuadas.
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones contenidas en el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

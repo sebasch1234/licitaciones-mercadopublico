@@ -1,0 +1,336 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1782-26-LE26
+ESTUDIO PREFACTIBILIDAD MACROURBANIZACION LA NEGRA
+Responsable de esta licitación:
+GOBIERNO REGIONAL DE ANTOFAGASTA
+Fecha de Cierre: 21-01-2027 15:00:00
+Reclamos recibidos por incumplir plazo de pago:
+0
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+23
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Ingeniería arquitectónica
+1
+Unidad
+Cod:
+81101508
+ESTUDIO DE PREFACTIBILIDAD, CONSTRUCCION MACRO
+URBANIZACIÓN SECTOR LA NEGRA, ANTOFAGASTA
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+ESTUDIO PREFACTIBILIDAD MACROURBANIZACION LA NEGRA
+Estado:
+Publicada
+Descripción:
+El Gobierno Regional de Antofagasta, requiere contratar el “ESTUDIO DE PREFACTIBILIDAD, CONSTRUCCION MACRO URBANIZACIÓN SECTOR LA NEGRA, ANTOFAGASTA”, para cuyos efectos invita a personas naturales, jurídicas y uniones temporales de proveedores a formular ofertas conforme a lo dispuesto en las presentes Bases Administrativas y Técnicas.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+GOBIERNO REGIONAL DE ANTOFAGASTA
+Unidad de compra:
+GORE ANTOFAGASTA PROGRAMA 02 FNDR
+R.U.T.:
+72.224.100-2
+Dirección:
+Arturo Prat 461 Piso 11- Región de Antofagasta - -
+Comuna:
+Antofagasta
+Región en que se genera la licitación:
+Región de Antofagasta
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+21-01-2027 15:00:00
+Fecha de Publicación:
+16-12-2026 12:48:00
+Fecha inicio de preguntas:
+16-12-2026 13:00:00
+Fecha final de preguntas:
+04-01-2027 16:00:00
+Fecha de publicación de respuestas:
+07-01-2027 16:00:00
+Fecha de acto de apertura técnica:
+21-01-2027 16:15:00
+Fecha de acto de apertura económica (referencial):
+21-01-2027 16:15:00
+Fecha de Adjudicación:
+15-02-2027 15:00:00
+Fecha de entrega en soporte fisico
+21-01-2027
+Fecha estimada de firma de contrato
+25-02-2027
+Tiempo estimado de evaluación de ofertas
+15 Días
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+a) Identificación de la Persona jurídica, Persona Natural o Unión temporal de proveedores (de acuerdo
+con los Formulario Nº 1)
+b) Declaración jurada simple, donde la Persona jurídica, Persona Natural o Unión temporal de proveedores
+declara conocer y aceptar las condiciones que rigen la presente propuesta (de acuerdo con el Formulario Nº
+2).
+c) Declaración jurada simple, donde el representante de la Persona jurídica, Persona Natural o Unión
+temporal de proveedores declara de no encontrarse dentro de las inhabilidades establecidas en el Artículo Nº
+4 de la Ley N° 19.886 que corresponde a la Ley de Bases sobre Contratos Administrativos de Suministros y
+Prestaciones de Servicios (de acuerdo al Formulario Nº 3)
+d) Declaración jurada simple, donde el representante de la Persona jurídica, declara no tener prohibición de
+celebrar actos y contratos con organismos del estado, de acuerdo a lo señalado en la Ley N° 20.393 que
+establece la responsabilidad penal de las personas jurídicas en los delitos de lavado de activos, financiamiento
+del terrorismo y delitos de cohecho que indica; además del Artículo N° 8 numeral 2: prohibición temporal o
+perpetua de celebrar actos y contratos con los organismos del estado y Artículo N° 10: prohibición de celebrar
+actos y contratos con organismos del estado, que consiste en la pérdida del derecho a participar como
+proveedor de bienes y servicios de los organismos del estado, (Formulario Nº 4). Los preceptos anteriormente
+invocados, no son aplicables a personas naturales, y si son aplicables a la unión temporal cuando el futuroapoderado es jurídico.
+e) En caso de unión temporal, se deberá presentar declaración jurada referida a la materialización por
+escritura pública de la unión temporal, con la indicación del futuro apoderado de la unión temporal.
+f) Pacto de integridad, El programa de integridad de una empresa u organización se entiende como un
+conjunto de instrumentos o herramientas que fomentan entre sus integrantes un comportamiento apegado a
+determinados valores que contribuyan a instalar estándares de integridad, fortaleciendo una conciencia ética
+que permita combatir la corrupción.
+Cada oferente deberá entregar respaldos que permitan verificar que el programa de integridad es conocido
+por el personal y/o trabajadores/as, tales como: un comunicado interno enviado a los trabajadores/as, mail
+masivo, impresión de pantalla del sistema o programa o cualquier otro medio de respaldo que permita verificar
+que, además de que el proponente cuenta con un sistema o programa de integridad, éste es conocido por sus
+trabajadores/as. (Formulario N° 5). La circunstancia de no poseer un programa de integridad no constituirá
+una causal de inadmisibilidad, por el contrario, solo se declarar inadmisible aquella oferta que no presente el
+referido Formulario 5.
+Documentos Técnicos
+1.-
+Los oferentes interesados deberán adjuntar en el Portal, antes del cierre de las ofertas, un archivo en formato
+PDF, Word, Excel o archivo compatible con sistema Microsoft, que contenga la oferta técnica y sus
+documentos de respaldo con la descripción detallada del servicio que ofrece, la que como mínimo debe
+considerar los términos de referencia y lo solicitado en las bases (administrativa y técnica) y Formularios
+publicados.
+Además, el oferente deberá acompañar los siguientes antecedentes que respalden su oferta técnica:
+a) Proposición metodológica para el cumplimiento de las actividades y el logro de resultados esperados,
+señalados en las bases (administrativa y técnica y Formularios) Formulario N° 6
+b) Declaración jurada de experiencia del oferente (Formulario 7), Currículos de la empresa y las
+certificaciones de experiencia (contratos, certificados, finiquitos, etc) debidamente validadas por el
+emisor.
+c) Declaración jurada de experiencia del equipo de trabajo (Formulario 8), Currículos del equipo de
+trabajo y las certificaciones de experiencia debidamente validadas por el emisor.
+d) Curriculum del Jefe del proyecto.
+Documentos Económicos
+1.-
+La oferta económica deberá ser ingresada al Portal en forma digital, antes de la fecha y hora de cierre, indicada
+en el calendario de licitación y en el Portal.
+a) Oferta económica, debe incluir el precio total de la oferta, en pesos chilenos, e incluyendo toda clase
+de tributos, impuestos o derechos que le afecten. Formulario de propuesta económica para Persona
+jurídica, Persona Natural o Unión Temporal de proveedores. Formulario N° 9.
+b) Presupuesto, formato presupuesto firmado por el representante legal o persona natural de la empresa
+oferente, según Formulario N° 10
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Precio
+X= Precio mínimo ofertado * 100 /Precio Oferta X
+30%
+2
+Experiencia del oferente
+Experiencia del oferente acreditado PUNTAJE
+Sin certificaciones de experiencia 0
+Entre 1 y 2 certificados y/o contratos 25
+Entre 3 y 5 certificados y/o contratos 50
+Entre 6 y 9 certificados y/o contratos 75
+10 o más certificados. y/o contratos 100
+30%
+3
+Experiencia del Equipo Profesional
+Experiencia del equipo de trabajo, acreditada mediante la presentación de certificados y/o contratos PUNTAJE
+Menos de 10 certificados y/o contratos 0
+Entre 10 y 12 certificados y/o contratos 25
+Entre 13 y 15 certificados y/o contratos 50
+Entre 16 y 19 certificados y/o contratos 75
+20 o más certificados y/o contratos 100
+30%
+4
+Pacto de Integridad
+DENOMINACION CALIFICACION PUNTAJE
+Cumple Oferente cuenta con programa de integridad implementado y entrega respaldos de verificación.
+100
+No cumple El Oferente no cuenta con programa de integridad implementado.
+0
+Puntaje máximo total 100
+5%
+5
+Cumplimiento de los Requisitos Formales
+Detalle del Cumplimiento Formal Puntaje
+El oferente presenta todos los antecedentes y Formularios solicitados de forma completa, legible y correcta al momento del cierre de la licitación, sin incurrir en omisiones ni requerir subsanaciones posteriores mediante el foro inverso. 100 ptos.
+El oferente omitió antecedentes de carácter formal no esenciales, errores de digitación o firmas menores, y estos fueron corregidos satisfactoriamente dentro del plazo legal otorgado por la entidad licitante a través de la herramienta de aclaración de ofertas. 50 ptos.
+El oferente no responde al requerimiento de aclaración dentro del plazo otorgado, o bien las aclaraciones presentadas no corrigen los errores formales detectados (siempre que estas omisiones no constituyan causal de inadmisibilidad). 0 ptos.
+5%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Precio Referencial
+Fuente de financiamiento:
+No hay información
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+6 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+SANDRA MANDIOLA
+e-mail de responsable de pago:
+smandiola@goreantofagasta.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+GOBIERNO REGIONAL ANTOFAGASTA
+Fecha de vencimiento:
+22-10-2027
+Monto:
+5
+%
+Descripción:
+No hay información
+Glosa:
+En garantía de fiel, íntegro y oportuno cumplimiento del contrato por la debida, correcta y completa ejecución del contrato del “ESTUDIO DE PREFACTIBILIDAD, CONSTRUCCION MACRO URBANIZACIÓN SECTOR LA NEGRA, ANTOFAGASTA”, y de las obligaciones laborales y previsionales y de las multas que se impusieren; siendo íntegramente exigible incluso ante el incumpliendo parcial, negligente o doloso, del contrato”
+Forma y oportunidad de restitución:
+Dicha garantía podrá ser presentada a cobro cuando el adjudicatario no cumpla con las obligaciones y/o los plazos que establezcan en las bases (administrativa y técnica) y formularios, la oferta correspondiente y/o el contrato respectivo, las obligaciones sociales y previsionales para con sus trabajadores y las multas que se le impusieren, en cuyo caso el Gobierno Regional de Antofagasta queda desde ya autorizado para su presentación a cobro, de acuerdo al procedimiento que corresponda.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+Resolución de Empates
+En caso de empate en las evaluaciones entre dos o más oferentes, el criterio que definirá la adjudicación será la obtención de mayor puntaje en el factor “Experiencia del equipo”, en segunda instancia será el mayor puntaje en el factor “Oferta Económica”, y si aun así el empate continúa, se definirá seleccionando la oferta que ingresó primero en www.mercadopublico.cl, el medio de verificación será el comprobante de ingreso de la oferta
+Mecanismo para solución de consultas respecto a la adjudicación
+Los oferentes podrán hacer consultas en relación a la adjudicación, en el plazo de 3 días hábiles a contar de la fecha de la publicación en el portal www.mercadopublico.cl de la Resolución Exenta adjudicataria. Dichas consultas deberán dirigirse a la División de Administración y Finanzas del Gobierno Regional de Antofagasta a la casilla de correo oficinapartes@goreantofagasta.cl. Estas se responderán en un máximo de 72 horas desde el vencimiento del periodo para formular consultas a la adjudicación.
+Presentación de antecedentes omitidos por los oferentes
+La Comisión, con posterioridad al acto de apertura, podrá solicitar a los Oferentes que salven errores formales menores o archivos ilegibles u omisiones, siempre y cuando no se afecte el principio de estricta sujeción a las bases. de igualdad de los oferentes y que se realice a través del Portal www.mercadopublico.cl. Los Oferentes deberán presentar sus respuestas por el mismo medio, limitándose exclusivamente a los puntos solicitados.
+Asimismo, la Comisión Evaluadora podrá permitir la presentación de antecedentes que los oferentes hayan omitido presentar al momento de efectuar la oferta, siempre que dichas certificaciones o antecedentes se hayan producido u obtenido con anterioridad al vencimiento del plazo para presentar ofertas y el periodo de evaluación.
+Dicha documentación deberá ser entregada dentro de las 24 horas siguientes a la publicación del respectivo requerimiento por parte de este servicio en el portal de compras
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1.- El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo a los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+2.-El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3.- El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4.- El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+5.- El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+6.- El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7.- El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8.- El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9.- El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

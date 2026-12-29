@@ -1,0 +1,1169 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1593-37-LE26
+Estudio de Determinación de Precios Unitarios Empresas Grupo 1 2027-2028
+Responsable de esta licitación:
+SUPERINTENDENCIA DE SERVICIOS SANITARIOS
+Fecha de Cierre: 19-01-2027 15:00:00
+Reclamos recibidos por incumplir plazo de pago:
+3
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+21
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Profesionales
+1
+Unidad
+Cod:
+80111715
+Estudio de Determinación de Precios Unitarios Empresas Grupo 1 2027-2028
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+Estudio de Determinación de Precios Unitarios Empresas Grupo 1 2027-2028
+Estado:
+Publicada
+Descripción:
+La Superintendencia de Servicios Sanitarios requiere contratar el Elaboración del estudio de determinación de precios unitarios para las empresas: Aguas Santiago Poniente, Empresa de Servicios Sanitarios San Isidro ESSSI- Huertos Familiares y Aguas Altiplano. Según bases adjuntas.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Dos Etapas
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas no serán de público conocimiento una vez adjudicada la licitación. La propuesta forma parte de los antecedentes previos necesarios para la elaboración del estudio de intercambio tarifario de esta Superintendencia, por lo que en virtud de lo señalado en el inciso final del artículo 10 del D.F.L. MOP N° 70/88, no pued
+Subir
+2. Organismo demandante
+Razón social:
+SUPERINTENDENCIA DE SERVICIOS SANITARIOS
+Unidad de compra:
+Superintendencia de Servicios Sanitarios - SISS
+R.U.T.:
+61.221.000-4
+Dirección:
+Moneda N° 673, Piso 9
+Comuna:
+Santiago
+Región en que se genera la licitación:
+Región Metropolitana de Santiago
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+19-01-2027 15:00:00
+Fecha de Publicación:
+28-12-2026 8:44:36
+Fecha inicio de preguntas:
+28-12-2026 10:30:00
+Fecha final de preguntas:
+05-01-2027 15:00:00
+Fecha de publicación de respuestas:
+12-01-2027 18:00:00
+Fecha de acto de apertura técnica:
+19-01-2027 15:01:00
+Fecha de acto de apertura económica (referencial):
+28-01-2027 18:00:00
+Fecha de Adjudicación:
+09-02-2027 18:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+Numeral 6 de las bases administrativas.-
+Documentos Técnicos
+1.-
+Numeral 6 de las bases administrativas.-
+Documentos Económicos
+1.-
+Numeral 6 de las bases administrativas.-
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Evaluación Técnica
+Numeral 9.6.1 de las bases administrativas.-
+90%
+2
+Programas de integridad
+Numeral 9.6.1 de las bases administrativas.-
+2%
+3
+Cumplimiento de requisitos formales
+Numeral 9.6.1 de las bases administrativas.-
+2%
+4
+Evaluación Económica
+Numeral 9.6.1 de las bases administrativas.-
+6%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+Superintendencia de Servicios Sanitarios
+Monto Total Estimado:
+46000000
+Justificación del monto estimado
+Presupuesto Superintendencia de Servicios Sanitarios para los años 2027 y 2028.-
+Contrato con Renovación:
+NO
+Observaciones
+Presupuesto Superintendencia de Servicios Sanitarios para los años 2027 y 2028.-
+Tiempo del Contrato
+17 Meses
+Plazos de pago:
+Otros
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Eduardo Céspedes Muñoz
+e-mail de responsable de pago:
+eduardo.cespedes@siss.gob.cl
+Prohibición de subcontratación:
+No permite subcontratación
+Numeral 10.7 de las bases administrativas.-
+Subir
+8. Garantías requeridas
+No hay información de Garantías
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Bases Administrativas
+.
+1. Antecedentes básicos de la entidad licitante
+Razón Social del organismo
+Superintendencia de Servicios Sanitarios (SISS).
+Unidad de Compra
+Unidad de Costos y Precios Eficientes, División de Concesiones.
+R.U.T. del organismo
+61.221.000-4.
+Dirección
+Moneda N° 673, piso 7.
+Comuna
+Santiago.
+Región en que se genera la adquisición
+Metropolitana.
+2. Antecedentes Administrativos
+Nombre de la Adquisición
+Estudio de Determinación de Precios Unitarios Empresas Grupo 1 2027-2028
+Objeto de la Licitación
+Elaboración del estudio de determinación de precios unitarios para las empresas: Aguas Santiago Poniente, Empresa de Servicios Sanitarios San Isidro ESSSI- Huertos Familiares y Aguas Altiplano.
+Tipo de Licitación
+Pública.
+Moneda o unidad reajustable
+Pesos.
+Presupuesto
+Un monto máximo que asciende a 46.000.000 (cuarenta y seis millones de pesos) subtítulo 22 de los años 2027 y 2028. Para estos efectos, el Presupuesto Oficial, incluye Impuestos .
+Etapas del proceso de apertura
+Dos.
+Tipo de Adjudicación
+Simple.
+Re-adjudicación
+Sí.
+Contrato
+Requiere .
+Tiempo del Contrato
+Desde la suscripción del contrato hasta el 30/07/2028.
+Publicidad de las ofertas técnicas
+No. La propuesta forma parte de los antecedentes previos necesarios para la elaboración del estudio de intercambio tarifario de esta Superintendencia, por lo que en virtud de lo señalado en el inciso final del artículo 10 del D.F.L. MOP N° 70/88, no pueden ser conocidos por la empresa sanitaria antes del momento del intercambio de estudios tarifario
+Idioma
+Español.
+¿Se permite la subcontratación?
+No
+¿Se permite extensión automática del plazo de recepción de las ofertas si al momento del cierre hay dos o menos propuestas?
+No
+3. Etapas y Plazos
+Fecha de Publicación
+Dentro de 5 días hábiles administrativos contados desde la total tramitación de la resolución que apruebe el llamado de la presente licitación pública, en el portal www.mercadopublico.cl.
+Plazo para realizar consultas sobre la licitación
+Los interesados en participar en la presente licitación podrán formular consultas y solicitar aclaraciones a través del sistema www.mercadopublico.cl , dentro de 5 días hábiles administrativos contados desde la publicación del llamado en el Sistema de Información, www.mercadopublico.cl .
+Plazo para publicar respuestas a las consultas
+La SISS pondrá las referidas preguntas y sus respuestas en conocimiento de todos los interesados, a través de su publicación en www.mercadopublico.cl , sin indicar el autor de las preguntas, en el plazo de 5 días hábiles administrativos posteriores al vencimiento del plazo para realizar consultas.
+En caso de que el número de preguntas que se reciba sea superior a:
+● 100, la SISS podrá aumentar el plazo de publicación de respuestas hasta por 5 días hábiles administrativos;
+● 500, la SISS podrá aumentar el plazo de publicación de respuestas hasta por 10 días hábiles administrativos;
+● 1000, la SISS podrá aumentar el plazo de publicación de respuestas hasta por 15 días hábiles administrativos.
+En cualquier caso, la nueva fecha de publicación de respuestas será informada en el portal www.mercadopublico.cl , en el ID de la licitación, sin necesidad de dictar un acto administrativo para tales efectos.
+Fecha de cierre para presentar ofertas
+15 días hábiles desde el momento de la publicación del llamado, a las 15:00 horas. En todo caso, el plazo de cierre para la recepción de ofertas no podrá vencer en días inhábiles ni en un lunes o en un día siguiente a un día inhábil, antes de las 15:00 horas.
+Fecha de Apertura de ofertas
+El mismo día en que se produzca el cierre de recepción de ofertas, a las 15:01 horas en el portal www.mercadopublico.cl .
+Fecha de Adjudicación
+Dentro de los 1 5 días hábiles administrativos posteriores a la fecha del acto de apertura de ofertas en el portal www.mercadopublico.cl .
+Si por causas no imputables a la SISS, las que serán oportunamente informadas, no se puede cumplir con la fecha indicada, la SISS publicará una nueva fecha en el portal www.mercadopublico.cl en los términos indicados en el artículo 58 del Reglamento de la ley 19.886.
+Plazo para Firma de Contrato (si aplica)
+Dentro de 15 días hábiles administrativos posteriores a la fecha de notificación de la resolución de adjudicación totalmente tramitada.
+Consideraciones respecto de los plazos de la licitación
+Los plazos de días establecidos en esta cláusula son de días hábiles administrativos, entendiéndose que son inhábiles los sábados, domingos y festivos en Chile, sin considerar los feriados regionales.
+La SISS podrá habilitar en el Sistema de Información la opción de extensión automática del plazo de recepción de las ofertas si al momento del cierre hay dos o menos propuestas.
+En general, todos los plazos de días establecidos en las presentes bases serán de días hábiles administrativos , entendiéndose por estos los días comprendidos entre lunes y viernes, ambos inclusive, con excepción de los festivos de carácter nacional, salvo aquellos plazos en los que expresamente se señale que se tratarán de días corridos.
+4. Instancia de preguntas y respuestas y Modificaciones a las bases
+4.1. Preguntas y respuestas
+Los interesados en participar podrán formular consultas y solicitar aclaraciones respecto de las bases y sus anexos dentro de los plazos señalados en la cláusula N° 3 “Etapas y plazos” de estas bases.
+Las preguntas deberán formularse a través de la plataforma www.mercadopublico.cl, en el ID de la licitación respectiva. La SISS dispondrá las preguntas y sus respuestas para conocimiento de todos los interesados, a través de su publicación en www.mercadopublico.cl, sin indicar el autor de las preguntas, dentro del plazo señalado en la cláusula citada.
+Las referidas respuestas del foro se entenderán formar parte integral de las presentes bases de licitación y deberán ser aprobadas mediante el correspondiente acto administrativo dictado por la autoridad competente. Dicho acto administrativo se publicará en el Sistema de Información, en el ID de la licitación, en los plazos dispuestos para ello de acuerdo con lo señalado en la cláusula N° 3 de estas bases de licitación.
+4.2. Modificaciones a las bases
+La SISS podrá modificar las Bases Administrativas y Técnicas antes de la fecha de cierre de recepción de ofertas, mediante acto administrativo totalmente tramitado y publicado en el portal y, en caso de ser necesario, otorgar un plazo prudencial para que los proveedores interesados puedan conocer y adecuar sus ofertas a tales modificaciones.
+5. Requisitos Mínimos para Participar
+El oferente, ya sea una persona natural, persona jurídica o Unión Temporal de Proveedores (UTP), deberá presentar una “Declaración jurada de requisitos para ofertar” , la cual será generada completamente en línea a través de la plataforma www.mercadopublico.cl , en el módulo de presentación de las ofertas. Esta declaración contendrá aquellas inhabilidades reguladas en la Ley N° 19.886 y en su reglamento, en el Decreto con Fuerza de Ley N° 1, de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del Decreto Ley N° 211, en la Ley N° 20.393, en la Ley N° 21.595, en sus modificaciones, así como en otros cuerpos normativos, conforme a la legislación vigente, a fin de participar en los procesos licitatorios que se originen con motivo de estas bases de licitación.
+En caso de que no se presente la referida declaración, se presente de manera incompleta, o bien, se indique el incumplimiento de uno o más requisitos mínimos para participar de la oferta, se desestimará la propuesta en su totalidad, no será evaluada y será declarada inadmisible .
+Sin perjuicio de lo anterior, la SISS podrá verificar la veracidad de la información entregada en la declaración, en cualquier momento, a través de los medios oficiales disponibles. Si se detecta alguna inconsistencia en la información declara la oferta será declarada inadmisible . En caso de que el oferente se trate de una Unión Temporal de Proveedores (UTP), se entenderá que quien ingresa la oferta a través del Sistema de Información está facultado por los demás integrantes para realizar tal declaración a favor de cada uno de ellos, sin perjuicio de que la SISS podrá verificar la información para cada uno de los integrantes de la UTP.
+Debe tenerse presente que faltar a la verdad respecto de lo informado en una declaración jurada puede traducirse en la comisión del delito de perjurio, en virtud de lo dispuesto en el artículo 210 del Código Penal, que dispone que "el que ante la autoridad o sus agentes perjurare o diere falso testimonio en materia que no sea contenciosa, sufrirá las penas de presidio menor en sus grados mínimo a medio y multa de seis a diez unidades tributarias mensuales".
+6. Anexos e Instrucciones para la presentación de ofertas
+Presentar Ofertas por Sistema
+Obligatorio.
+Anexos Administrativos
+● Declaración jurada online : Los oferentes deberán presentar una “Declaración jurada de requisitos para ofertar” , la cual será generada completamente en línea a través del Sistema de Información, www.mercadopublico.cl , en el módulo de presentación de las ofertas. Las ofertas que no presenten esta declaración serán declaradas inadmisibles en su totalidad y no participarán de la evaluación de las ofertas.
+● Anexo N° 1: Formulario de datos del oferente.
+● Anexo N° 2: Declaración jurada de independencia de la oferta. Las ofertas que no presenten esta declaración debidamente completada y firmada serán declaradas inadmisibles en su totalidad y no participarán de la evaluación de las ofertas, esto sin perjuicio de que pueda aplicarse lo dispuesto en el artículo 56 del Reglamento de la Ley N° 19.886, si procede y sólo en el caso de que aplique lo establecido en las cláusulas N os 9.3 y 9.4 de estas bases de licitación.
+● Anexo N° 3: Programa de integridad.
+● Copia del programa de integridad del oferente.
+DISPOSICIONES ESPECÍFICAS PARA OFERTAS REALIZADAS POR UNIONES TEMPORALES DE PROVEEDORES (UTP):
+Solo en el caso de que la oferta sea presentada por una unión temporal de proveedores, deberá presentarse adicionalmente a la documentación ya señalada, y de forma obligatoria, la siguiente documentación en su totalidad:
+● Anexo N° 6 : Declaración para Uniones Temporales de Proveedores: Cada uno de los integrantes de la UTP deberá presentar debidamente esta declaración (incluyendo el integrante UTP que ingresó la oferta en el Sistema de Información), cada una de las cuales deberá ser adjuntada en la oferta UTP. En caso de que alguno de los integrantes de la UTP no presente debidamente este anexo, la oferta efectuada por la UTP será declarada inadmisible en su totalidad. Lo anterior, sin perjuicio de lo establecido en el artículo 56 del reglamento de la Ley N° 19.886 y sólo en el caso de que aplique lo establecido en las cláusulas N os 9.3 y 9.4 de estas bases de licitación.
+Los anexos y documentos referidos deben ser ingresados a través del Sistema de Información, www.mercadopublico.cl, en la sección Anexos Administrativos.
+Anexos Técnicos
+● Anexo N° 4: Oferta Técnica. En caso de que no se presente este anexo o habiéndose presentado este no se encuentra debidamente completado y firmado, la oferta será declarada inadmisible en su totalidad y no participará de la evaluación de ofertas.
+● Anexo N° 4.1: Metodología de trabajo.
+● Anexo N° 4.2: Carta Gantt.
+● Anexo N°4.3: Profesionales y técnicos que se desempeñarán en el servicio.
+● Anexo N° 4.4: Curriculum vitae resumido.
+● Anexo N° 4.5: Experiencia del oferente en proyectos similares.
+Los anexos y documentos referidos deben ser ingresados a través del Sistema de Información, www.mercadopublico.cl, en la sección Anexos Técnicos.
+● Anexo N° 5: Oferta económica. En caso de no se presente este anexo o habiéndose presentado este no se encuentra debidamente completado y firmado, la oferta será declarada inadmisible en su totalidad y no participará de la evaluación de ofertas.
+El anexo referido debe ser ingresado a través del Sistema de Información, www.mercadopublico.cl, en la sección Anexos Económicos.
+6.1. Observaciones
+Los anexos arriba singularizados deberán ser suscritos por los oferentes, ya sea por sí mismo, en el caso de que sean personas naturales, o por los representantes legales de éstos o por el apoderado que cuente con facultades suficientes para esta actuación, en el caso de que sean personas jurídicas. En el caso de que la oferta sea presentada por una Unión Temporal de Proveedores [1] , esta deberá contar con un apoderado, quien deberá ser un integrante de dicha UTP con poder suficiente para representarla, especialmente, respecto de la presentación y suscripción de los anexos técnicos y económicos.
+De conformidad con lo previsto en el artículo 51 de la Ley N°19.886 la Unión Temporal de Proveedores se podrá constituir exclusivamente por empresas de menor tamaño, sea que se trate de personas naturales o jurídicas.
+Cabe señalar que, dentro del contexto de propuestas realizadas por Uniones Temporales de Proveedores (UTP), una persona natural o jurídica no podrá participar simultáneamente en esta licitación por sí mismo y, al mismo tiempo, como integrante de una UTP. En el evento que ello acaeciese, se declarará inadmisible la oferta presentada por la persona natural o jurídica en forma individual, evaluándose únicamente la oferta de la UTP de la que forme parte.
+Los oferentes deberán presentar su oferta a través de su cuenta en el Sistema de Información www.mercadopublico.cl. En los anexos que forman parte de la oferta se debe identificar correctamente al proveedor oferente, sea persona natural, persona jurídica o UTP, debiendo existir coincidencia entre los datos de identificación del oferente que consten en la cuenta de usuario del Sistema de Información, por un lado, y los datos de identificación del oferente que consten en los respectivos anexos y documentos de la oferta, por otro. En caso de existir discordancia insalvable de identidad, la respectiva oferta será declarada inadmisible , sin perjuicio de la aplicación del artículo 56 del Reglamento de la ley N° 19.886, si correspondiere y sólo en el caso de que aplique lo establecido en las cláusulas N os 9.3 y 9.4 de estas bases de licitación.
+Las únicas ofertas válidas serán las presentadas a través del portal www.mercadopublico.cl, en la forma en que se solicita en estas bases. No se aceptarán ofertas que se presenten por un medio distinto al establecido en estas Bases, a menos que se acredite la indisponibilidad técnica del sistema, de conformidad con el artículo 115 del Reglamento de la Ley N° 19.886.
+Los oferentes deben constatar que el envío de su oferta a través del portal www.mercadopublico.cl haya sido realizado con éxito, incluyendo el previo ingreso de todos los formularios y anexos requeridos completados de acuerdo con lo establecido en las presentes bases. Asimismo, deben verificar que los archivos que se ingresen contengan efectivamente los anexos solicitados en estas bases. Será responsabilidad de los oferentes adoptar las precauciones necesarias para ingresar oportuna y adecuadamente sus ofertas.
+Asimismo, se debe comprobar siempre, luego de que se finalice la última etapa de ingreso de la oferta respectiva, que se produzca el despliegue automático del “Comprobante de Envío de Oferta” que se entrega en dicho Sistema, el cual puede ser impreso o guardado por el proponente para su resguardo. En dicho comprobante será posible visualizar los anexos adjuntos, cuyo contenido es de responsabilidad del oferente.
+El hecho de que el oferente haya obtenido el “Comprobante de envío de ofertas” señalado, únicamente acreditará el envío de ésta a través del Sistema, pero en ningún caso certificará la integridad o la completitud de ésta, lo cual será parte de la evaluación respectiva.
+En caso de que, antes de la fecha de cierre de la licitación, un proponente edite una oferta ya enviada, deberá asegurarse de enviar nuevamente la oferta una vez haya realizado los ajustes que estime, debiendo descargar un nuevo “Comprobante de envío de oferta”.
+6.2. Veracidad de la oferta y comprobación de lo declarado
+Se deja expresa constancia que la SISS comprobará la veracidad de lo declarado por los oferentes en el respectivo proceso licitatorio, por lo que podrá solicitar en todo momento, a los oferentes, mayores antecedentes que permitan respaldar lo declarado con la finalidad de comprobar que la información contenida en su oferta sea verídica. La corroboración de la información podrá ser efectuada a través de los medios disponibles que permitan comprobar ésta de manera objetiva y fehaciente.
+Si durante el período de evaluación de ofertas se comprobase que alguna propuesta ha considerado información o antecedentes que resultaron no ser verídicos, ésta será declarada inadmisible , en el entendido que esto significa una transgresión a lo dispuesto en el Pacto de Integridad contenido en la cláusula N° 10.14 de estas bases de licitación, sin perjuicio de las acciones legales que pudiesen originarse con ocasión de esta situación.
+7. Antecedentes legales para poder ser contratado
+Si el oferente es Persona Natural
+Inscripción (en estado hábil ) en el Registro de Proveedores .
+Copia de la cédula de identidad.
+Acreditar en el Registro de Proveedores
+Anexo N° 7: Declaración Jurada para Contratar.
+Todos los Anexos deben ser firmados por la persona natural respectiva.
+Certificado de antecedentes laborales y previsionales , emitido por la Dirección del Trabajo, con fecha posterior a la adjudicación.
+Certificado de cumplimiento de obligaciones laborales y de remuneración, emitido por la Dirección del Trabajo, cuando este sea requerido en la Ley de Presupuesto del año en que se produzca el correspondiente llamado de licitación.
+Acreditar ante el organismo contratante
+Si el oferente no es Persona Natural
+Inscripción (en estado hábil ) en el Registro de Proveedores.
+Copia de cédula de identidad del representante legal.
+Acreditar en el Registro de Proveedores
+Certificado de Vigencia del poder del representante legal o del apoderado con poder suficiente, con una antigüedad no superior a 60 días corridos, contados desde la fecha de notificación de la adjudicación, otorgado por el Conservador de Bienes Raíces correspondiente, Archivo Judicial o, en los casos que resulte procedente, cualquier otro antecedente que acredite la vigencia del poder del representante legal del oferente o del apoderado con poder suficiente, a la época de presentación de la oferta.
+Certificado de Vigencia de la Sociedad con una antigüedad no superior a 60 días corridos, contados desde la fecha de notificación de la adjudicación, otorgado por el Conservador de Bienes Raíces correspondiente, Archivo Judicial o, en los casos que resulte procedente, cualquier otro antecedente que acredite la vigencia de la sociedad, a la época de presentación de la oferta.
+Anexo N° 7: Declaración Jurada para Contratar.
+Todos los Anexos deben ser firmados por el representante legal de la persona jurídica.
+Certificado de antecedentes laborales y previsionales , emitido por la Dirección del Trabajo, con fecha posterior a la adjudicación.
+Certificado de cumplimiento de obligaciones laborales y de remuneración, emitido por la Dirección del Trabajo, cuando este sea requerido en la Ley de Presupuesto del año en que se produzca el correspondiente llamado de licitación.
+Acreditar ante el organismo contratante
+Sólo para adjudicatarios UTP:
+● Cada integrante de la UTP deberá presentar todos los documentos requeridos en esta cláusula, de conformidad con su condición particular (si se trata de persona natural o no), y en la forma y oportunidad dispuesta para aquello.
+● Adicionalmente, se deberá presentar la escritura pública donde se materializó el acuerdo de unión temporal de proveedores, si procede, según lo dispuesto en el artículo 180 del reglamento de la Ley N°19.886.
+● La unión temporal de proveedores deberá estar integrada por una o más empresas de menor tamaño conforme a lo dispuesto en el artículo 2 de la Ley N°20.416, que fija normas especiales para las empresas de menor tamaño.
+El incumplimiento de lo requerido en esta cláusula facultará a la SISS para readjudicar la licitación de acuerdo con lo establecido en la cláusula N° 9.10 de estas bases.
+7.1. Observaciones
+Todos los anexos singularizados en esta cláusula, en los casos que proceda, deben ser firmados por el representante legal del adjudicatario o por el apoderado que cuente con facultades suficientes para esta actuación, o por sí mismo en el caso de que sean personas naturales. En el caso de que la oferta adjudicada sea presentada por una Unión Temporal de Proveedores, el apoderado de esta deberá tener poder suficiente para efectuar esta actuación, lo cual deberá constar en los documentos legales que se presenten y que respaldan la constitución de dicha figura, de acuerdo con lo dispuesto en el artículo 180 del Reglamento de la Ley N° 19.886.
+Los antecedentes legales para poder ser contratado, indicados en esta cláusula, sólo se requerirán respecto del adjudicatario y deberán estar disponibles en el Registro de Proveedores dentro de los 10 días hábiles administrativos contados desde la notificación de la resolución de adjudicación totalmente tramitada en el Sistema de Información.
+En el caso de resultar adjudicada una UTP, dentro del plazo establecido en las presentes bases para hacer entrega de la garantía de fiel cumplimiento del contrato, cuando corresponda su exigencia, deberá disponibilizar en el Registro de Proveedores la escritura pública donde se materializó el acuerdo de unión temporal de proveedores, en los casos en los que proceda, de conformidad con lo dispuesto en el artículo 180 del reglamento de la Ley N° 19.886, donde se debe indicar, además de lo requerido como contenido mínimo por el reglamento citado, cuál de los integrantes de la UTP será quien emitirá las respectivas facturas o boletas, según la naturaleza del servicio contratado, para proceder con el respectivo pago de los servicios. El documento indicado es un antecedente indispensable para la elaboración del respectivo contrato.
+Durante la vigencia del contrato, el adjudicatario deberá acreditar mediante el Anexo N°7 , que no registra saldos insolutos de remuneraciones o cotizaciones de seguridad social con sus actuales trabajadores en los últimos dos años. Lo anterior es sin perjuicio de las obligaciones que a este respecto se le exijan al contratista por parte del organismo contratante para proceder a su contratación o la autorización del pago de la cuota correspondiente durante el desarrollo del servicio. Esta declaración deberá entregarse al cumplirse la mitad del periodo de ejecución del contrato, con un máximo de 6 meses. En el caso de una UTP , deberá ser entregada por cada integrante de esta.
+Si el respectivo proveedor adjudicado no entrega o no acredita en el Registro de Proveedores la totalidad de los antecedentes requeridos para ser contratado y/o no se encuentra en estado “hábil” en dicho Registro al momento de suscribir el contrato; en definitiva, cualquier impedimento que implique la no suscripción del contrato en los plazos establecidos en estas bases, se considerará que desiste de la adjudicación, salvo que el incumplimiento de lo señalado en el plazo establecido no fuese imputable al adjudicatario y facultando a SISS para readjudicar la licitación, en conformidad con lo establecido en las presentes bases de licitación en la cláusula N° 9.10 “Readjudicación”.
+7.2. Inscripción en el Registro de Proveedores
+El proveedor deberá estar inscrito y en estado hábil en el Registro de Proveedores al momento de presentar su oferta. Tratándose de una Unión Temporal de Proveedores, cada integrante de ésta deberá cumplir con tales requisitos.
+8. Naturaleza y Monto de las Garantías
+8.1. Garantía de Seriedad de la Oferta
+Dada la naturaleza de esta licitación y considerando que el presupuesto disponible es inferior a 5.000 UTM, no se exige garantía de seriedad de la oferta .
+8.2. Garantía de fiel y oportuno cumplimiento de contrato
+Dada la naturaleza de esta licitación y considerando que el presupuesto disponible es inferior a 1.000 UTM, no se exige garantía de fiel y oportuno cumplimiento de contrato .
+8.3. Garantías por anticipo
+Estas bases de licitación no consideran la procedencia de anticipos.
+9. Evaluación y adjudicación de las ofertas
+9.1. Comisión evaluadora
+La apertura y evaluación de las ofertas será realizada según lo establecido en las presentes bases de licitación por una comisión constituida para tal efecto, que estará compuesta por 3 funcionarios públicos en los términos señalados en el artículo 54 del Reglamento de la Ley 19.886, designados por resolución o acto administrativo del Superintendente o quien tenga delegada la facultad para estos efectos.
+9.1.1. Consideraciones relativas a la Comisión Evaluadora:
+La designación de la comisión evaluadora se publicará oportunamente en el Sistema de Información www.mercadopublico.cl y sus integrantes se registrarán en el sistema de la ley N° 20.730, que regula el lobby y las gestiones que representen intereses particulares ante las autoridades y funcionarios.
+Los miembros de la Comisión Evaluadora no podrán :
+● Tener contactos con los oferentes, salvo en cuanto proceda alguno de mecanismos regulados por la Ley N° 19.886. o su Reglamento.
+● Aceptar solicitudes de reunión, de parte de terceros, sobre asuntos vinculados directa o indirectamente con esta licitación, mientras integren la Comisión Evaluadora.
+● Aceptar ningún donativo de parte de terceros. Entiéndase como terceros, entre otros, a las empresas que prestan servicios de asesoría, o bien, sociedades consultoras, asociaciones, gremios o corporaciones.
+De acuerdo con lo establecido en el artículo 35 nonies de la Ley N° 19.886, la comisión evaluadora deberá suscribir una declaración jurada respecto del procedimiento de contratación en que declare expresamente la ausencia de conflictos de intereses y se obliguen a guardar confidencialidad sobre él.
+Asimismo, toda persona contratada a honorarios que participe de las funciones de calificación o evaluación en el presente proceso licitatorio tendrá la calidad de agente público, encontrándose sujeto a responsabilidad administrativa en el desempeño de ellas, sin perjuicio de la responsabilidad civil o penal que corresponda.
+Se deja constancia de que son motivos de abstención, aquellas situaciones contempladas en el artículo 35 quinquies de la Ley N°19.886. Por consiguiente, no podrán tener participación, en comisiones evaluadoras o intervenir en el procedimiento de contratación pública o ejecución contractual en los que puedan tener interés, aquellas autoridades y funcionarios, independientemente de su calidad jurídica, que se encuentren en los casos puntualizados por la norma indicada.
+En virtud de los principios de probidad administrativa y de abstención, y en aplicación del artículo 15 del Reglamento de la Ley N°19.886, en concordancia con los artículos 62 N°6 de la Ley N°18.575 y 12 de la Ley N°19.880, en el evento que un conflicto de interés se hiciese patente con posterioridad a la apertura de las ofertas, el integrante afectado por dicho conflicto deberá abstenerse de participar en la comisión, debiendo poner en conocimiento de su superior jerárquico la circunstancia que le resta imparcialidad. En dicho evento, el integrante que se hubiese abstenido deberá ser reemplazado por otro idóneo, mediante acto administrativo debidamente tramitado.
+Cabe recordar que, de conformidad con lo dispuesto en el artículo 35 quinquies de la Ley N°19.886, dicho deber de abstención resulta aplicable a las autoridades y funcionarios, independientemente de su calidad jurídica.
+La comisión evaluadora emitirá un informe de evaluación de ofertas, proponiendo al Superintendente, o a quien corresponda la decisión si estuviera delegada, la adjudicación, de acuerdo con los criterios de evaluación contenidos en las presentes bases de licitación y en virtud del proceso de evaluación descrito a continuación.
+Por su parte, los integrantes de la Comisión Evaluadora deberán resguardar la confidencialidad de las deliberaciones que surjan durante sus reuniones de evaluación, y para ello, deberán suscribir un acuerdo de confidencialidad o una declaración jurada que contenga un compromiso de confidencialidad en cuanto a las ofertas y antecedentes que no tengan el carácter de públicos, y a todas las deliberaciones que se lleven a cabo durante el proceso de evaluación.
+9.1.2. Procedimiento de evaluación de las ofertas
+En el procedimiento de evaluación, una vez realizada la apertura electrónica de las ofertas, se verificará lo siguiente:
+● Que las ofertas presentadas cumplan con el envío de los anexos requeridos según las instrucciones de presentación de la oferta establecidas en las presentes bases.
+● Que cumplan con los requerimientos técnicos, administrativos y económicos y las demás condiciones exigidas en estas mismas bases y sus anexos.
+Para efectos del proceso de evaluación, la Comisión Evaluadora que haya sido nombrada deberá:
+● Redactar las respectivas actas e informes técnicos y económicos, según corresponda, en las que se consignará el detalle de las evaluaciones y los acontecimientos acaecidos y los resultados de éstas.
+● Analizar las ofertas recibidas y asignar los puntajes respectivos en cada caso, teniendo en consideración el cumplimiento de lo estipulado en estas Bases de Licitación y el Proceso de Evaluación de las Ofertas.
+● Proponer la inadmisibilidad de las ofertas que no cumplan con los requisitos establecidos en las bases.
+● Proponer la inadmisibilidad de las ofertas presentadas por proveedores que sean integrantes de un mismo grupo empresarial o personas relacionadas y que no sea la oferta más conveniente.
+● Proponer la deserción del proceso licitatorio, en caso de que no se presenten ofertas admisibles o éstas no sean convenientes a los intereses de la institución.
+● Proponer la adjudicación.
+Durante el proceso de evaluación la comisión podría requerir aclaraciones a los oferentes respecto de errores formales en sus respectivas propuestas o solicitar antecedentes omitidos, en los términos del artículo 56 del Reglamento de la Ley N° 19.886, y de acuerdo con lo descrito en las cláusulas N os 9.3 y 9.4 de las presentes bases de licitación. Al ejercer esta facultad, la Comisión Evaluadora no podrá propiciar que los oferentes alteren la esencia de sus ofertas, ni violar los principios de igualdad entre los oferentes y sujeción estricta a las Bases de Licitación.
+Si, por motivos de fuerza mayor o caso fortuito, no se pudiere realizar la apertura electrónica de las ofertas, oportunamente ingresadas, la SISS podrá fijar nueva fecha y hora para la realización.
+9.2. De la oferta y consideraciones generales
+El oferente deberá presentar una sola propuesta, entendiéndola como la presentación, por parte de éste, de los antecedentes requeridos en la cláusula N° 6, la que deberá estar debidamente caucionada, si procede, y que será evaluada según lo establecido en las presentes bases de licitación. Con todo, si el oferente ingresara más de una oferta sólo se aceptará la oferta ingresada en último lugar (según fecha y hora registradas en el Sistema de Información), descartándose las ofertas restantes, las que no participarán del proceso de evaluación de ofertas.
+Se exigirá el cumplimiento de los requerimientos establecidos en la cláusula N° 6 de las presentes Bases de Licitación. Aquellas ofertas que no fueran presentadas a través del portal, en los términos solicitados, quedarán marginadas de la propuesta y no serán consideradas en la evaluación. Lo anterior, sin perjuicio de que concurra y se acredite algunas de las causales de excepción establecidas en el artículo 115 del Reglamento de la Ley N° 19.886.
+La SISS declarará inadmisible cualquiera de las ofertas presentadas que no cumplan los requisitos o condiciones establecidos en las presentes bases, sin perjuicio de la facultad de la SISS de solicitar a los oferentes que salven errores u omisiones formales, si procede, de acuerdo con lo establecido en la normativa de compras públicas en el artículo 56, del Reglamento de la Ley N° 19.886 y si en la respectiva licitación se considera el criterio de evaluación “Cumplimiento de requisitos formales”.
+Los documentos solicitados por la SISS deben estar vigentes a la fecha de cierre de la presentación de las ofertas indicado en la cláusula N° 3 de las presentes bases y ser presentados como copias simples, legibles y firmadas ─ en caso de ser requerido ─ por el representante legal de la empresa o persona natural. Sin perjuicio de ello, la SISS podrá verificar la veracidad de la información entregada por el proveedor, a través de medios oficiales. Si existen discrepancias la oferta será declarada inadmisible . En el caso en que el proveedor esté inscrito y habilitado por el Registro de Proveedores, serán suficientes los antecedentes que se encuentren en dicho Registro, en la medida que se haya dado cumplimiento a las normas de actualización de documentos que establece el Registro de Proveedores.
+Será de exclusiva responsabilidad del oferente el ingresar la oferta de conformidad con lo establecido en estas bases de licitación, en los plazos y condiciones establecidas para tales efectos, y la sola presentación de ésta implica la aceptación irrestricta de la totalidad de las cláusulas, obligaciones y términos dispuestos en este proceso licitatorio a través de estas Bases y el respectivo contrato.
+9.3. Subsanación de errores u omisiones formales
+Una vez realizada la apertura electrónica de las ofertas, conforme a lo dispuesto en el artículo 56 del Reglamento de la Ley N° 19.886, la SISS podrá solicitar a los oferentes que salven errores u omisiones formales, siempre y cuando las rectificaciones de dichos vicios u omisiones no les confieran a esos oferentes una situación de privilegio respecto de los demás competidores, esto es, en tanto no se afecten los principios de estricta sujeción a las bases y de igualdad de los oferentes, y se informe de dicha solicitud al resto de los oferentes, a través del Sistema de Información www.mercadopublico.cl.
+Para dicha subsanación se otorgará un plazo fatal de 3 días corridos, contados desde su comunicación al oferente por parte de la SISS, la que se informará a través del Sistema de información www.mercadopublico.cl. La responsabilidad de revisar oportunamente dicho sistema durante el período de evaluación recae exclusivamente en los respectivos oferentes.
+9.4. Solicitud de certificaciones o antecedentes omitidos
+La SISS, conforme a lo dispuesto en el artículo 56 del Reglamento de la Ley N° 19.886, tiene la facultad de permitir la presentación de certificaciones o antecedentes que los oferentes hayan omitido presentar al momento de efectuar la oferta, siempre que dichas certificaciones o antecedentes se hayan producido u obtenido con anterioridad al vencimiento del plazo para presentar ofertas o se refieran a situaciones no mutables entre el vencimiento del plazo para presentar ofertas y el período de evaluación. Tratándose de certificaciones o antecedentes incompletos o no firmados por quien se exija en estas bases, se entenderán como no presentados oportunamente y podrá aplicarse lo dispuesto en esta cláusula. No obstante, lo anterior, no se aceptarán certificados que se encuentren en “trámite” o “no vigentes”.
+Para dichas presentaciones de certificaciones o antecedentes se otorgará un plazo fatal de 3 días corridos, contados desde su comunicación al oferente por parte de la SISS, la que se informará a través del Sistema de información www.mercadopublico.cl. La responsabilidad de revisar oportunamente dicho sistema durante el período de evaluación recae exclusivamente en los respectivos oferentes.
+9.5. Inadmisibilidad de las ofertas y declaración de desierta de la licitación
+La SISS declarará inadmisible las ofertas presentadas que no cumplan los requisitos o condiciones establecidos en las presentes bases de licitación y aquellas que correspondan a personas relacionadas u oferentes que forman parte de un mismo grupo empresarial y que no son la oferta más conveniente, en virtud de lo dispuesto en el artículo 9° de la Ley N°19.886. Lo anterior sin perjuicio de la facultad para solicitar a los oferentes que salven errores u omisiones formales de acuerdo con lo establecido en las presentes bases.
+Para efectos de seleccionar la oferta más conveniente se optará por aquella que cuente con un mayor puntaje total. En caso de existir dos ofertas o más ofertas con el mismo puntaje total, de proveedores pertenecientes al mismo grupo empresarial o relacionados entre sí, se determinará cuál es la oferta más conveniente de acuerdo con los criterios de desempate indicados en la cláusula 9.7 de las presentes bases, según el orden de prelación de dichos criterios establecido por la entidad licitante.
+La SISS podrá, además, declarar desierta la licitación cuando no se presenten ofertas o cuando éstas no resulten convenientes a sus intereses.
+Dichas declaraciones deberán materializarse a través de la dictación de una resolución fundada y no darán derecho a indemnización alguna a los oferentes.
+9.6. Criterios de evaluación y procedimiento de evaluación de las ofertas
+Se realizará en primera instancia la verificación del cumplimiento de los requerimientos mínimos de los servicios licitados a los que deben ajustarse las respectivas ofertas ingresadas por los interesados, de conformidad con lo dispuesto en estas bases de licitación, para posteriormente ser sometidos al proceso de evaluación de ofertas, cuando éstas hayan dado cumplimiento cabal a dichos requerimientos mínimos, siendo, por tanto, declaradas admisibles.
+Asimismo, se declararán inadmisibles las ofertas de los proveedores que hayan ofertado y que pertenezcan a un mismo grupo empresarial o sean personas relacionadas, siendo evaluada solamente la oferta que se determine como la más conveniente, según lo dispuesto en la cláusula 9.5 de las bases de licitación.
+Aquellas propuestas que no cumplan a cabalidad con lo señalado precedentemente, esto es, no den cabal cumplimiento a los requerimientos mínimos de los servicios licitados, se descartarán del proceso de evaluación de ofertas y serán declaradas inadmisibles .
+Se verificará que, tratándose de una licitación en dos etapas, el oferente adjunte de forma separada la oferta económica y técnica, de lo contrario, su propuesta será declarada inadmisible.
+9.6.1. Criterios de evaluación
+Sólo serán consideradas en el proceso de evaluación de las ofertas las propuestas que fueron declaradas admisibles , esto es, que hayan cumplido con los requerimientos dispuestos en estas bases de licitación para declarar la admisibilidad de las ofertas.
+La evaluación de las ofertas se realizará en dos etapa, considerando los siguientes criterios y ponderaciones:
+Clasificación criterio
+Subcriterio de evaluación
+Ponderación
+Criterio Técnico
+Experiencia del oferente
+5%
+Experiencia del equipo asignado al Estudio
+45%
+Metodología
+40%
+Programa de trabajo
+10%
+90%
+Criterio Administrativo
+Cumplimiento de requisitos formales
+2%
+Criterio Económico
+Precio
+6%
+Criterio Programas de Integridad
+Programas de integridad
+2%
+Evaluación Técnica De Las Ofertas
+Serán declaradas inadmisibles las ofertas que obtengan un puntaje inferior a 60 en la evaluación técnica.
+El puntaje del criterio técnico se calculará de la siguiente forma:
+Puntaje Técnico = (Puntaje Experiencia del oferente ×5%) + (Puntaje Experiencia del Equipo × 45%) + (Puntaje Metodología × 40%) + (Puntaje Programa de Trabajo× 10%)
+El puntaje resultante del Criterio Técnico se considerará con un decimal.
+La evaluación de los subcriterios se realizará de acuerdo con lo siguiente:
+a. Subcriterio Técnico: Experiencia del oferente
+Se valorará la experiencia del oferente en procesos de tarificación de servicios públicos tales como electricidad, agua potable y alcantarillado, y/o distribución de gas, en la ejecución de estudios de determinación de precios unitarios contenidos en los presupuestos de obras construidas, cotizaciones, licitaciones y órdenes de compra de insumos y materiales y los contratos de ingeniería e inspección técnica de obras.
+Para evaluar este subcriterio, se utilizará la información presentada en el Anexo N°4.5 Experiencia del oferente en los últimos 5 años (considerando los estudios terminados en el periodo comprendido entre el 01/01/2022 hasta el 31/12/2026). Para efectos de la evaluación y cómputo de la experiencia del oferente, cada empresa respecto de la cual se haya desarrollado un estudio de determinación de precios unitarios se contabilizará como un estudio independiente, aun cuando dicha prestación se haya ejecutado bajo un mismo contrato u orden de compra.
+En caso de que no se entregue la información solicitada en el Anexo N°4.5 o que ésta se presente en forma ilegible, incoherente o parcial, la oferta se declarará inadmisible .
+La evaluación de la experiencia del oferente se realizará conforme a la siguiente tabla de puntajes:
+Condición
+Puntaje
+Más de 10 estudios de determinación de precios unitarios para procesos tarifarios del sector sanitario
+100
+Entre 6 y 10 estudios de determinación de precios unitarios para procesos tarifarios del sector sanitario
+90
+Más de 6 estudios de determinación de precios unitarios para procesos tarifarios de otros sectores regulados
+70
+Entre 1 y 5 estudios de determinación de precios unitarios para procesos tarifarios de sectores regulados
+30
+Sin estudios de determinación de precios unitarios para procesos tarifarios de sectores regulados, o bien, no acredita haber realizado estudios
+0
+Solo se considerarán experiencias debidamente acreditadas mediante antecedentes objetivos presentados en la oferta, como son contratos, órdenes de compra y/o facturas, los cuales se deben considerar como anexo y parte de la propuesta técnica.
+b. Subcriterio Técnico: Experiencia del equipo asignado al Estudio
+El equipo de trabajo deberá contar con al menos 5 personas, o al menos 4 si es que el Jefe de proyecto es también presentado como especialista calificado a ser evaluado. La oferta será declarada inadmisible si no cumple con el mínimo de profesionales requeridos.
+El equipo de trabajo deberá estar compuesto por un jefe de proyecto, 3 especialistas calificados en las áreas temáticas requeridas y 1 profesional de apoyo. El jefe de proyecto podrá también ser presentado como especialista calificado. En tal caso, será evaluado tanto en el subcriterio correspondiente al jefe de proyecto como en el relativo al especialista calificado.
+Si el oferente presentara más profesionales que los mínimos requeridos para un área temática, deberá indicar explícitamente cuáles deberán ser evaluados. En caso contrario, la Comisión Evaluadora considerará, para cada categoría o área temática, únicamente el número de profesionales exigido, según el orden indicado en la tabla del Anexo N°4.3, y aplicará el descuento previsto en el Criterio Administrativo de cumplimiento de requisitos formales.
+Para la evaluación de la experiencia del equipo se considerará la información declarada en el Anexo N°4.3 Equipo que se desempeñará en el Estudio, Anexo N°4.4 Currículum vitae resumido y el Currículum Vitae detallado de cada uno de los integrantes del equipo que se desempeñará en el estudio.
+Esta Superintendencia podrá verificar la experiencia de los profesionales propuestos a través de cualquier medio de comprobación legal disponible. Los oferentes asumen la responsabilidad por la veracidad de los datos declarados en los Anexos N°4.3 y N°4.4 y sus respectivos currículums. Si se verifica que la información contenida en la declaración es errónea, el profesional no será considerado en la evaluación de ningún aspecto de la oferta técnica en que su experiencia pueda afectar la asignación de puntaje, como son la evaluación de la experiencia del equipo y el programa de trabajo.
+En caso de que no se entregue la información solicitada en los anexos o que ésta se presente en forma ilegible, incoherente o parcial, la oferta se declarará inadmisible .
+La Comisión de Evaluación evaluará la experiencia del equipo de acuerdo con los siguientes criterios:
+b.1. El Jefe de Proyecto deberá ser Ingeniero Comercial, Civil Industrial o Civil de otra especialidad, con experiencia como jefe de proyecto en estudios para la determinación de precios unitarios para procesos tarifarios en sectores regulados, la que se evaluará de acuerdo con la siguiente tabla de puntajes:
+Experiencia del Jefe de Proyecto
+Puntaje
+Jefe de proyecto en más de 10 estudios de determinación de precios unitarios para procesos tarifarios del sector sanitario
+100
+Jefe de proyecto entre 6 y 10 estudios de determinación de precios unitarios para procesos tarifarios del sector sanitario
+90
+Jefe de proyecto en más de 6 estudios de determinación de precios unitarios para procesos tarifarios de otros sectores regulados
+70
+Jefe de proyecto entre 1 y 5 estudios de determinación de precios unitarios para procesos tarifarios de sectores regulados
+30
+Sin experiencia como jefe de proyecto en estudios de determinación de precios unitarios para procesos tarifarios de sectores regulados o no lo acredita.
+0
+b.2. El equipo deberá contar con tres especialistas calificados, uno por cada área temática que se señala a continuación .
+Área temática
+Profesional requerido
+Experiencia Requerida y Perfil
+Regulación del sector sanitario
+Economista
+En trabajos realizados en materias relacionadas con regulación del sector sanitario; especialmente en la determinación de precios unitarios para la valorización de infraestructura sanitario.
+Econometría y estadística aplicada a sectores regulados
+Econometrista, académico, de profesión Ingeniero Comercial Ingeniero Civil o Civil Industrial con postgrado en Economía.
+En econometría y estadística aplicada a sectores regulados especialmente en la determinación de precios unitarios para la valorización de infraestructura .
+Proyectos de infraestructura
+Ingeniero Civil Hidráulico, Sanitario o equivalente.
+En el diseño y construcción de obras en el sector sanitario nacional.
+La evaluación de cada profesional se realizará de acuerdo con la siguiente tabla de puntajes:
+Años de Experiencia Acreditados en el área temática
+Puntaje
+El especialista calificado tiene al menos 10 años de experiencia en el área temática respectiva
+100
+El especialista calificado tiene entre 8 y menos de 10 años de experiencia en el área temática respectiva
+90
+El especialista calificado tiene entre 6 y menos de 8 años de experiencia en el área temática respectiva
+70
+El especialista calificado tiene menos de 6 años de experiencia en el área temática respectiva o no acredita experiencia
+0
+En la contabilización de la experiencia, las fracciones inferiores a seis meses no incrementarán el número de años, mientras que las fracciones de seis a once meses se aproximarán al año superior. Por ejemplo, 1 año y 2 meses se contabilizará como 1 año, y 1 año y 6 meses, como 2 años.
+b.3. El Equipo deberá contar con un mínimo de 1 profesional de apoyo para el área temática proyectos de infraestructura , cuya profesión deberá ser ingeniero constructor o constructor civil con experiencia en el diseño y construcción de obras en el sector sanitario nacional.
+La evaluación de cada profesional se realizará de acuerdo con la siguiente tabla de puntajes:
+Años de Experiencia Acreditados en el área temática
+Puntaje
+El profesional tiene al menos 6 años de experiencia en el diseño y construcción de obras en el sector sanitario nacional
+100
+El profesional tiene entre 4 y menos de 6 años de experiencia en el diseño y construcción de obras en el sector sanitario nacional
+90
+El profesional tiene entre 2 y menos de 4 años de experiencia en el diseño y construcción de obras en el sector sanitario nacional
+70
+El profesional tiene menos de 2 años de experiencia en el diseño y construcción de obras en el sector sanitario nacional o no acredita experiencia
+0
+En la contabilización de la experiencia, las fracciones inferiores a seis meses no incrementarán el número de años, mientras que las fracciones de seis a once meses se aproximarán al año superior. Por ejemplo, 1 año y 2 meses se contabilizará como 1 año, y 1 año y 6 meses, como 2 años.
+Los profesionales presentados para el Equipo de Apoyo no podrán ser los mismos declarados como Especialistas Calificados.
+El valor final de este ítem será el promedio simple de los puntajes de los profesionales de apoyo evaluados, considerado con un decimal.
+La ponderación de cada ítem del subcriterio técnico experiencia del equipo asignado se realizará de la siguiente forma:
+Ítem del Equipo
+Criterio de Cálculo del Puntaje
+Ponderación
+Jefe de proyecto
+El puntaje obtenido de forma directa según la pauta b.1.
+30 %
+Especialistas calificados
+Promedio simple de la evaluación obtenida por cada uno de los profesionales según la pauta b.2 (considerando 1 decimal).
+50%
+Profesionales de apoyo
+Promedio simple de la evaluación obtenida por los profesionales evaluados según la pauta b.3 (considerando 1 decimal).
+20%
+Para el cálculo del puntaje de este subcriterio resultante de las ponderaciones y puntajes de cada ítem se considerará un decimal.
+c. Subcriterio Técnico: Metodología
+Se evaluará si la metodología propuesta por el consultor se adecua a los objetivos y especificaciones del estudio solicitado, la factibilidad y coherencia entre los objetivos y actividades (carta Gantt) y la consistencia y grado de innovación del proceso metodológico que propone.
+La propuesta será declarada inadmisible si n o describe la metodología que utilizará para llevar a cabo alguno de los objetivos específicos planteados en el estudio y/o no propone la entrega de alguno de los productos solicitados en las bases técnicas.
+El puntaje máximo corresponderá a 100. A las propuestas que tengan observaciones se les asignará el puntaje que se obtenga de descontar los puntos correspondientes a las observaciones efectuadas, según el siguiente detalle:
+Tipo de observación
+Descripción y Criterio de Clasificación
+Puntaje que se descuenta
+Leves
+Corresponde a errores formales: Formato, falta de índices, capítulos, subcapítulos, etc.
+Se descontarán 3 puntos, independiente de la cantidad de observaciones leves.
+Medianas
+Corresponde a falta de claridad, completitud o profundidad de la propuesta para cualquiera de los objetivos específicos del estudio.
+Se descontarán 10 puntos, independiente de la cantidad de observaciones medianas.
+Graves
+Se considerarán las siguientes circunstancias:
+- La metodología propuesta para desarrollar los objetivos específicos del estudio no permite dar cumplimiento a alguno de los objetivos generales de este.
+- El proponente adopta como metodología la establecida en las presentes bases de licitación, sin incorporar complementos o modificaciones a dicha metodología con el fin de cumplir con los objetivos especificados.
+Cada observación grave tendrá un descuento de 10 puntos.
+Subcriterio Técnico: Programa de trabajo
+Para la evaluación de este subcriterio se considerará la información declarada en el programa de trabajo, la carta Gantt presentada por el consultor y el Anexo N °4.3 que señala la cantidad de horas comprometidas para el estudio. Se evaluará la coherencia entre la metodología propuesta, la organización y secuencia de las actividades, las horas comprometidas y el tiempo asignado a cada etapa del estudio.
+En caso de que no se entregue la información solicitada en los anexos o que ésta se presente en forma ilegible, incoherente o parcial, la oferta se declarará inadmisible .
+El puntaje máximo del subcriterio será de 100 puntos. Cuando una propuesta presente observaciones de distintos tipos, se aplicarán los descuentos previstos para cada uno de ellos conforme a la tabla siguiente:
+Tipo de observación
+Descripción y Criterio de Clasificación
+Puntaje que se descuenta
+Tipo a
+Corresponde a errores formales o de formato
+Se descontarán 3 puntos, independiente de la cantidad de observaciones Tipo a.
+Tipo b
+El plan no incluye fechas de entrega o puntos de control intermedios para monitorear el avance, ni actividades de revisión de los productos antes de su entrega oficial.
+Se descontarán 10 puntos, independiente de la cantidad de observaciones Tipo b.
+Tipo c
+El orden de las fases, etapas y tareas y los correspondientes tiempos de dedicación del equipo asignado presenta deficiencias que afectan el sentido técnico y operativo.
+En este caso se descontarán 20 puntos, independiente de la cantidad de observaciones Tipo c.
+Tipo d
+Las horas hombre asignadas para cumplir con alguno(s) de los objetivos y/o la entrega de alguno(s) de los productos requeridos, resultan insuficientes.
+En este caso se descontarán 30 puntos, independiente de la cantidad de observaciones Tipo d.
+B. Criterio Administrativo: Cumplimiento de requisitos formales
+El oferente que presente su oferta cumpliendo todos los requisitos formales de presentación de ésta y acompañando todos los antecedentes requeridos, sin errores u omisiones formales, obtendrá 100 puntos en este criterio de evaluación.
+Si el oferente ha incurrido en errores u omisiones formales o se han omitido certificaciones o antecedentes y se aplica lo dispuesto en las cláusulas Nos 9.3 y 9.4 de estas bases de licitación, resultando subsanadas correctamente en el plazo allí indicado, obtendrá 50 puntos.
+Por último, si el oferente no subsana correctamente errores u omisiones formales, o certificaciones o antecedentes omitidos al momento de presentar su oferta, o lo hace fuera del plazo indicado en las cláusulas Nos 9.3 y 9.4 de estas bases de licitación, obtendrá 0 puntos en este criterio.
+Descripción
+Puntaje
+Oferente cumple con la presentación completa de antecedentes.
+100
+Oferente ha incurrido en errores u omisiones formales o se han omitido certificaciones o antecedentes y se aplica lo dispuesto en las cláusulas N os 9.3 y 9.4 precedentes, resultando subsanadas correctamente en el plazo allí indicado.
+50
+Oferente no subsana correctamente errores u omisiones formales, o certificaciones o antecedentes omitidos al momento de presentar su oferta, o lo hace fuera del plazo indicado en las cláusulas Nos 9.3 y 9.4 precedentes.
+0
+C. Criterio Programas de Integridad
+Para la evaluación de este criterio, se evaluará si el oferente posee un programa de integridad que sea conocido por su personal, lo cual deberá ser declarado en el Anexo N°3. En caso de que dicho anexo no se presente en conjunto con la oferta presentada, o bien, éste no se encuentre debidamente completado y firmado, se entenderá que el oferente en cuestión no cuenta con un programa de integridad que sea conocido por su personal. Asimismo, también se entenderá que el oferente no cuenta con dicho programa de integridad cuando así lo declare en el anexo referido o cuando no acompañe a su declaración copia del programa de integridad en cuestión, tal como es requerido según lo señalado en el Anexo N°3.
+Se entenderá por programas de integridad cualquier sistema de gestión que tenga como objetivo prevenir ─ y si resulta necesario, identificar y sancionar ─ las infracciones de leyes, regulaciones, códigos o procedimientos internos que tienen lugar en una organización, promoviendo una cultura de cumplimiento.
+De acuerdo con lo señalado, la asignación de puntajes en este criterio se realizará de acuerdo con lo siguiente:
+CRITERIO
+PUNTAJE
+Posee un programa de integridad que sea conocido por su personal.
+100
+No posee un programa de integridad que sea conocido por su personal.
+0
+D. Criterio Económico: Precio
+Para efectos de establecer el puntaje final, el puntaje 100 corresponderá a la propuesta económica de menor valor. Los puntajes de las restantes propuestas económicas calificadas se asignarán con el inverso proporcional respecto al valor utilizado para determinar el puntaje 100; esto es, dividiendo el valor de la propuesta económica más baja por el valor de cada propuesta económica, y multiplicando luego este resultado por 100, redondeando al primer decimal.
+Se considerarán los precios ofertados por los proveedores, con todos los recargos, en su oferta en el Anexo N°5.
+9.6.2. Puntaje final de las ofertas
+Para obtener el puntaje total de la evaluación de cada oferente, se sumarán los puntajes finales ponderados de cada criterio ya referido.
+Puntaje final = Puntaje Técnico × 90% + Puntaje Económico × 6% + Puntaje Administrativo ×2% + Puntaje Programa de integridad × 2%.
+9.7. Mecanismo de resolución de empates
+En el evento de que, una vez culminado el proceso de evaluación de ofertas, hubiese dos o más proponentes que hayan obtenido el mayor puntaje, quedando más de uno en condiciones de resultar adjudicados, se optará por aquella oferta que cuente con un mayor puntaje de acuerdo con los siguientes criterios/subcriterios de evaluación que resulten aplicables:
+Orden de prelación (*)
+Criterio/Subcriterio de evaluación
+Primer criterio de desempate
+Experiencia del equipo asignado al Estudio
+Segundo criterio de desempate
+Metodología de trabajo
+Tercer criterio de desempate
+Programa de Trabajo
+Finalmente, en caso de persistir el empate, se adjudicará la propuesta que ingresó primero en el Sistema de Información, www.mercadopublico.cl, considerando la fecha y hora registrados en éste.
+9.8. Adjudicación
+Se adjudicará a un único oferente en el respectivo proceso licitatorio por los servicios licitados, adjudicando al oferente que obtenga el mayor puntaje en la evaluación de las propuestas, en los términos descritos en las presentes bases, y teniendo en consideración lo dispuesto en la cláusula N° 9.7 “Mecanismo de resolución de empates” en caso de que dos o más oferentes se encuentren en condiciones de adjudicar.
+La presente licitación se adjudicará a través de una resolución dictada por la autoridad competente, la que será publicada en www.mercadopublico.cl, una vez que se encuentre totalmente tramitada.
+Cabe recordar que, de acuerdo con el artículo 9 del reglamento de la ley N° 19.886, el acto administrativo de adjudicación se entenderá notificado transcurridas 24 horas contadas desde su publicación en el portal www.mercadopublico.cl.
+9.9. Resolución de consultas respecto de la adjudicación.
+Las consultas sobre la adjudicación deberán realizarse dentro del plazo fatal de 5 días hábiles administrativos contados desde la publicación en el Sistema de Información www.mercadopublico.cl.
+La SISS dispondrá del mismo tiempo indicado precedentemente para responder, contados desde el vencimiento del plazo para presentar estas consultas. Este plazo no afectará la vigencia de contratación.
+9.10. Readjudicación
+La readjudicación podrá ser ejercida por la SISS cuando el proveedor adjudicado incurra en alguna de las siguientes causales:
+Se desiste de su oferta, o se entiende desistimiento de ésta según lo señalado en la cláusula N° 10.3, último párrafo, de las presentes bases;
+No se inscribe en el Registro de Proveedores dentro del plazo señalado en las presentes bases, si procede;
+Incurre en alguna causal de inhabilidad legal para contratar con el Estado;
+No entregue la documentación requerida para contratar, de conformidad con lo dispuesto en la cláusula N° 7 de las presentes bases;
+De conformidad con lo señalado en la cláusula N° 10.3 de estas bases, no firma el contrato que procede como consecuencia de su adjudicación en esta licitación, si procede, o no aceptare la orden de compra que formaliza la contratación dentro de los plazos establecidos en dicha cláusula;
+Si el producto o servicio adjudicado por proveedor perdió la certificación, registro, autorización u otro antecedente exigido en estas bases de licitación;
+No cumple con las demás condiciones y requisitos establecidos en las presentes bases para la respectiva contratación;
+Si el proveedor no mantiene las condiciones originalmente ofertadas, producto de las cuales, resultó adjudicado.
+Si, mientras se realizan las gestiones precontractuales, esto es, entre el plazo de adjudicación y la fecha de celebración del contrato, se verifica el incumplimiento del Pacto de Integridad por parte de éste, el cual se encuentra en la cláusula N° 10.14 de estas bases de licitación.
+En caso de concurrir alguna de las causales señaladas, la SISS podrá dejar sin efecto la adjudicación original y, dentro del plazo de 5 días hábiles administrativos contados desde que se constate formalmente la respectiva causal de incumplimiento o desistimiento, y siempre dentro del plazo de vigencia de las ofertas, adjudicar al oferente que le seguía en puntaje, o bien, a los que le sigan sucesivamente, según las readjudicaciones que se lleven a cabo en dicho plazo.
+La readjudicación procederá a menos que, de acuerdo con los intereses de la SISS se estime conveniente declarar desierta la licitación.
+10. Condiciones Contractuales y Otras Cláusulas
+10.1. Documentos integrantes
+La relación contractual que se genere entre la SISS y el adjudicatario se ceñirá a los siguientes documentos:
+Ley N°19.886 y su Reglamento, así como sus modificaciones.
+Bases de licitación y sus anexos.
+Aclaraciones, respuestas y modificaciones a las bases, si las hubiere.
+Resolución de adjudicación.
+Oferta adjudicada.
+Contrato definitivo suscrito entre las partes, si lo hubiere.
+Órdenes de compra que sean emitidas durante la vigencia del contrato.
+Los documentos antes mencionados forman un todo integrado y se complementan recíprocamente, en especial respecto de las obligaciones que aparezcan en uno u otro. Sin embargo, lo indicado en las bases de licitación prevalecerá respecto de lo señalado en los demás documentos, con salvedad de la legislación indicada en el literal a) precedente u otra que resulte aplicable a este proceso.
+10.2. Validez de la oferta
+Las ofertas tendrán una vigencia mínima desde su presentación hasta la suscripción del contrato derivado de la licitación o la emisión y aceptación por parte del proveedor de la orden de compra que formaliza la contratación de conformidad con lo dispuesto en el artículo 117 del Reglamento de la Ley N°19.886. Si se lleva a cabo una readjudicación, este plazo se extenderá hasta la celebración efectiva del respectivo contrato.
+Las ofertas técnicas presentadas por los oferentes y los documentos asociados NO serán de propiedad de la SISS. Sólo serán de propiedad de la SISS la oferta técnica que haya sido adjudicada, así como todos los informes y reportes entregados con ocasión del contrato derivado de esta licitación.
+10.3. Formalización de la contratación
+Para formalizar las adquisiciones de bienes y servicios regidas por la Ley N° 19.886, se requerirá la suscripción de un contrato, el que será obligatorio para compras iguales o superiores a 100 UTM, conforme al artículo 117 del Reglamento de la Ley N° 19.886.
+Previo a la suscripción del contrato o emisión de orden de compra que formaliza la contratación, el proveedor adjudicado deberá entregar todos los antecedentes requeridos, según lo dispuesto en la cláusula N° 7 “Antecedentes legales para poder ser contratado”. La entrega de los documentos indicados precedentemente será verificada por la SISS al momento de suscribir el respectivo contrato o enviar la orden de compra que formaliza el contrato. Del mismo modo, el adjudicatario deberá encontrarse inscrito en el Registro de Proveedores y en estado “Hábil” al momento de suscribirse el contrato de prestación de servicios.
+El contrato deberá suscribirse dentro de los 15 días hábiles administrativos siguientes a la notificación de la resolución de adjudicación totalmente tramitada en el Sistema de Información, debiendo ser aprobados mediante el correspondiente acto administrativo dictado por SISS. Mismo plazo deberá observarse si la contratación se formaliza mediante el envío de la orden de compra referida en el artículo 117 del reglamento de la Ley N°19.886, plazo en que el proveedor adjudicado deberá aceptar dicha orden de compra emitida por el organismo contratante.
+Si por cualquier causa que sea imputable al adjudicatario, el contrato no se suscribe o no se acepta la orden de compra emitida por la SISS dentro de los plazos establecidos para tal efecto, se entenderá el desistimiento de la oferta, pudiendo la SISS readjudicar la licitación al oferente que le seguía en puntaje, o a los que le sigan sucesivamente, de conformidad con la cláusula N° 9.10 “Readjudicación”.
+10.4. Vigencia y prórroga del contrato
+La vigencia del contrato se iniciará a partir de la suscripción del mismo y se extenderá hasta el 30/07/2028, sin perjuicio del plazo específico de ejecución de los servicios que se establezca en el contrato, conforme a lo señalado en la oferta adjudicada.
+Sin perjuicio de lo anterior, y por razones de buen servicio, la prestación de los servicios contratados, esto es, la implementación y operación de estos, podrá prestarse una vez suscrito el contrato entre las partes y con anterioridad a la total tramitación del acto administrativo que lo apruebe, previa entrega de la garantía de fiel y oportuno cumplimiento de contrato, cuando corresponda su exigencia.
+No obstante, el pago de dichos servicios estará condicionado a la total tramitación del acto administrativo que apruebe el contrato, en concordancia a lo dictaminado por la Contraloría General de la República en su dictamen N° 14.362, de fecha 2 de abril de 2008; que permite esta modalidad.
+Los organismos contratantes podrán prorrogar los contratos suscritos con el proveedor adjudicado sólo por el tiempo en que se proceda a efectuar una nueva contratación para abastecer el referido suministro, ya sea que ésta sea efectuada a través de una licitación pública u otro mecanismo de adquisición que resulte pertinente.
+10.5. Responsabilidades y obligaciones de las partes
+10.5.1. Del adjudicatario
+Será responsabilidad del adjudicatario velar por mantenerse habilitado en el Registro de Proveedores.
+El adjudicatario liberará de toda responsabilidad a la SISS en caso de acciones entabladas por terceros debido a transgresiones de derechos intelectuales, industriales, de patente, marca registrada y de diseños, como los indicados en la Ley N° 17.336, sobre Propiedad Intelectual.
+Velar por la calidad y oportunidad en la entrega de los informes y/o productos requeridos en virtud de los servicios encomendados, so pena de la medida que ésta pueda aplicar en caso de incumplimiento de lo solicitado.
+Las reuniones no comprendidas en estas bases de licitación que se soliciten durante la ejecución del contrato deberán ser requeridas por la persona debidamente autorizada por el adjudicatario, lo que deberá documentarse fehacientemente.
+Responder y gestionar, según corresponda, todos los requerimientos y/o consultas que surjan por parte de la SISS en un plazo máximo de 2 días hábiles administrativos, contados desde la notificación de éstas.
+Entregar oportunamente la documentación que le sea solicitada por la SISS, esto es, en los plazos que la SISS determine para la entrega de éstos.
+Proveer los servicios que le fueron adjudicados en los plazos comprometidos según su oferta adjudicada y cumpliendo con las especificaciones y requerimientos técnicos correspondientes establecidos en estas bases de licitación.
+El proveedor será responsable, en forma exclusiva, y sin que la enumeración sea taxativa, del pago oportuno de las remuneraciones, honorarios, indemnizaciones, desahucios, gratificaciones, gastos de movilización, beneficios y, en general, de toda suma de dinero que, por cualquier concepto, deba pagar a sus trabajadores.
+Acreditar a la mitad del período de vigencia del contrato, y con un máximo de seis meses, el cumplimiento de las obligaciones laborales y previsionales según lo indicado en la cláusula N° 10.17 “Saldos insolutos de remuneraciones o cotizaciones de seguridad social”.
+Cumplir con las demás obligaciones que le impone las bases de licitación y el contrato de prestación de servicios.
+10.5.2. De la Superintendencia de Servicios Sanitarios
+Verificar la concordancia entre el producto/servicio adquirido y el producto/servicio recibido.
+Efectuar la recepción conforme de los productos y/o servicios entregados verificando que estos cumplan con el estándar requerido que corresponda según lo establecido en estas bases de licitación y la oferta adjudicada. La SISS deberá velar por realizar dicha recepción conforme dentro de los plazos establecidos en las bases de licitación.
+Realizar los pagos oportunamente según lo dispuesto en la cláusula N° 10.12 “Facturación y pago”.
+Velar por la correcta ejecución del contrato de suministro o prestación de servicios, según corresponda.
+Aplicar las medidas que procedan ante incumplimientos que eventualmente pueda incurrir el proveedor contratado, durante la vigencia del contrato, según lo dispuesto en la cláusula N° 10.8 de estas bases de licitación y de acuerdo con el procedimiento dispuesto en la cláusula N° 10.9 de éstas.
+Verificar a la mitad del período de vigencia del contrato, y con un máximo de 6 meses, el cumplimiento de lo dispuesto en la cláusula N° 10.17 de estas bases de licitación, esto es, la acreditación, por parte del proveedor, de que no registra saldos insolutos de remuneraciones o cotizaciones de seguridad social con sus actuales trabajadores o con trabajadores contratados en los últimos dos años, sin perjuicio de exigir lo señalado en cualquier momento mientras el contrato se encuentre vigente.
+Velar por el cumplimiento del deber de abstención de sus autoridades y/o funcionarios, independiente de su calidad jurídica, en lo que respecta a su intervención en el proceso de contratación, y posterior ejecución contractual, conforme a lo señalado en el artículo 35 quinquies de la Ley N ° 19.886.
+Cumplir con las demás obligaciones que le impone las bases de licitación y el contrato de prestación de servicios.
+10.6. Gastos e impuestos
+Todos los gastos que se generen o produzcan por causa o con ocasión de este contrato, tales como los gastos notariales de celebración de contratos y/o cualesquiera otros que se originen en el cumplimiento de obligaciones que, según las Bases, ha contraído el oferente adjudicado, serán de cargo exclusivo de éste y no podrán ser descontados o cobrados, del presupuesto entregado por la SISS para la ejecución del contrato (por ejemplo, no podrán ser cobrados como “gastos administrativos”); lo anterior, salvo que la regulación específica de tales gastos o impuestos disponga otra cosa.
+10.7. Prohibición de cesión de contrato y subcontratación
+El proveedor no podrá ceder ni transferir en forma alguna, total ni parcialmente, los derechos y obligaciones que nacen del desarrollo de esta licitación y del respectivo contrato que se celebre con la institución contratante.
+10.8. Efectos derivados de Incumplimientos del Proveedor
+10.8.1. Multas
+El proveedor adjudicado deberá pagar multas por el o los atrasos en que incurra en la entrega de los bienes o por incumplimientos en la prestación de los servicios, de conformidad con las presentes bases de licitación.
+Tipo de multa
+Aplicación de la multa
+Multas por atraso en la entrega de informes
+Se considerará como día de atraso aquel que comience a contarse desde el primer día hábil siguiente a la fecha establecida para la entrega de los informes del numeral 10.12 de las bases administrativas, según lo dispuesto en las bases técnicas de licitación numeral 8. La multa aplicable será equivalente al 0,2% del valor total del contrato, por cada día hábil transcurrido, con un máximo de 10 días hábiles administrativos. Alcanzado dicho límite, la SISS pondrá término anticipado al contrato por incumplimiento.
+Multas por deficiencias en la calidad de los servicios entregados
+a) Amonestación: la amonestación procederá ante una falta menor al contrato por parte del oferente. Se dejará constancia por escrito y el documento será firmado por ambas partes. La amonestación no estará afecta a sanciones pecuniarias, salvo que se acumulen más de dos amonestaciones en el periodo de un mes, en cuyo caso se aplicará una multa menos grave.
+b) Multa: El rango de la multa será determinado mediante resolución fundada y en mérito de los antecedentes que haya recabado, de entre las siguientes opciones:
+b.1 Incumplimiento leve : Importa una sanción de multa de 0,5% del valor total del contrato , la cual se aplicará por incumplimiento o falta de diligencia de las obligaciones contraídas que no implique riesgos a las personas o daño a los bienes de la SISS o a su imagen.
+b.2 Incumplimiento menos grave : Importa una sanción de multa de 1% del valor total del contrato la cual se aplicará por incumplimientos que impliquen riesgo a las personas o bienes de la SISS, pero que sea susceptible de corrección.
+b.3 Incumplimiento grave : Importa una sanción de multa de 2% del valor total del contrato. Entendiéndose por incumplimiento grave aquellos incumplimientos del contrato que afecten directamente la operatividad de la Superintendencia, es decir, impiden que los funcionarios puedan desarrollar sus funciones en forma normal. Son incumplimientos graves, sin que se trate de una enumeración taxativa, los siguientes:
+● La no entrega de la prestación del bien o servicio requerido, por causa imputable al proveedor o la entrega parcializada, de acuerdo con lo estipulado en las bases de licitación o en el contrato suscrito con el adjudicatario.
+● La entrega de los bienes o servicios que no den cumplimiento a los requerimientos técnicos especificados en las bases técnicas de la licitación o lo señalado por el adjudicatario en su oferta.
+● Aquellas que inciden en la prosecución de la contratación.
+El incumplimiento grave importa el término anticipado del contrato según dispone el numeral 10.8.2 de estas bases de licitación.
+Las multas anteriormente señaladas serán aplicadas tantas veces como situaciones de incumplimiento, según lo anteriormente previsto, se produzcan durante la vigencia del contrato. Con todo, las referidas multas no podrán sobrepasar el 30% del valor del contrato. En caso de que se supere ese porcentaje, se dispondrá el término anticipado del contrato, de acuerdo con la cláusula N°10.8.2, numeral 7) de estas bases de licitación. También se dispondrá el término anticipado de contrato cuando se apliquen más de tres multas totalmente tramitadas en un período de seis meses consecutivos, contados desde la primera multa aplicada, esto de conformidad con lo dispuesto en la referencia aludida.
+Las multas deberán ser pagadas por el contratista en el plazo máximo de 10 días hábiles administrativos contados desde la notificación de la resolución que aplica la multa.
+Las multas serán cobradas en pesos chilenos. En este sentido, cuando las multas se fijen en moneda extranjera o unidades de fomento (UF), el monto en moneda nacional será determinado al momento de dictar la resolución que aplica la multa respectiva, utilizando para ello los factores de conversión determinados por las fuentes oficiales a dicha fecha. Cuando el cálculo del monto de la respectiva multa, convertido a pesos chilenos, resulte un número con decimales, éste se redondeará al número entero más cercano.
+Las multas se aplicarán sin perjuicio del derecho de la SISS de recurrir ante los Tribunales Ordinarios de Justicia, a fin de hacer efectiva la responsabilidad del contratante incumplidor.
+No procederá el cobro de las multas señaladas en este punto, si el incumplimiento se debe a un caso fortuito o fuerza mayor, de acuerdo con los artículos 45 y 1547 del Código Civil o una causa enteramente ajena a la voluntad de las partes, el cual será calificado como tal por la SISS, en base al estudio de los antecedentes por los cuales el oferente adjudicado acredite el hecho que le impide cumplir.
+10.8.2. Término Anticipado de Contrato
+La SISS está facultada para declarar administrativamente el término anticipado del contrato, en cualquier momento, sin derecho a indemnización alguna para el adjudicado, si concurre alguna de las causales que se señalan a continuación:
+El incumplimiento grave de las obligaciones contraídas por el proveedor, cuando sea imputable a éste. Se entenderá por incumplimiento grave la no ejecución o la ejecución parcial por parte del adjudicatario de las obligaciones contractuales, descritas en las presentes Bases, sin que exista alguna causal que le exima de responsabilidad, y cuando dicho incumplimiento le genere a la SISS perjuicio en el cumplimiento de sus funciones.
+Si el adjudicado se encuentra en estado de notoria insolvencia o fuere declarado deudor en un procedimiento concursal de liquidación, a menos que se mejoren las cauciones entregadas o las existentes sean suficientes para garantizar el cumplimiento del contrato. Lo anterior, sin perjuicio de lo dispuesto en la Ley N° 20.720 que sustituye el régimen concursal vigente por una ley de reorganización y liquidación de empresas y personas y perfecciona el rol de la Superintendencia del ramo.
+Por exigirlo el interés público o la seguridad nacional, razones de ley o de la autoridad ministerial de Salud, dictadas en caso de epidemias, pandemias u otras emergencias sanitarias en el país, que hagan imperiosa su inmediata terminación, debidamente justificado.
+Registrar saldos insolutos de remuneraciones o cotizaciones de seguridad social con sus actuales trabajadores o con trabajadores contratados en los últimos dos años, a la mitad del período de ejecución del contrato, con un máximo de seis meses.
+Si el adjudicatario, sus representantes o el personal dependiente de aquél, no actuaren éticamente durante la ejecución del respectivo contrato, o propiciaren prácticas corruptas, tales como:
+Dar u ofrecer obsequios, regalías u ofertas especiales al personal de la SISS, que pudiere implicar un conflicto de intereses, presente o futuro, entre el respectivo adjudicatario y la SISS.
+Dar u ofrecer cualquier cosa de valor con el fin de influenciar la actuación de un funcionario público durante la relación contractual objeto de la presente licitación.
+Tergiversar hechos, con el fin de influenciar decisiones de la SISS.
+Inhabilidad sobreviniente de uno de los integrantes de la UTP en el Registro de Proveedores, que signifique que la UTP no pueda continuar ejecutando el contrato con los restantes miembros en los mismos términos adjudicados.
+De constatarse que los integrantes de la UTP constituyeron dicha figura con el objeto de vulnerar la libre competencia. En este caso, deberán remitirse los antecedentes pertinentes a la Fiscalía Nacional Económica.
+Retiro de algún integrante de la UTP que hubiere reunido una o más características objeto de la evaluación de la oferta.
+Cuando el número de integrantes de una UTP sea inferior a dos y dicha circunstancia ocurre durante la ejecución del contrato.
+Disolución de la UTP.
+La comprobación de que el adjudicatario, al momento de presentar su oferta contaba con información o antecedentes relacionados con el proceso de diseño de las respectivas bases, encontrándose a consecuencia de ello en una posición de privilegio en relación con el resto de los oferentes, ya sea que dicha información hubiese sido conocida por el proveedor en razón de un vínculo laboral o profesional entre éste y la SISS, o bien, como resultado de prácticas contrarias al ordenamiento jurídico.
+En caso de que las multas cursadas, en total, sobrepasen el 30% del valor total contratado o cuando se apliquen más de tres multas totalmente tramitadas en un período de seis meses consecutivos.
+En caso de ser el adjudicatario de una Unión Temporal de Proveedores (UTP) y concurra alguna de las siguientes circunstancias:
+En el caso de incumplimiento de lo dispuesto en la cláusula N° 10.7 “Prohibición de cesión de contrato y subcontratación”.
+En el caso de incumplimiento de lo dispuesto en la cláusula N° 10.14 “Pacto de integridad”.
+En el caso de incumplimiento de lo dispuesto en la cláusula N° 10.16 “Confidencialidad”.
+Por alguna de las causales previstas en el artículo 13 bis de la ley N° 19.886 y en el artículo 130 de su Reglamento.
+En caso de incurrir en alguna de las situaciones previstas en la cláusula N° 5 de las bases de licitación que, en definitiva, inhabiliten al proveedor para contratar con el Estado en conformidad con las disposiciones ahí contenidas.
+El término anticipado por incumplimientos se aplicará siguiendo el procedimiento establecido en la cláusula N° 10.9 “Procedimiento para aplicación de medidas derivadas de incumplimientos”.
+Resuelto el término anticipado, en virtud de las causales anteriormente señaladas, no operará indemnización alguna para el adjudicatario, debiendo la SISS concurrir al pago de las obligaciones ya cumplidas que se encontraren insolutas a la fecha de liquidación del contrato.
+Resciliación o término de mutuo acuerdo
+Sin perjuicio de lo anterior, la SISS y el respectivo adjudicatario podrán poner término al contrato en cualquier momento, de común acuerdo, sin constituir una medida por incumplimiento. En este caso, no aplicará el cobro de la garantía de fiel cumplimiento, si se hubiese exigido.
+10.9. Procedimiento para aplicación de medidas derivadas de incumplimientos
+Detectada una situación que amerite la aplicación de una multa u otra medida derivada de incumplimientos contemplada en las presentes bases, la SISS notificará inmediatamente de ello al adjudicado, personalmente o por carta certificada, informándole sobre la medida a aplicar y sobre los hechos que la fundamentan.
+A contar de la notificación singularizada en el párrafo anterior, el proveedor tendrá un plazo de 5 días hábiles administrativos para efectuar sus descargos por escrito, acompañando todos los antecedentes que lo fundamenten.
+Vencido el plazo indicado sin que se hayan presentado descargos, se aplicará la correspondiente medida por medio de una resolución fundada de la SISS.
+Si el proveedor ha presentado descargos dentro del plazo establecido para estos efectos, la SISS tendrá un plazo de hasta 20 días hábiles administrativos, contados desde la recepción de los descargos del proveedor, para rechazarlos o acogerlos, total o parcialmente. Al respecto, el rechazo total o parcial de los descargos del respectivo proveedor deberá formalizarse a través de la dictación de una resolución fundada de la SISS, en la cual deberá detallarse el contenido y las características de la medida. La indicada resolución deberá notificarse al respectivo proveedor adjudicado personalmente o mediante carta certificada.
+Recursos: El proveedor adjudicado podrá impugnar dicho acto administrativo mediante los recursos contemplados en la Ley 19.880, debiendo acompañar todos los antecedentes que justifiquen eliminar, modificar o reemplazar la respectiva medida.
+La resolución que acoja el recurso podrá modificar, reemplazar o dejar sin efecto el acto impugnado.
+● Consideraciones respecto a las notificaciones:
+Aun cuando la regla general en materia de notificaciones es que éstas se realicen personalmente o por carta certificada, las partes pueden convenir, en el acto de la suscripción del contrato o durante su vigencia, que la notificación se realice por medios electrónicos, debiendo constar, expresamente y por escrito, la autorización del proveedor contratante.
+Las notificaciones por carta certificada se entenderán practicadas a contar del tercer día siguiente a su recepción en la oficina de Correos que corresponda.
+Sin perjuicio de lo antes expuesto, si durante la vigencia del contrato entra en vigor la Ley N° 21.180 de Transformación Digital del Estado, que permite la notificación electrónica de los procedimientos administrativos, las notificaciones que se disponen en el presente procedimiento se podrán realizar a través del módulo de gestión de contratos del Sistema de Información www.mercadopublico.cl.
+● Procedencia de la responsabilidad:
+El proveedor adjudicado será responsable por hechos imputables a su incumplimiento directo y no por aquellos originados en causales de fuerza mayor o caso fortuito, o en los cuales se demuestre que fueron ocasionados por causas imputables a la SISS o por terceros no vinculados al proveedor adjudicado.
+10.10. Modificación del contrato
+Las partes, de común acuerdo, podrán modificar los contratos correspondientes por motivos fundados y en caso de que ello sea indispensable para adecuarlo a la correcta satisfacción de las necesidades de la institución. La modificación, si la hubiere, formará parte integrante del respectivo contrato. En ningún caso la modificación podrá alterar la naturaleza del objeto de éste, tampoco podrá alterar la aplicación de los principios de estricta sujeción a las bases y de igualdad de los oferentes, así como tampoco podrá aumentarse el monto del contrato más allá de un 30% del valor total del respectivo contrato, para lo cual deberá contar con la debida autorización presupuestaria, si fuere procedente.
+Toda modificación al contrato deberá ser efectuada mediante acuerdo suscrito a tal efecto y entrará en vigencia una vez totalmente tramitado el acto administrativo aprobatorio del mismo.
+No obstante, esta Superintendencia podrá modificar el contrato, unilateralmente, en los siguientes casos:
+• Cuando como consecuencia de un cambio en la fecha del inicio del estudio tarifario se deban modificar las fechas de entrega de los informes señalados en las presentes bases.
+• Cuando no se llevare a efecto o se postergue el cálculo tarifario de alguna de las empresas a que se refiere el presente estudio, sea debido a una prórroga de las fórmulas tarifarias vigentes u otro hecho o decisión de la autoridad que impida o haga desaparecer el objeto del proceso tarifario respectivo. En este caso esta Superintendencia podrá disminuir los servicios y pagos contratados, lo que será aprobado mediante resolución fundada.
+En estos casos, el proveedor deberá hacer entrega de una nueva garantía de fiel cumplimiento que cubra el nuevo monto y/o periodo de ejecución ― si dicha caución fue exigida ― , la que deberá ajustarse a lo establecido en la cláusula N° 8.2 “Garantía de fiel cumplimiento de contrato” de las bases de licitación.
+En el caso de las contrataciones formalizadas mediante orden de compra (contrataciones inferiores a 100 UTM), el organismo contratante deberá emitir una nueva orden de compra que refleje la modificación de contrato en cuestión, a la cual deberá adjuntar el acto administrativo que aprueba dicha modificación de contrato.
+Tratándose de cambios de fecha de entrega de informes, según lo indicado en el último acápite del numeral 8 de las bases técnicas, la modificación se entenderá formalizada a través de correo electrónico del inspector fiscal.
+10.11. Del Precio
+La SISS le pagará al proveedor por los servicios efectivamente prestados y recepcionados conforme, de acuerdo con el precio indicado por el proveedor a en su oferta económica, producto del cual resultó adjudicado de conformidad con lo indicado en la cláusula N° 9.8 “Adjudicación” de las bases de licitación.
+Se deja constancia que la oferta económica adjudicada no estará sujeta a condiciones de reajustes bajo ningún fundamento. De esta manera, se establece que, salvo los impuestos que procedan, no procederá el pago de ningún tipo de cobro adicional al que no sea exclusivamente el pago de los servicios efectivamente prestados y las bonificaciones que puedan proceder en virtud de lo indicado en esta cláusula. Por lo tanto, para mayor claridad, todos los costos asociados a la prestación de los servicios encomendados y/o cualquier otro gasto que deba incurrir el proveedor para dar cabal cumplimiento a las responsabilidades y obligaciones contraídas por éste al momento de participar de esta licitación, resultar adjudicado y finalmente contratado por parte de la SISS, deberán ser asumidos exclusivamente por el adjudicatario y no podrán ser traspasados a la SISS bajo ningún tipo de mecanismo.
+10.12. Facturación y pago
+Los pagos se harán efectivos solo una vez dictado y tramitado el acto administrativo que aprueba la celebración del contrato.
+La SISS realizará pagos de acuerdo con las etapas, actividades y productos definidos en los numerales 5 y 8 de las Bases Técnicas y que se consideran a continuación :
+Empresas
+Informe
+Entregable
+% Pago
+Aguas Santiago Poniente S.A.
+1
+Primera versión Vector de Precios Unitarios (VPU)
+8,70%
+2
+Segunda versión Vector de Precios Unitarios (VPU)
+3,48%
+3
+Versión de Intercambio de Vector de Precios Unitarios
+3,48%
+8
+Informe Final
+1,74%
+Empresa de Servicios Sanitarios San Isidro ESSSI- Huertos Familiares
+1
+Primera versión Vector de Precios Unitarios (VPU)
+8,70%
+2
+Segunda versión Vector de Precios Unitarios (VPU)
+3,48%
+3
+Versión de Intercambio de Vector de Precios Unitarios
+3,48%
+8
+Informe Final
+1,74%
+Aguas del Altiplano
+1
+Primera versión Vector de Precios Unitarios (VPU)
+19,57%
+2
+Segunda versión Vector de Precios Unitarios (VPU)
+13,04%
+3
+Tercera versión Vector de Precios Unitarios (VPU)
+13,04%
+4
+Versión de Intercambio de Vector de Precios Unitarios
+13,04%
+9
+Informe Final
+6,51%
+El proveedor solo podrá facturar los servicios efectivamente prestados y recibidos conforme por la SISS, una vez que el Inspector Fiscal autorice la facturación en virtud de la recepción conforme de los productos. La SISS rechazará todas las facturas que hayan sido emitidas sin contar con la recepción conforme de los servicios y la autorización expresa de facturar por parte de éste.
+Recibido conforme el bien o servicio, el adjudicatario deberá presentar la factura o boleta de servicios, conjuntamente con el Certificado de Cumplimiento de Obligaciones Laborales y Previsionales (Ley de Subcontratación) de la Dirección del Trabajo, el que, dependiendo de la fecha de los pagos, deberá corresponder como máximo al mes que antecede a la fecha de los mismos. Tratándose de una UTP, el certificado deberá ser presentado por cada integrante.
+El pago será efectuado dentro de los 30 días corridos siguientes, contados desde la recepción conforme de la factura respectiva, de acuerdo con lo dispuesto en el artículo 133 del Reglamento de la Ley N°19.886.
+Con todo, para proceder a los mencionados pagos, se requerirá que previamente la SISS registre en el Sistema de Información:
+a) La entrega de los bienes o la fecha de cumplimiento de la prestación de servicios, por parte del proveedor, en el momento en que esto ocurra.
+b) La recepción conforme de los bienes y/o servicios adquiridos, por la jefatura de la unidad encargada de adquisiciones de la SISS, por quien tenga delegada dicha función o por quien haya sido designado administrador del contrato.
+Si no hubiese conformidad con los bienes y/o servicios adquiridos, deberá registrarse los hechos en que se funda la disconformidad y acompañar documentos o antecedentes de respaldo de aquello. En este caso no se procederá al pago, sin perjuicio de la aplicación de otras medidas que correspondan.
+El pago de los servicios será en pesos chilenos, a través de transferencia electrónica efectuada por la Superintendencia de Servicios Sanitarios o la Tesorería General de la República, según corresponda.
+Cabe señalar que, cuando el resultado del monto a facturar resulte un número con decimales, éste se redondeará al número entero siguiente en caso de que la primera cifra decimal sea igual o superior a 5. En caso contrario el monto deberá ser redondeado al número entero anterior.
+La emisión del Documento Tributario Electrónico debe ser enviado según las indicaciones del SII. Si el proveedor ocupa la plataforma de facturación gratuito del SII, el proveedor adjudicado debe dar revisión del campo 801 ingresando el ID exacto de la orden de compra emitida en relación con la licitación.
+En caso de que el proveedor adjudicado utilice sistema de facturación particular, al momento de emitir la factura, debe enviar ésta en formato XML a la casilla dipresrecepcion@custodium.com, indicando también en el campo 801 el ID exacto de la orden de compra emitida en relación con la licitación.
+Para más información revisar el “Instructivo para la Emisión de Facturas y otros Documentos Tributarios Electrónicos, en los computadores de los contribuyentes” desde la página del Servicio de Impuestos Internos.
+10.12.1. Procedencia de anticipos y reajustes
+La presente contratación no permite la posibilidad de que se efectúen anticipos de recursos al proveedor por parte de la SISS.
+El valor convenido para el contrato se considerará invariable y no reajustable.
+10.13. Coordinador del Contrato
+El adjudicatario deberá nombrar un coordinador del contrato, cuya identidad deberá ser informada a la SISS, con el objeto de coordinar y controlar el correcto cumplimiento del servicio contratado. Por su parte, la SISS designará a un inspector fiscal o administrador de contrato que se vinculará directamente con el adjudicatario.
+Las designaciones del coordinador del contrato por parte del proveedor y el administrador de contrato por parte de la SISS deberán realizarse juntamente con la suscripción del contrato.
+En el desempeño de su cometido, el coordinador del contrato deberá, a lo menos:
+Informar oportunamente a la SISS de todo hecho relevante que pueda afectar el cumplimiento del contrato y el suministro de los productos o prestación de los servicios, según corresponda.
+Representar al proveedor, en la discusión de las materias relacionadas con la ejecución del contrato.
+Coordinar las acciones que sean pertinentes para la operación y cumplimiento del contrato.
+Las demás que le encomiende las bases y el contrato suscrito entre las partes.
+Todo cambio posterior del coordinador del contrato del proveedor deberá ser informado por éste al responsable de administrar de contrato por parte de la SISS, a más tardar dentro de los 2 días hábiles administrativos siguientes de efectuado el cambio, mediante correo electrónico.
+Por su parte, la SISS definirá un administrador o inspector fiscal de contrato cuya función será:
+Efectuar la coordinación general del contrato.
+Generar los documentos de recepción conforme con los que se autorizarán los pagos correspondientes.
+Supervisar el correcto desarrollo y cumplimiento del contrato.
+Las demás funciones que le encomienden las bases y el contrato suscrito entre las partes.
+La vía formal de comunicación entre el adjudicatario y la SISS será exclusivamente el correo electrónico institucional/corporativo, por lo tanto, cualquier materia pertinente a la ejecución del contrato y las prestaciones del servicio adjudicado, deberán ser efectuados por dicha vía de comunicación, siendo inválido cualquier otro medio de interacción, ya sea físico o virtual, salvo que así sea dispuesto expresamente en estas bases de licitación para situaciones particulares.
+10.14. Pacto de Integridad
+El oferente, y posteriormente, el proveedor adjudicado, declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes.
+Especialmente, el oferente, y posteriormente, el proveedor adjudicado, acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo con las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1. Respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1°, 4°, 5°, 6°, 12°, y 16°, en conformidad al artículo 485 del Código del Trabajo. Asimismo, se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo con los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+2. No ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de el o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3. No intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquiera de sus tipos o formas.
+4. Revisar y verificar toda la información y documentación que deba presentar para el presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar su veracidad, integridad, legalidad, consistencia, precisión y vigencia. En virtud de lo anterior, el oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, debidamente analizada y estudiada en cuanto a su viabilidad e integridad, por lo que dicha propuesta es presentada en términos técnicos y económicos ajustados a la realidad, que garantizan la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+5. Ajustar su actuar y cumplir con los principios de legalidad, probidad y transparencia en el presente proceso licitatorio y en la ejecución del contrato.
+6. El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7. El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados, dependientes, asesores y/o agentes y, en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+8. Una vez iniciado el procedimiento de contratación, el oferente se obliga a cumplir la prohibición contenida en el artículo 35 ter de la Ley N° 19.886, esto es, no podrá mantener comunicación entre los participantes o interesados en el proceso de contratación, o entre eventuales interesados o participantes en él y las personas que desempeñen funciones en el organismo licitante que participen del proceso de adjudicación, independientemente de su calidad jurídica, en lo referido directa o indirectamente a tal proceso, salvo que se realice a través del Sistema de Información y Gestión de Compras Públicas administrado por la Dirección de Compras y Contratación Pública, y en la forma establecida en las bases de licitación, que asegure la participación e igualdad de todos los oferentes.
+Se deja constancia que cualquier incumplimiento por parte de los oferentes a lo dispuesto en el Pacto de Integridad indicado en esta cláusula, que sea observado durante el transcurso del respectivo proceso licitatorio, dará lugar a que sus respectivas ofertas sean declaradas inadmisibles . Asimismo, si se observare algún incumplimiento por parte del adjudicatario al presente Pacto de Integridad con posterioridad a la adjudicación y anterior al momento de contratación, dará pie a que la correspondiente adjudicación sea dejada sin efecto respecto del producto/servicio que le fue adjudicado, pudiendo readjudicarse la licitación, en atención a lo dispuesto en la cláusula N°9.10 de las presentes bases de licitación. En los dos casos anteriormente señalados, la SISS ejecutará la garantía de seriedad de la oferta presentada por el proveedor incumplidor, si se hubiese exigido. Finalmente, si durante la ejecución del contrato se detectan situaciones en donde el proveedor contratado haya incumplido el presente Pacto de Integridad, se producirá el término anticipado del contrato en conformidad con la cláusula N° 10.8.2, numeral 10, de estas bases de licitación.
+10.15. Comportamiento ético del adjudicatario
+El adjudicatario que preste los servicios deberá observar, durante toda la época de ejecución del contrato, el más alto estándar ético exigible a los funcionarios públicos. Dichos estándares de probidad deben entenderse equiparados a aquellos exigidos a los funcionarios de la Administración Pública, en conformidad con el Título III de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado.
+10.16. Confidencialidad
+El adjudicatario no podrá utilizar para ninguna finalidad ajena a la ejecución del contrato, la documentación, los antecedentes y, en general, cualquier información, que haya conocido o a la que haya accedido, en virtud de cualquier actividad relacionada con el contrato.
+El adjudicatario, así como su personal dependiente que se haya vinculado a la ejecución del contrato, en cualquiera de sus etapas, deben guardar confidencialidad sobre los antecedentes relacionados con el proceso licitatorio y el respectivo contrato.
+El proveedor adjudicado debe adoptar medidas para el resguardo de la confidencialidad de la información, reservándose la SISS el derecho de ejercer las acciones legales que correspondan, de acuerdo con las normas legales vigentes, en caso de divulgación no autorizada, por cualquier medio, de la totalidad o parte de la información referida.
+La divulgación, por cualquier medio, de la totalidad o parte de la información referida en los párrafos anteriores, por parte del proveedor, durante la vigencia del contrato o dentro de los 5 años siguientes después de finalizado éste, podrá dar pie a que la SISS entable en su contra las acciones judiciales que correspondan. Con todo, tratándose de bases de datos de carácter personal, la obligación de confidencialidad dura indefinidamente, de acuerdo con la Ley N° 19.628, sobre Protección de la Vida Privada.
+Si durante la ejecución del contrato se detectan situaciones en donde el proveedor contratado haya incumplido lo indicado en esta cláusula, se producirá el término anticipado del contrato en conformidad con la cláusula N° 10.8.2, numeral 11, de estas bases de licitación; lo anterior, sin perjuicio de las acciones legales que pudiesen originarse con ocasión de esta situación.
+10.17. Saldos insolutos de remuneraciones o cotizaciones de seguridad social
+Durante la vigencia del respectivo contrato el adjudicatario deberá acreditar que no registra saldos insolutos de remuneraciones o cotizaciones de seguridad social con sus actuales trabajadores o con trabajadores contratados en los últimos dos años. Lo anterior, es sin perjuicio de las obligaciones que a este respecto se le exijan para autorizar el pago de la cuota correspondiente durante el desarrollo del servicio. Esta declaración deberá entregarse al cumplirse la mitad del periodo de ejecución del contrato, con un máximo de seis meses. En el caso de una Unión Temporal de Proveedores (UTP), deberá ser entregada por cada integrante de esta.
+Para efectos de acreditar el cumplimiento de lo indicado en el párrafo precedente, el adjudicatario deberá entregar durante la vigencia del contrato, a la mitad del período de vigencia del contrato , con un máximo de seis meses, el “Certificado de Cumplimiento de Obligaciones Laborales y Previsionales”, otorgado por la Dirección del Trabajo o, en su defecto, una Declaración Jurada en los cuales se indique que “no registra saldos insolutos de remuneraciones o cotizaciones de seguridad social con sus actuales trabajadores o con trabajadores contratados en los últimos dos años” según el formato del Anexo N° 7 “Declaración jurada para contratar”.
+La SISS podrá requerir al adjudicatario, en cualquier momento, los antecedentes que estime necesarios para acreditar el cumplimiento de las obligaciones laborales y sociales antes señaladas, dentro del marco de lo permitido por la regulación nacional o internacional que sea aplicable.
+En caso de que el proveedor adjudicado registre saldos insolutos de remuneraciones o cotizaciones de seguridad social con sus actuales trabajadores o con trabajadores contratados en los últimos dos años, los primeros estados de pago producto de esta licitación deberán ser destinados al pago de dichas obligaciones, debiendo éste acreditar que la totalidad de las obligaciones se encuentran liquidadas al cumplirse la mitad del período de ejecución de las prestaciones, con un máximo de seis meses.
+La SISS deberá exigir que la empresa adjudicada proceda a dichos pagos y le presente los comprobantes y planillas que demuestren el total cumplimiento de la obligación. El incumplimiento de estas obligaciones por parte del adjudicatario dará derecho a terminar la relación contractual, en virtud de la cláusula N° 10.8.2 “Término anticipado del contrato”, numeral 4, pudiendo llamarse a una nueva licitación en la que la empresa referida no podrá participar.
+10.18. Normas laborales
+El adjudicatario, en su calidad de empleador, será responsable exclusivo del cumplimiento íntegro y oportuno de las normas del Código del Trabajo y leyes complementarias, leyes sociales, de previsión, de seguros, de enfermedades profesionales, de accidentes del trabajo y demás pertinentes respecto de sus trabajadores y/o integrantes de sus respectivos equipos de trabajo.
+En consecuencia, el adjudicatario será responsable, en forma exclusiva, y sin que la enumeración sea taxativa, del pago oportuno de las remuneraciones, honorarios, indemnizaciones, desahucios, gratificaciones, gastos de movilización, beneficios y, en general, de toda suma de dinero que, por cualquier concepto, deba pagarse a sus trabajadores y/o integrantes de sus respectivos equipos de trabajo.
+La SISS se reserva el derecho a exigir al contratista, a simple requerimiento de la contraparte técnica, y sin perjuicio de lo dispuesto en el artículo 4° de la Ley de Compras y el artículo 183-C del Código del Trabajo, un certificado que acredite el monto y estado de cumplimiento de las obligaciones laborales y previsionales emitido por la Inspección del Trabajo respectiva, o bien, por medios idóneos que garanticen la veracidad de dicho monto y estado de cumplimiento, respecto de sus trabajadores. Ello, con el propósito de hacer efectivo por parte de la SISS, su derecho a ser informado y el derecho de retención, consagrados en el artículo 183-C del Código del Trabajo, en el marco de la responsabilidad subsidiaria derivada de dichas obligaciones laborales y previsionales, a la que alude el artículo 183-D del mismo Código.
+Por otra parte, se deja expresa constancia que la suscripción del contrato respectivo no significará en caso alguno que el adjudicatario, sus trabajadores o integrantes de los equipos presentados por éstos, adquieran la calidad de funcionarios públicos, no existiendo vínculo alguno de subordinación o dependencia de ellos con la SISS.
+10.19. Relación entre la SISS y el personal del proveedor
+Se deja expresamente establecido que la SISS no tiene ni tendrá ninguna relación laboral y, por lo tanto, no asume ninguna obligación para con el personal que el contratista destine o contrate para la provisión de los servicios licitados, especialmente aquellas relacionadas con aspectos laborales y previsionales, siendo tales obligaciones de exclusiva responsabilidad y cargo del contratista, quien prestará el servicio bajo su propia responsabilidad y riesgo.
+En este sentido, se deja constancia que la suscripción del contrato respectivo no significará en caso alguno que el contratista, sus trabajadores, o integrantes de los equipos presentados por estos, adquieran la calidad de funcionarios públicos, no existiendo vínculo alguno de subordinación o dependencia de ellos con la SISS.
+El adjudicatario y el personal bajo su dependencia se obligan a respetar las normas internas e instrucciones de la SISS.
+10.20. Propiedad de la Información
+La SISS será la titular de todos los datos de transacciones, bitácoras (logs), parámetros, documentos electrónicos y archivos adjuntos y, en general, de las bases de datos y de toda información contenida en la infraestructura física y tecnológica que le suministre el proveedor contratado y que se genere en virtud de la ejecución de los servicios objeto de la presente licitación para el respectivo contrato.
+El proveedor no podrá utilizar la información indicada en el párrafo anterior, durante la ejecución del contrato ni con posterioridad al término de su vigencia, sin autorización escrita de la SISS. Por tal motivo, una vez que el proveedor entregue dicha información a la SISS o al finalizar la relación contractual, deberá borrarla de sus registros lógicos y físicos.
+10.21. Sometimiento a la legislación nacional.
+El proveedor por el sólo hecho de participar en este proceso se someterá a la legislación chilena y, entre otros, a los siguientes cuerpos legales y reglamentos aplicables al servicio contratado, así como sus eventuales modificaciones:
+- La Constitución Política de la República, en particular sus artículos 19 N° 2, 3, 4 y 5.
+- Ley N° 19.628, sobre Protección de la Vida Privada y su reglamento;
+- Ley N° 20.285, sobre Acceso a la Información Pública;
+- Ley N° 19.886, de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios.
+10.22. Acceso a sistemas
+En caso de que el personal del proveedor adjudicado requiera acceso a los sistemas de la SISS para llevar a cabo las prestaciones contratadas, deberá previamente informar a través de su coordinador del contrato a la contraparte de la SISS, el nombre y RUT de las personas que accederán, el objeto de actividad, la fecha y lugar, y el tipo de sistemas, información o equipos que requerirá.
+Solo podrán tener acceso a los sistemas aquellas personas autorizadas por la contraparte de la SISS, en los términos que ésta determine y se entenderá que existe prohibición de acceso a todo otro sistema, información y equipos que no estén comprendidos en la autorización.
+Si el personal del proveedor adjudicado que recibe la autorización de acceso utiliza equipos propios, deberán individualizarse previamente.
+[1] Unión Temporal de Proveedores (UTP): Las ofertas de las UTP y su evaluación deberán ceñirse a las disposiciones del artículo 180 y siguientes del Reglamento de la ley N° 19.886 y, preferentemente, seguir las recomendaciones de la Directiva N° 22 de la Dirección ChileCompra disponible en https://www.chilecompra.cl/directivas-de-compra/.
+Bases Técnicas
+Antecedentes Generales:
+En las bases para la elaboración de los estudios de fijación de tarifas se establece que en la determinación de los costos de inversión en infraestructura operacional y de apoyo de la empresa modelo, se deberá utilizar un método de valoración de activos basado en la aplicación del concepto de costo de sustitución.
+Con este enfoque se busca tipificar los activos y sus componentes y determinar su valor, seleccionando de las alternativas tecnológicas disponibles en el mercado; la que resulte ser más eficiente, técnica y económicamente, y reconociendo en los costos las potenciales economías de escala y las normativas vigentes.
+La normativa de tarifas, específicamente el artículo 29° del Reglamento, establece que los costos de inversión deberán desagregarse al nivel de los distintos tipos de instalaciones constitutivas de los sistemas correspondientes a las etapas del servicio sanitario consideradas.
+En tal sentido, las bases señalan que toda obra de infraestructura de la empresa modelo debe esencialmente valorizarse como una Obra Tipo, es decir, la empresa modelo sólo debiera estar conformada de obras tipo en una situación de régimen. Sin embargo, existen situaciones excepcionales, como puede ser la introducción de una nueva tecnología o una obra muy específica y en tales casos, las bases incorporan el concepto de Obras Especiales para dar cabida a situaciones de excepción. En consecuencia, la empresa modelo está compuesta por dos categorías de obras: 1) Obras Tipos y 2) Obras Especiales.
+En la primera categoría existen aproximadamente 40 tipos de obras, en las que se destaca las redes de agua potable, redes de alcantarillado, estanques de regulación, conducciones de agua potable y aguas servidas, plantas elevadoras, plantas de tratamiento de agua potable, plantas de tratamiento de aguas servidas y captaciones, entre otros.
+En lo que respecta al proceso de diseño y valorización de Obras Tipo (indistintamente “tipos de instalaciones” o “infraestructura tipo”), este consiste esencialmente en la cubicación estándar de las partidas de obras tipo para distintos tamaños y la aplicación de precios unitarios eficientes, incorporando las variables que explican el costo a partir de las características o componentes relevantes de la infraestructura. Para realizar la valorización se dispone de un conjunto de planillas de cálculo o libros de Excel, denominados “Matrices de Valorización”, que mediante el ingreso de las variables que caracterizan a la obra tipo, se efectúa la cubicación y se realiza la valorización aplicando un vector de precios unitarios a las partidas cubicadas. Por tanto, en cada estudio deberá construirse una matriz por cada obra tipo, y un vector de precios unitarios que incluya los precios que requieran todas las matrices para realizar la valorización.
+Si bien tanto las matrices de valorización como el vector de precios unitarios tienen una alta importancia en la definición del nivel de inversiones de la empresa modelo, las principales discrepancias de las empresas se focalizan en el vector de precios unitarios y es donde se observa una de mayores diferencias entre el estudio de la SISS y el del prestador. En términos tarifarios, las diferencias que se observan en el vector de precios unitarios representan entre 9 a 15 puntos de tarifas.
+Actualmente el vector de precios lo componen más de 1.000 partidas, de las cuales 30 son las más relevantes, entre las que destacan las partidas de costos directos de la familia movimientos de tierra (excavaciones, rellenos, cama de arena), hormigones, suministro y colocación de tuberías, rotura y reposición de pavimentos de calzadas y aceras, entre otras
+El calendario referencial de hitos del proceso tarifario de cada empresa se muestra a continuación:
+Hito
+Aguas Santiago Poniente
+ESSSI- Huertos Familiares
+Aguas del Altiplano
+Publicación Bases Preliminares
+30/09/2026
+15/11/2026
+05/10/2026
+Entrega de Información
+15/02/2027
+02/04/2027
+20/02/2027
+Intercambio de Estudios Tarifarios
+30/07/2027
+15/09/2027
+04/10/2027
+Entrega de Discrepancias
+29/08/2027
+15/10/2027
+03/11/2027
+Fecha máxima para Acuerdo Tarifario
+13/09/2027
+30/10/2027
+18/11/2027
+Fecha estimada Fallo de Expertos
+12/12/2027
+28/01/2028
+16/04/2028
+Objetivo General:
+El objetivo general de este estudio es determinar el vector de precios unitarios a considerar en el proceso de valorización de obras tipos en la fijación de tarifas de las empresas: Aguas Santiago Poniente S.A., Empresa de Servicios Sanitarios San Isidro ESSSI- Huertos Familiares S.A. y Aguas del Altiplano S.A.
+Objetivos Específicos:
+3.1. Construir las bases de datos (BDPU) de las partidas del vector de precios unitarios (VPU) para cada una de las empresas de interés, procesando y homologando los ítems de los presupuestos de obras construidas, licitaciones, órdenes de compra y cotizaciones de insumos y materiales, informadas por la empresa regularmente a la Superintendencia en el período 2010-2026.
+3.2. Construir las bases de datos de costos indirectos (BDCI) de cada empresa a partir de los presupuestos de obras construidas en el periodo 2010-2026.
+3.3. Revisar la información y bases de datos (BDPU y BDCI) solicitadas a las empresas en la instancia que fija las bases de los procesos tarifarios en curso.
+3.4. Realizar cotizaciones específicas y actualizar los APU de partidas del VPU, como tuberías, equipos e instalaciones eléctricas, con la finalidad de complementar, respaldar y/o validar los precios de provenientes de los antecedentes de la empresa.
+3.5. Determinar los precios unitarios de las partidas del vector SISS, a costo directo o costo total, y los costos indirectos de construcción de obras (gastos generales y utilidades, instalación de faenas, inspección técnica, ingeniería externa e interna) mediante la aplicación de un enfoque estadístico y econométrico, robusto y coherente con el procedimiento de cálculo establecido en las bases de los procesos tarifarios.
+Antecedentes a proporcionar:
+Para la realización del estudio la Superintendencia pondrá a disposición de los consultores la siguiente información y/o herramientas:
+a) Manual y planillas con las descripciones de tablas y definiciones de atributos del Sistema de Contabilidad Regulatoria.
+b) Las Tablas 4.1 y 4.8 y los antecedentes de respaldo entregados por las empresas en el anexo 1 de las bases definitivas.
+Se debe tener en cuenta la posibilidad que durante el desarrollo del estudio se deban efectuar algunos cambios en la información base, por lo que se requiere un nivel de flexibilidad en el desarrollo y modificación de los productos requeridos.
+De igual forma, el consultor podrá solicitar, por intermedio de la SISS, información faltante y/o complementaria a las empresas. Los tiempos de respuesta y los costos asociados a estas solicitudes de información serán de cargo de la empresa consultora.
+Actividades y productos:
+Las actividades y productos que se deben desarrollar son los siguientes:
+5.1. CONSTRUCCIÓN DE LAS BASES DE DATOS DE PRECIOS UNITARIOS (BDPU)
+El resultado de esta actividad consiste en disponer de 3 bases de datos por empresa (1 libro Excel, con tres hojas), conformada por las observaciones obtenidas de las fuentes de información de la empresa, disponibles en SISS y que se indican a continuación:
+Presupuestos de obras construidas del periodo 2010-2026.
+Órdenes de compra de insumos y materiales del período 2010-2026.
+Las definiciones y especificaciones de las bases de datos a construir por consultor se explican a continuación:
+5.1.1. Base de Datos de Precios Unitarios de Partidas de Presupuestos de Obras Construidas (BDPU-POC)
+El consultor deberá construir una base de datos de precios unitarios a costo total, procesando y homologando las distintas partidas de los presupuestos de construcción de obras, informados por las empresas de interés en el periodo 2010-2026.
+Complementariamente, se deberá procesar y sistematizar las características y especificaciones técnicas de cada obra con la finalidad de efectuar análisis estadísticos en función de distintos factores como el tamaño de obra, su tipo, localización, monto de inversión, modalidad de adquisición (trato directo, licitación pública o privada), entre otros atributos a fines a los objetivos del presente estudio.
+Cabe mencionar que en el caso de empresas que prestan servicios en más de una región o concesión, se podría considerar, además de un precio regional, un precio único a nivel de empresa que considere el peso que tienen las cantidades de obras de cada región en la empresa modelo.
+Una vez procesada la BDPU-POC, el consultor deberá caracterizar la base de datos, reportando al menos lo siguiente:
+Cantidad de presupuestos registrados y monto total construido en el periodo 2010-2026, a nivel de región y empresa y por tipo de obra.
+Cantidad de partidas homologadas y sin homologar, etc.
+Cantidad de observaciones, volumen construido y estadígrafos de precios unitarios para las partidas de precios unitarios del vector SISS en el periodo 2010-2026.
+5.1.2. Base de Datos de Precios Unitarios de Órdenes de Compra y Cotizaciones (BDPU-OC y BDPU-C).
+El consultor deberá construir una base de datos de precios unitarios, a costo directo y/o a costo total, procesando y homologando los precios de los ítems de las órdenes de compra y cotizaciones, informadas por cada una de las empresas de interés en el periodo 2010-2026.
+De igual forma, el consultor deberá registrar en la base de datos las cotizaciones que efectúe de aquellas partidas en que no existan observaciones o sean insuficientes los datos proporcionados por la empresa para los efectos del presente estudio.
+Complementariamente, se deberá procesar y sistematizar las características y especificaciones técnicas de las órdenes de compra y/o cotizaciones con la finalidad de efectuar análisis y determinar los precios en función de distintas variables como puede ser tamaño de la obra, su tipo, monto de inversión, modalidad de adquisición (trato directo, licitación pública o privada), entre otros atributos a fines para el presente estudio.
+Ell consultor deberá caracterizar la base de datos, reportando, al menos, lo siguiente:
+Cantidad de registros y monto total de órdenes de compra y cotizaciones ejecutadas en el periodo 2010-2026.
+Cantidad de partidas homologadas y sin homologar, etc.
+Cantidad de observaciones, cantidad y monto comprado o cotizado, estadígrafos para las partidas precios unitarios del vector SISS en el periodo 2010-2026.
+5.1.3. Base de Datos de Costos Indirectos (BD-CI)
+El consultor deberá generar una base de datos con las observaciones de costos directos, indirectos y totales de los presupuestos de obras reportados por las empresas del periodo 2010-2026; de tal forma que permita determinar el costo de las partidas que conforman el costo indirecto a partir del costo directo de los presupuestos de obras y que sean trazables con los registros de los presupuestos de obras de la base de datos (BDPU-POC) definida en el numeral 6.1.1.
+Los ítems de costos a procesar en la BD-CI son:
+Gastos generales, utilidades e instalación de faenes.
+Ingeniería externa.
+Inspección técnica de obras.
+Otros (por especificar)
+5.2. REVISIÓN DE LA INFORMACIÓN DE LA EMPRESA Y ELABORACIÓN DE UNA BASE DE DATOS DE PRECIOS UNITARIOS DEFINITIVA.
+Durante el proceso de fijación de tarifas, específicamente, en la instancia de entrega de información establecida en las Bases Tarifarias, las empresas enviarán los presupuestos de obras construidas, órdenes de compra de insumos y materiales, cotizaciones y los contratos de ingeniería e inspección técnica de obras.
+Con todos estos antecedentes, el consultor deberá revisar y hacer un diagnóstico de cumplimiento, suficiencia y completitud de la información enviada por la empresa y luego, cruzar e identificar las diferencias de registros entre en las bases de datos obtenidas en la actividad 6.1 y los registros enviados por la empresa en las tablas de anexo 1 de las bases definitivas.
+Como parte de los productos, el consultor deberá entregar una minuta con observaciones a las tablas y carpetas de información entregados, de tal forma que la empresa pueda complementar o corregir la información enviada en una instancia posterior. En este sentido, la minuta deberá precisar claramente la solicitud del antecedente faltante o el dato a corregir y deberá, además presentar un análisis y catastro pormenorizado de toda la información entregada por la empresa.
+Cabe señalar que, eventualmente, el consultor deberá participar en reuniones de revisión y análisis de la base de datos de precios unitarios con la contraparte técnica de empresa con el propósito de comprender y analizar los antecedentes entregados en una primera instancia y para consensuar criterios de homologación de partidas de precios unitarios y obtener una base de datos acordada en instancias posteriores,
+Concluida esta actividad, podrán surgir ajustes a las bases de datos de precios unitarios (BDPU) definidas en los numerales 6.1.1, 6.1.2 y 6.1.3, los que deberán implementarse para obtener las BDPU definitivas.
+En caso de que se establezcan instancias de trabajo con la empresa para concluir con una única base de precios, las actividades antes indicadas podrían adelantarse y desarrollarse antes del plazo de la entrega de información establecido en las bases tarifarias. Esto será comunicado oportunamente por la SISS.
+5.3. DETERMINACIÓN DE LOS PRECIOS UNITARIOS MEDIANTE UN ENFOQUE ECONOMÉTRICO O ESTIMACIÓN PUNTAL
+Para aquellas partidas del vector de precios unitarios (VPU SISS) con una cantidad suficiente de observaciones en las bases de datos definitivas (BDPU-POC y BDPU-LOC) [1] , el consultor deberá determinar los precios unitarios, ya sea a costo directo o costo total, mediante la aplicación de un procedimiento econométrico de estimación de los precios unitarios eficientes, el cual incorpore, entre otras variables explicativas, los efectos de escala y tendencia, siempre y cuando sean estos significativos, en la especificación de los modelos.
+En todas aquellas partidas en que no sea posible especificar modelos que cumplan con los test de robustez y confiabilidad, comúnmente exigidos para este tipo de procedimientos, el consultor deberá proponer y adoptar un enfoque de estimación alternativo de tipo no paramétrico o de estimación puntual, seleccionando aquel estimador que cuente con las mejores propiedades estadísticas para determinar los precios unitarios eficientes de las partidas.
+Complementariamente, se deberá determinar los precios unitarios aplicando los criterios y/o el modelo definido por la comisión de expertos para resolver las discrepancias presentadas por Aguas del Valle S.A., Aguas Patagonia y ESVAL en el último proceso de fijación de tarifas.
+5.4. DETERMINACIÓN DE LOS PRECIOS UNITARIOS MEDIANTE UN ENFOQUE INDIRECTO O BENCHMARKING
+Para aquellas partidas con nulas o insuficientes observaciones en la base de datos, dependiendo de su naturaleza y familia, se podrá determinar el precio unitario eficiente a partir de cotizaciones realizadas por el consultor o efectuando un benchmarking de precios unitarios provenientes de una muestra de empresas sanitarias comparables o de otros mercados homologables a la partida.
+De igual forma, se podrá derivar el precio unitario de una partida mediante el apalancamiento y análisis de precios relativos entre las partidas de la familia a la cual pertenece y donde exista una estimación u observación de referencia. En estos casos, deberá resguardarse la coherencia y consistencia entre los precios relativos de las partidas que conforman una familia y/o entre familias comparables.
+5.5. COTIZACIONES DE PARTIDAS DE EQUIPOS
+La SISS definirá, en conjunto con el consultor, un set de partidas que deberá solicitar una cotización a proveedores reconocidos. Dentro las posibles familiar a cotizar, se encuentran las siguientes:
+Tuberías de PVC, HDPN, acero, etc.
+Medidores análogos y digitales.
+Equipos de Bombas
+Equipos e instalaciones eléctricas
+5.6. ACTUALIZACIÓN DE LOS ANÁLISIS DE PRECIOS UNITARIOS (APU).
+El Consultor deberá actualizar los costos de las partidas o ítems que conforman la estructura de costos de un grupo de partidas que la SISS pondrá a disposición del consultor. Concretamente, el consultor deber realizar, al menos, lo siguiente:
+Deberá actualizar el precio y la cantidad de recursos que determinan el costo directo del ítem o componente de la partida, en caso de que sea requerido.
+Respaldar los precios mediante cotizaciones, información de presupuestos de obras u otras fuentes reconocidas, debidamente actualizados a la moneda base del estudio.
+5.7. DETERMINACIÓN DE LOS DESCUENTOS POR VOLUMEN, GESTIÓN DE ADQUISICIONES Y PRONTO PAGO.
+Se deberá determinar los descuentos por volumen de tal forma que los precios unitarios determinados en los numerales 6.3, 6.4 y 6.5 sean consistentes con la escala de construcción de obras que requiere la escala de operación de la empresa modelo.
+De igual forma, se deberá determinar los descuentos generados por la gestión de adquisiciones realizada por la empresa en la compra de insumos y materiales para el suministro a los contratistas en la construcción de las obras y por el pronto pago otorgado a la empresa por los proveedores y/o contratistas por el cumplimiento del cronograma de obra y pago oportuno definido por el contratista.
+Todos estos descuentos deberán determinarse, en forma separada y explícitamente, con el propósito de que sean aplicados directamente a los precios unitarios preliminares obtenidos en los numerales 6.3, 6.4 y 6.5.
+5.8. DETERMINACIÓN DE LOS COSTOS INDIRECTOS DE CONSTRUCCIÓN
+El consultor deberá determinar los ítems de costos indirectos siguientes
+Gastos generales, utilidades e instalación de faenes.
+Ingeniería externa.
+Inspección técnica de obras.
+Ingeniería y gestión interna de proyectos.
+Para la determinación de los costos de los ítems 1 a 3 se deberá adoptar un enfoque de estimación paramétrica o puntual más adecuado, según la cantidad de observaciones disponibles en la base de datos de costos indirectos definitiva (BD-CI)
+En el caso específico del ítem ingeniería y gestión interna de proyectos , el consultor deberá modelar el costo real de esta partida a partir del costo total de la dotación de personal del área de ingeniería que desempeña labores de contraparte interna en el diseño y construcción de obras y el monto de inversión en obras ejecutadas en el periodo 2020-2026.
+Con todo, los resultados obtenidos deberán ser validados a partir de un benchmarking de costos indirectos de una muestra empresas comparables.
+5.9. ELABORACIÓN DEL VECTOR DFE PRECIOS UNITARIOS (VPU)
+El consultor deberá elaborar el archivo de carga del vector de precios unitarios (VPU) con todas las partidas requeridas para valorizar las obras con las matrices de valorizaciones y considerando el maestro de precios definido para cada empresa en la herramienta de cálculo de la SISS (STARDIM).
+En la elaboración del archivo de carga, se deberá integrar los resultados de las actividades de los numerales 6.1 al 6.8, implementar mecanismos de validación y chequeo de consistencia y especificar claramente el origen de la estimación de los precios unitarios de cada una de partidas del vector.
+5.10. ELABORACIÓN DEL INFORME DE INTERCAMBIO
+El consultor deberá elaborar un informe auto contenido y auto sustentado, de tal forma que dé cuenta, exhaustiva y rigurosamente, el procedimiento de cálculo adoptado por la SISS en la determinación de los precios unitarios y costos indirectos, desde la fuente de los datos hasta llegar a los resultados.
+Además, debe quedar explícito en los anexos del informe al menos lo siguiente:
+Bases de datos en formato texto plano y Excel.
+Archivo MS-Word con diccionario de variables por cada base de datos.
+Algoritmos utilizados en las transformaciones, cálculos y/o estimaciones. El nivel de detalle debe ser el necesario y suficiente para poder replicar todos los resultados intermedios y todos los resultados finales, de una forma amigable.
+Por lo tanto, la estructura del informe a entregar por el consultor deberá abordar al menos siguientes tópicos:
+Introducción
+Enfoque metodológico
+Criterios de homologación y construcción de las bases de datos
+Procedimiento de estimación de precios unitarios de partidas
+4.1 Antecedentes generales.
+4.2 Determinación de precios unitarios mediante un modelo econométrico.
+4.3 Determinación de precios unitarios de partidas mediante un modelo no parametrito.
+4.4 Determinación de precios unitarios de partidas mediante un benchmarking.
+4.5 Determinación de precios unitarios de partidas mediante un enfoque ingenieril indirecto.
+4.6 Determinación de precios unitarios de partidas mediante cotizaciones.
+Procedimiento de determinación de los costos indirectos
+Anexos
+Base de datos
+Modelos econométricos
+Vector de precios unitarios
+5.11. ANÁLISIS DE ESTUDIO DE INTERCAMBIO DE LA EMPRESA
+El consultor deberá efectuar un análisis exhaustivo del estudio de precios unitarios presentado por la empresa en el acto de intercambio, con la finalidad de identificar las diferencias en las partidas de precios y relevar las fortalezas y debilidades en comparación con el estudio de SISS. Se deberá determinar cuánto explica las diferencias de datos respecto del método de cálculo, en las diferencias entre los resultados de ambos estudios.
+Como parte del análisis, se deberá cuantificar el impacto, agregado y por obra tipo, de los precios unitarios de la empresa en el CTLPN de SISS. Para ello, el consultor deberá preparar y entregar un vector de precios, a partir de la homologación de los precios de la empresa a las partidas de precios del vector SISS.
+5.12. ANÁLISIS Y VALORIZACIÓN DE DISCREPANCIAS
+El consultor deberá analizar y responder cada una de las discrepancias presentada por la empresa al estudio de SISS, de tal forma que cada una de las críticas, en que se sustenta lo discrepado, sea replicada con fundamentos y ponderada en términos de su importancia en el valor de la discrepancia. Respecto a esto último, se deberá preparar una matriz con vectores de precios unitarios para valorar el impacto de las discrepancias de la empresa en el CTLPN SISS:
+Complementariamente, el consultor deberá identificar las fortalezas y debilidades de las discrepancias, con la finalidad de configurar un escenario de acuerdo con la empresa, precisando y anticipando una resolución de la discrepancia de una eventual comisión de expertos.
+5.13. ELABORACIÓN DE INFORME DE ALCANCES Y OBSERVACIONES ANTE LA COMISIÓN DE EXPERTOS
+En caso de que no se alcance el acuerdo tarifario contemplado en la reglamentación, deberá convocarse a comisión de expertos para qué dirima las discrepancias presentadas por la empresa al estudio de la SISS.
+Considerando lo anterior el consultor deberá elaborar un documento que incluya los alcances y observaciones por parte de la SISS a cada una de las discrepancias planteadas por la empresa a los precios unitarios determinados por esta consultoría.
+Durante el desarrollo de la Comisión de Expertos se requiere la participación del consultor en cada una de las sesiones solicitadas por la Comisión y, eventualmente, realizar una presentación de los alcances y observaciones si así lo estima la SISS.
+5.14. ELABORACIÓN DE INFORME FINAL
+El consultor hará entrega del informe final junto con los anexos de respaldo de los precios unitarios con la implementación del acuerdo o fallo de la comisión de expertos, el que será agregado al informe final de estudio tarifario.
+METODOLOGÍA
+La metodología a utilizar por el consultor comprende a lo menos la descripción de:
+a) Objetivos, comprensión y desarrollo del problema a resolver en cada una de las actividades que comprende el estudio.
+b) Metodología propiamente tal.
+c) Especificación de los productos que entregará en cada una de las actividades señaladas en el numeral 6 de las presentes bases.
+PROGRAMA DE TRABAJO Y CRONOGRAMA DE ACTIVIDADES (CARTA GANTT)
+El proponente deberá presentar un programa de trabajo para desarrollar cada una de las partes, materias y etapas del estudio, mediante una Carta Gantt. Para cada una de las etapas, el programa de trabajo deberá señalar el detalle de las actividades a realizar, la duración estimada de cada una de ellas y el tiempo dedicado de cada profesional.
+Los plazos asociados a las distintas actividades de cada etapa deben expresarse en días corridos, considerando la entrega de los informes.
+Para la confección del cronograma de actividades (Carta Gantt), se deberá considerar un tiempo de revisión por parte de la SISS de cada informe de 10 días corridos desde su fecha de entrega.
+PRODUCTOS Y FECHAS DE ENTREGA:
+El consultor deberá entregar en las fechas indicadas los siguientes productos:
+Empresas
+Informe
+Entregable
+% Pago
+Aguas Santiago Poniente S.A.
+1
+Primera versión Vector de Precios Unitarios (VPU)
+16-05-2027
+2
+Segunda versión Vector de Precios Unitarios (VPU)
+15-06-2027
+3
+Versión de Intercambio de Vector de Precios Unitarios
+10-07-2027
+4
+Informe de Intercambio
+20-07-2027
+5
+Análisis Intercambio
+09-08-2027
+6
+Análisis y Valorización Discrepancias
+08-09-2027
+7
+Informe de defensa
+Si hay acuerdo, este informe no se debe entregar; Si no hay acuerdo se entrega 10 días hábiles desde la convocatoria de la comisión de expertos
+8
+Informe Final
+13-10-2027
+Empresa de Servicios Sanitarios San Isidro ESSSI- Huertos Familiares
+1
+Primera versión Vector de Precios Unitarios (VPU)
+02-07-2027
+2
+Segunda versión Vector de Precios Unitarios (VPU)
+01-08-2027
+3
+Versión de Intercambio de Vector de Precios Unitarios
+26-08-2027
+4
+Informe de Intercambio
+05-09-2027
+5
+Análisis Intercambio
+25-09-2027
+6
+Análisis y Valorización Discrepancias
+25-10-2027
+7
+Informe de defensa
+Si hay acuerdo, este informe no se debe entregar; Si no hay acuerdo se entrega 10 días hábiles desde la convocatoria de la comisión de expertos
+8
+Informe Final
+29-11-2027
+Aguas del Altiplano
+1
+Primera versión Vector de Precios Unitarios (VPU)
+21-06-2027
+2
+Segunda versión Vector de Precios Unitarios (VPU)
+21-07-2027
+3
+Tercera versión Vector de Precios Unitarios (VPU)
+20-08-2027
+4
+Versión de Intercambio de Vector de Precios Unitarios
+14-09-2027
+5
+Informe de Intercambio
+24-09-2027
+6
+Análisis Intercambio
+14-10-2027
+7
+Análisis y Valorización Discrepancias
+13-11-2027
+8
+Informe de defensa
+Si hay acuerdo, este informe no se debe entregar; Si no hay acuerdo se entrega 10 días hábiles desde la convocatoria de la comisión de expertos
+9
+Informe Final
+18-12-2027
+Las fechas de entrega podrían variar dependiendo de la fecha definitiva del inicio del estudio, de la fecha de entrega de la información enviada por parte de la empresa, de la fecha de intercambio de los estudios, de la fecha de inicio del nuevo período tarifario, por suspensión del proceso tarifario, y por toda causa no imputable al proveedor .
+En caso de que la empresa no elabore estudio tarifario, no se deberán entregar los informes 5 y 6.
+[1] Son las bases de datos obtenidas de las actividades 4.1.1 y 4.1.2.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

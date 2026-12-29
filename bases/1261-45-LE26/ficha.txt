@@ -1,0 +1,377 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1261-45-LE26
+ESTUDIO PARA ATENCIÓN PÚBLICA VETERINARIA EN LA RM
+Responsable de esta licitación:
+GOBIERNO REGIONAL REGION METROPOLITANA
+Fecha de Cierre: 21-01-2027 15:00:00
+Reclamos recibidos por incumplir plazo de pago:
+14
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+23
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Asesorías para creación de empresas
+1
+Unidad
+Cod:
+80101501
+ESTUDIO DE DIAGNÓSTICO PARA LA ATENCIÓN PÚBLICA VETERINARIA EN LA REGIÓN METROPOLITANA Ver archivo adjunto RES_EXENTA_N°3593(18-12-2026)_Aprueba Bases.pdf
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+ESTUDIO PARA ATENCIÓN PÚBLICA VETERINARIA EN LA RM
+Estado:
+Publicada
+Descripción:
+ESTUDIO DE DIAGNÓSTICO PARA LA ATENCIÓN PÚBLICA VETERINARIA EN LA REGIÓN METROPOLITANA
+Levantar unestudio parael desarrollo deun diagnóstico quepermita caracterizar el mercado delas atenciones veterinarias públicas en sus distintos niveles primario, secundario y terciario técnico, jurídico y financiero, con el fin de generar los insumos necesarios para la formulación deun modelo de negocio regina.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+Se requerirá suscripción de contrato
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+GOBIERNO REGIONAL REGION METROPOLITANA
+Unidad de compra:
+PROGRAMAS REGIONALES - PROGRAMA 02
+R.U.T.:
+61.923.200-3
+Dirección:
+Bandera N° 46
+Comuna:
+Santiago Centro
+Región en que se genera la licitación:
+Región Metropolitana de Santiago
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+21-01-2027 15:00:00
+Fecha de Publicación:
+22-12-2026 13:43:52
+Fecha inicio de preguntas:
+23-12-2026 15:00:00
+Fecha final de preguntas:
+28-12-2026 15:00:00
+Fecha de publicación de respuestas:
+30-12-2026 15:00:00
+Fecha de acto de apertura técnica:
+21-01-2027 15:05:00
+Fecha de acto de apertura económica (referencial):
+21-01-2027 15:05:00
+Fecha de Adjudicación:
+25-02-2027 15:05:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+a) Anexo Nº1 “Formulario de Identificación del Oferente”
+2.-
+b) Anexo N°2 “Declaración Jurada Aceptación de Bases”
+3.-
+c) Anexo Nº3 “Declaración de no encontrarse inhabilitado y/o con prohibición de suscribir contratos con el Estado”.
+4.-
+d) Anexo N°4 Declaración Jurada Unión Temporal de Proveedores. Cuando corresponda.
+5.-
+e) Acuerdo Unión Temporal de Proveedores. Instrumento público o privado que da cuenta de la Unión Temporal de Proveedores acorde a lo dispuesto en el artículo 180 del Reglamento de Compras Públicas (ESENCIAL).
+6.-
+f) Anexo N° 5 “Programa o Pacto de Integridad, Código de Ética y/o Conducta.
+7.-
+g) Programa o Pacto de Integridad, Código de Ética y/o Conducta, o instrumento equivalente, que se relacione con los aspectos regulados en el Pacto de Integridad contemplado en las presentes Bases, junto con los documentos que acrediten la forma en que dicho instrumento ha sido informado, implementado y socializado con sus trabajadores.
+8.-
+h) Anexo N°6 “Sustentabilidad e inclusión”
+Documentos Técnicos
+1.-
+a) Anexo Nº8 “Equipo Técnico Mínimo”. El oferente deberá presentar en su propuesta el equipo técnico mínimo exigido para la ejecución de la consultoría, de acuerdo con los perfiles y requisitos mínimos establecidos en las Bases Técnicas. Será requisito nominar a cada uno de los profesionales que conforman dicho equipo.
+2.-
+b) Anexo Nº9 “Formato Curriculum Vitae”. Este formulario deberá ser presentado por cada uno de los profesionales que integren el equipo ofertado, acompañado de una copia simple del título profesional o certificado de título y de los antecedentes que permitan acreditar la experiencia declarada, de acuerdo con lo establecido en las presentes Bases.
+3.-
+c) Anexo N°10 “Carta Compromiso del Equipo Técnico Mínimo”. El oferente deberá presentar una carta de compromiso por cada profesional propuesto, debidamente firmada por el respectivo integrante.
+4.-
+d) Anexo Nº11 “Experiencia del Oferente”. La experiencia declarada por el oferente deberá acreditarse respecto de cada proyecto, estudio o iniciativa individualizada, conforme a los antecedentes exigidos en el criterio “Experiencia del oferente”.
+5.-
+e) Anexo N°12 “Cronograma”. Deberá indicar los plazos de ejecución de cada etapa y el plazo total de la consultoría, expresado en días corridos.
+6.-
+f) Propuesta Plan de Trabajo y Carta Gantt (formato libre). El proponente deberá presentar un documento que contenga la metodología propuesta para la ejecución de la consultoría, considerando las etapas, actividades, productos y plazos establecidos en las Bases Técnicas.
+Documentos Económicos
+1.-
+a) Anexo N°7 “Oferta Económica” (ESENCIAL)
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Propuesta Plan de Trabajo (PT)
+Los oferentes deberán presentar un Plan de Trabajo que describa de manera clara, estructurada y coherente la forma en que abordarán el desarrollo del estudio, considerando los objetivos, etapas, actividades y productos establecidos en las Bases Técnicas.Ver archivo adjunto RES_EXENTA_N°3593(18-12-2026)_Aprueba Bases.pdf
+20%
+2
+Pacto Integridad
+El oferente deberá presentar el Anexo N°5 “Programa o Pacto de Integridad, Código de Ética y/o Conducta”, junto con un Programa o Pacto de Integridad, Código de Ética y/o Conducta, o instrumento equivalente, que se relacione con los aspectos regulados en el Pacto de Integridad contemplado en las presentes Bases, así como los documentos que acrediten la forma en que dicho instrumento ha sido informado, implementado y socializado con sus trabajadores..Ver archivo adjunto RES_EXENTA_N°3593(18-12-2026)_Aprueba Bases.pdf
+2%
+3
+Experiencia del Equipo (EE=25%)
+Se evaluará la experiencia de cada uno de los integrantes del equipo técnico ofertado, considerando los subcriterios:
+A1 Experiencia profesional: años de experiencia contados desde la obtención del título profesional.
+A2 Experiencia laboral número de experiencias, proyectos o estudios acreditados que sean pertinentes al objeto de la consultoría. .Ver archivo adjunto RES_EXENTA_N°3593(18-12-2026)_Aprueba Bases.pdf
+25%
+4
+Precio
+En la evaluación de las ofertas se aplicará el “Análisis del mínimo costo”, donde se considerará la relación entre cada oferta y la de menor valor, ambas en pesos chilenos.
+La oferta económica se obtendrá del Anexo N°7 “Oferta Económica”, donde el oferente deberá reflejar su oferta en pesos chilenos.
+De este modo, el puntaje total del criterio Oferta Económica, se calculará de acuerdo a la siguiente fórmula:
+OE = (OM / OEV) x 20
+Dónde:
+OE: Puntaje obtenido en el criterio Oferta Económica.
+OM: Oferta de menor valor.
+OEV: Oferta Evaluada.
+20%
+5
+Cumplimiento de los requisitos
+Será determinado según si la Comisión Evaluadora requiere solicitar antecedentes adicionales o aclaraciones o complementar los antecedentes, vía “Foro inverso” del Portal, de acuerdo al siguiente cuadro:
+CUMPLIMIENTO DE REQUISITOS FORMALES PUNTAJE
+No se solicitan antecedentes no esenciales o aclaraciones por foro inverso 100
+Se solicitan antecedentes no esenciales o aclaraciones por foro inverso y oferente lo acompaña o aclara dentro de plazo. 50
+Se le solicitan antecedentes no esenciales por foro inverso o aclaraciones y oferente no los acompaña o aclara dentro de plazo. 0
+CUALQUIER ANTECEDENTE ESENCIAL QUE NO SE ENCUENTRE INCORPORADO EN LA OFERTA AL MOMENTO DE LA APERTURA SERÁ CAUSAL DE INADMISIBILIDAD, CIRCUNSTANCIA QUE SERÁ VERIFICADA DURANTE EL ANÁLISIS DE ADMISIBILIDAD.
+De este modo, el puntaje total del criterio Cumplimiento de Requisitos Formales, se calculará de acuerdo a la siguiente formula:
+CR = Puntaje oferta evaluada x 0.05
+5%
+6
+Sustentabilidad e Inclusión (SI)
+Este criterio evaluará la acreditación por parte del oferente de condiciones de sustentabilidad e inclusión, conforme a lo declarado en el Anexo N°6 “Sustentabilidad e Inclusión” y a los medios de verificación que se indican... Ver archivo adjunto RES_EXENTA_N°3593(18-12-2026)_Aprueba Bases.pdf
+3%
+7
+Experiencia de los Oferentes
+Se evaluará la experiencia del oferente en la ejecución de estudios técnicos, económicos o de planificación afines al objeto de la presente licitación, realizados durante los últimos 10 años, contados hasta la fecha de cierre de recepción de ofertas, conforme a la información declarada en el Anexo N°11.Ver archivo adjunto RES_EXENTA_N°3593(18-12-2026)_Aprueba Bases.pdf
+25%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+código IDI 40074955
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+210 Días
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Rosa Garay
+e-mail de responsable de pago:
+rgaray@gobiernosantiago.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+Gobierno Regional Región Metropolitana RUT 61.923.200-3
+Fecha de vencimiento:
+09-02-2028
+Monto:
+5
+%
+Descripción:
+5.3.1 La garantía de fiel y oportuno cumplimiento del contrato será exigible en las contrataciones superiores a 1.000 UTM. En las contrataciones iguales o inferiores a dicho monto podrá requerirse fundadamente, atendido el riesgo involucrado en la contratación, conforme al artículo 121 del Reglamento, sin perjuicio de los casos en que la normativa permita eximir al adjudicatario de su constitución.
+5.3.2 Las Bases Administrativas Especiales establecerán las condiciones particulares de la garantía de fiel y oportuno cumplimiento del contrato. En lo no previsto en ellas, serán aplicables las disposiciones contenidas en las presentes Bases Administrativas Generales.
+5.3.3 El oferente adjudicado deberá presentar un documento pagadero a la vista, de ejecución inmediata e irrevocable por el monto detallado en las bases administrativas especiales, tomada por el oferente o por un tercero a su nombre, el que deberá ser emitido en favor del Gobierno Regional Metropolitano de Santiago, para garantizar el fiel cumplimiento de las obligaciones del contrato que se firme. Esta garantía deberá expresarse en pesos chilenos o su equivalente en UF, en caso de las pólizas de seguro, al valor del día de la notificación de la adjudicación.
+5.3.4 La caución deberá ser entregada, a más tardar, dentro de 10 (diez) días hábiles contados desde que se notifica de la adjudicación a través del portal de compras públicas, salvo que las bases administrativas especiales o las bases técnicas dispongan un plazo diferente. Esta entrega deberá realizarse en la Oficina de Partes del Gobierno Regional Metropolitano de Santiago.
+5.3.5 La garantía podrá entregarse electrónicamente. En los casos en que se otorgue de manera electrónica, deberá ajustarse a la Ley N° 19.799 sobre Documentos Electrónicos, Firma Electrónica y Servicios de Certificación de dicha firma. Dicha garantía deberá remitirse al correo electrónico del responsable del contrato individualizado en las bases administrativas especiales o en las bases técnicas, para su tramitación interna.
+5.3.6 Las pólizas de seguro deberán ser cobrables “a la vista”, sin más trámite que su sola presentación a la entidad emisora. Si en las cláusulas de la póliza se establece que se requiere de cualquier otra gestión además de su sola presentación para hacerse efectiva, se entenderá que el instrumento no se extiende “a la vista”, y, por tanto, será rechazada la garantía, considerándose un impedimento atribuible al adjudicatario, pudiendo el Gobierno Regional Metropolitano de Santiago hacer cobro de la garantía de seriedad de la oferta (de existir) de no entregar la caución de la forma debida dentro del plazo indicado.
+5.3.7 La garantía caucionará el fiel y oportuno cumplimiento de las obligaciones derivadas del contrato y, tratándose de prestaciones de servicios, asegurará además el pago de las obligaciones laborales y sociales respecto de los trabajadores del proveedor vinculados a la contratación. Con cargo a ella podrán hacerse efectivas las multas y demás medidas que correspondan, de conformidad con las Bases y la normativa vigente.
+5.3.8 La garantía de fiel y oportuno cumplimiento deberá mantenerse vigente durante toda la ejecución del contrato y hasta, a lo menos, 60 días hábiles después de su finalización, de conformidad con lo dispuesto en los artículos 121 y 122 del Reglamento.
+5.3.9 La no entrega de la caución en el plazo señalado facultará al Gobierno Regional Metropolitano de Santiago para dejar sin efecto la adjudicación y hacer efectiva la garantía de seriedad de la oferta, en caso de haberse exigido. Asimismo, el Gobierno Regional Metropolitano de Santiago podrá declarar desierta la licitación o readjudicarla al oferente que hubiere obtenido el segundo mejor puntaje.
+Glosa:
+Para Garantizar el Fiel y Oportuno Cumplimiento del contrato de la licitación “ESTUDIO DE DIAGNOSTICO PARA LA ATENCIÓN PÚBLICA VETERINARIA EN LA RM”, ID N°1261-45-LE26
+Forma y oportunidad de restitución:
+5.3.10 La restitución de la garantía de fiel y oportuno cumplimiento del contrato se efectuará por la División de Administración y Finanzas del Gobierno Regional Metropolitano de Santiago, una vez vencida la caución y verificado el íntegro y oportuno cumplimiento de las obligaciones caucionadas.
+5.3.11 Toda modificación contractual que implique un aumento del monto contratado o una ampliación del plazo de ejecución, incluidas las renovaciones y prórrogas que procedan, obligará al proveedor a mantener vigente y, cuando corresponda, ampliar la garantía de fiel y oportuno cumplimiento del contrato, de manera que esta continúe caucionando íntegramente las obligaciones derivadas de la contratación.
+5.3.12 Cuando la modificación contractual importe un aumento del monto contratado, el proveedor deberá ampliar la garantía en forma proporcional al incremento respectivo, de manera que esta mantenga, en todo momento, el porcentaje exigido sobre el valor total vigente de la contratación.
+5.3.13 En aquellos casos en que, la modificación contractual implique una ampliación del plazo de ejecución, una renovación o una prórroga, el proveedor deberá extender la vigencia de la caución por todo el período adicional de ejecución y por el plazo de resguardo posterior que corresponda.
+5.3.14 La renovación, ampliación o reemplazo de la garantía deberá ser entregada al Gobierno Regional Metropolitano de Santiago con, a lo menos, diez (10) días corridos de anticipación a su vencimiento. Será de exclusiva responsabilidad del proveedor mantener vigente la caución durante toda la ejecución de la contratación y por el período adicional de vigencia que corresponda.
+5.3.15 De no ingresar la extensión de la caución, el Gobierno Regional Metropolitano de Santiago estará facultado para cobrar de oficio la garantía, sustituyendo el instrumento comercial entregado como garantía de fiel cumplimiento de contrato por el dinero obtenido del cobro, el que tomará el lugar de la caución para todos los efectos de la contratación, siendo depositado para tales efectos en arcas del Gobierno Regional Metropolitano de Santiago.
+5.3.16 Cuando corresponda exigir garantía de fiel y oportuno cumplimiento del contrato, ésta será equivalente al 5% del precio final neto ofertado por el adjudicatario, sin perjuicio del aumento que corresponda en caso de adjudicarse una oferta riesgosa o temeraria, de conformidad con lo dispuesto en el artículo 61 del Reglamento. Será de responsabilidad del proveedor mantener la caución vigente durante toda la ejecución contractual y adecuarla oportunamente cuando las modificaciones de la contratación impliquen un aumento del monto contratado o una ampliación de su plazo de ejecución.
+5.3.17 La garantía de fiel y oportuno cumplimiento del contrato tendrá por objeto caucionar el íntegro y oportuno cumplimiento de las obligaciones derivadas de la contratación, comprendiendo, entre otras, la correcta y oportuna prestación de los servicios, el cumplimiento de las condiciones y requerimientos establecidos en las Bases Técnicas, las obligaciones laborales y sociales respecto de los trabajadores vinculados a la contratación, la aplicación de multas, el cobro de los perjuicios que correspondan y el término anticipado del contrato, cuando proceda.
+5.3.18 Si la garantía de fiel y oportuno cumplimiento se hiciere efectiva total o parcialmente durante la vigencia del contrato, el proveedor deberá otorgar una nueva garantía o completar su monto, según corresponda, de manera que se mantenga íntegramente caucionado el cumplimiento de las obligaciones contractuales.
+5.3.19 Aumento de garantía por oferta riesgosa o temeraria. En caso de adjudicarse una oferta riesgosa o temeraria, el Gobierno Regional Metropolitano de Santiago deberá solicitar al proveedor el aumento de la garantía de fiel y oportuno cumplimiento del contrato, de conformidad con lo dispuesto en el artículo 61 del Reglamento. El monto de este aumento corresponderá al cinco por ciento neto del valor resultante de la diferencia entre el precio del oferente adjudicado y el precio ofertado por aquel que le siga en su calificación económica.
+5.3.20 Sobre la devolución de garantías caducas o vencidas:
+a) En el caso de que el proveedor, debiendo retirar del Gobierno Regional las garantías entregadas, por haber cumplido su propósito, o por el motivo posibilitante que fuere, no lo hiciese, y éstas vencieren o caducaren en poder del Gobierno Regional, dicho caso se regirá por las siguientes reglas.
+b) En cuanto a la custodia de las garantías, estas se regularán de acuerdo con la normativa vigente referida al manejo de las cauciones, contenida en el manual de adquisiciones de la entidad licitante. En cualquier caso, este Gobierno Regional velará por que se tomen los correspondientes resguardos y medidas para cautelar la conservación de las garantías una vez vencidas o caducadas, llevando control del motivo de ese vencimiento o caducidad, sobre todo entendiendo que no a todas las garantías se le aplican las normas que regulan la eliminación de documentos respecto de los Órganos del Estado.
+c) Cuando este Gobierno Regional, habiendo intentado devolver las cauciones, sin resultados, siendo beneficiarios los proveedores que han garantizado la seriedad de su oferta, el fiel cumplimiento del contrato, anticipos, la correcta ejecución de la convención, entre otros dejando registro en el Gobierno Regional de dichas gestiones, podrá restituir tales garantías a las entidades emisoras a fin de darlas por canceladas. Para proceder a dicha devolución, es necesario que conste en el dorso del instrumento la leyenda “Devuelta al tomador” y el nombre o razón social y la firma del beneficiario.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+15. DE LA READJUDICACIÓN.
+15.1 El Gobierno Regional Metropolitano de Santiago podrá dejar sin efecto la adjudicación y readjudicar la licitación al oferente que siga en orden de prelación, de acuerdo con el puntaje obtenido, cuando el adjudicatario se desistiere de suscribir el contrato o de aceptar la Orden de Compra, según corresponda, o no cumpliere con las demás condiciones y requisitos establecidos en las Bases para la contratación.
+15.2 La readjudicación deberá efectuarse dentro del plazo de sesenta 60 días corridos contado desde la publicación de la adjudicación original, salvo que las Bases Administrativas Especiales establezcan un plazo distinto.
+15.3 La readjudicación no operará automáticamente. Previamente, el Gobierno Regional Metropolitano de Santiago verificará que la oferta del oferente que siga en orden de prelación se encuentre vigente y que éste mantenga las condiciones ofrecidas. Cuando corresponda, el oferente deberá extender la vigencia de su oferta y de la garantía de seriedad de la oferta.
+Resolución de Empates
+En caso de producirse un empate entre 2 o más ofertas, se resolverá adjudicando al oferente que hubiese obtenido el mayor puntaje en el criterio “EXPERIENCIA DEL EQUIPO (EE)”.
+Si aplicando el criterio anterior, aún persiste el empate entre oferentes, dicha situación se resolverá adjudicando al oferente que hubiese obtenido el mayor puntaje en el criterio “EXPERIENCIA DEL OFERENTE (EO)”.
+Si el empate entre oferentes se mantiene, se adjudicará al oferente que hubiese obtenido el mayor puntaje en el criterio “OFERTA ECONÓMICA (OE)".
+Finalmente, si aplicados todos los criterios anteriores persiste el empate, se adjudicará al oferente que hubiese ingresado primero su oferta en el portal www.mercadopublico.cl.
+Mecanismo para solución de consultas respecto a la adjudicación
+6. ACLARACIONES, CONSULTAS Y RESPUESTAS A LAS BASES.
+6.1 Las comunicaciones entre el Gobierno Regional Metropolitano de Santiago y los oferentes deben realizarse exclusivamente a través del portal www.mercadopublico.cl.
+Se prohíbe la comunicación entre los participantes o interesados en el proceso de contratación una vez iniciado el procedimiento de contratación, o entre eventuales interesados o participantes en él y las personas que desempeñen funciones en el organismo licitante que participen del proceso de adjudicación, independientemente de su calidad jurídica, en lo referido directa o indirectamente a tal proceso, salvo que se realice a través del Sistema de Información y Gestión de Compras Públicas administrado por la Dirección de Compras y Contratación Pública y en la forma establecida en las bases de licitación, que asegure la participación e igualdad de todos los oferentes.
+6.2 Los interesados en participar en la licitación podrán formular consultas y/o preguntas dentro de los plazos señalados en el cronograma de la licitación, las que deberán formularse a través del Sistema de Información.
+6.3 El Gobierno Regional Metropolitano de Santiago pondrá las referidas preguntas y sus respuestas en conocimiento de todos los interesados, a través de su publicación en el Sistema de Información, dentro del plazo señalado en el cronograma de la licitación. Lo mismo acontecerá con las aclaraciones de oficio. De las respuestas y aclaraciones se pronunciará siempre la autoridad que corresponda, a través del acto administrativo, en la etapa del proceso licitatorio que estime pertinente.
+6.4 Las aclaraciones no podrán realizar cambios sustanciales a las bases, y si ese fuese el caso, se deberá modificar las bases a través de un acto administrativo.
+7. MODIFICACIONES A LAS BASES.
+7.1 Se podrán modificar las presentes bases y sus anexos sin modificar el tipo, la naturaleza y objeto de la licitación, ya sea de oficio o en atención a una consulta formulada por alguno de los oferentes durante el proceso pertinente. Las modificaciones que se lleven a cabo serán informadas a través del Sistema de Información.
+7.2 Estas modificaciones formarán parte integral de las bases y estarán vigentes desde la total tramitación del acto administrativo que las apruebe. Junto con aprobar la modificación, se podrá establecer un nuevo plazo prudencial para el cierre o recepción de las propuestas, a fin de que los potenciales oferentes puedan adecuar sus ofertas.
+7.3 Es obligación del oferente revisar el portal electrónico durante todo el proceso, no pudiendo alegar desconocimiento de la información publicada, entendiendo que rige la presunción del artículo 9° del reglamento, que dispone “Todas las notificaciones que hayan de efectuarse en el Sistema de Información se entenderán realizadas luego de veinticuatro horas transcurridas desde que la Entidad publique en el Sistema de Información el documento, acto o resolución objeto de la notificación”.
+Pacto de integridad
+9. PACTO DE INTEGRIDAD, PRÁCTICAS REÑIDAS CON LA PROBIDAD Y CONDUCTAS DE LAVADO Y BLANQUEO DE ACTIVOS.
+9.1 El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que están contenidas en el mismo, sin perjuicio de las que se señalen en el resto de las Bases de Licitación y demás documentos integrantes.
+9.2 En concordancia con el artículo 17 del Decreto N°661 de 2024, “los oferentes que contraten con las Entidades deberán acreditar la existencia de programas de integridad y ética empresarial, los cuales deben ser efectivamente conocidos y aplicados por su personal. Esta acreditación será considerada en un criterio de evaluación en las Bases de licitación”
+9.3 Especialmente, el oferente acepta suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes Bases de licitación, asumiendo expresamente los siguientes compromisos:
+9.3.1 El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del Código del Trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, bienes o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo con los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+9.3.2 El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+9.3.3 El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquiera de sus tipos o formas.
+9.3.4 El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+9.3.5 El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el proceso licitatorio.
+9.3.6 El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivasen.
+9.3.7 El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en el pliego de condiciones, así como en la legislación y normativa que sean aplicables a la misma.
+9.3.8 El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna, en términos técnicos y económicos ajustados al mercado, que aseguren la posibilidad de cumplir con la misma en las condiciones ofertadas.
+9.3.9 El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+9.3.10 El oferente no podrá comunicarse con el funcionario responsable o cualquier funcionario que tenga información respecto de la licitación, si no es a través de lo establecido en el Sistema de Información.
+9.3.11 Si algún oferente presenta información falsa y dicha circunstancia es debidamente acreditada, se entenderá que incumple el presente pacto de integridad y las Bases de Licitación, pudiendo declararse inadmisible su oferta. De lo anterior se dejará constancia fundada en el acta de evaluación respectiva, sin perjuicio de las demás medidas que correspondan de conformidad con las presentes Bases y la normativa vigente.
+9.4 En el evento que se comprobare que un oferente, adjudicatario o proveedor ha incurrido en “prácticas corruptas”, “prácticas fraudulentas” o “prácticas colusorias”, sea durante el procedimiento de contratación o durante la ejecución del contrato, el Gobierno Regional Metropolitano de Santiago adoptará las medidas que correspondan de conformidad con las presentes Bases y la normativa vigente, pudiendo, según corresponda, declarar inadmisible la oferta, dejar sin efecto la adjudicación o poner término anticipado al contrato y hacer efectiva la garantía de fiel y oportuno cumplimiento, cuando ésta hubiere sido exigida, previo cumplimiento del procedimiento que resulte aplicable.
+Para estos efectos, se entenderá por “práctica corrupta” todo ofrecimiento, propuesta, aceptación o solicitud de cualquier cosa de valor con el fin de influir en la actuación de un funcionario en el procedimiento de contratación o en la ejecución del contrato. Por “práctica fraudulenta”, toda tergiversación efectuada con el fin de influir en el procedimiento de contratación o en la ejecución del contrato en perjuicio del Gobierno Regional Metropolitano de Santiago; y por “práctica colusoria”, los acuerdos entre proveedores, anteriores o posteriores a la presentación de las ofertas, que tengan por objeto establecer precios a niveles artificiales o no competitivos que priven al Gobierno Regional Metropolitano de Santiago de las ventajas de una competencia libre y abierta.
+9.5 El Gobierno Regional Metropolitano de Santiago, en su calidad de Órgano de la Administración del Estado, y en virtud de lo dispuesto en la Ley N° 19.913 que “Crea la Unidad de Análisis Financiero (UAF) y modifica diversas disposiciones en materia de lavado y blanqueo de activos”, está obligado a informar sobre operaciones sospechosas, que puedan estar dentro de la conducta tipificada como “Lavado de Activos”, “Financiamiento al Terrorismo” y/o “Delitos Funcionarios” que advierta en el ejercicio de sus funciones.
+En consecuencia, los participantes de esta licitación deberán tener en cuenta que cualquier hecho que revista de características de conducta de “Lavado de Activos”, “Financiamiento al Terrorismo” y/o “Delitos Funcionarios”, en el tenor de lo dispuesto en la Ley N° 19.913, y de la forma en que lo determine la UAF, será informado de acuerdo a la norma a dicho Servicio Público.
+Presentación de antecedentes omitidos por los oferentes
+12. PRESENTACIÓN DE ANTECEDENTES OMITIDOS POR LOS OFERENTES.
+12.1 Si el oferente omite acompañar una o más certificaciones o antecedentes no esenciales exigidos en las Bases, la Comisión Evaluadora podrá solicitar, a través del Sistema de Información, su presentación, otorgando para ello un plazo breve y fatal.
+12.2 Se aceptarán las certificaciones o antecedentes presentados en respuesta a dicho requerimiento, siempre que éstos se hayan producido u obtenido con anterioridad al vencimiento del plazo para presentar ofertas, o se refieran a situaciones no mutables entre el vencimiento de dicho plazo y el período de evaluación.
+12.3 Solo serán considerados en la evaluación los antecedentes presentados dentro del plazo otorgado y que cumplan con lo señalado en el numeral precedente. La presentación de antecedentes omitidos dará lugar a la aplicación del puntaje que corresponda en el criterio de cumplimiento de requisitos formales, de conformidad con lo establecido en las Bases Administrativas Especiales.
+12.4 En cualquier caso, la posibilidad de solicitar antecedentes omitidos por los oferentes es una facultad del Gobierno Regional Metropolitano de Santiago. La Comisión Evaluadora podrá determinar no hacer uso de ella, teniendo en consideración los principios de la Ley de Compras Públicas.
+12.5 La Comisión Evaluadora no podrá solicitar la presentación de antecedentes que hayan sido determinados como esenciales en las Bases de Licitación. La falta de presentación de alguno de ellos dentro del plazo establecido para la recepción de ofertas dará lugar a que la Comisión Evaluadora proponga la declaración de inadmisibilidad de la respectiva oferta.
+Acreditación de cumplimiento de remuneraciones o cotizaciones de seguridad social
+16.2 De la tramitación administrativa del contrato.
+16.2.1 Una vez dictado el acto de adjudicación, y con la condición expresa de que el oferente haya hecho entrega, física o electrónica, de la garantía de fiel cumplimiento del contrato y de los documentos indicados en el título “Antecedentes a presentar por el proveedor adjudicado”, se procederá a la redacción de éste. El contrato deberá suscribirse dentro del plazo establecido en las Bases Administrativas Especiales. Si éstas no establecieren un plazo, deberá suscribirse dentro de los treinta (30) días corridos contados desde la notificación de la adjudicación. De no suscribirse el contrato dentro de dicho plazo por causa imputable al adjudicatario, el Gobierno Regional Metropolitano de Santiago podrá dejar sin efecto la adjudicación y proceder a la readjudicación, de conformidad con las presentes Bases y la normativa vigente.
+16.2.2 Será obligatorio acompañar la documentación necesaria para acreditar el cumplimiento de remuneraciones o cotizaciones de seguridad social, en virtud de lo establecido en el inciso segundo del artículo 4 de la Ley N°19.886, una vez definido al oferente a contratar, se verificarán los antecedentes laborales mediante un certificado de cumplimiento de las obligaciones laborales y previsionales expedido por la Dirección del Trabajo. Sin embargo, de contar con saldos insolutos de remuneraciones o cotizaciones de seguridad social con sus actuales trabajadores o con trabajadores contratados en los últimos dos años, los primeros estados de pago deberán ser destinados al pago de dichas obligaciones, debiendo la empresa acreditar que la totalidad de las obligaciones se encuentran liquidadas al cumplirse la mitad del período de ejecución del contrato, con un máximo de seis meses. El proveedor deberá proceder a dichos pagos, debiendo presentar los comprobantes y planillas que demuestren el total cumplimiento de la obligación. El incumplimiento de estas obligaciones por parte del proveedor dará derecho a dar por terminado el respectivo contrato, pudiendo materializarse la nueva contratación por la modalidad respectiva, de acuerdo a la normativa aplicable, y, al mérito, conveniencia y oportunidad de la Administración.
+El proveedor al que se le haya puesto término anticipado al contrato por esta causal no podrá participar en la nueva licitación que se convoque para la contratación de los servicios pendientes.
+16.2.3 La División de Administración y Finanzas del Gobierno Regional Metropolitano de Santiago, será la encargada de redactar el contrato correspondiente, entendiéndose que podrá incorporar en él solo cláusulas establecidas en las bases de licitación, pues bien, si existe discrepancia entre lo dispuesto en el contrato y en las bases, serán siempre las bases las que primarán. Los gastos que se originen por este motivo serán de cargo exclusivo del proveedor.
+16.2.4 El proveedor adjudicado deberá proporcionar al Gobierno Regional Metropolitano de Santiago todos los antecedentes necesarios para la redacción del contrato (contenidos en el acápite “a presentar para contratar al proveedor adjudicado”), dentro del plazo que establece el pliego de condiciones para hacer entrega de la garantía de fiel cumplimiento, si fuera procedente en atención al monto de la contratación.
+16.2.5 El tratamiento específico para cada tipo de contrato estará señalado en el pliego de condiciones.
+16.2.6 Es obligación del adjudicatario persona jurídica, entregar la personería actualizada y el certificado de vigencia de su empresa o persona jurídica sin fines de lucro.
+16.2.7 Una vez totalmente tramitado el acto administrativo aprobatorio del contrato, podrá comenzar el plazo de ejecución del contrato, el que por regla general comenzará a contar desde la aceptación de la orden de compra por parte del proveedor. El objeto de la contratación deberá ser ejecutado con posterioridad a la emisión de la orden de compra. Las bases administrativas especiales podrán establecer una fecha de inicio de ejecución del contrato diferente, de acuerdo a las características del objeto de la contratación.
+16.2.8 El proveedor por regla general no podrá ceder ni transferir en forma alguna, total ni parcialmente los derechos y obligaciones que nacen del desarrollo de la presente licitación, y en especial los establecidos en el contrato.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

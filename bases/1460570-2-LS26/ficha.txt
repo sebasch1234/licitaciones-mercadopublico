@@ -1,0 +1,355 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1460570-2-LS26
+Estudio de prefactibilidad técnica
+Responsable de esta licitación:
+Compras GORE Aysén
+Reclamos recibidos por incumplir plazo de pago:
+84
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Servicios temporales de arquitectura
+1
+Global
+Cod:
+80111617
+ESTUDIO DE PREFACTIBILIDAD TÉCNICA PARA LA EJECUCIÓN DEL PROYECTO REPOSICIÓN Y AMPLIACIÓN DEL ESTABLECIMIENTO PENITENCIARIO DE LA REGIÓN DE AYSÉN, CÓDIGO BIP 40069949-0.
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+Estudio de prefactibilidad técnica
+Estado:
+Publicada
+Descripción:
+APRUEBA BASES ADMINISTRATIVAS, BASES TÉCNICAS, FORMULARIOS, Y ANEXOS TÉCNICOS PARA CONTRATAR UN ESTUDIO DE PREFACTIBILIDAD TÉCNICA PARA LA EJECUCIÓN DEL PROYECTO REPOSICIÓN Y AMPLIACIÓN DEL ESTABLECIMIENTO PENITENCIARIO DE LA REGIÓN DE AYSÉN, CÓDIGO BIP 40069949-0, A TRAVÉS DE SERVICIOS PERSONALES ESPECIALIZADOS.E102RT9
+Tipo de licitación:
+Pública-Licitación Pública Servicios personales especializados (LS)
+Tipo de convocatoria:
+CERRADO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas no serán de público conocimiento una vez adjudicada la licitación. Según lo dispuesto en Artículo 43. La Institución ha determinado que las ofertas técnicas y el informe técnico elaborado por el Departamento de Infraestructura, son antecedentes que no serán públicos, ni visibles en el Portal.
+Subir
+2. Organismo demandante
+Razón social:
+Compras GORE Aysén
+Unidad de compra:
+Compras GORE Aysén
+R.U.T.:
+61.004.101-9
+Dirección:
+No hay información
+Comuna:
+No hay información
+Región en que se genera la licitación:
+Región Aysén del General Carlos Ibáñez del Campo
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de antecedentes de idoneidad técnica:
+23-10-2026 15:30:00
+Fecha de cierre de recepción de la oferta:
+30 días a partir de la notificación 15:30
+Fecha de Publicación:
+30-09-2026 17:13:02
+Fecha inicio de preguntas:
+1 día a partir de la notificación 08:00
+Fecha final de preguntas:
+7 días a partir de la notificación 16:00
+Fecha de publicación de respuestas:
+14 días a partir de la notificación 23:59
+Fecha de acto de apertura técnica:
+30 días a partir de la notificación 15:35
+Fecha de Adjudicación:
+150 días a partir de la notificación 23:59
+Fecha inicio de preguntas evaluación de idoneidad técnica:
+No hay información
+Fecha final de preguntas evaluación de idoneidad técnica:
+No hay información
+Fecha publicación de respuestas:
+No hay información
+Fecha de entrega en soporte fisico
+0 días a partir de la notificación
+Fecha estimada de firma de contrato
+0 días a partir de la notificación
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+1) Los “ANEXOS ADMINISTRATIVOS” que el oferente deberá subir al sitio de la propuesta son los siguientes:
+a) Declaración jurada simple de ausencia de inhabilidades, la que se deberá descargar directamente desde el Portal.
+b) Identificación del proponente, que se deberá presentar a través del Formulario N°1, aprobado en las presentes bases, debidamente completado y firmado.
+c) Declaración de conocimiento y aceptación de las bases de licitación y demás antecedentes del proceso, que se suscribirá en el Formulario N°2, aprobado en las presentes bases, debidamente completado y firmado.
+d) Declaración de implementación de políticas y/o programas de sustentabilidad ambiental por parte del oferente, que se deberá presentar a través del Formulario N°3, aprobado en las presentes bases, debidamente completado y firmado.
+Esta declaración deberá ir acompañada de medios de verificación que acrediten haber implementado políticas y/o programas de sustentabilidad ambiental dentro de los últimos dos años contados hacia atrás desde la fecha de cierre de recepción de ofertas, tales como: Certificados de cumplimiento de normas ambientales, acuerdos de reciclaje, reporte de sostenibilidad, programas para promover la conciencia ambiental en su personal u otros de esa naturaleza.
+En el caso de ofertas presentadas por uniones temporales de proveedores, el requisito podrá ser acreditado por un medio de verificación entregado por cualquiera de sus integrantes.
+e) Declaración de implementación de programas de integridad, que se hará en el Formulario N°4, aprobado en las presentes bases, debidamente completado y firmado.
+Esta declaración deberá ir acompañada de medios de verificación que acrediten lo declarado afirmativamente, para lo cual se admitirán antecedentes escritos que den cuenta de los programas de integridad implementados por la empresa que sean conocidos por sus trabajadores.
+Para estos efectos se entenderá por programa de integridad todo documento escrito o guía de la oferente que regule el actuar correcto de ella y sus trabajadores, que ayude a prevenir conductas indebidas contrarias a un comportamiento honesto, a evitar conflictos de intereses, y a prevenir la infracción de las leyes que se mencionan en el dictamen E370752 de 20 de julio de 2023, de la Contraloría General de la República, estableciendo medidas para disminuir los posibles riesgos de corrupción en materia de compras públicas.
+El programa de integridad deberá contener, a lo menos:
+i. Mecanismos de control interno para prevenir conductas contrarias a la probidad e integridad;
+ii. Deberá establecer procedimientos de denuncia idóneos de esas conductas, cuando sucedan;
+iii. Deberá considerar sanciones para las personas que incumplan el programa; y, iv. Deberá establecer un período razonable para la revisión y actualización del programa en razón de los permanentes cambios normativos.
+Si el programa presentado no cuenta con el contenido mínimo señalado precedentemente, será calificado con cero puntos.
+En el caso de ofertas presentadas por uniones temporales de proveedores, el requisito deberá ser acreditado por todos sus integrantes para obtener puntaje.
+f) Acuerdo de confidencialidad, que se suscribirá en el Formulario N°5, aprobado en las presentes bases, debidamente completado y firmado.
+g) Declaración de mejores condiciones de remuneración y empleo, que se hará en el Formulario N°6, aprobado en las presentes bases, debidamente completado y firmado.
+Debiendo declarar el porcentaje de trabajadores de la empresa que perciben una remuneración mensual bruta superior al sueldo mínimo legal vigente al momento del cierre de la licitación.
+En el caso de ofertas presentadas por uniones temporales de proveedores, el requisito deberá ser acreditado por todos sus integrantes para obtener puntaje.
+Los documentos señalados en las letras precedentes deberán ser ingresados a través del Portal en la sección Anexos Administrativos.
+Los oferentes podrán presentar los documentos exigidos en este numeral en formatos distintos, siempre que cumplan con los contenidos mínimos indicados en los anexos respectivos aprobados en las presentes bases de licitación.
+En caso de no presentar los anexos administrativos en los términos señalados anteriormente, la oferta será declarada inadmisible, lo anterior, con excepción del indicado en las letras b), d), e) y g). En el caso de estos tres últimos, será calificado con puntaje cero.
+Documentos Técnicos
+1.-
+2) Los “ANEXOS TÉCNICOS” que el oferente deberá subir al sitio de la propuesta son los siguientes:
+a) La oferta técnica se deberá presentar a través del Formulario N°10. En este formulario el proponente deberá detallar la memoria explicativa del proyecto ofertado, de acuerdo con el formato aprobado en las presentes bases, debidamente completado y firmado.
+Si el formulario N°10 no se completa debidamente, se entenderá que el proponente no cumple con el requisito, y su oferta deberá ser declarada inadmisible.
+b) Formulario N°7. En este formulario el proponente deberá ofertar un plazo de entrega total del servicio requerido en las bases técnicas, el cual no debe superar los 365 días corridos contados desde el día hábil siguiente de la publicación de la resolución que apruebe el contrato en el Portal de Mercado Público y deberá considerar el cumplimiento total de todas las etapas reguladas en el punto 4.3 de las bases técnicas. En el caso de ofertar un plazo superior o no indicarlo, su oferta será declarada inadmisible.
+c) Formulario N°8. En este formulario el proponente deberá ofertar una Carta Gantt con plazos por cada etapa, de acuerdo con el formato aprobado en las presentes bases, debidamente completado y firmado.
+d) Formulario N°9. En este formulario el proponente deberá ofertar un cronograma de participación del personal según cargo o función, indicando la participación de los profesionales definidos en punto 3.3.1 y 3.3.2 de las bases técnicas en cada una de las etapas del estudio de prefactibilidad, factibilidad y anteproyecto de arquitectura definidas en el punto 4.3 de las mismas bases.
+En caso de ser necesario el cambio de alguno de los profesionales singularizados en el cronograma, durante el desarrollo de la consultoría, se deberá solicitar visto bueno de la Jefatura del Departamento de Infraestructura través del correo electrónico.
+Los antecedentes exigidos en el presente numeral se podrán presentar en formatos distintos, siempre que cumplan con los contenidos mínimos indicados en los formularios respectivos aprobados en las presentes bases de licitación. Todo deberá ser presentado obligatoriamente en idioma español.
+En caso de no presentar los formularios requeridos en este numeral en los términos señalados anteriormente, la oferta será declarada inadmisible.
+Los oferentes que formen una unión temporal de proveedores deberán presentar una oferta técnica común, en caso contrario su oferta será declarada inadmisible.
+Documentos Económicos
+1.-
+3) La “OFERTA ECONÓMICA”. El proponente deberá subir al sitio de la propuesta el precio total neto, en moneda nacional, que tendrá para Gendarmería de Chile el estudio ofertado. Dicho precio será considerado para efectos de evaluar el criterio “Precio”.
+El proponente, además, deberá completar y subir obligatoriamente el Formulario N°11, que contiene el detalle de la oferta económica, indicando se está o no gravada con impuestos.
+En caso de existir contradicción entre el precio total subido en el ID del sitio de la propuesta y lo declarado en el Formulario N°11, primará el precio neto declarado en el formulario.
+En el precio ofertado el proponente deberá considerar e incluir todos los costos asociados al proceso.
+Para estos efectos, se informa que el presupuesto total estimado para la presente contratación es de $715.702.000 I.V.A. incluido, conforme se ha determinado a través del Expediente de Adquisiciones N°507, de 13 de julio de 2026 y el Certificado de Disponibilidad Presupuestaria Subtítulo 31 ID PE-GOR-00131, N°148 de fecha 1 de julio de 2026, del Jefe de la División de Presupuesto e Inversión Regional (S) del Gobierno Regional de Aysén.
+En caso de que no se presente debidamente la oferta económica conforme con lo señalado precedentemente, la oferta será declarada inadmisible.
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Cumplimiento oportuno en la presentación de certif
+Cumplimiento oportuno en la presentación de certificaciones y/o antecedentes. Según lo dispuesto en el artículo 14, Res.6729
+13%
+2
+Plazo de entrega total del estudio
+Según lo dispuesto en el artículo 14, Res.6729
+20%
+3
+Mejores condiciones de empleo y remuneración
+Mejores condiciones de empleo y remuneración. Según lo dispuesto en el artículo 14, Res.6729
+14%
+4
+Implementación de políticas y/o programas de suste
+Implementación de políticas y/o programas de sustentabilidad ambiental. Según lo dispuesto en el artículo 14, Res.6729
+18%
+5
+Precio
+Según lo dispuesto en el artículo 14, Res.6729
+25%
+6
+Programas de integridad
+Según lo dispuesto en el artículo 14, Res.6729
+10%
+Criterios de Idoneidad Técnica
+Ítem | Observaciones | Ponderación
+7
+Estudios de postgrado o postítulos
+Estudios de postgrado o postítulo de los profesionales. Según lo declarado en el Anexo Técnico N°3 y acreditado conforme con el numeral I letra d) y numeral III del artículo 6°, Res.6729
+10%
+8
+Años de experiencia de los profesionales
+Años de experiencia de los profesionales. Según lo acreditado conforme con el numeral I letra c) y numeral III del artículo 6°, Res.6729
+25%
+9
+Contratos similares ejecutados por el oferente
+Contratos similares ejecutados por el oferente en los últimos 10 años contados desde el cierre de recepción de antecedentes, o en actual ejecución. Según lo declarado en el anexo técnico N°1 y acreditado conforme con el numeral I letra a) y numeral III del artículo 6°, Res.6729
+35%
+10
+Experiencia especifica de los profesionales
+Experiencia especifica de los profesionales en proyectos similares o penitenciarios/seguridad, según lo declarado en el anexo técnico N°2 y acreditado conforme con el numeral I letra b) y numeral III del artículo 6°, Res.6729
+30%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Precio Referencial
+Fuente de financiamiento:
+Gobierno Regional de Aysén
+Monto Total Estimado:
+715702000
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+Gobierno Regional de Aysén
+e-mail de responsable de pago:
+dipresrecepcion@custodium.com
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantías de Seriedad de Ofertas
+Beneficiario:
+Gobierno Regional de Aysén, R.U.T. N°72.222.000-5
+Fecha de vencimiento:
+13-06-2027
+Monto:
+7000000
+Peso Chileno
+Descripción:
+Según lo indicado artículo 5°, Res. 6729
+Glosa:
+“para garantizar seriedad de la oferta correspondiente a la propuesta ID N°1460570-2-LS26”
+Forma y oportunidad de restitución:
+Según lo indicado artículo 5°, Res. 6729
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+Gobierno Regional de Aysén, R.U.T. N° 72.222.000-5
+Fecha de vencimiento:
+08-11-2028
+Monto:
+5
+%
+Descripción:
+Según lo dispuesto en artículo 23, de Res. Ex. 6729
+Glosa:
+“Para garantizar el fiel y oportuno cumplimiento del contrato y de las obligaciones laborales, correspondiente a ID N°1460570-2-LS26”
+Forma y oportunidad de restitución:
+Según lo dispuesto en artículo 23, de Res. Ex. 6729
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Artículo 22. La Institución se reserva el derecho de readjudicar las propuestas, a la segunda, tercera y siguientes ofertas mejor evaluadas, en orden decreciente de acuerdo al puntaje obtenido, en los casos contemplados en las presentes bases, especialmente, cuando el adjudicatario no cumpla con las condiciones y requisitos establecidos en las bases para la suscripción del contrato o se desistiere de firmarlo.
+Para hacer efectiva la readjudicación se deberá dejar sin efecto la adjudicación original mediante resolución fundada, y adjudicar a la oferta que le siga en puntaje, dentro del plazo de 60 días corridos contados desde la publicación de la adjudicación original, conforme a lo dispuesto en el inciso final del artículo 58 inciso final del reglamento de compras públicas.
+Como consecuencia de lo anterior, además de cobrar la garantía de seriedad de la oferta entregada por el adjudicatario afectado, la Jefatura del Departamento de Logística deberá dar aviso de inmediato, de dicha situación a la Dirección de Compras y Contratación Pública.
+Resolución de Empates
+En caso de empate en el resultado final de la evaluación, se privilegiará en primer término la oferta que haya obtenido, el puntaje más alto en el criterio de evaluación “Precio” ; de mantenerse la igualdad, se continuará con los restantes criterios de evaluación, según la importancia asignada a su ponderación. En caso que aún con aplicación de esta regla se mantenga el empate, se adjudicará al oferente que haya publicado primero su oferta en el Portal www.mercadopublico.cl , lo que se acreditará con el certificado de presentación de oferta emitido por el mencionado Portal.
+Mecanismo para solución de consultas respecto a la adjudicación
+Artículo 21. De acuerdo con lo dispuesto en el artículo 58 inciso 5° del reglamento de la ley de compras públicas, los oferentes podrán realizar consultas sobre la adjudicación, para lo cual se establece el siguiente mecanismo para resolución de consultas:
+1°. Dentro del plazo fatal de 3 días hábiles, contados desde la notificación de la resolución de adjudicación, los interesados podrán efectuar consultas sobre la misma, mediante correo electrónico dirigido a la dirección adquisiciones@gendarmeria.cl , indicando su nombre completo, dirección de correo electrónico y nombre e ID de la propuesta.
+Presentación de antecedentes omitidos por los oferentes
+Artículo 13. Si la comisión evaluadora de compras lo estima necesario podrá solicitar, a través del Portal, precisiones a los proponentes sobre aspectos de su oferta que no resulten suficientemente claros, en cuyo caso las aclaraciones solicitadas y las respuestas otorgadas por el respectivo oferente pasarán a formar parte integrante de los antecedentes del contrato , en caso de serle adjudicado.
+Tanto la solicitud de aclaraciones, como las respuestas del interesado no podrán referirse a puntos que alteren elementos esenciales de la propuesta, ni vulnerar el principio de igualdad de los oferentes, en caso de suceder esto, la oferta será declarada inadmisible.
+Las respuestas deberán ser entregadas, a más tardar, dentro de los 2 días hábiles siguientes a la formulación de la consulta, a través del Portal.
+Conforme con lo dispuesto en el artículo 56 del reglamento de compras públicas, durante la etapa de evaluación, la comisión evaluadora de compras, podrá solicitar a los oferentes:
+1. Salvar los errores u omisiones formales en que ha incurrido. No se considerarán como errores formales los errores en el precio de la oferta.
+2. La presentación de certificaciones o antecedentes que hayan omitido presentar al momento de efectuarla la oferta, siempre que dichas certificaciones o antecedentes se hayan producido u obtenido con anterioridad al vencimiento del plazo para presentar ofertas; y,
+3. La presentación de certificaciones o antecedentes que se refieran a situaciones no mutables entre el vencimiento del plazo para presentar ofertas y el periodo de evaluación de éstas.
+Las rectificaciones de los errores u omisiones detectados que se solicitan y permiten salvar o subsanar a los oferentes, no podrán conferir una situación de privilegio respecto de los demás competidores, dado que dicha situación afectaría el principio de igualdad de los oferentes.
+La solicitud de rectificación de los errores u omisiones del o los oferentes se deberá informar y publicar a través del Sistema de Información. Para lo anterior, Gendarmería otorgará un plazo fatal de 2 días hábiles contados desde el día siguiente hábil de efectuado el requerimiento para la corrección de estos.
+La solicitud respectiva se hará habilitando la opción correspondiente en el sitio de la propuesta, en el cual el oferente ingresará los antecedentes y correcciones que se requieran. De ocurrir lo señalado, se procederá a la correspondiente disminución de puntaje, según sea el caso, en el criterio de evaluación “cumplimiento oportuno en la presentación de certificaciones y/o antecedentes”.
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1.- El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo a los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+2.-El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3.- El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4.- El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+5.- El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+6.- El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7.- El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8.- El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9.- El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Entrega del acuerdo de confidencialidad y retiro de bases técnicas y anexos técnicos.
+DE LA ENTREGA DE LAS BASES TÉCNICAS Y ANEXOS TÉCNICOS
+Artículo 3°. Para el retiro de las bases técnicas y anexos técnicos, los interesados deberán presentar de manera obligatoria, el acuerdo de confidencialidad debidamente firmado por el representante legal, conforme con el formato aprobado en el formulario N°5, en el Departamento de Logística ubicado en calle Compañía de Jesús N°1.048, piso 10, comuna de Santiago, Región Metropolitana, desde el 01/10/2026 al 07/10/20206, desde las 09:00 a las 13:00 horas y desde las 15:00 a las 17:00 horas (en días hábiles), de conformidad con el cronograma establecido en el artículo 39 de las presentes bases.
+Los oferentes podrán entregar el acuerdo de confidencialidad en un documento distinto, siempre que contemple toda la información contenida en el formulario N°5. En caso de no presentar el acuerdo de confidencialidad y/o no retirar las bases técnicas y anexos técnicos en la forma y dentro del plazo prestablecido, el interesado no podrá participar en el proceso.
+El Departamento de Logística elaborará un acta de entrega de los acuerdos de confidencialidad y de entrega de las bases técnicas y anexos técnicos, la que deberá indicar con letra clara la individualización de las personas concurrentes, nombre y RUT de la empresa que representa
+DE LA REUNIÓN INFORMATIVA OBLIGATORIA
+Artículo 4°. El proceso contempla la realización de una reunión informativa de carácter obligatoria, la que se efectuará mediante la plataforma Microsoft Teams, a las 10:00 horas, del 13/10/2026 de conformidad con lo establecido en el cronograma de la licitación incorporado en el artículo 39 de las presentes bases.
+Los interesados en participar deberán inscribirse previamente, desde el 01/10/2026 hasta las 13:00 horas del 08/10/20206, día, mediante correo electrónico dirigido a la siguiente casilla: estudios.infraestructura@gendarmeria.cl indicando nombre completo, cédula nacional de identidad y correo electrónico de los asistentes, RUT y nombre o razón social de la empresa.
+El funcionario responsable de la reunión será el Sr. Branko Halat Santos o quien lo reemplace.
+Solo podrán participar en la reunión quienes hayan cumplido con la entrega del acuerdo de confidencialidad y con el retiro de bases técnicas y anexos técnicos.
+El Departamento de Infraestructura elaborará un acta de asistencia de la reunión informativa, la que deberá indicar con letra clara la individualización de las personas que asistieron, nombre y RUT de la empresa que representa.
+Entrega de documento de garantía de seriedad de la oferta
+Desde la publicación de las bases en el Portal, hasta antes del cierre de recepción de ofertas. Conforme con lo regulado en el artículo 5° de las presentes bases.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

@@ -1,0 +1,351 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 5394-37-LE26
+SERVICIO DE APLICACIÓN DE ENCUESTA BARÓMETRO UMAG
+Responsable de esta licitación:
+UNIVERSIDAD DE MAGALLANES
+Fecha de Cierre: 08-01-2027 15:00:00
+Reclamos recibidos por incumplir plazo de pago:
+4
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+10
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Asesorías en planificación estratégica
+1
+Global
+Cod:
+80101504
+SERVICIO DE APLICACIÓN DE ENCUESTA BARÓMETRO REGIONAL MAGALLANES 2026 DE LA UNIVERSIDAD DE MAGALLANES (valor neto)
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+SERVICIO DE APLICACIÓN DE ENCUESTA BARÓMETRO UMAG
+Estado:
+Publicada
+Descripción:
+La Universidad de Magallanes, requiere el “SERVICIO DE APLICACIÓN DE ENCUESTA BARÓMETRO REGIONAL MAGALLANES 2026”, según las Solicitud de Disponibilidad Presupuestaria N° 161487, de fecha 02 de noviembre de 2026.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+El contrato se formalizará con la orden de compra
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+UNIVERSIDAD DE MAGALLANES
+Unidad de compra:
+PROYECTOS CON TERCEROS (D/583)
+R.U.T.:
+71.133.700-8
+Dirección:
+Avda. Bulnes 01855, Punta Arenas
+Comuna:
+Punta Arenas
+Región en que se genera la licitación:
+Región de Magallanes y de la Antártica
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+08-01-2027 15:00:00
+Fecha de Publicación:
+23-12-2026 19:30:07
+Fecha inicio de preguntas:
+23-12-2026 20:01:00
+Fecha final de preguntas:
+29-12-2026 19:00:00
+Fecha de publicación de respuestas:
+05-01-2027 20:00:00
+Fecha de acto de apertura técnica:
+08-01-2027 15:01:00
+Fecha de acto de apertura económica (referencial):
+08-01-2027 15:01:00
+Fecha de Adjudicación:
+22-01-2027 20:00:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+ANEXOS ADMINISTRATIVOS
+No hay información de Antecedentes Técnicos
+No hay información de Antecedentes Económicos
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Experiencia de los Oferentes
+Según punto 11 CRITERIOS DE EVALUACION del criterio Experiencia del Oferente.
+30%
+2
+Equipo de trabajo
+Según punto 11 CRITERIOS DE EVALUACION del criterio Equipo de trabajo.
+25%
+3
+Cumplimiento de programa de integridad y Complianc
+Según punto 11 CRITERIOS DE EVALUACION de Cumplimiento de programa de integridad y Compliance
+5%
+4
+Precio
+El oferente deberá presentar el valor por la totalidad del producto solicitado, debe estar
+expresada con todos los impuestos incluidos, y además debe considerar todos los servicios
+conexos, gastos de transportes, alojamiento, comida, fletes, según las presentes bases.
+Formula: (Precio Menor / Precio Analizado) x 100 x 0.25
+25%
+5
+Infraestructura y calidad
+Según punto 11 CRITERIOS DE EVALUACION del criterio Infraestructura y calidad
+10%
+6
+Cumplimiento de los requisitos
+100 puntos: presenta íntegramente los antecedentes formales exigibles al cierre.
+50 puntos: subsana oportunamente una omisión formal a requerimiento de la Universidad.
+0 puntos: persiste una omisión formal no esencial. La simple aclaración que no subsane una omisión no reducirá puntaje. La falta de antecedentes exclusivamente puntuables solo afectará el factor respectivo.
+5%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+No hay información
+Monto Total Estimado:
+20997500
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+12 Semanas
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+UNIDAD DE TESORERIA
+e-mail de responsable de pago:
+sandra.calisto@umag.cl
+Prohibición de subcontratación:
+No permite subcontratación
+El adjudicatario ejecutará directamente el diseño muestral, la aplicación de encuestas, la supervisión y
+el tratamiento de datos, para asegurar trazabilidad y confidencialidad. El arriendo de equipos o licencias
+sin delegación de estas tareas no constituye subcontratación. Las prestaciones auxiliares se sujetarán a la normativa aplicable y no liberarán al contratista de responsabilidad.
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+UNIVERSIDAD DE MAGALLANES
+Fecha de vencimiento:
+31-08-2027
+Monto:
+5
+%
+Descripción:
+La presente licitación considera la presentación obligatoria de una garantía para asegurar el fiel, oportuno y completo cumplimiento de la contratación y la correcta ejecución del servicio, el pago de las obligaciones laborales y previsionales de sus trabajadores, y el cumplimiento de los plazos estipulados. Por lo cual, el adjudicatario deberá disponer de plena capacidad legal para contraer y cumplir las
+obligaciones asumidas en esta contratación. Además, tendrá autorizado el acceso a las instalaciones de la Universidad, por lo que, deberá guardar estricta reserva y confidencialidad respecto de toda
+información que no sea de dominio público. Debido al tipo de servicio requerido y el cumplimiento de plazos estipulados, es fundamental asegurar un buen servicio y su entrega oportuna a través de la solicitud de la Garantía de Fiel y Oportuno Cumplimiento de la contratación por un 5% del precio final neto adjudicado.
+Glosa:
+Para Garantizar el Fiel Cumplimiento del "SERVICIO DE APLICACIÓN DE ENCUESTA BARÓMETRO REGIONAL MAGALLANES 2026 DE LA UNIVERSIDAD DE MAGALLANES” ID 5394-37-LE26.
+Forma y oportunidad de restitución:
+La devolución de la Garantía de fiel Cumplimiento, se realizará en un plazo diez (10) días hábiles, contados desde su fecha de vencimiento. Se hará devolución del documento de garantía a través de la Unidad de Tesorería de la Universidad, en la fecha de vencimiento del documento, quien para ello necesitará la autorización de la Unidad Administrativa del contrato.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+Resolución de Empates
+En caso de presentarse un empate entre dos o más ofertas, este se resolverá adjudicando al oferente
+que haya obtenido el mayor puntaje en el criterio “EXPERIENCIA DEL OFERENTE”. De persistir el
+empate, se adjudicará al oferente que haya obtenido el mayor puntaje en el criterio “OFERTA
+ECONÓMICA”. Si aún persiste el empate, se considerará el mayor puntaje obtenido en el criterio
+“EQUIPO DE TRABAJO”, seguido del criterio “INFRAESTRUCTURA Y CALIDAD”. De continuar
+empatados, se considerará el mayor puntaje obtenido en el criterio “CUMPLIMIENTO DE PROGRAMA
+DE INTEGRIDAD Y COMPLIANCE” y, finalmente, en el criterio “CUMPLIMIENTO DE REQUISITOS FORMALES”.
+NOTA: De persistir el empate una vez aplicados todos los criterios anteriormente señalados, se
+adjudicará al oferente que haya ingresado primero su oferta en el portal www.mercadopublico.cl.
+Mecanismo para solución de consultas respecto a la adjudicación
+Si existieren consultas respecto al proceso de adjudicación, podrán efectuarse a través del foro de
+“Aclaraciones Ofertas” de la plataforma www.mercadopublico.cl.
+Acreditación de cumplimiento de remuneraciones o cotizaciones de seguridad social
+En virtud de lo establecido en el artículo 4° de la Ley N°19.886, una vez adjudicada la licitación se
+verificarán los antecedentes laborales del adjudicatario mediante un certificado de cumplimiento de las
+obligaciones laborales y previsionales expedido por la Dirección del trabajo. De contar con saldos
+insolutos de remuneraciones o cotizaciones de seguridad social con sus actuales trabajadores, con
+trabajadores contratados en los últimos dos años o con trabajadores subcontratados, los primeros
+estados de pago serán destinados al pago de dichas obligaciones, debiendo el contratista, o
+subcontratista en caso que lo hubiere, acreditar que la totalidad de las obligaciones se encuentran
+liquidadas al cumplirse la mitad del período de ejecución del contrato, con un máximo de seis meses. El
+contratista deberá proceder a dichos pagos, debiendo presentar los comprobantes y planillas que
+demuestren el total cumplimiento de la obligación. El incumplimiento de estas obligaciones, por parte
+del contratista o subcontratista, dará derecho a poner término anticipado el respectivo contrato,
+pudiendo llamarse a una nueva licitación en la que este último no podrá participar.
+Presentación de antecedentes omitidos por los oferentes
+Se permitirá la presentación de documentación administrativa para que salven errores u omisiones
+formales, siempre y cuando las rectificaciones de dichos vicios u omisiones no les confieran a esos
+oferentes una situación de privilegio respecto de los demás competidores, esto es, en tanto no afecten
+los principios de estricta sujeción a las bases y de igualdad de los oferentes, y se informe de dicha
+solicitud al resto de los oferentes a través del sistema de Información.
+Además, la Entidad Licitante podrá, durante la evaluación, solicitar aclaraciones o pruebas referentes a
+la información reportada por los proveedores en su oferta. Los oferentes tendrán un plazo de 24 horas
+corridas, contados desde la notificación del requerimiento de la Dirección, para responder a lo solicitado
+o para acompañar los antecedentes requeridos, vía Sistema.
+No se solicitará en ningún caso, documentación técnica o económica, ya que en este caso se rechazará
+al momento de efectuar la apertura electrónica.
+La Entidad Licitante no considerará las respuestas recibidas una vez vencido dicho plazo y/o enviados
+por un medio distinto a la plataforma www.mercadopublico.c
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que
+contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás
+documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y
+documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación,
+asumiendo expresamente los siguientes compromisos:
+1. El oferente se compromete a respetar los derechos fundamentales de sus trabajadores,
+entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19,
+números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo. Asimismo, el
+oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o
+contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o
+servicios, y subsanar esos efectos cuando se produzcan, de acuerdo a los Principios Rectores de
+Derechos Humanos y Empresas de Naciones Unidas.
+2. El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos,
+premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público
+en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos
+que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas
+que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la
+posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3. El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas
+que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la
+conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de
+tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4. El oferente se obliga a revisar y verificar toda la información y documentación que deba presentar
+para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para
+asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+5. El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas
+costumbres y transparencia en el presente proceso licitatorio.
+6. El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones
+establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se
+derivase.
+7. El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de
+licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8. El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta
+seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que
+aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9. El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones
+anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes
+y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o
+indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas,
+haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las
+responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos
+correspondientes.
+Se deja constancia que este criterio ha sido incorporado en cumplimiento de la instrucción dada por la
+Contraloría General de la República en su oficio E370752, de 2023, en orden a que se mandata a todos los servicios públicos a establecer, en sus bases de licitación, un criterio de evaluación que evalúe si
+los oferentes cuentan con programas de integridad que sean conocidos por su personal, dando mayor
+puntaje a los que sí cuenten con ello, de manera de fomentar que las personas que trabajen para los
+proveedores del estado demuestran que tendrán un comportamiento ético e íntegro, esperable de la
+función pública.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

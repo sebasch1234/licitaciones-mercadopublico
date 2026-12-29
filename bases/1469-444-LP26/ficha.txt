@@ -1,0 +1,565 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 1469-444-LP26
+SERVICIOS DE AUDITORÍA ESTADOS FINANCIEROS UTALCA
+Responsable de esta licitación:
+UNIVERSIDAD DE TALCA
+Fecha de Cierre: 04-01-2027 18:00:00
+Reclamos recibidos por incumplir plazo de pago:
+24
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+6
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Auditorias de balances anuales
+1
+Unidad no definida
+Cod:
+84111601
+La presente licitación tiene por objeto contratar la
+prestación de servicio “Servicios de Auditoría de Estados
+Financieros – Universidad de Talca – Fondo Solidario
+Crédito Universitario (F.S.C.U.) y Bienestar del Personal de
+la Universidad de Talca Ej
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+SERVICIOS DE AUDITORÍA ESTADOS FINANCIEROS UTALCA
+Estado:
+Publicada
+Descripción:
+La presente licitación tiene por objeto contratar la
+prestación de servicio “Servicios de Auditoría de Estados
+Financieros – Universidad de Talca – Fondo Solidario
+Crédito Universitario F.S.C.U. y Bienestar del Personal de
+la Universidad de Talca Ejercicios 2027 – 2029”
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Unidad de Fomento
+Etapas del proceso de apertura:
+Una Etapa
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+UNIVERSIDAD DE TALCA
+Unidad de compra:
+Universidad de Talca
+R.U.T.:
+70.885.500-6
+Dirección:
+Avda. Lircay S/N
+Comuna:
+Talca
+Región en que se genera la licitación:
+Región del Maule
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+04-01-2027 18:00:00
+Fecha de Publicación:
+11-12-2026 16:24:01
+Fecha inicio de preguntas:
+11-12-2026 19:58:00
+Fecha final de preguntas:
+18-12-2026 18:00:00
+Fecha de publicación de respuestas:
+23-12-2026 17:00:00
+Fecha de acto de apertura técnica:
+05-01-2027 10:00:00
+Fecha de acto de apertura económica (referencial):
+05-01-2027 10:00:00
+Fecha de Adjudicación:
+02-03-2027 19:55:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+La Oferta Administrativa deberá contener, debidamente
+cumplimentados, los siguientes archivos:
+a) Anexo Nº1.- Presentación del Oferente.
+b) Anexo Nº2.- Declaración Jurada Simple, sobre conocimiento
+de los documentos de la licitación.
+c) Anexo N°3.- Declaración Jurada de independencia de la
+oferta, declaración para ofertar.
+d) Anexo Nº4.- Antecedentes Laborales, Previsionales y
+Financieros.
+- Certificado de Antecedentes Laborales y Previsionales
+emitidos por la Inspección del Trabajo. En caso de constitución
+de Unión Temporal de Proveedores, se adjuntarán los
+certificados de cada uno de ellos.
+- Certificado de inscripción vigente en Registro de Auditores
+Externos en la Comisión para el Mercado Financiero (CMF).
+- Presentar certificado sin nunca una sanción o sin sanción
+durante los últimos 10 años, emitido por la Comisión para el
+Mercado Financiero (CMF). (Las empresas que presenten
+certificados con sanciones quedarán fuera del proceso
+licitatorio y su oferta, no será evaluada).
+- Certificado que acredite la inscripción vigente del
+oferente, ante PCAOB (Public Company Accouting
+Oversight Board).
+- Certificado acreditación representación internacional
+- Certificado de no deuda de la Tesorería General de la
+República (TGR). e) Anexo Nº5.- Antecedentes Legales,
+e.1) En el caso de que el oferente sea una Persona Jurídica:
+e.1.1) Copia de Escritura de Constitución
+e.1.2) Copia de Certificado de Vigencia
+e.1.3) Cedula RUT Electrónica (E-Rut)
+En el caso de las personas jurídicas que se hayan constituido en
+conformidad al sistema simplificado que contempla la ley N°
+20.659, certificado de vigencia obtenido desde el Registro de
+Empresas y Sociedades creados en virtud de citada ley, al cual
+se accede desde los sitios electrónicos
+www.tuempresaenundia.cl y www.registroempresas.cl,
+administrados por el Ministerio de Economía, Fomento y
+Turismo.
+Respecto de las personas jurídicas distintas de las sociedades,
+deberá adjuntar certificado de vigencia (Ministerio de Justicia;
+Subsecretaría de Economía o Servicio de Registro Civil e
+Identificación, según corresponda) y fotocopia del Rol Único
+Tributario.
+e.2) De tratarse de una Persona Natural, deberá presentar:
+e.2.1). - Certificado digital de Inicio de Actividades otorgado
+por el Servicio de Impuestos Internos, o bien el formulario
+4415 de Inscripción al Rut y aviso de Inicio de actividades. En
+el caso que el oferente no cuente con cualquiera de los
+documentos anteriormente señalados, podrá presentar la
+cartola tributaria emitida por el SII, donde indique la fecha de
+Inicio de Actividades.
+e.2.2). - Fotocopia de cédula de identidad, por ambos lados.
+e.3) De tratarse de una constitución de Unión Temporal
+de Proveedores
+Junto con los antecedentes legales para poder ofertar, descritos
+en las letras e.1) y e.2) de cada uno de los proveedores que se
+unen para el efecto de participar en este proceso de compras,
+según proceda, el representante de la unión temporal deberá
+adjuntar al momento de ofertar el documento público o
+privado que da cuenta del acuerdo para participar de esta
+forma.
+Sólo en el caso que la oferta adjudicada sea una unión temporal
+de proveedores y tratándose de una contratación superior a
+1.000 UTM y sin perjuicio del resto de las disposiciones según
+proceda, deberá presentar copia de la escritura pública que
+formaliza dicha unión como documento para contratar, sin que
+sea necesario constituir una sociedad.
+f) Anexo N°6.- Programas de Integridad y Compliance
+Un Programa de Integridad o de Compliance es un conjunto de
+acciones, políticas y procedimientos internos establecidos por una organización con el objetivo de prevenir, detectar y corregir
+conductas indebidas, tales como la corrupción.
+En ese contexto, el oferente, en el caso de ser una personalidad
+jurídica, deberá indicar si cuenta con un programa de integridad
+y compliance implementado, y si éste es conocido por su
+personal, para lo cual deberá adjuntar medios de verificación
+como actas de aprobación o certificado del programa que
+permitan determinar ambas exigencias.
+En el caso de aquellos oferentes que postulen como personas
+naturales, deberán acreditar cursos, capacitaciones, diplomados
+u otros documentos fidedignos en que conste que tanto las
+personas naturales que estén en contacto directo con la
+Administración durante la ejecución contractual como aquellas
+que realizan directamente la labor encomendada. se han
+capacitado en integridad o compliance.
+En el caso de que algún oferente omita parte de esta
+información, esta podrá ser solicitada por el foro de aclaración
+de ofertas, siempre que estos se refieran a situaciones no
+mutables entre el vencimiento del plazo para presentar ofertas y
+el periodo de evaluación, o bien no impida dar cumplimiento
+con las especificaciones indicadas en las bases de licitación.
+La oferta técnica debe ajustarse a lo establecido en las bases técnicas,
+las que se entienden conocidas por el oferente, por el sólo hecho de
+presentar oferta.
+g) Anexo N°7. - Currículum del oferente
+- Acreditar experiencia con contratos y certificado de Auditorías
+Estados Financieros a Universidades, Fondo de Crédito
+Universitario de las Universidades Estatales, a los que se les ha
+prestado este servicio, durante los últimos 8 años.
+- Acreditar experiencia con contratos y certificado de Auditorías
+a Estados Financieros en empresas distintas a Universidades
+Estatales y Fondo de Crédito Solidario, cuyos ingresos anuales
+superen 1.200.000 UTM, durante los últimos 8 años.
+- El oferente deberá presentar un listado de los servicios
+ejecutados, indicando: entidad auditada, tipo de auditoría,
+período auditado y duración del servicio en meses.
+- Para efectos de validar la experiencia presentada, el oferente
+deberá adjuntar contratos y certificados de sus clientes que
+acrediten lo señalado en el listado anterior, indicando Nombre y
+Rut de la empresa, Nombre de contacto teléfono, correo
+electrónico.
+La experiencia que no sea certificada no será considerada.
+Los proveedores sin bienes o servicios contratados en el
+Registro de Proveedores deberán entregar los antecedentes
+según lo indicado en las bases.
+Documentos Técnicos
+1.-
+h) Anexo Nº8: Oferta Técnica
+Presentación de la Oferta Técnica y plan de trabajo. Esta debe
+contener y describir, como mínimo, lo siguiente:
+I.- Metodología de Trabajo
+II.- Objetivos
+III.- Riesgos para mitigar
+IV.- Evaluación del control interno
+V.- Enfoque y procedimientos de auditoría a ser aplicados
+VI.- Instrumentos o modelos a utilizar y
+VII.- Otras acciones y antecedentes que el oferente considere en
+su oferta, con el fin de cumplir cabalmente con las bases técnicas de
+la presente licitación.
+La falta del Anexo N°8 o inexistencia de alguno de sus
+componentes al momento de realizar la apertura de las ofertas,
+constituirá un incumplimiento a las bases y la oferta será
+declarada inadmisible, dejando al oferente fuera del proceso
+licitatorio sin calificación alguna.
+Además, se deberá incorporar la descripción detallada de todas las
+actividades contempladas y de los elementos que utilizaran en la
+prestación de los servicios licitados y que considera en su oferta,
+acompañando folletos, manuales, certificados, fotografías u otros
+documentos que permitan una clara identificación del producto o
+equipamiento.
+i) Anexo Nº9: Carta Gantt
+El oferente deberá presentar una Carta Gantt anual que contemple
+la planificación detallada de las actividades comprometidas para la
+ejecución de los servicios de auditoría requeridos en las Bases
+Técnicas.
+La Carta Gantt deberá identificar, a lo menos:
+• Las etapas y actividades de auditoría a desarrollar.
+• Los hitos relevantes y productos comprometidos.
+• Las horas destinadas a cada actividad, diferenciando
+aquellas ejecutadas de forma presencial y telemática.
+• Las fechas estimadas de inicio y término de cada actividad.
+• La duración de cada etapa y el plazo total de ejecución
+expresado en semanas.
+• Los períodos destinados a reuniones de coordinación,
+análisis de antecedentes, emisión de informes preliminares,
+presentación de observaciones, elaboración de informes
+finales y demás actividades contempladas en la propuesta
+técnica.
+j) Anexo Nº10: Equipo de Trabajo
+Se deberá preparar y remitir listado que contenga lo siguiente: - Identificación del equipo de trabajo (Nombre y cargo)
+- Funciones relevantes a desempeñar por cada miembro del equipo
+- Años de experiencia profesional de cada integrante
+- Capacitación en Gestión de Riesgos
+- Horas de dedicación comprometida para la prestación del servicio
+que será desarrollado (considerando jornada de 40 horas semanales
+de trabajo, ya sea, de manera presencial o telemática)
+- Individualizar a él o a cada jefe del equipo de trabajo. Profesional
+que ejercerá las tareas de Gerente de Auditoría (quien actuará como
+contraparte de la Universidad y representante del oferente para
+todos los efectos). De acuerdo con formato adjunto.
+- Conjuntamente, se deberá presentar cada uno de los currículums
+de los profesionales, títulos profesionales y certificados de
+capacitaciones de quienes participarán en la prestación del servicio.
+Los antecedentes presentados serán sometidos al criterio de
+evaluación N3.
+Documentos Económicos
+1.-
+La Oferta Económica deberá presentarse sólo a través del Portal
+Mercado Público, y deberá incluir los siguientes antecedentes:
+k) Anexo N°11: Oferta Económica
+El valor debe expresarse en valor neto, sin I.V.A, en unidades de
+fomento (U.F) de acuerdo a formato adjunto.
+En el precio deben estar incluido todos los gastos derivados de la
+prestación del servicio, tales como traslados, movilización,
+alojamiento, etc.
+Los proveedores sin bienes o servicios contratados en mercado
+público deberán entregar según lo indicado en las bases.
+La falta del Anexo N°11 o inexistencia de alguno de sus
+componentes al momento de realizar la apertura de las ofertas,
+constituirá un incumplimiento a las bases y la oferta será
+declarada inadmisible, dejando al oferente fuera del proceso
+licitatorio sin calificación alguna
+l) Anexo N°12: Presupuesto Detallado
+El oferente deberá presentar un presupuesto detallado de acuerdo
+con los requerimientos indicados en las bases técnicas de la presente
+licitación.
+Los proveedores sin bienes o servicios contratados en mercado
+público deberán entregar según lo indicado en las bases.
+El hecho de estar inscrito en el portal del registro de proveedores no
+otorgará ninguna Puntuación especial al momento de evaluar las
+propuestas o decidir la adjudicación de la licitación.
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+Precio
+De acuerdo a lo contenido en bases de licitación
+30%
+2
+Cumplimiento de requisitos formales de presentació
+De acuerdo a lo contenido en bases de licitación
+5%
+3
+Cumplimiento de programas de integridad y complian
+De acuerdo a lo contenido en bases de licitación
+5%
+4
+Calidad técnica del servicio
+De acuerdo a lo contenido en bases de licitación
+35%
+5
+Experiencia del oferente y equipo de trabajo
+De acuerdo a lo contenido en bases de licitación
+25%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Precio Referencial
+Fuente de financiamiento:
+Presupuestario
+Monto Total Estimado:
+105000000
+Justificación del monto estimado
+Según experiencia del organismo en adquisiciones anteriores de
+características similares
+Contrato con Renovación:
+NO
+Observaciones
+Se formalizará contrato
+Tiempo del Contrato
+36 Meses
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica, Cheque
+Nombre de responsable de pago:
+Jefa de Departamento de Tesorería
+e-mail de responsable de pago:
+psamur@utalca.cl
+Prohibición de subcontratación:
+No permite subcontratación
+Se formalizará contrato
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+Universidad de Talca - RUT N° 70.885.500-6
+Fecha de vencimiento:
+29-07-2030
+Monto:
+5
+%
+Descripción:
+El oferente adjudicado deberá entregar uno o varios instrumentos financieros
+de la misma naturaleza, que en conjunto representen el monto o porcentaje
+a caucionar, a favor de organismos públicos a nombre de la Universidad
+de Talca, pagadera a la vista y a primer requerimiento, con carácter de
+irrevocable, expresada en pesos chilenos y con la glosa exigible respecto de
+los instrumentos que admiten la incorporación de estas, mencionándose a modo de ejemplo los siguientes tipos de garantías, sin perjuicio de otros que
+pudieran existir en el mercado :Boleta de Garantía bancaria, Vale vista,
+Certificado de fianza, Depósito a la vista, o Póliza de Seguro Electrónica,
+entre otras, a favor de la Universidad de Talca.
+En el caso de que la garantía se otorgue de manera electrónica, deberá
+ajustarse a la Ley N°19.799 sobre Documentos Electrónicos, Firma
+Electrónicas y Servicios de Certificados de dicha firma.
+Glosa:
+Para garantizar el fiel cumplimiento del contrato del: “Servicios de
+Auditoría de Estados Financieros – Universidad de Talca – Fondo
+Solidario Crédito Universitario (F.S.C.U.) y Bienestar del Personal de
+la Universidad de Talca Ejercicios 2027 – 2029”
+Forma y oportunidad de restitución:
+Se hará devolución de acuerdo con las condiciones establecidas en el apartado
+denominado “Devolución de Garantía de Fiel Cumplimiento de
+contrato”, del numeral 9 de las presentes bases.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+Modalidad de la Propuesta
+La contratación del servicio se hará por el sistema de pago contra prestación
+de servicios, entendiéndose que los valores serán netos sin I.V.A, expresados
+en unidades de fomento (U.F), según los indicados en Formulario de Oferta
+Económica (Anexo N° 11) y Presupuesto Detallado (Anexo N° 12)
+En el caso de que los servicios estén exentos de I.V.A, el oferente deberá
+indicar tal condición en la Oferta Económica, considerando el valor ofertado
+como valor final.
+Se deberá considerar cualquier modificación o aclaración efectuada por el
+mandante durante el periodo permitido para tales efectos, los que se realizarán
+única y exclusivamente por el portal Mercado Público, por lo tanto, será de
+responsabilidad del oferente informarse íntegramente del proceso licitatorio a
+través de este medio.
+Si el oferente desea incorporar más de una oferta económica, la deberá subir
+al portal Mercado Público por separado.
+La modalidad de la presente licitación es por adjudicación simple, en
+conformidad con lo previsto en el artículo 6º, de la ley Nº 19.886, de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios, en
+relación con los artículos 4º y 58°, del decreto Nº 661, de 2024, del Ministerio
+de Hacienda que aprueba el reglamento de dicho texto legal, conforme con los
+cuales el objetivo de una licitación pública es seleccionar y aceptar una
+propuesta, que sujetándose a los requisitos establecidos en las bases, sea la más
+conveniente para los intereses de la entidad convocante, salvo, que se disponga
+en el respectivo pliego de condiciones que se puede adjudicar a más de un
+oferente cuando se trata de servicios o suministros susceptibles de contratar
+por ítem o rubros.
+De los participantes del proceso
+Personas naturales o jurídicas, chilenas o extranjeras, que no registren las
+inhabilidades establecidas en los incisos 1° y 6° del artículo 4°, y literales a,b,
+c, d y e del artículo 35 septies, todos de la ley 19.886, de Bases sobre Contratos
+Administrativos de Suministro y Prestación de Servicios (ley de compras), ni
+las incompatibilidades del artículo 35 de la misma ley precitada, ni la
+prohibición de celebrar actos y contratos con organismos del Estado por haber
+sido condenados en virtud de lo dispuesto en la ley N° 20.393, que establece
+la responsabilidad penal de la personas jurídicas en los delitos de lavado de
+activos, financiamiento del terrorismo y delito de cohecho.
+De los requisitos para contratar
+Podrán suscribir contratos con esta Corporación aquellas personas naturales o
+jurídicas, que no tengan causal de inhabilidad o incompatibilidad conforme con
+lo dispuesto en el artículo 4°, 35 quáter y 35 septies de la ley Nº19.886.
+Los oferentes de este proceso concursal deberán, mediante declaración jurada
+simple contenida en Anexo N° 2, manifestar:
+No estar afecto a las inhabilidades previstas en el artículo 4, inciso 1° y 6° de
+la ley N°19.886, establece que no podrán contratar quienes hayan sido
+condenados por prácticas antisindicales o infracción a los derechos
+fundamentales del trabajador o por delitos concursales establecidos en el
+Código Penal, dentro de los anteriores dos años contados desde la
+presentación de la oferta.
+No formar parte del personal de la Universidad de Talca, cualquiera sea la
+modalidad de contratación, incluido el personal a honorarios
+No ser cónyuge, conviviente civil, u otra persona unida al personal de la
+Universidad, por vínculo de parentesco en segundo grado de consanguinidad
+o afinidad.
+No ser una sociedad de personas o empresa individual de responsabilidad
+limitada de las que forme parte o sea beneficiario final un miembro del personal
+de la Universidad.
+No ser sociedad en comandita, por acciones, sociedad por acciones o anónima
+cerrada en que un miembro de la Universidad sea accionista directamente, o
+beneficiario final.
+No ser sociedad anónima abierta en que un miembro del personal de la
+Universidad o éstas, sean dueños de acciones que representen el 10 por ciento
+o más del capital, directamente o como beneficiarios finales, ni ser gerentes,
+administradores, representantes o directores de cualquiera de las sociedades
+antedichas. -No estar condenados por delitos concursales establecidos en el Código Penal
+y Código Tributario.
+-No estar condenados por incumplimiento contractual en virtud de una
+sentencia firme o ejecutoriada por tribunales.
+-No estar condenados por prácticas antisindicales o infracción a los
+derechos fundamentales de los trabajadores.
+-No estar condenados por cohecho o lavado de activos establecidos en el
+Código Penal y la Ley N°18.314.
+-No haber proporcionado antecedentes maliciosamente falsos, enmendados o
+tergiversados o que se presenten de forma que induce error en su evaluación.
+Asimismo, se debe considerar que ningún órgano de la Administración del
+Estado podrá suscribir contratos administrativos de provisión de bienes y
+servicios, con los funcionarios directivos de la Universidad, ni las personas
+unidas a ellos por los vínculos de parentesco descritos en la letra b) del artículo
+54 de la ley N° 18.575, Ley Orgánica Constitucional de Bases Generales de la
+Administración del Estado, ni las sociedades de personas de las que aquellos o
+estas formen parte, ni las sociedades comanditas por acciones o anónimas
+cerradas en que aquellos o estas sean accionistas, ni las sociedades anónimas
+abiertas en que aquellos o estas sean dueños de acciones que representen el
+10% o más del capital, ni los gerentes, Administración, representantes o
+directores de cualquiera de las sociedades antedichas.
+La acreditación mediante declaración jurada simple contenida en Anexo N°2,
+en el caso de personas jurídicas, indica que tampoco podrán contratar aquellas
+que tengan prohibición de celebrar actos y contratos con organismos del
+Estado por condena sobre responsabilidad penal de las personas jurídicas por
+delitos que indica la ley N° 20.393. (Declaración exigible solo tratándose de
+oferentes personas jurídicas) o bien que haya sido condenado por el Tribunal
+de Defensa de la Libre Competencia, en conformidad con lo dispuesto en el
+artículo 26 letra d) del decreto ley N°211, de 1973.
+Los participantes tendrán la obligación de estar atentos al proceso licitatorio a
+través del Portal Mercado Público, ya que es allí donde la Universidad
+informará de todas las actuaciones, requerimientos u otros.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x
