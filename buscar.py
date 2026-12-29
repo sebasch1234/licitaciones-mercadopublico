@@ -2,9 +2,11 @@
 
 Corre en GitHub Actions. Lee el ticket de la API desde la variable de entorno TICKET_MP
 (guardada como secreto del repositorio) y nunca lo escribe en los resultados.
+Las palabras de búsqueda están en palabras.json y los filtros de Seba en criterios.json.
 Genera resultados.md (para leer), resultados.json (para máquinas) y vistos.json (historial).
 Para cada resultado guarda además el texto de su ficha pública en bases/<código>/ficha.txt y un
 resumen de lo que pide en resultados.json (los adjuntos del portal piden CAPTCHA y no se intentan).
+En bases/_no_elegidas.json quedan los nombres que no calzaron, para afinar las palabras.
 """
 import json
 import os
@@ -19,49 +21,17 @@ from datetime import datetime, timedelta, timezone
 
 API = "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json"
 TICKET = os.environ.get("TICKET_MP", "").strip()
-MAX_DETALLES = 200          # tope de fichas a consultar por corrida
+MAX_DETALLES = 100          # tope de fichas a consultar por corrida
 PAUSA = 1.2                 # segundos entre consultas, para no saturar la API
 CHILE = timezone(timedelta(hours=-3))
+ORDEN = {"alto": 0, "medio": 1, "amplio": 2}
 
-# ---------------------------------------------------------------- criterios
-# Calce ALTO: el núcleo del trabajo de Seba (procesos, documentación, control de gestión).
-ALTO = [
-    r"levantamiento de procesos?", r"\bprocesos\b", r"procedimientos?", r"manual(es)? de",
-    r"gestion documental", r"normativa", r"reglamento", r"repositorio",
-    r"organizacional", r"modelo de gestion", r"rediseno", r"mapa de procesos", r"\bbpm",
-    r"iso 9001", r"sistema de gestion de (la )?calidad",
-    r"control de gestion", r"metas de (gestion|desempeno)", r"cumplimiento (de )?(la )?gestion",
-    r"compromisos de gestion", r"\bpmg\b", r"mejoramiento de la gestion",
-    r"validacion tecnica", r"fortalecimiento de la gestion", r"diagnostico (institucional|organizacional)",
-    r"gestion por procesos", r"mejora de procesos", r"estructura organizacional",
-]
-# Calce MEDIO: trabajos que un ingeniero civil industrial generalista puede hacer.
-MEDIO = [
-    r"inventario", r"activos? fijos?", r"plan estrategico", r"planificacion estrategica",
-    r"auditoria (a|de) (la )?gestion", r"auditoria (externa )?operativa", r"evaluacion de (metas|desempeno|gestion)",
-    r"diagnostico", r"estudio de (costos|demanda|mercado|tarifas?)", r"asesoria (tecnica )?administrativa",
-    r"consultoria", r"asesoria",
-]
-# Se descarta si el nombre o la descripción apunta a otra cosa.
-EXCLUIR = [
-    r"\bobras?\b", r"construccion", r"suministro", r"adquisicion", r"compra de", r"arriendo",
-    r"mecanica de suelos?", r"topograf", r"arquitect", r"ingenieria de detalle", r"diseno de ingenieria",
-    r"pavimenta", r"\baseo\b", r"limpieza", r"vigilancia", r"seguridad privada", r"guardias",
-    r"alimentacion", r"transporte de", r"combustible", r"mantencion", r"mantenimiento", r"reparacion",
-    r"medic", r"clinic", r"examen", r"insumos?", r"farmac", r"quirurg", r"endovascular", r"endoscop",
-    r"dialisis", r"laboratorio", r"software", r"licencias?", r"plataforma", r"sistema informatico",
-    r"capacitacion", r"\bcursos?\b", r"talleres?", r"inspeccion tecnica", r"\bito\b",
-    r"hidrogeolog", r"ambiental", r"plan regulador", r"riesgo de desastres", r"prevencion de riesgos",
-    r"juridic", r"abogad", r"legal", r"cobranza", r"publicidad", r"difusion", r"evento",
-    r"asesoria a la inspeccion fiscal", r"inspeccion fiscal", r"vialidad", r"puente", r"camino",
-    r"agua potable", r"aguas lluvias", r"alcantarillado", r"electric", r"pladeco", r"plan de desarrollo comunal",
-    r"pacientes", r"radiolog", r"litiasis", r"colangio", r"personal para", r"sistemas? electronicos?",
-    r"zonificacion", r"tarifari", r"tuberculosis", r"bovin", r"ingenier(o|ia) (civil|constructor)",
-    r"comunicacion", r"marketing", r"propiedad intelectual", r"oficinas", r"edificio", r"conservacion",
-    r"\bvias\b", r"revisor independiente", r"conectividad", r"explotacion sexual", r"programas? especializados?",
-    r"\barq\b", r"disenos", r"reposicion", r"servidor", r"expediente tecnico", r"iniciativas? de inversion", r"contable",
-    r"cardiopat", r"histopatolog", r"tumoral",
-]
+# ---------------------------------------------------------------- palabras de búsqueda (expresiones regulares, sin tildes)
+# alto = el núcleo del trabajo de Seba; medio = trabajos de un ingeniero industrial generalista;
+# amplio = nombres genéricos que hay que revisar en la ficha; excluir = descarta siempre;
+# excluir_amplio = descarta solo en el nivel amplio.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "palabras.json"), encoding="utf-8") as _fh:
+    PALABRAS = {k: [re.compile(p) for p in v] for k, v in json.load(_fh).items()}
 # Seguimiento especial: el SLEP de Chiloé revocó su levantamiento de procesos (1393093-126-LE26).
 VIGILAR_PREFIJOS = {"1393093-": "SLEP Chiloé (revocó su levantamiento de procesos en nov-2026)"}
 
@@ -71,8 +41,8 @@ def norm(texto):
     return "".join(c for c in texto if unicodedata.category(c) != "Mn")
 
 
-def coincide(patrones, texto):
-    return [p for p in patrones if re.search(p, texto)]
+def coincide(grupo, texto):
+    return any(p.search(texto) for p in PALABRAS[grupo])
 
 
 # ---------------------------------------------------------------- criterios de Seba (pestaña «Qué busco»)
@@ -128,25 +98,27 @@ def valor_uf(anterior=None):
 
 
 def clasificar(nombre, descripcion=""):
-    """Devuelve 'alto', 'medio' o None según el nombre y, si existe, la descripción."""
+    """Devuelve 'alto', 'medio', 'amplio' o None según el nombre y, si existe, la descripción."""
     n = norm(nombre)
     todo = n + " " + norm(descripcion)
-    # lo que Seba escribe en la app manda sobre los criterios base
+    # lo que Seba escribe en la app manda sobre las palabras base
     if tiene_palabra(CRITERIOS["descartar"], n):
         return None
     if tiene_palabra(CRITERIOS["interesan"], n):
         return "alto"
-    if coincide(EXCLUIR, n):
+    if coincide("excluir", n):
         return None
     if re.search(r"sistema (de )?gestion documental", n):
         return "medio"  # suele ser compra de software; queda visible pero abajo
-    if coincide(ALTO, n):
+    if coincide("alto", n):
         return "alto"
-    if coincide(MEDIO, n):
+    if coincide("medio", n):
         # con descripción, sube a alto si el detalle habla del núcleo del trabajo
-        if descripcion and coincide(ALTO, todo) and not coincide(EXCLUIR, todo):
+        if descripcion and coincide("alto", todo) and not coincide("excluir", todo):
             return "alto"
         return "medio"
+    if coincide("amplio", n) and not coincide("excluir_amplio", n):
+        return "amplio"
     return None
 
 
@@ -229,7 +201,7 @@ def main():
         vistos = {}
     primera_vez = not vistos
 
-    candidatas, vigiladas = [], []
+    candidatas, vigiladas, no_elegidas = [], [], {}
     for item in listado:
         codigo = item.get("CodigoExterno", "")
         nombre = item.get("Nombre", "")
@@ -239,9 +211,14 @@ def main():
         nivel = clasificar(nombre)
         if nivel:
             candidatas.append({"codigo": codigo, "nombre": nombre, "nivel": nivel})
+        else:
+            no_elegidas[codigo] = nombre
 
-    # primero las de calce alto, para que el tope no deje fuera las mejores
-    candidatas.sort(key=lambda c: c["nivel"] != "alto")
+    # primero las de mejor calce, para que el tope no deje fuera las mejores
+    candidatas.sort(key=lambda c: ORDEN[c["nivel"]])
+    if len(candidatas) > MAX_DETALLES:
+        print(f"Quedaron {len(candidatas) - MAX_DETALLES} candidatas fuera por el tope")
+        no_elegidas.update({c["codigo"]: "[TOPE] " + c["nombre"] for c in candidatas[MAX_DETALLES:]})
     resultados = []
     for c in candidatas[:MAX_DETALLES]:
         time.sleep(PAUSA)
@@ -264,20 +241,22 @@ def main():
     for c in resultados:
         vistos.setdefault(c["codigo"], ahora.strftime("%Y-%m-%d"))
 
-    orden = {"alto": 0, "medio": 1}
     def clave(c):
         try:
             cierre = datetime.strptime(c.get("cierre", ""), "%d-%m-%Y %H:%M")
         except ValueError:
             cierre = datetime.max
-        return (orden.get(c["nivel"], 2), cierre)
+        return (ORDEN.get(c["nivel"], 3), cierre)
     resultados.sort(key=clave)
 
+    os.makedirs("bases", exist_ok=True)
+    with open("bases/_no_elegidas.json", "w", encoding="utf-8") as fh:
+        json.dump(no_elegidas, fh, ensure_ascii=False, indent=0, sort_keys=True)
     leer_fichas(resultados)
     escribir_md(resultados, vigiladas, len(listado), len(candidatas), ahora)
     with open("resultados.json", "w", encoding="utf-8") as fh:
         json.dump({"actualizado": ahora.isoformat(), "activas_revisadas": len(listado), "uf": uf,
-                   "resultados": resultados, "vigiladas": vigiladas}, fh, ensure_ascii=False, indent=1)
+                   "resultados": resultados, "vigiladas": vigiladas}, fh, ensure_ascii=False, indent=0)
     with open("vistos.json", "w", encoding="utf-8") as fh:
         json.dump(vistos, fh, ensure_ascii=False, indent=0, sort_keys=True)
     print(f"Candidatas por nombre: {len(candidatas)} · en resultados: {len(resultados)}")
@@ -299,7 +278,7 @@ def escribir_md(resultados, vigiladas, total, candidatas, ahora):
         "Calce alto = levantamiento de procesos, manuales, gestión documental, control y validación de metas de gestión, "
         "modelos de gestión y diagnósticos organizacionales. Calce medio = otros trabajos para un ingeniero civil industrial "
         "generalista (inventarios, planes estratégicos, auditorías operativas, asesorías de gestión). "
-        "El filtro es automático: revisa siempre la ficha antes de decidir.",
+        "Por revisar = nombres genéricos: la mayoría no servirá y hay que leer la ficha.",
         "",
     ]
     if vigiladas:
@@ -307,7 +286,7 @@ def escribir_md(resultados, vigiladas, total, candidatas, ahora):
         for v in vigiladas:
             lineas.append(f"- {v['motivo']}: {v['codigo']} · {celda(v['nombre'])}")
         lineas.append("")
-    for nivel, titulo in (("alto", "Calce alto"), ("medio", "Calce medio")):
+    for nivel, titulo in (("alto", "Calce alto"), ("medio", "Calce medio"), ("amplio", "Por revisar")):
         grupo = [r for r in resultados if r["nivel"] == nivel]
         lineas += [f"## {titulo} ({len(grupo)})", ""]
         if not grupo:
@@ -332,6 +311,7 @@ def leer_fichas(resultados):
     for r in resultados:
         try:
             r["ficha"] = ficha.leer_ficha(r["codigo"])
+            r["ficha"].pop("antecedentes", None)  # queda completo en bases/<código>/ficha.txt
         except Exception as e:  # una ficha que falla no detiene la corrida
             r["ficha_error"] = f"{type(e).__name__}: {str(e)[:150]}"
     subprocess.run(["git", "add", "bases"], check=False)

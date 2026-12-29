@@ -1,6 +1,33 @@
 {
- "interesan": [],
- "descartar": [],
+ "interesan": [
+  "levantamiento de procesos",
+  "manual de procedimientos",
+  "mejora continua",
+  "modernización institucional",
+  "modernización de la gestión",
+  "transformación digital",
+  "gestión del cambio",
+  "gestión de proyectos",
+  "oficina de proyectos",
+  "control de gestión",
+  "indicadores de gestión",
+  "planificación estratégica",
+  "gestión documental",
+  "control interno",
+  "matriz de riesgos",
+  "perfil de cargo",
+  "descripción de cargo",
+  "carga de trabajo"
+ ],
+ "descartar": [
+  "gimnasio",
+  "inspección técnica",
+  "PLADETUR",
+  "emprendedores",
+  "cambio climático",
+  "ciberseguridad"
+ ],
  "regiones": [],
- "monto_min": 0
+ "monto_min": 0,
+ "dias_min": 5
 }
