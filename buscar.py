@@ -341,3 +341,4 @@ def leer_fichas(resultados):
 
 if __name__ == "__main__":
     main()
+# Búsqueda pedida desde la app: 2026-12-29T13:27:19.088Z
