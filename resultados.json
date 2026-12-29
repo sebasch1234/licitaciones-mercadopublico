@@ -1,6 +1,10 @@
 {
- "actualizado": "2026-12-28T17:26:26.115570-03:00",
- "activas_revisadas": 3320,
+ "actualizado": "2026-12-29T10:10:18.921225-03:00",
+ "activas_revisadas": 3257,
+ "uf": {
+  "valor": 41662.42,
+  "fecha": "2026-12-29"
+ },
  "resultados": [
   {
    "codigo": "1618-12-LP26",
@@ -246,7 +250,7 @@
    "cierre": "05-02-2027 11:00",
    "preguntas": "07-01-2027 23:59",
    "publicacion": "28-12-2026 10:40",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=619284-9-LR26",
    "ficha": {
     "descripcion": "El presente estudio tiene por objeto, por una parte, diagnosticar el desarrollo tecnológico, los procedimientos de reporte y gestión de información y las condiciones de seguridad pública del sistema de transporte no urbano de pasajeros mediante buses, considerado en su conjunto. Para ello, se examinarán tanto la operación de los servicios como el marco normativo e institucional y la infraestructura asociada. Por otra parte, se busca levantar información y diagnosticar y evaluar los impactos urbanos, operacionales, de movilidad y de seguridad asociados a la operación de los terminales de servicios no urbanos de buses en el Gran Santiago, mediante un análisis en dos niveles: uno de carácter general, que abarque el conjunto de terminales a escala metropolitana, y otro de mayor profundidad, centrado en los terminales localizados en la comuna de Estación Central y su entorno inmediato.",
@@ -296,171 +300,6 @@
     "subcontratacion": "Se permite subcontratación",
     "garantias": "Garantías de Seriedad de Ofertas Beneficiario: Subsecretaría de Transportes, RUT N° 61.212.000-5 Fecha de vencimiento: 04-06-2027 Monto: 550000 Peso Chileno Descripción: Ver bases de licitación Glosa: «Garantía de Seriedad de la Oferta licitación pública para la contratación del estudio “Análisis y Diagnóstico Operación del Transporte Interurbano de buses del Gran Santiago”» o una redacción similar Forma y oportunidad de restitución: Ver bases de licitación Garantía fiel de Cumplimiento de Contrato Beneficiario: Subsecretaría de Transportes, RUT 61.212.000-5 Fecha de vencimiento: 01-01-2031 Mo",
     "contacto": "jconstantinescug@mtt.gob.cl",
-    "bases_boton": false
-   }
-  },
-  {
-   "codigo": "734-85-LE26",
-   "nombre": "SEGUNDO LLAMADO ASESORIA TÉCNICA ADMINISTRATIVA",
-   "nivel": "medio",
-   "descripcion": "SEGUNDO LLAMADO ASESORIA TÉCNICA ADMINISTRATIVA PARA SECCIÓN DE EQUIPAMIENTO DEL SERVICIO DE SALUD AYSÉN",
-   "organismo": "SERVICIO DE SALUD AYSEN CARLOS IBANEZ DEL CAMPO",
-   "unidad": "DIRECCION",
-   "region": "Región Aysén del General Carlos Ibáñez del Campo",
-   "monto": "No informado",
-   "tipo": "LE",
-   "cierre": "28-12-2026 18:00",
-   "preguntas": "22-12-2026 17:00",
-   "publicacion": "17-12-2026 14:47",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=734-85-LE26",
-   "ficha": {
-    "descripcion": "SEGUNDO LLAMADO ASESORIA TÉCNICA ADMINISTRATIVA PARA SECCIÓN DE EQUIPAMIENTO DEL SERVICIO DE SALUD AYSÉN",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "17-12-2026 14:47:57",
-     "fin_preguntas": "22-12-2026 17:00:00",
-     "respuestas": "24-12-2026 18:00:00",
-     "cierre": "28-12-2026 18:00:00",
-     "adjudicacion": "26-01-2027 18:00:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "ANEXO N°1 IDENTIFICACIÓN DEL OFERENTE",
-     "ANEXO N°2 DECLARACIÓN SIMPLE DE CONOCIMIENTO Y ACEPTACIÓN DE LOS TERMINOS DE REFERENCIA",
-     "ANEXO N°3 DECLARACIÓN SIMPLE DE INHABILIDADES PARA CONTRATAR CON EL ESTADO",
-     "Documentos Técnicos",
-     "ANEXO N°4 EXPERIENCIA DEL OFERENTE",
-     "Documentos Económicos",
-     "ANEXO N°5 OFERTA ECONÓMICA"
-    ],
-    "criterios": [
-     {
-      "nombre": "OFERTA ECONÓMICA",
-      "peso": "15%",
-      "detalle": ""
-     },
-     {
-      "nombre": "CUMPLIMIENTO REQUISITOS FORMALES",
-      "peso": "5%",
-      "detalle": ""
-     },
-     {
-      "nombre": "ENTREVISTA PERSONAL",
-      "peso": "50%",
-      "detalle": ""
-     },
-     {
-      "nombre": "PROGRAMA DE INTEGRIDAD",
-      "peso": "5%",
-      "detalle": ""
-     },
-     {
-      "nombre": "EVALUACIÓN TÉCNICA",
-      "peso": "25%",
-      "detalle": ""
-     }
-    ],
-    "monto": "No informado",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "12 Meses",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "No permite subcontratación",
-    "garantias": "No hay información de Garantías",
-    "contacto": "patricio.velasquez@saludaysen.cl",
-    "bases_boton": false
-   }
-  },
-  {
-   "codigo": "4589-32-LE26",
-   "nombre": "ASESORIA PROFESIONAL EN GESTION DEL RIESGO DE DESA",
-   "nivel": "medio",
-   "descripcion": "Las presentes Bases regulan la licitación pública denominada “Asesoría profesional en Gestión del Riesgo de Desastres y Gestión Territorial de la comuna de Torres del Paine”. Las Especificaciones Técnicas y anexos forman parte integrante de la licitación.",
-   "organismo": "ILUSTRE MUNICIPALIDAD DE TORRES DEL PAIN",
-   "unidad": "adquisiciones",
-   "region": "Región de Magallanes y de la Antártica",
-   "monto": "No informado",
-   "tipo": "LE",
-   "cierre": "29-12-2026 10:00",
-   "preguntas": "24-12-2026 13:29",
-   "publicacion": "22-12-2026 09:45",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4589-32-LE26",
-   "ficha": {
-    "descripcion": "Las presentes Bases regulan la licitación pública denominada “Asesoría profesional en Gestión del Riesgo de Desastres y Gestión Territorial de la comuna de Torres del Paine”. Las Especificaciones Técnicas y anexos forman parte integrante de la licitación.",
-    "tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "22-12-2026 9:45:10",
-     "fin_preguntas": "24-12-2026 13:29:00",
-     "respuestas": "25-12-2026 13:29:00",
-     "cierre": "29-12-2026 10:00:00",
-     "adjudicacion": "30-12-2026 10:01:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "a) Persona Natural:",
-     "• Copia de cédula de identidad vigente.",
-     "b) Persona Jurídica:",
-     "• Copia del RUT de la persona jurídica.",
-     "• Copia de cédula de identidad vigente del representante legal.",
-     "• Certificado de vigencia de la sociedad, con una antigüedad no superior a 30 días corridos, contados desde la fecha de apertura de las ofertas.",
-     "• Certificado de vigencia del poder del representante legal, con una antigüedad no superior a 60 días corridos, contados desde la fecha de apertura de las ofertas.",
-     "c) Unión Temporal de Proveedores (UTP):",
-     "Documento que acredite el acuerdo de constitución de la Unión Temporal de Proveedores, conforme a lo establecido en la Ley N.º 19.886 y su Reglamento vigente, en el cual deberá constar la responsabilidad solidaria de sus integrantes, la designación de un representante o apoderado común y su vigencia durante todo el período contractual, incluidas sus eventuales prórrogas.",
-     "Cada integrante de la UTP deberá presentar los antecedentes administrativos correspondientes a su naturaleza jurídica.",
-     "Todos los oferentes, cualquiera sea su naturaleza jurídica, deberán adjuntar:"
-    ],
-    "criterios": [
-     {
-      "nombre": "Precio",
-      "peso": "10%",
-      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO PRECIO"
-     },
-     {
-      "nombre": "Experiencia en áreas silvestres protegidas",
-      "peso": "20%",
-      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO EXPERIENCIA EN AREAS SILVESTRES PROTEGIDAS"
-     },
-     {
-      "nombre": "Capacitación en montaña",
-      "peso": "20%",
-      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO CAPACITACION EN MONTANA"
-     },
-     {
-      "nombre": "Programa de Integridad",
-      "peso": "5%",
-      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO PROGRAMA DE INTEGRIDAD"
-     },
-     {
-      "nombre": "Cursos y capacitaciones",
-      "peso": "40%",
-      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO CURSOS Y CAPACITACIONES"
-     },
-     {
-      "nombre": "Cumplimiento de los requisitos",
-      "peso": "5%",
-      "detalle": "VER BASES ADMINISTRATIVAS GENERALES, ARTICULO 11 CRITERIO REQUISITOS FORMALES"
-     }
-    ],
-    "monto": "No informado",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "12 Meses",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "No hay información de Garantías",
-    "contacto": "daf@munitorresdelpaine.cl",
     "bases_boton": false
    }
   },
@@ -610,83 +449,6 @@
     "subcontratacion": "Se permite subcontratación",
     "garantias": "No hay información de Garantías",
     "contacto": "eduardo.garcia@slepllanquihue.cl",
-    "bases_boton": false
-   }
-  },
-  {
-   "codigo": "1057417-281-LP26",
-   "nombre": "ESTUDIO HISTOPATOLOGICO IHQ HQ MARCADORES TUMORALES Y INF. DIAGNOSTICO",
-   "nivel": "medio",
-   "descripcion": "EL COMPLEJO ASISTENCIAL VICTOR RIOS RUIZ REQUIERE LA CONTRATACIÓN DE ESTUDIO HISTOPATOLOGICO (IHQ, HQ, MARCADORES TUMORALES Y INF. DIAGNOSTICO)",
-   "organismo": "COMPLEJO ASISTENCIAL DR.VICTOR RIOS RUIZ",
-   "unidad": "Bienes y Servicios",
-   "region": "Región del Biobío",
-   "monto": "No informado",
-   "tipo": "LP",
-   "cierre": "04-01-2027 15:30",
-   "preguntas": "27-12-2026 18:00",
-   "publicacion": "24-12-2026 09:58",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057417-281-LP26",
-   "ficha": {
-    "descripcion": "EL COMPLEJO ASISTENCIAL VICTOR RIOS RUIZ REQUIERE LA CONTRATACIÓN DE ESTUDIO HISTOPATOLOGICO (IHQ, HQ, MARCADORES TUMORALES Y INF. DIAGNOSTICO)",
-    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "24-12-2026 9:58:10",
-     "fin_preguntas": "27-12-2026 18:00:00",
-     "respuestas": "29-12-2026 18:00:00",
-     "cierre": "04-01-2027 15:30:00",
-     "adjudicacion": "03-02-2027 18:00:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "- FORMULARIO 1",
-     "-Fotocopia Cédula de Identidad del Oferente / Representante Legal / Apoderado de UTP.",
-     "-Fotocopia del RUT de la Sociedad.",
-     "Escritura de la Sociedad + Modificaciones + Poderes Vigentes",
-     "-Documento Privado de Unión Temporal de Proveedores.",
-     "Documentos Técnicos",
-     "-Resolución de autorización sanitaria de funcionamiento",
-     "-Certificado de inscripción en la Superintendencia de la Salud del personal médico.",
-     "- FORMULARIO 2",
-     "FORMULARIO 3",
-     "FORMULARIO 4"
-    ],
-    "criterios": [
-     {
-      "nombre": "CRITERIOS DE INCLUSIÓN Y PROGRAMA DE INTEGRIDAD",
-      "peso": "2%",
-      "detalle": "VER ANEXOS"
-     },
-     {
-      "nombre": "CUMPLIMIENTO REQUISITOS FORMALES",
-      "peso": "3%",
-      "detalle": "VER ANEXOS"
-     },
-     {
-      "nombre": "CALIDAD TECNICA",
-      "peso": "55%",
-      "detalle": "VER ANEXOS"
-     },
-     {
-      "nombre": "PRECIO",
-      "peso": "40%",
-      "detalle": "VER ANEXOS"
-     }
-    ],
-    "monto": "No informado",
-    "estimacion": "Presupuesto Disponible",
-    "duracion": "12 Meses",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "Se permite subcontratación",
-    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Complejo Asistencial Dr. Víctor Ríos Ruíz, Los Ángeles. RUT 61.607.301-K. Fecha de vencimiento: 24-10-2028 Monto: 5 % Descripción: Una vez adjudicado el proceso licitatorio, la Unidad de Gestión de Contratos y Multas tomará contacto con el adjudicatario para solicitar el documento de garantía indicando las características del documento de garantía, el monto y la vigencia solicitada. La garantía deberá ser entregada en un sobre cerrado identificando el número y descripción de la Licitación, con un mensaje de “NO ABRIR: GARANTÍA DE FIEL CUM",
-    "contacto": "rodolfo.gonzalez@ssbiobio.cl",
     "bases_boton": false
    }
   },
@@ -1188,7 +950,7 @@
    "cierre": "11-01-2027 15:10",
    "preguntas": "31-12-2026 17:30",
    "publicacion": "28-12-2026 16:59",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1606-40-LE26",
    "ficha": {
     "descripcion": "Servicio de consultoría para la elaboración del Estudio N.° 3: \"Estimación de la brecha entre oferta y demanda de profesionales en ciberseguridad en Latinoamérica\" para el proyecto \"Fortalecimiento de las capacidades de Latinoamérica y el Caribe en materia de ciberseguridad\" financiado por la Unión Europea.",
@@ -1521,7 +1283,7 @@
    "cierre": "18-01-2027 18:00",
    "preguntas": "04-01-2027 23:59",
    "publicacion": "28-12-2026 12:42",
-   "nueva": true,
+   "nueva": false,
    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1596-79-LP26",
    "ficha": {
     "descripcion": "El Gobierno Regional del Maule requiere contratar mediante licitación pública el servicio denominado Diagnóstico Plan Marco de Desarrollo Territorial Secano Maule Norte, código BIP N°40033116-0, orientado a formular el Plan Marco de Desarrollo Territorial PMDT del Territorio Secano Maule Norte y de sus ocho subterritorios, aplicando la Metodología para la Formulación y Evaluación de Planes Marco de Desarrollo Territorial PMDT de la División de Evaluación Social de Inversiones del Ministerio de Desarrollo Social y Familia noviembre de 2021, las presentes Bases y los Términos Técnicos de Referencia contenidos en las Bases Técnicas.",
@@ -1755,82 +1517,6 @@
     "subcontratacion": "No permite subcontratación",
     "garantias": "No hay información de Garantías",
     "contacto": "khornig@corfo.cl",
-    "bases_boton": false
-   }
-  },
-  {
-   "codigo": "1017312-25-LP26",
-   "nombre": "SERVICIO DE RESOLUCIÓN INTEGRAL DE CARDIOPATÍA CONGÉNITA EN MENORES DE 15 AÑOS MEDIANTE EL MECANISMO DE PAGO POR GRUPOS RELACIONADOS POR DIAGNÓSTICO GRD PARA EL SISTEMA DE SALUD NAVAL ",
-   "nivel": "medio",
-   "descripcion": "Que, el Sistema de Salud Naval (SISAN) requiere contar con un convenio de atención destinado a otorgar el “Servicio de Resolución Integral de Cardiopatía Congénita en Menores de 15 Años, mediante el Mecanismo de Pago por Grupos Relacionados por Diagnóstico (GRD), para el Sistema de Salud Naval”. Lo anterior, debido a que las Unidades Ejecutoras dependientes del SISAN no cuentan con la capacidad técnico-asistencial suficiente para satisfacer los requerimientos de salud de sus beneficiarios con esta condición. En consecuencia, y considerando que se trata de una patología grave y compleja que exige una resolución inmediata, se hace estrictamente necesaria su derivación a prestadores privados en convenio, con el objeto de garantizar una atención oportuna, eficiente y con la cobertura requerida.",
-   "organismo": "DIRECCION DE ABASTECIMIENTO DE LA ARMADA",
-   "unidad": "DIRECCION DE SANIDAD DE LA ARMADA (CONVENIOS)",
-   "region": "Región de Valparaíso",
-   "monto": "No informado",
-   "tipo": "LP",
-   "cierre": "03-02-2027 16:00",
-   "preguntas": "30-12-2026 23:59",
-   "publicacion": "21-12-2026 08:42",
-   "nueva": false,
-   "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1017312-25-LP26",
-   "ficha": {
-    "descripcion": "Que, el Sistema de Salud Naval (SISAN) requiere contar con un convenio de atención destinado a otorgar el “Servicio de Resolución Integral de Cardiopatía Congénita en Menores de 15 Años, mediante el Mecanismo de Pago por Grupos Relacionados por Diagnóstico (GRD), para el Sistema de Salud Naval”. Lo anterior, debido a que las Unidades Ejecutoras dependientes del SISAN no cuentan con la capacidad técnico-asistencial suficiente para satisfacer los requerimientos de salud de sus beneficiarios con esta condición. En consecuencia, y considerando que se trata de una patología grave y compleja que exige una resolución inmediata, se hace estrictamente necesaria su derivación a prestadores privados en convenio, con el objeto de garantizar una atención oportuna, eficiente y con la cobertura requerida.",
-    "tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
-    "etapas": "Una Etapa",
-    "fechas": {
-     "publicacion": "21-12-2026 8:42:40",
-     "fin_preguntas": "30-12-2026 23:59:00",
-     "respuestas": "11-01-2027 23:59:00",
-     "cierre": "03-02-2027 16:00:00",
-     "adjudicacion": "26-04-2027 18:00:00"
-    },
-    "persona_natural": true,
-    "docs_persona_natural": [
-     "Fotocopia Legalizada de Cédula de Identidad",
-     "Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-    ],
-    "antecedentes": [
-     "Documentos Administrativos",
-     "De acuerdo al Artículo 52 y 53 de las Bases Administrativas.",
-     "Documentos Técnicos",
-     "De acuerdo al Artículo 54 de las Bases Administrativas.",
-     "Documentos Económicos",
-     "De acuerdo al Artículo 55 de las Bases Administrativas."
-    ],
-    "criterios": [
-     {
-      "nombre": "Precio",
-      "peso": "45%",
-      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
-     },
-     {
-      "nombre": "Cumplimiento de los requisitos",
-      "peso": "1%",
-      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
-     },
-     {
-      "nombre": "Calidad Técnica de los Bienes o Servicios",
-      "peso": "50%",
-      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
-     },
-     {
-      "nombre": "Programa de Integridad y Ética Empresarial",
-      "peso": "1%",
-      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
-     },
-     {
-      "nombre": "Condiciones de Empleo y Remuneraciones",
-      "peso": "3%",
-      "detalle": "De acuerdo al Artículo 79 de las Bases Administrativas."
-     }
-    ],
-    "monto": "No informado",
-    "estimacion": "Precio Referencial",
-    "duracion": "36 Meses",
-    "pago": "30 días contra la recepción conforme de la factura",
-    "subcontratacion": "No permite subcontratación",
-    "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Dirección de Sanidad de la Armada Fecha de vencimiento: 11-10-2027 Monto: 5 % Descripción: Segun el art 96 al 107 de las presentes Bases Licitatorias Glosa: Para Garantizar el Fiel y Oportuno Cumplimiento del Contrato del “Servicio de Resolución Integral de Cardiopatía Congénita en Menores de 15 Años, mediante el Mecanismo de Pago por Grupos Relacionados por Diagnóstico (GRD), para el Sistema de Salud Naval, así como también todas y cada una de las obligaciones laborales y sociales del prestador de dicho servicio Forma y oportunidad de re",
-    "contacto": "mcisternask@sanidadnaval.cl",
     "bases_boton": false
    }
   }
