@@ -25,7 +25,8 @@
   "implementacion (de |del )(un |una |la |el )?(sistema de gestion|modelo|politica|norma)", "acreditacion", "certificacion",
   "\\bnorma iso", "\\biso \\d+", "encuestas?", "satisfaccion", "calidad de(l)? servicio", "cargas? (de trabajo|laboral)",
   "perfiles de cargos?", "descripcion de cargos?", "oficina de proyectos", "\\bpmo\\b", "actualizacion (de|del) (la |los |las )?(plan|politica|catastro|registro)",
-  "\\bcatastro", "gobernanza", "benchmark", "cadena de valor", "business case", "ingenier(o|ia) industrial"
+  "\\bcatastro", "gobernanza", "benchmark", "cadena de valor", "business case", "ingenier(o|ia) industrial",
+  "determinacion de (gastos|precios|costos)"
  ],
  "excluir": [
   "\\bobras?\\b", "construccion", "suministro", "adquisicion", "compra de", "arriendo", "mecanica de suelos?",
@@ -37,7 +38,7 @@
   "riesgo de desastres", "prevencion de riesgos", "juridic", "abogad", "legal", "cobranza", "publicidad", "difusion",
   "evento", "asesoria a la inspeccion", "inspeccion fiscal", "vialidad", "puente", "camino", "agua potable",
   "aguas lluvias", "alcantarillado", "electric", "pladeco", "plan de desarrollo comunal", "pacientes", "radiolog",
-  "litiasis", "colangio", "personal para", "sistemas? electronicos?", "zonificacion", "tarifari", "tuberculosis",
+  "litiasis", "colangio", "personal para", "sistemas? electronicos?", "zonificacion", "tuberculosis",
   "bovin", "ingenier(o|ia) (civil|constructor)", "comunicacion", "marketing", "propiedad intelectual", "oficinas",
   "edificio", "conservacion", "\\bvias\\b", "revisor independiente", "conectividad", "explotacion sexual",
   "programas? especializados?", "\\barq\\b", "disenos", "reposicion", "servidor", "expediente tecnico",
@@ -51,6 +52,9 @@
   "deport", "cultural", "artist", "musica", "turis", "patrimoni", "arqueolog", "forestal", "agricol", "ganader", "pesquer",
   "residuos", "cambio climatico", "biodiversidad", "flora", "fauna", "trafico", "transito", "vial\\b", "semaforo",
   "energetic", "solar", "iluminacion", "luminaria", "cctv", "\\bred(es)?\\b", "telefon", "internet", "ciberseguridad",
-  "desarrollo de sistema", "\\bweb\\b", "desarrollador", "informatic", "viaje", "pasajes", "seguros?\\b", "tasacion"
+  "desarrollo de sistema", "\\bweb\\b", "desarrollador", "informatic", "viaje", "pasajes", "seguros?\\b", "tasacion",
+  "estados financieros", "ee\\.?ff", "planimetr", "biosegur", "gabinete", "radiacion", "teleferic", "prefactib", "urbanizacion",
+  "terapeut", "cloud", "grabacion", "agendamiento", "apoyo a la gestion (local|en el nivel)", "\\btr?ansporte",
+  "zona de riesgo", "emergencia", "borde costero", "esteriliz"
  ]
 }
