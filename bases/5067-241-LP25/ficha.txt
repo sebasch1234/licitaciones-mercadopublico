@@ -12,7 +12,7 @@ Licitación ID: 5067-241-LP25
 CDP 87783 CC 31 Gestión y control de activos fijos
 Responsable de esta licitación:
 UNIVERSIDAD DE SANTIAGO DE CHILE
-Fecha de Cierre: 06-01-2027 15:01:00
+Fecha de Cierre: 07-01-2027 15:01:00
 Reclamos recibidos por incumplir plazo de pago:
 108
 Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
@@ -80,7 +80,7 @@ Región Metropolitana de Santiago
 Subir
 3. Etapas y plazos
 Fecha de cierre de recepción de la oferta:
-06-01-2027 15:01:00
+07-01-2027 15:01:00
 Fecha de Publicación:
 15-12-2026 18:29:00
 Fecha inicio de preguntas:
@@ -88,11 +88,11 @@ Fecha inicio de preguntas:
 Fecha final de preguntas:
 21-12-2026 15:00:00
 Fecha de publicación de respuestas:
-28-12-2026 18:00:00
+29-12-2026 19:00:00
 Fecha de acto de apertura técnica:
-06-01-2027 15:05:00
+07-01-2027 15:05:00
 Fecha de acto de apertura económica (referencial):
-06-01-2027 15:05:00
+07-01-2027 15:05:00
 Fecha de Adjudicación:
 28-01-2027 18:00:00
 Fecha de entrega en soporte fisico

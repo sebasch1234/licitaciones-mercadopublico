@@ -1,76 +1,11 @@
 {
-"actualizado": "2026-12-29T14:36:47.055995-03:00",
-"activas_revisadas": 3336,
+"actualizado": "2026-12-30T17:36:36.340744-03:00",
+"activas_revisadas": 3381,
 "uf": {
-"valor": 41662.42,
-"fecha": "2026-12-29"
+"valor": 41670.46,
+"fecha": "2026-12-30"
 },
 "resultados": [
-{
-"codigo": "1618-12-LP26",
-"nombre": "Servicios de Validación Técnica - Compromisos 2026",
-"nivel": "alto",
-"descripcion": "El objetivo de los servicios a contratar es efectuar el proceso de validación técnica del grado de cumplimiento de los objetivos de gestión formulados por las instituciones referidas en las Bases de Licitación.",
-"organismo": "DIRECCION DE PRESUPUESTOS MINISTERIO DE",
-"unidad": "Ministerio de Hacienda - Dipres",
-"region": "Región Metropolitana de Santiago",
-"monto": "$130.000.000",
-"tipo": "LP",
-"cierre": "30-12-2026 16:00",
-"preguntas": "18-12-2026 16:00",
-"publicacion": "10-12-2026 15:36",
-"nueva": false,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1618-12-LP26",
-"ficha": {
-"descripcion": "El objetivo de los servicios a contratar es efectuar el proceso de validación técnica del grado de cumplimiento de los objetivos de gestión formulados por las instituciones referidas en las Bases de Licitación.",
-"tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "10-12-2026 15:36:00",
-"fin_preguntas": "18-12-2026 16:00:00",
-"respuestas": "23-12-2026 22:00:00",
-"cierre": "30-12-2026 16:00:00",
-"adjudicacion": "29-01-2027 20:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [],
-"criterios": [
-{
-"nombre": "Programas de integridad o de compliance.",
-"peso": "2%",
-"detalle": "Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
-},
-{
-"nombre": "Precio",
-"peso": "23%",
-"detalle": "Oferta económica. Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
-},
-{
-"nombre": "Cumplimiento de los requisitos",
-"peso": "2%",
-"detalle": "Cumplimiento de requisitos formales de presentación de la oferta. Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
-},
-{
-"nombre": "Calidad Técnica de los Bienes o Servicios",
-"peso": "72%",
-"detalle": "Oferta técnica. Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
-},
-{
-"nombre": "Fomento de prácticas ambientalmente sustentables.",
-"peso": "1%",
-"detalle": "Ver detalle en Título IV. Sobre el proceso de evaluación y selección, numeral 3. Proceso de evaluación, selección y adjudicación."
-}
-],
-"monto": "$130.000.000",
-"estimacion": "Precio Referencial",
-"duracion": "300 Días",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "No permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Dirección de Presupuestos Fecha de vencimiento: 31-03-2028 Monto: 5 % Descripción: Esta garantía deberá cumplir con las siguientes condiciones: estar emitida por al menos el monto indicado precedentemente, ser pagadera a la vista, tener el carácter de irrevocable y a primer requerimiento, haber sido tomada en una institución financiera con agencia en Chile, a nombre de la Dirección de Presupuestos, RUT N°60.802.000-4, estar el monto expresado en la moneda en que se ejecutará el contrato, que en este caso corresponde a pesos chilenos, cump",
-"contacto": "proveedores@dipres.gob.cl",
-"bases_boton": false
-}
-},
 {
 "codigo": "2342-53-LE26",
 "nombre": "CONSULTORÍA PARA EL DISEÑO DEL MODELO DE GESTIÓN ESTRATÉGICA Y DESARROLLO ORGANIZACIONAL DE LA ILUSTRE MUNICIPALIDAD DE SAN BERNARDO",
@@ -204,6 +139,84 @@
 "subcontratacion": "Se permite subcontratación",
 "garantias": "No hay información de Garantías",
 "contacto": "CARLOS.RODRIGUEZ@MUNICIPALIDADCOBQUECURA.CL",
+"bases_boton": false
+}
+},
+{
+"codigo": "2026-111-LE26",
+"nombre": "INSTRUMENTAL OTORRINO PROCEDIMIENTO Y CURACION HMM",
+"nivel": "alto",
+"descripcion": "Según lo indicado en Resolución Adjunta.",
+"organismo": "SERVICIO SALUD VINA DEL MAR QUILLOTA",
+"unidad": "Servicio de Salud Viña del Mar - Quillota",
+"region": "Región de Valparaíso",
+"monto": "No informado",
+"tipo": "LE",
+"cierre": "18-01-2027 20:00",
+"preguntas": "06-01-2027 20:00",
+"publicacion": "29-12-2026 16:09",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2026-111-LE26",
+"ficha": {
+"descripcion": "Según lo indicado en Resolución Adjunta.",
+"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+"etapas": "Una Etapa",
+"fechas": {
+"publicacion": "29-12-2026 16:09:07",
+"fin_preguntas": "06-01-2027 20:00:00",
+"respuestas": "11-01-2027 20:00:00",
+"cierre": "18-01-2027 20:00:00",
+"adjudicacion": "29-03-2027 18:00:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [
+"Fotocopia Legalizada de Cédula de Identidad",
+"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+],
+"criterios": [
+{
+"nombre": "A. Precio",
+"peso": "35%",
+"detalle": "Según lo indicado en Resolución Adjunta."
+},
+{
+"nombre": "F. Representación de la Marca",
+"peso": "10%",
+"detalle": "Según lo indicado en Resolución Adjunta."
+},
+{
+"nombre": "G.- Programa de integridad por parte de los provee",
+"peso": "2%",
+"detalle": "Según lo indicado en Resolución Adjunta."
+},
+{
+"nombre": "B. Garantía",
+"peso": "15%",
+"detalle": "Según lo indicado en Resolución Adjunta."
+},
+{
+"nombre": "C. Cumplimiento Especificaciones Técnicas Evaluabl",
+"peso": "25%",
+"detalle": "Según lo indicado en Resolución Adjunta."
+},
+{
+"nombre": "D. Plazo de Entrega",
+"peso": "10%",
+"detalle": "Según lo indicado en Resolución Adjunta."
+},
+{
+"nombre": "E. Entrega de documentación",
+"peso": "3%",
+"detalle": "Según lo indicado en Resolución Adjunta."
+}
+],
+"monto": "No informado",
+"estimacion": "Precio Referencial",
+"duracion": "",
+"pago": "30 días contra la recepción conforme de la factura",
+"subcontratacion": "Se permite subcontratación",
+"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Servicio de Salud Viña del Mar - Quillota. Fecha de vencimiento: 04-12-2027 Monto: 5 % Descripción: FECHA DE VENCIMIENTO REFERENCIAL, REVISAR CON GESTOR DE CONTRATO UNA VEZ ADJUDICADO; 5% del precio final neto ofertado. Glosa: Para Garantizar el Fiel y Oportuno Cumplimiento de la Licitación Pública ID 2026-111-LE26 Forma y oportunidad de restitución: Según lo indicado en Resolución Adjunta.",
+"contacto": "jorge.vergara@redsalud.gob.cl",
 "bases_boton": false
 }
 },
@@ -553,7 +566,7 @@
 "region": "Región Metropolitana de Santiago",
 "monto": "$220.000.000",
 "tipo": "LP",
-"cierre": "06-01-2027 15:01",
+"cierre": "07-01-2027 15:01",
 "preguntas": "21-12-2026 15:00",
 "publicacion": "15-12-2026 18:29",
 "nueva": false,
@@ -565,8 +578,8 @@
 "fechas": {
 "publicacion": "15-12-2026 18:29:00",
 "fin_preguntas": "21-12-2026 15:00:00",
-"respuestas": "28-12-2026 18:00:00",
-"cierre": "06-01-2027 15:01:00",
+"respuestas": "29-12-2026 19:00:00",
+"cierre": "07-01-2027 15:01:00",
 "adjudicacion": "28-01-2027 18:00:00"
 },
 "persona_natural": true,
@@ -1037,6 +1050,84 @@
 }
 },
 {
+"codigo": "2675-177-LP26",
+"nombre": "CONSULTORIA DISEÑO CONST. INTERC. VIAL L. JAZMINES SERRANO COSTANERA MOSTAZAL",
+"nivel": "medio",
+"descripcion": "“CONSULTORÍA DISEÑO CONSTRUCCIÓN INTERCONEXIÓN VIAL LOS JAZMINES - SERRANO - COSTANERA, MOSTAZAL”, CÓDIGO BIP N° 40018295-0",
+"organismo": "I MUNICIPALIDAD DE MOSTAZAL",
+"unidad": "I MUNICIPALIDAD DE MOSTAZAL",
+"region": "Región del Libertador General Bernardo O´Higgins",
+"monto": "No informado",
+"tipo": "LP",
+"cierre": "20-01-2027 15:01",
+"preguntas": "06-01-2027 15:00",
+"publicacion": "30-12-2026 10:05",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2675-177-LP26",
+"ficha": {
+"descripcion": "“CONSULTORÍA DISEÑO CONSTRUCCIÓN INTERCONEXIÓN VIAL LOS JAZMINES - SERRANO - COSTANERA, MOSTAZAL”, CÓDIGO BIP N° 40018295-0",
+"tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+"etapas": "Una Etapa",
+"fechas": {
+"publicacion": "30-12-2026 10:05:51",
+"fin_preguntas": "06-01-2027 15:00:00",
+"respuestas": "11-01-2027 15:00:00",
+"cierre": "20-01-2027 15:01:00",
+"adjudicacion": "29-01-2027 19:56:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [
+"Fotocopia Legalizada de Cédula de Identidad",
+"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+],
+"criterios": [
+{
+"nombre": "PRECIO",
+"peso": "30%",
+"detalle": "SEGÚN BASES ADMINSITRATIVAS PUNTO 15."
+},
+{
+"nombre": "PROGRAMA DE INTEGRIDAD",
+"peso": "5%",
+"detalle": "SEGÚN BASES ADMINSITRATIVAS PUNTO 15."
+},
+{
+"nombre": "EXPERIENCIA DEL OFERENTE",
+"peso": "15%",
+"detalle": "SEGÚN BASES ADMINSITRATIVAS PUNTO 15."
+},
+{
+"nombre": "METODOLOGIA, PLAN DE TRABAJO, CARTA GANTT",
+"peso": "20%",
+"detalle": "SEGÚN BASES ADMINSITRATIVAS PUNTO 15."
+},
+{
+"nombre": "COMPOORTAMIENTO CONTRACTUAL A NTERIOR",
+"peso": "5%",
+"detalle": "SEGÚN BASES ADMINSITRATIVAS PUNTO 15."
+},
+{
+"nombre": "CUMPLIMIENTO REQUISITOS FORMALES",
+"peso": "5%",
+"detalle": "SEGÚN BASES ADMINSITRATIVAS PUNTO 15."
+},
+{
+"nombre": "CATEGORIA DE REGISTRO DE CONSULTORES",
+"peso": "20%",
+"detalle": "SEGÚN BASES ADMINSITRATIVAS PUNTO 15."
+}
+],
+"monto": "No informado",
+"estimacion": "Precio Referencial",
+"duracion": "240 Días",
+"pago": "30 días contra la recepción conforme de la factura",
+"subcontratacion": "Se permite subcontratación",
+"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Municipalidad de Mostazal Fecha de vencimiento: 17-02-2028 Monto: 5 % Descripción: A fin de garantizar el cabal, fiel y oportuno cumplimiento de cada una de las actividades comprendidas en la oferta y de las obligaciones estipuladas en el contrato, el cumplimiento de las obligaciones laborales y previsionales respecto de los trabajadores del contratista, conforme lo dispuesto en el artículo 11 de la Ley N° 19.886 sobre Compras Públicas y, eventuales multas, el proveedor debe presentar una garantía pagadera a la vista, nominativa, no endos",
+"contacto": "daf@mostazal.cl",
+"bases_boton": false
+}
+},
+{
 "codigo": "1941-3-LE26",
 "nombre": "Servicio de consultoría para D.R. Magallanes",
 "nivel": "medio",
@@ -1106,142 +1197,6 @@
 "subcontratacion": "No permite subcontratación",
 "garantias": "No hay información de Garantías",
 "contacto": "khornig@corfo.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "1593-34-LE26",
-"nombre": "Estudio Determinación de Gastos y Otras Inversiones VIII Proceso de Fijación Tarifaria para las empresas Aguas del Altiplano Aguas Santiago Poniente y ESSSI – Huertos Familiares",
-"nivel": "amplio",
-"descripcion": "La Superintendencia de Servicios Sanitarios requiere el estudio de determinación del nivel de gastos eficientes y la valorización de las inversiones y recursos de apoyo requeridos por las empresas modelos en los procesos de fijación de tarifas de 3 empresas sanitarias, según bases adjuntas",
-"organismo": "SUPERINTENDENCIA DE SERVICIOS SANITARIOS",
-"unidad": "Superintendencia de Servicios Sanitarios - SISS",
-"region": "Región Metropolitana de Santiago",
-"monto": "$65.000.000",
-"tipo": "LE",
-"cierre": "29-12-2026 15:00",
-"preguntas": "14-12-2026 15:00",
-"publicacion": "04-12-2026 09:29",
-"nueva": false,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1593-34-LE26",
-"ficha": {
-"descripcion": "La Superintendencia de Servicios Sanitarios requiere el estudio de determinación del nivel de gastos eficientes y la valorización de las inversiones y recursos de apoyo requeridos por las empresas modelos en los procesos de fijación de tarifas de 3 empresas sanitarias, según bases adjuntas",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Dos Etapas",
-"fechas": {
-"publicacion": "04-12-2026 9:29:27",
-"fin_preguntas": "14-12-2026 15:00:00",
-"respuestas": "21-12-2026 17:00:00",
-"cierre": "29-12-2026 15:00:00",
-"adjudicacion": "20-01-2027 18:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Evaluación Técnica",
-"peso": "90%",
-"detalle": "Numeral 9.6.1 de las bases administrativas.-"
-},
-{
-"nombre": "Programas de integridad",
-"peso": "2%",
-"detalle": "Numeral 9.6.1 de las bases administrativas.-"
-},
-{
-"nombre": "Cumplimiento de requisitos formales",
-"peso": "2%",
-"detalle": "Numeral 9.6.1 de las bases administrativas.-"
-},
-{
-"nombre": "Evaluación Económica",
-"peso": "6%",
-"detalle": "Numeral 9.6.1 de las bases administrativas.-"
-}
-],
-"monto": "$65.000.000",
-"estimacion": "Presupuesto Disponible",
-"duracion": "18 Meses",
-"pago": "Otros",
-"subcontratacion": "No permite subcontratación",
-"garantias": "No hay información de Garantías",
-"contacto": "eduardo.cespedes@siss.gob.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "3510-30-LE26",
-"nombre": "Servicio Auditoría Traspado a SLEP",
-"nivel": "amplio",
-"descripcion": "Servicio Auditoría Financiera e Inventario de Bienes Muebles para el Traspaso al Servicio Local de Educación Pública",
-"organismo": "I MUNICIPALIDAD DE CALBUCO",
-"unidad": "Departamento de Educacion",
-"region": "Región de los Lagos",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "29-12-2026 17:00",
-"preguntas": "24-12-2026 20:00",
-"publicacion": "22-12-2026 09:41",
-"nueva": false,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3510-30-LE26",
-"ficha": {
-"descripcion": "Servicio Auditoría Financiera e Inventario de Bienes Muebles para el Traspaso al Servicio Local de Educación Pública",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "22-12-2026 9:41:25",
-"fin_preguntas": "24-12-2026 20:00:00",
-"respuestas": "28-12-2026 15:00:00",
-"cierre": "29-12-2026 17:00:00",
-"adjudicacion": "04-01-2027 15:34:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Precio",
-"peso": "30%",
-"detalle": "100 puntos oferta menor valor Para el resto de las ofertas se utilizará la siguiente formula Precio(min) / precio (i)x100"
-},
-{
-"nombre": "Experiencia de los Oferentes",
-"peso": "25%",
-"detalle": "Según bases adjuntas"
-},
-{
-"nombre": "Metodología de la Propuesta Técnica",
-"peso": "10%",
-"detalle": "Según bases adjuntas"
-},
-{
-"nombre": "Equipo de Trabajo",
-"peso": "25%",
-"detalle": "Según bases adjuntas"
-},
-{
-"nombre": "Programa Integridad",
-"peso": "5%",
-"detalle": "Según bases adjuntas"
-},
-{
-"nombre": "Cumplimiento requisitos formales",
-"peso": "5%",
-"detalle": "Según bases adjuntas"
-}
-],
-"monto": "No informado",
-"estimacion": "Presupuesto Disponible",
-"duracion": "",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "No permite subcontratación",
-"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: I. Municipalidad de Calbuco - Departamento de Educación Fecha de vencimiento: 05-04-2027 Monto: 5 % Descripción: A la firma del contrato, el proveedor adjudicado deberá entregar una Garantía de Fiel y Oportuno Cumplimiento del Contrato, mediante la presentación de un instrumento de caución que cumpla con los requisitos de ser pagadero a la vista, irrevocable, de cobro fácil y efectivo, expresado en pesos chilenos, equivalente al 5% del valor total adjudicado del contrato, tomada a nombre del Departamento Admn. de Educación Municipal DAEM,",
-"contacto": "m.cardenas@daemcalbuco.cl",
 "bases_boton": false
 }
 },
@@ -1316,6 +1271,142 @@
 "subcontratacion": "Se permite subcontratación",
 "garantias": "No hay información de Garantías",
 "contacto": "INFOPROVEEDORESCNCA@CULTURA.GOB.CL",
+"bases_boton": false
+}
+},
+{
+"codigo": "4079-60-LE26",
+"nombre": "AUDITORIA EXTERNA A LA MUNICIPALIDAD DE CABRERO ED",
+"nivel": "amplio",
+"descripcion": "1.\tLa necesidad de realizar una auditoría integral que evalué la razonabilidad de los estados financieros, por área Municipal, Educación, Salud y no consolidado el cumplimiento de la normativa legal y reglamentaria, la ejecución presupuestaria, el control interno y la correcta administración de los recursos municipales.",
+"organismo": "I MUNICIPALIDAD DE CABRERO",
+"unidad": "Administración y Finanzas",
+"region": "Región del Biobío",
+"monto": "$20.000.000",
+"tipo": "LE",
+"cierre": "08-01-2027 15:00",
+"preguntas": "03-01-2027 18:00",
+"publicacion": "29-12-2026 17:43",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4079-60-LE26",
+"ficha": {
+"descripcion": "1. La necesidad de realizar una auditoría integral que evalué la razonabilidad de los estados financieros, por área Municipal, Educación, Salud y no consolidado el cumplimiento de la normativa legal y reglamentaria, la ejecución presupuestaria, el control interno y la correcta administración de los recursos municipales.",
+"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+"etapas": "Una Etapa",
+"fechas": {
+"publicacion": "29-12-2026 17:43:33",
+"fin_preguntas": "03-01-2027 18:00:00",
+"respuestas": "04-01-2027 18:00:00",
+"cierre": "08-01-2027 15:00:00",
+"adjudicacion": "13-01-2027 18:30:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [
+"Fotocopia Legalizada de Cédula de Identidad",
+"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+],
+"criterios": [
+{
+"nombre": "OFERTA TECNICA",
+"peso": "15%",
+"detalle": "SEGÚN BASES ADMINISTRATIVAS PUNTO 9.1 \"CRITERIOS DE EVALUACIÓN\""
+},
+{
+"nombre": "PLAZO DE ENTREGA",
+"peso": "25%",
+"detalle": "SEGÚN BASES ADMINISTRATIVAS PUNTO 9.1 \"CRITERIOS DE EVALUACIÓN\""
+},
+{
+"nombre": "OFERTA ECONÓMICA",
+"peso": "40%",
+"detalle": "SEGÚN BASES ADMINISTRATIVAS PUNTO 9.1 \"CRITERIOS DE EVALUACIÓN\""
+},
+{
+"nombre": "EXPERIENCIA DEL OFERENTE",
+"peso": "20%",
+"detalle": "SEGÚN BASES ADMINISTRATIVAS PUNTO 9.1 \"CRITERIOS DE EVALUACIÓN\""
+}
+],
+"monto": "$20.000.000",
+"estimacion": "Presupuesto Disponible",
+"duracion": "",
+"pago": "30 días contra la recepción conforme de la factura",
+"subcontratacion": "Se permite subcontratación",
+"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: MUNICIPALIDAD DE CABRERO Fecha de vencimiento: 15-06-2027 Monto: 3 % Descripción: según lo señalado en el punto 14 y 14.1 de las bases administrativas, GARANTIA DE FIEL Y OPORTUNO CUMPLIMIENTO DE CONTRATO Glosa: Para Caucionar el Fiel y oportuno Cumplimiento del Contrato Servicio de “AUDITORIA EXTERNA A LA MUNICIPALIDAD DE CABRERO, EDUCACIÓN Y SALUD”.; ID 4079-60-LE26 Forma y oportunidad de restitución: 14.5 Devolución garantía de fiel cumplimiento del contrato: La garantía de fiel cumplimiento del servicio del proveedor adjudicado se dev",
+"contacto": "caraneda@cabrero.cl",
+"bases_boton": false
+}
+},
+{
+"codigo": "1729-54-LE26",
+"nombre": "SERVICIO DE SOPORTE Y ASISTENCIA TECNICA DE SISTEMAS MUNICIPALES 2027",
+"nivel": "amplio",
+"descripcion": "SE NECESITA ADQUIRIR EL SERVICIO DE SOPORTE Y ASISTENCIA TECNICA DE SISTEMAS MUNICIPALES PARA EL AÑO 2027, SEGUN BASES TECNICAS Y ADMINISTRATIVAS.",
+"organismo": "I MUNICIPALIDAD DE TIERRA AMARILLA",
+"unidad": "Departamento de Abastecimiento",
+"region": "Región de Atacama",
+"monto": "No informado",
+"tipo": "LE",
+"cierre": "11-01-2027 15:00",
+"preguntas": "04-01-2027 15:30",
+"publicacion": "30-12-2026 15:41",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1729-54-LE26",
+"ficha": {
+"descripcion": "SE NECESITA ADQUIRIR EL SERVICIO DE SOPORTE Y ASISTENCIA TECNICA DE SISTEMAS MUNICIPALES PARA EL AÑO 2027, SEGUN BASES TECNICAS Y ADMINISTRATIVAS.",
+"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+"etapas": "Una Etapa",
+"fechas": {
+"publicacion": "30-12-2026 15:41:51",
+"fin_preguntas": "04-01-2027 15:30:00",
+"respuestas": "06-01-2027 15:30:00",
+"cierre": "11-01-2027 15:00:00",
+"adjudicacion": "10-02-2027 19:58:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [
+"Fotocopia Legalizada de Cédula de Identidad",
+"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+],
+"criterios": [
+{
+"nombre": "Calidad Técnica de los Bienes o Servicios",
+"peso": "25%",
+"detalle": "SEGUN ARTICULO 20 DE LAS BASES"
+},
+{
+"nombre": "Comportamiento contractual anterior",
+"peso": "15%",
+"detalle": "SEGUN ARTICULO 20 DE LAS BASES"
+},
+{
+"nombre": "Cumplimiento de los requisitos",
+"peso": "5%",
+"detalle": "SEGUN ARTICULO 20 DE LAS BASES"
+},
+{
+"nombre": "Experiencia de los Oferentes",
+"peso": "20%",
+"detalle": "SEGUN ARTICULO 20 DE LAS BASES"
+},
+{
+"nombre": "Precio",
+"peso": "30%",
+"detalle": "SEGUN ARTICULO 20 DE LAS BASES"
+},
+{
+"nombre": "Programa de Integridad y Etica Empresarial",
+"peso": "5%",
+"detalle": "SEGUN ARTICULO 20 DE LAS BASES"
+}
+],
+"monto": "No informado",
+"estimacion": "Precio Referencial",
+"duracion": "11 Meses",
+"pago": "30 días contra la recepción conforme de la factura",
+"subcontratacion": "Se permite subcontratación",
+"garantias": "No hay información de Garantías",
+"contacto": "CONTABILIDAD@TIERRAMARILLA.COM",
 "bases_boton": false
 }
 },
@@ -1502,6 +1593,79 @@
 "subcontratacion": "Se permite subcontratación",
 "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Municipalidad de Los Andes Fecha de vencimiento: 05-04-2028 Monto: 5 % Descripción: Segun se indica en Bases Administrativas Glosa: Segun se indica en Bases Administrativas Forma y oportunidad de restitución: Segun se indica en Bases Administrativas",
 "contacto": "jibaceta@munilosandes.cl",
+"bases_boton": false
+}
+},
+{
+"codigo": "6-45-LE26",
+"nombre": "ASISTENCIA TÉCNICA 4 PROFESIONALES SOCIALES A.H.",
+"nivel": "amplio",
+"descripcion": "LP 35-2026 ASISTENCIA TÉCNICA CONTRATACIÓN DE CUATRO PROFESIONALES SOCIALES, CAMPAMENTO TOMA PROTESTA, COMUNA DE ALTO HOSPICIO.",
+"organismo": "SERVICIO DE VIVIENDA Y URBANIZACION I REGION",
+"unidad": "SERVIU I Región",
+"region": "Región de Tarapacá",
+"monto": "No informado",
+"tipo": "LE",
+"cierre": "13-01-2027 09:30",
+"preguntas": "05-01-2027 12:00",
+"publicacion": "29-12-2026 15:56",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=6-45-LE26",
+"ficha": {
+"descripcion": "LP 35-2026 ASISTENCIA TÉCNICA CONTRATACIÓN DE CUATRO PROFESIONALES SOCIALES, CAMPAMENTO TOMA PROTESTA, COMUNA DE ALTO HOSPICIO.",
+"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+"etapas": "Una Etapa",
+"fechas": {
+"publicacion": "29-12-2026 15:56:00",
+"fin_preguntas": "05-01-2027 12:00:00",
+"respuestas": "08-01-2027 17:00:00",
+"cierre": "13-01-2027 9:30:00",
+"adjudicacion": "31-03-2027 10:05:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [
+"Fotocopia Legalizada de Cédula de Identidad",
+"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+],
+"criterios": [
+{
+"nombre": "OFERTA ECONÓMICA",
+"peso": "20%",
+"detalle": "SEGÚN ANEXO N°7"
+},
+{
+"nombre": "EXPERIENCIA TÉCNICA DEL OFERENTE",
+"peso": "20%",
+"detalle": "SEGÚN ANEXO N°7"
+},
+{
+"nombre": "MANO DE OBRA FEMENINA",
+"peso": "5%",
+"detalle": "SEGÚN ANEXO N°7"
+},
+{
+"nombre": "EXPERIENCIA TÉCNICA DEL EQUIPO PROFESIONAL",
+"peso": "45%",
+"detalle": "SEGÚN ANEXO N°7"
+},
+{
+"nombre": "INTEGRIDAD DEL OFERENTE",
+"peso": "5%",
+"detalle": "SEGÚN ANEXO N°7"
+},
+{
+"nombre": "CUMPLIMIENTO DE FORMALIDADES",
+"peso": "5%",
+"detalle": "SEGÚN ANEXO N°7"
+}
+],
+"monto": "No informado",
+"estimacion": "Presupuesto Disponible",
+"duracion": "360 Días",
+"pago": "Otros",
+"subcontratacion": "Se permite subcontratación",
+"garantias": "Garantías de Seriedad de Ofertas Beneficiario: No se exige Fecha de vencimiento: 29-12-2026 Monto: 1 % Descripción: No hay información Glosa: NO SE EXIGE Forma y oportunidad de restitución: NO SE EXIGE Garantía fiel de Cumplimiento de Contrato Beneficiario: SERVIU REGIÓN DE TARAPACÁ Fecha de vencimiento: 30-05-2028 Monto: 5 % Descripción: No hay información Glosa: Garantiza el fiel y oportuno cumplimiento del contrato y el pago de las obligaciones laborales y previsionales que se deriven de la prestación del servicio, Licitación N°35/2026 “ASISTENCIA TÉCNICA CONTRATACIÓN DE CUATRO PROFESIONALE",
+"contacto": "amadrid@minvu.cl",
 "bases_boton": false
 }
 },
@@ -1856,6 +2020,11 @@
 {
 "codigo": "1393093-135-LR26",
 "nombre": "Suministro de combustible - año 2027",
+"motivo": "SLEP Chiloé (revocó su levantamiento de procesos en nov-2026)"
+},
+{
+"codigo": "1393093-140-LP26",
+"nombre": "SUMINISTRO DE SERVICIO DE CONTROL INTEGRAL DE PLAGAS 2027 DE LOS ESTABLECIMIENTOS EDUCACIONALES Y JARDINES VTF DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA DE CHILOÉ",
 "motivo": "SLEP Chiloé (revocó su levantamiento de procesos en nov-2026)"
 }
 ]

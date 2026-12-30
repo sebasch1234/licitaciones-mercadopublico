@@ -1,0 +1,301 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 2675-177-LP26
+CONSULTORIA DISEÑO CONST. INTERC. VIAL L. JAZMINES SERRANO COSTANERA MOSTAZAL
+Responsable de esta licitación:
+I MUNICIPALIDAD DE MOSTAZAL
+Fecha de Cierre: 20-01-2027 15:01:00
+Reclamos recibidos por incumplir plazo de pago:
+64
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+21
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Ingeniería de carreteras
+1
+Unidad
+Cod:
+81101510
+DISEÑO CONSTRUCCIÓN CONEXVION VIAL CALLE LOS JAZMINES - SERRANO - COSTANERA DE LA COMUNA DE MOSTAZAL
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+CONSULTORIA DISEÑO CONST. INTERC. VIAL L. JAZMINES SERRANO COSTANERA MOSTAZAL
+Estado:
+Publicada
+Descripción:
+“CONSULTORÍA DISEÑO CONSTRUCCIÓN INTERCONEXIÓN VIAL LOS JAZMINES - SERRANO - COSTANERA, MOSTAZAL”, CÓDIGO BIP N° 40018295-0
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+I MUNICIPALIDAD DE MOSTAZAL
+Unidad de compra:
+I MUNICIPALIDAD DE MOSTAZAL
+R.U.T.:
+69.080.500-6
+Dirección:
+Plaza de Armas S/N
+Comuna:
+Mostazal
+Región en que se genera la licitación:
+Región del Libertador General Bernardo O´Higgins
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+20-01-2027 15:01:00
+Fecha de Publicación:
+30-12-2026 10:05:51
+Fecha inicio de preguntas:
+30-12-2026 15:01:00
+Fecha final de preguntas:
+06-01-2027 15:00:00
+Fecha de publicación de respuestas:
+11-01-2027 15:00:00
+Fecha de acto de apertura técnica:
+20-01-2027 15:02:00
+Fecha de acto de apertura económica (referencial):
+20-01-2027 15:02:00
+Fecha de Adjudicación:
+29-01-2027 19:56:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+BASES
+2.-
+ANEXOS FORMULARIOS
+3.-
+DECRETO APROBACIÓN BASES
+Documentos Técnicos
+1.-
+TERMINOS DE REFERENCIA
+2.-
+PI - TO - ESQUEMA TERRENOS EXPROPIADOS
+3.-
+PI - PLANOS CICLOVIA EXISTENTE LOS JAZMINES
+4.-
+PI-PI - PLANTA SEÑALETICA VIAL
+5.-
+PI - PI - PERFILES CALLES SITUACIÓN ACTUAL
+6.-
+PI - PI ESQUEMAS DE INTERVENCIÓN ONCORPORANDO CICLOVIA HASTA LUCO
+7.-
+PI - PERFILES DE CALLE Y EMPLAZAMIENTO INTERCONEXIÓN VIAL
+8.-
+AN - AN - CERTIFICADO DOM BNUP PARTE DE PUENTE AZUL
+9.-
+AN - AN - CERTIFICADO DE DOM PERFIL CALLE LOS JAZMINES, AV LUCO
+10.-
+AN - AN - Certif Dom Interconexion vial Los Jazmines
+No hay información de Antecedentes Económicos
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+PRECIO
+SEGÚN BASES ADMINSITRATIVAS PUNTO 15.
+30%
+2
+PROGRAMA DE INTEGRIDAD
+SEGÚN BASES ADMINSITRATIVAS PUNTO 15.
+5%
+3
+EXPERIENCIA DEL OFERENTE
+SEGÚN BASES ADMINSITRATIVAS PUNTO 15.
+15%
+4
+METODOLOGIA, PLAN DE TRABAJO, CARTA GANTT
+SEGÚN BASES ADMINSITRATIVAS PUNTO 15.
+20%
+5
+COMPOORTAMIENTO CONTRACTUAL A NTERIOR
+SEGÚN BASES ADMINSITRATIVAS PUNTO 15.
+5%
+6
+CUMPLIMIENTO REQUISITOS FORMALES
+SEGÚN BASES ADMINSITRATIVAS PUNTO 15.
+5%
+7
+CATEGORIA DE REGISTRO DE CONSULTORES
+SEGÚN BASES ADMINSITRATIVAS PUNTO 15.
+20%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Precio Referencial
+Fuente de financiamiento:
+Presupuesto Regional Región de O´Higgins FNDR
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Tiempo del Contrato
+240 Días
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica, Cheque
+Nombre de responsable de pago:
+Claudio Navea Nuñez
+e-mail de responsable de pago:
+daf@mostazal.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+Municipalidad de Mostazal
+Fecha de vencimiento:
+17-02-2028
+Monto:
+5
+%
+Descripción:
+A fin de garantizar el cabal, fiel y oportuno cumplimiento de cada una de las actividades comprendidas en la oferta y de las obligaciones estipuladas en el contrato, el cumplimiento de las obligaciones laborales y previsionales respecto de los trabajadores del contratista, conforme lo dispuesto en el artículo 11 de la Ley N° 19.886 sobre Compras Públicas y, eventuales multas, el proveedor debe presentar una garantía pagadera a la vista, nominativa, no endosable, a nombre de la Municipalidad de Mostazal y tener el carácter de irrevocable, de conformidad con lo dispuesto en el artículo 121 del Reglamento de la Ley N° 19.886.
+Para asegurar el fiel y oportuno cumplimiento del contrato, el oferente adjudicado deberá presentar una garantía equivalente al 5% del precio final neto ofertado y debe ser presentada dentro del plazo de 10 días hábiles contados desde la fecha de publicación del Decreto Alcaldicio de Adjudicación. Dicha garantía deberá ser entregada antes de la suscripción del contrato.
+A continuación, se detalla contenido de la garantía:
+Glosa:
+Para Garantizar el Fiel y Oportuno Cumplimiento del Contrato, de las Obligaciones Laborales y Sociales con los Trabajadores del contratante y las Multas, en el marco de la licitación pública “CONSULTORIA DISEÑO CONSTRUCCION INTERCONEXION VIAL LOS JAZMINES - SERRANO – COSTANERA, MOSTAZAL” identificando, además, el correspondiente código ID de Mercado Público.
+Forma y oportunidad de restitución:
+La Garantía de Fiel y Oportuno Cumplimiento del contrato deberá ser entregada en la Oficina de Partes de la Municipalidad de Mostazal, ubicada en Plaza de Armas S/N, comuna de Mostazal, en horario de atención al público: de lunes a jueves, de 09:00 a 12:30 horas y de 14:30 a 16:00 horas; y viernes, de 09:00 a 12:30 horas. Adicionalmente, podrá ser remitida electrónicamente al correo electrónico licitaciones@mostazal.cl. En el caso de entregarse físicamente, deberá presentarse en un sobre cerrado, sellado y rotulado, indicando el código ID y nombre de la licitación pública, R.U.T. y razón social del oferente. En los casos en que se otorgue de manera electrónica, deberá ajustarse a la ley Nº 19.799, sobre Documentos Electrónicos, Firma Electrónica y Servicios de Certificación de dicha firma, y su reglamento.
+Se aceptará cualquier instrumento que asegure un cobro rápido y efectivo, sea pagadero a la vista, irrevocable y a primer requerimiento, conforme al artículo 121 del Reglamento de la Ley N° 19.886. No se restringirá la garantía a un instrumento financiero específico.
+Si la garantía no fuere entregada dentro del plazo establecido, la Municipalidad podrá dejar sin efecto la adjudicación y adjudicar al oferente siguiente mejor evaluado, conforme al artículo 123 del Reglamento y a las reglas de readjudicación de estas bases.
+Si durante la vigencia del contrato se aprueban modificaciones que aumenten su monto o plazo, el contratista deberá ajustar la garantía en la misma proporción y mantenerla vigente durante toda la ejecución y por el período adicional establecido en estas bases.
+Mientras se encuentre vigente el contrato, la renovación de esta Garantía será de exclusiva responsabilidad del adjudicatario. La no renovación de la garantía, en aquellos casos en que sea necesaria su prolongación, antes de 30 días corridos de su vencimiento, constituirá una falta grave por parte del contratista, facultando a la Municipalidad para hacerla efectiva, sin necesidad de requerimiento adicional.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Resolución de Empates
+En caso de empate en el puntaje final, se preferirá sucesivamente la oferta con mayor puntaje en: i) metodología y plan de trabajo; ii) experiencia del equipo; iii) experiencia del oferente; iv) precio; v) programa de integridad; vi) comportamiento contractual; y vii) cumplimiento formal.
+Si el empate persiste, se preferirá al oferente que cuente con Sello Empresa Mujer vigente en su ficha de proveedor y, finalmente, a quien haya ingresado primero su oferta en el Sistema de Información.
+Mecanismo para solución de consultas respecto a la adjudicación
+Los proveedores participantes primero deberán consultar el detalle de la evaluación de las ofertas en el Informe de Evaluación que se anexa al Acta de Adjudicación. Si aún existen dudas deberán enviar sus consultas a través de la plataforma de mercado público
+Presentación de antecedentes omitidos por los oferentes
+Los proveedores participantes primero deberán consultar el detalle de la evaluación de las ofertas en el Informe de Evaluación que se anexa al Acta de Adjudicación. Si aún existen dudas deberán enviar sus consultas a través de la plataforma de mercado público
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo con las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+a) El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1°, 4°, 5°, 6°, 12°, y 16°, en conformidad al artículo 485 del Código del Trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo con los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+b) El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de el o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+c) El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquiera de sus tipos o formas.
+d) El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar su veracidad, integridad, legalidad, consistencia, precisión y vigencia.
+e) El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, probidad y transparencia en el presente proceso licitatorio.
+f) El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+g) El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas Bases de Licitación, así como en la legislación y normativa que sean aplicables a la misma.
+h) El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+i) El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados, dependientes, asesores y/o agentes y, en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Se deja constancia que cualquier incumplimiento por parte de los oferentes a lo dispuesto en el Pacto de Integridad indicado en esta cláusula, que sea observado durante el transcurso del respectivo proceso licitatorio, dará lugar a que sus respectivas ofertas sean declaradas inadmisibles.
+Asimismo, si se observare algún incumplimiento por parte del adjudicatario al presente Pacto de Integridad con posterioridad a la adjudicación y anterior al momento de contratación, dará pie a que la correspondiente adjudicación sea dejada sin efecto respecto del producto/servicio que le fue adjudicado, pudiendo readjudicarse la licitación, en atención a lo dispuesto en la cláusula N°26 de las presentes bases de licitación.
+Finalmente, si durante la ejecución del contrato se detectan situaciones en donde el proveedor contratado haya incumplido el presente Pacto de Integridad, se producirá el término anticipado del contrato en conformidad con la cláusula N°41.2 de estas bases de licitación.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x

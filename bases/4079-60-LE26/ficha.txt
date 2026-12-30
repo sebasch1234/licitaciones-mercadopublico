@@ -1,0 +1,274 @@
+Ficha Licitación
+Aceptar
+{1}
+##LOC[OK]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+{1}
+##LOC[OK]##
+##LOC[Cancel]##
+Licitación ID: 4079-60-LE26
+AUDITORIA EXTERNA A LA MUNICIPALIDAD DE CABRERO ED
+Responsable de esta licitación:
+I MUNICIPALIDAD DE CABRERO
+Fecha de Cierre: 08-01-2027 15:00:00
+Reclamos recibidos por incumplir plazo de pago:
+82
+Este número indica los reclamos recibidos por esta institución desde los últimos 12 meses hasta el día de ayer. Recuerde interpretar esta información considerando la cantidad de licitaciones y órdenes de compra que esta institución genera en el Mercado Público.
+Descargar ficha
+Faltan
+9
+días para que cierre esta licitación.
+Descarga los datos de esta licitación en formato CSV .
+Más información .
+Descarga los datos de esta licitación en formato JSON . Más información en
+API Mercado Público .
+Descarga los datos de esta licitación en formato OCDS . Conoce el estandar en el
+Sitio Oficial OCDS .
+Productos o servicios
+1
+Auditorías o revisiones mensuales, trimestrales o semestrales
+1
+Unidad
+Cod:
+84111602
+AUDITORIA EXTERNA A LA MUNICIPALIDAD DE CABRERO, EDUCACION Y SALUD
+Contenido de las bases
+1. Características de la licitación
+2. Organismo demandante
+3. Etapas y plazos
+4. Antecedentes para incluir en la oferta
+5. Requisitos para contratar al proveedor adjudicado
+6. Criterios de evaluación
+7. Montos y duración del contrato
+8. Garantías requeridas
+9. Requerimientos técnicos y otras cláusulas
+1. Características de la licitación
+Nombre de la licitación:
+AUDITORIA EXTERNA A LA MUNICIPALIDAD DE CABRERO ED
+Estado:
+Publicada
+Descripción:
+1. La necesidad de realizar una auditoría integral que evalué la razonabilidad de los estados financieros, por área Municipal, Educación, Salud y no consolidado el cumplimiento de la normativa legal y reglamentaria, la ejecución presupuestaria, el control interno y la correcta administración de los recursos municipales.
+Tipo de licitación:
+Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)
+Tipo de convocatoria:
+ABIERTO
+Moneda:
+Peso Chileno
+Etapas del proceso de apertura:
+Una Etapa
+Contrato
+El contrato se formalizará con la orden de compra
+Toma de razón por Contraloría:
+No requiere Toma de Razón por Contraloría
+Publicidad de ofertas técnicas:
+Las ofertas técnicas serán de público conocimiento una vez realizada la apertura técnica de las ofertas.
+Subir
+2. Organismo demandante
+Razón social:
+I MUNICIPALIDAD DE CABRERO
+Unidad de compra:
+Administración y Finanzas
+R.U.T.:
+69.151.000-k
+Dirección:
+Las Delicias nº 355, Cabrero
+Comuna:
+Cabrero
+Región en que se genera la licitación:
+Región del Biobío
+Subir
+3. Etapas y plazos
+Fecha de cierre de recepción de la oferta:
+08-01-2027 15:00:00
+Fecha de Publicación:
+29-12-2026 17:43:33
+Fecha inicio de preguntas:
+29-12-2026 18:00:00
+Fecha final de preguntas:
+03-01-2027 18:00:00
+Fecha de publicación de respuestas:
+04-01-2027 18:00:00
+Fecha de acto de apertura técnica:
+08-01-2027 15:02:00
+Fecha de acto de apertura económica (referencial):
+08-01-2027 15:02:00
+Fecha de Adjudicación:
+13-01-2027 18:30:00
+Fecha de entrega en soporte fisico
+No hay información
+Fecha estimada de firma de contrato
+No hay información
+Tiempo estimado de evaluación de ofertas
+No hay información
+Subir
+4. Antecedentes para incluir en la oferta
+Adicionalmente, todos los proveedores para ofertar en esta licitación, deberán obligatoriamente confirmar y firmar electrónicamente la Declaración Jurada de Requisitos para Ofertar.
+Documentos Administrativos
+1.-
+Anexo N°1. Identificación del oferente
+2.-
+Anexo N°2, Declaración jurada sin conflictos de interés e inhabilidades por condenas y prácticas antisindicales (UTP)
+3.-
+Anexo N° 3, Declaración para Uniones Temporales de Proveedores.
+4.-
+DECRETO EXENTO N°2641 , APRUEBA BASES ADMINISTRATIVAS, TÉCNICAS, ANEXOS, DESIGNA COMISIÓN Y LLAMA A LICITACIÓN PÚBLICA: “AUDITORIA EXTERNA A LA MUNICIPALIDAD DE CABRERO, EDUCACIÓN Y SALUD” ID 4079-60-LE26.
+Documentos Técnicos
+1.-
+Anexo N°5, Experiencia del Oferente
+2.-
+Anexo N°6, Oferta Técnica
+3.-
+BASES TÉCNICAS N°01
+Documentos Económicos
+1.-
+Anexo Económico N°4
+Subir
+5. Requisitos para contratar al proveedor adjudicado
+Persona natural
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona natural
+- Fotocopia Legalizada de Cédula de Identidad
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+Persona jurídica
+Encontrarse hábil en el Registro de Proveedores, registro que verificará NO haber incurrido en las siguientes causales de inhabilidad:
+1
+.-
+Haber sido condenado por cualquiera de los delitos de cohecho contemplados en el título V del Libro Segundo del Código Penal.
+2
+.-
+Registrar una o más deudas tributarias por un monto total superior a 500 UTM por más de un año, o superior a 200 UTM e inferior a 500 UTM por un período superior a 2 años, sin que exista un convenio de pago vigente. En caso de encontrarse pendiente juicio sobre la efectividad de la deuda, esta inhabilidad regirá una vez que se encuentre firme o ejecutoriada la respectiva resolución.
+3
+.-
+Registrar deudas previsionales o de salud por más de 12 meses por sus trabajadores dependientes, lo que se acreditará mediante certificado de la autoridad competente.
+4
+.-
+La presentación al Registro Nacional de Proveedores de uno o más documentos falsos, declarado así por sentencia judicial ejecutoriada.
+5
+.-
+Haber sido declarado en quiebra por resolución judicial ejecutoriada.
+6
+.-
+Haber sido eliminado o encontrarse suspendido del Registro Nacional de Proveedores por resolución fundada de la Dirección de Compras.
+7
+.-
+Haber sido condenado por prácticas antisindicales o infracción a los derechos fundamentales del trabajador.
+8
+.-
+Registrar condenas asociadas a responsabilidad penal jurídica (incumplimiento artículo 10, Ley 20.393).
+Documentos persona jurídica
+- Fotocopia Legalizada del Rut de la Empresa
+- Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que "ningún órgano de la administración del Estado podrá suscribir contratos administrativos de provisión de bienes y servicios con los funcionarios directivos del mismo órgano o empresa, ni con personas unidas a ellos por los vínculos de parentesco."
+- Certificado de Vigencia de la Sociedad
+- (1) Certificado de Boletín de Informes Comerciales
+- (1) Certificado de Quiebras/Convenio Judicial
+Subir
+6. Criterios de evaluación
+Ítem | Observaciones | Ponderación
+1
+OFERTA TECNICA
+SEGÚN BASES ADMINISTRATIVAS PUNTO 9.1 "CRITERIOS DE EVALUACIÓN"
+15%
+2
+PLAZO DE ENTREGA
+SEGÚN BASES ADMINISTRATIVAS PUNTO 9.1 "CRITERIOS DE EVALUACIÓN"
+25%
+3
+OFERTA ECONÓMICA
+SEGÚN BASES ADMINISTRATIVAS PUNTO 9.1 "CRITERIOS DE EVALUACIÓN"
+40%
+4
+EXPERIENCIA DEL OFERENTE
+SEGÚN BASES ADMINISTRATIVAS PUNTO 9.1 "CRITERIOS DE EVALUACIÓN"
+20%
+Subir
+7. Montos y duración del contrato
+Estimación en base a:
+Presupuesto Disponible
+Fuente de financiamiento:
+PRESUPUESTO MUNICIPAL
+Monto Total Estimado:
+20000000
+Contrato con Renovación:
+NO
+Observaciones
+Sin observaciones
+Plazos de pago:
+30 días contra la recepción conforme de la factura
+Opciones de pago:
+Transferencia Electrónica
+Nombre de responsable de pago:
+CLAUDIO ARANEDA
+e-mail de responsable de pago:
+caraneda@cabrero.cl
+Prohibición de subcontratación:
+Se permite subcontratación
+Subir
+8. Garantías requeridas
+Garantía fiel de Cumplimiento de Contrato
+Beneficiario:
+MUNICIPALIDAD DE CABRERO
+Fecha de vencimiento:
+15-06-2027
+Monto:
+3
+%
+Descripción:
+según lo señalado en el punto 14 y 14.1 de las bases administrativas, GARANTIA DE FIEL Y OPORTUNO CUMPLIMIENTO DE CONTRATO
+Glosa:
+Para Caucionar el Fiel y oportuno Cumplimiento del Contrato Servicio de “AUDITORIA EXTERNA A LA MUNICIPALIDAD DE CABRERO, EDUCACIÓN Y SALUD”.; ID 4079-60-LE26
+Forma y oportunidad de restitución:
+14.5 Devolución garantía de fiel cumplimiento del contrato:
+La garantía de fiel cumplimiento del servicio del proveedor adjudicado se devolverá una vez efectuada la liquidación final del contrato por la Inspección Técnica del servicio.
+Subir
+9. Requerimientos técnicos y otras cláusulas
+Cláusula de Readjudicación
+Si el respectivo adjudicatario se desiste de su oferta, no entrega los antecedentes legales para contratar y/o la garantía de fiel cumplimiento, no firma el contrato o no se inscribe en Chileproveedores en los plazos que se establecen en las presentes bases, la entidad licitante podrá dejar sin efecto la adjudicación y seleccionar al oferente que, de acuerdo al resultado de la evaluación le siga en puntaje, y así sucesivamente, a menos que, de acuerdo a los intereses del servicio, se estime conveniente declarar desierta la licitación.
+Resolución de Empates
+En el evento de que, una vez culminado el proceso de evaluación de ofertas, hubiese dos o más proponentes que hayan obtenido el mismo puntaje máximo, quedando más de uno en condiciones de resultar adjudicados, se optará por aquella oferta que cuente con un mayor puntaje en el criterio Oferta Económica.
+En caso de mantenerse el empate, se seleccionará aquella oferta que cuente con un mayor puntaje en el criterio Plazo de entrega.
+En caso de mantenerse el empate, se seleccionará aquella oferta que cuente con un mayor puntaje en el criterio Experiencia en el Rubro.
+En caso de mantenerse el empate, se seleccionará aquella oferta que cuente con un mayor puntaje en el criterio Oferta Técnica.
+Finalmente, si aún persiste el empate, se seleccionará a la propuesta que ingresó primero en el portal www.mercadopublico.cl
+Pacto de integridad
+El oferente declara que, por el sólo hecho de participar en la presente licitación, acepta expresamente el presente pacto de integridad, obligándose a cumplir con todas y cada una de las estipulaciones que contenidas el mismo, sin perjuicio de las que se señalen en el resto de las bases de licitación y demás documentos integrantes. Especialmente, el oferente acepta el suministrar toda la información y documentación que sea considerada necesaria y exigida de acuerdo a las presentes bases de licitación, asumiendo expresamente los siguientes compromisos:
+1.- El oferente se compromete a respetar los derechos fundamentales de sus trabajadores, entendiéndose por éstos los consagrados en la Constitución Política de la República en su artículo 19, números 1º, 4º, 5º, 6º, 12º, y 16º, en conformidad al artículo 485 del código del trabajo. Asimismo, el oferente se compromete a respetar los derechos humanos, lo que significa que debe evitar dar lugar o contribuir a efectos adversos en los derechos humanos mediante sus actividades, productos o servicios, y subsanar esos efectos cuando se produzcan, de acuerdo a los Principios Rectores de Derechos Humanos y Empresas de Naciones Unidas.
+2.-El oferente se obliga a no ofrecer ni conceder, ni intentar ofrecer o conceder, sobornos, regalos, premios, dádivas o pagos, cualquiera fuese su tipo, naturaleza y/o monto, a ningún funcionario público en relación con su oferta, con el proceso de licitación pública, ni con la ejecución de él o los contratos que eventualmente se deriven de la misma, ni tampoco a ofrecerlas o concederlas a terceras personas que pudiesen influir directa o indirectamente en el proceso licitatorio, en su toma de decisiones o en la posterior adjudicación y ejecución del o los contratos que de ello se deriven.
+3.- El oferente se obliga a no intentar ni efectuar acuerdos o realizar negociaciones, actos o conductas que tengan por objeto influir o afectar de cualquier forma la libre competencia, cualquiera fuese la conducta o acto específico, y especialmente, aquellos acuerdos, negociaciones, actos o conductas de tipo o naturaleza colusiva, en cualquier de sus tipos o formas.
+4.- El oferente se obliga a revisar y verificar toda la información y documentación, que deba presentar para efectos del presente proceso licitatorio, tomando todas las medidas que sean necesarias para asegurar la veracidad, integridad, legalidad, consistencia, precisión y vigencia de la misma.
+5.- El oferente se obliga a ajustar su actuar y cumplir con los principios de legalidad, ética, moral, buenas costumbres y transparencia en el presente proceso licitatorio.
+6.- El oferente manifiesta, garantiza y acepta que conoce y respetará las reglas y condiciones establecidas en las bases de licitación, sus documentos integrantes y él o los contratos que de ellos se derivase.
+7.- El oferente se obliga y acepta asumir, las consecuencias y sanciones previstas en estas bases de licitación, así como en la legislación y normativa que sean aplicables a la misma.
+8.- El oferente reconoce y declara que la oferta presentada en el proceso licitatorio es una propuesta seria, con información fidedigna y en términos técnicos y económicos ajustados a la realidad, que aseguren la posibilidad de cumplir con la misma en las condiciones y oportunidad ofertadas.
+9.- El oferente se obliga a tomar todas las medidas que fuesen necesarias para que las obligaciones anteriormente señaladas sean asumidas y cabalmente cumplidas por sus empleados y/o dependientes y/o asesores y/o agentes y en general, todas las personas con que éste o éstos se relacionen directa o indirectamente en virtud o como efecto de la presente licitación, incluidos sus subcontratistas, haciéndose plenamente responsable de las consecuencias de su infracción, sin perjuicio de las responsabilidades individuales que también procediesen y/o fuesen determinadas por los organismos correspondientes.
+Subir
+10. Demandas ante el Tribunal de Contratación Pública
+No cuenta con demandas ante el Tribunal de Contratación Pública.
+Subir
+x
