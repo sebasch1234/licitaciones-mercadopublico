@@ -1,9 +1,9 @@
 {
-"actualizado": "2026-12-30T17:36:36.340744-03:00",
-"activas_revisadas": 3381,
+"actualizado": "2026-12-31T14:35:35.160053-03:00",
+"activas_revisadas": 3527,
 "uf": {
-"valor": 41670.46,
-"fecha": "2026-12-30"
+"valor": 41678.5,
+"fecha": "2026-12-31"
 },
 "resultados": [
 {
@@ -71,6 +71,67 @@
 "subcontratacion": "Se permite subcontratación",
 "garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Ilustre Municipalidad de San Bernardo, RUT: 69.072.700-5 Fecha de vencimiento: 30-10-2027 Monto: 5 % Descripción: De acuerdo a lo indicado en el punto 18 letra b.1) de las bases administrativas. Glosa: De acuerdo a lo indicado en el punto 18 letra b.5) de las bases administrativas. Forma y oportunidad de restitución: De acuerdo a lo indicado en el punto 18 letra b.7) de las bases administrativas.",
 "contacto": "jmartinez@sanbernardo.cl",
+"bases_boton": false
+}
+},
+{
+"codigo": "2153-76-LE26",
+"nombre": " Servicio de Correo Electrónico Institucional Repositorio de Datos Nacional y Herramientas Colaborativas para el CHSJM",
+"nivel": "alto",
+"descripcion": "El Complejo Hospitalario San José de Maipo, en adelante también el “CHSJM” requiere efectuar la\r\ncontratación por Servicio de Correo Electrónico Institucional, Repositorio de Datos Nacional y\r\nHerramientas Colaborativas para el CHSJM, para 750 Casillas de Correo Electrónico, para el\r\nComplejo Hospitalario San José de Maipo, conforme a las condiciones y especificaciones técnicas\r\nestablecidas en las presentes Bases.",
+"organismo": "Hospital Sanatorio San José de Maipo",
+"unidad": "Hospital Sanatorio San José de Maipo",
+"region": "Región Metropolitana de Santiago",
+"monto": "No informado",
+"tipo": "LE",
+"cierre": "11-01-2027 15:01",
+"preguntas": "02-01-2027 20:06",
+"publicacion": "30-12-2026 18:33",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2153-76-LE26",
+"ficha": {
+"descripcion": "El Complejo Hospitalario San José de Maipo, en adelante también el “CHSJM” requiere efectuar la contratación por Servicio de Correo Electrónico Institucional, Repositorio de Datos Nacional y Herramientas Colaborativas para el CHSJM, para 750 Casillas de Correo Electrónico, para el Complejo Hospitalario San José de Maipo, conforme a las condiciones y especificaciones técnicas establecidas en las presentes Bases.",
+"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+"etapas": "Una Etapa",
+"fechas": {
+"publicacion": "30-12-2026 18:33:59",
+"fin_preguntas": "02-01-2027 20:06:00",
+"respuestas": "05-01-2027 20:07:00",
+"cierre": "11-01-2027 15:01:00",
+"adjudicacion": "15-02-2027 18:37:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [
+"Fotocopia Legalizada de Cédula de Identidad",
+"Certificado de deuda de la Tesorería General de la República",
+"Boletín Laboral y Previsional de la Dirección del Trabajo",
+"Certificado de Antecedentes del Registro Civil.",
+"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+],
+"criterios": [
+{
+"nombre": "ADMINISTRATIVO",
+"peso": "10%",
+"detalle": "Ver bases para definición detallada de los criterios Cumplimiento de requisitos formales 5% Programas de integridad y Ética empresarial 5%"
+},
+{
+"nombre": "Precio",
+"peso": "55%",
+"detalle": "Ver bases para definición detallada de criterios"
+},
+{
+"nombre": "Calidad Técnica de los Bienes o Servicios",
+"peso": "35%",
+"detalle": "Ver bases para definición detallada de criterios Cumplimiento de especificaciones técnicas 15% Certificación del fabricante 5% Experiencia del Oferente 8% Comportamiento Contractual Anterior 7%"
+}
+],
+"monto": "No informado",
+"estimacion": "Precio Referencial",
+"duracion": "36 Meses",
+"pago": "30 días contra la recepción conforme de la factura",
+"subcontratacion": "No permite subcontratación",
+"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: HOSPITAL SANATORIO SAN JOSE DE MAIPO Fecha de vencimiento: 30-07-2031 Monto: 5 % Descripción: Ver bases Glosa: Ver bases Forma y oportunidad de restitución: Ver bases",
+"contacto": "CARLOS.VILLALOBOS@CHSJM.CL",
 "bases_boton": false
 }
 },
@@ -155,7 +216,7 @@
 "cierre": "18-01-2027 20:00",
 "preguntas": "06-01-2027 20:00",
 "publicacion": "29-12-2026 16:09",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2026-111-LE26",
 "ficha": {
 "descripcion": "Según lo indicado en Resolución Adjunta.",
@@ -275,74 +336,6 @@
 "subcontratacion": "Se permite subcontratación",
 "garantias": "Garantías de Seriedad de Ofertas Beneficiario: Subsecretaría de Transportes, RUT N° 61.212.000-5 Fecha de vencimiento: 04-06-2027 Monto: 550000 Peso Chileno Descripción: Ver bases de licitación Glosa: «Garantía de Seriedad de la Oferta licitación pública para la contratación del estudio “Análisis y Diagnóstico Operación del Transporte Interurbano de buses del Gran Santiago”» o una redacción similar Forma y oportunidad de restitución: Ver bases de licitación Garantía fiel de Cumplimiento de Contrato Beneficiario: Subsecretaría de Transportes, RUT 61.212.000-5 Fecha de vencimiento: 01-01-2031 Mo",
 "contacto": "jconstantinescug@mtt.gob.cl",
-"bases_boton": false
-}
-},
-{
-"codigo": "835727-48-LE26",
-"nombre": "CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS PARA EL PRIMER SEMESTRE DEL AÑO 2027.-",
-"nivel": "medio",
-"descripcion": "CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS, PARA EL PRIMER SEMESTRE DEL AÑO 2027.-",
-"organismo": "Ilustre Municipalidad de General Lagos",
-"unidad": "Administracion Municipal",
-"region": "Región de Arica y Parinacota",
-"monto": "No informado",
-"tipo": "LE",
-"cierre": "31-12-2026 11:00",
-"preguntas": "24-12-2026 19:30",
-"publicacion": "21-12-2026 17:45",
-"nueva": false,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=835727-48-LE26",
-"ficha": {
-"descripcion": "CONTRATACION DE CONSULTORÍA PROFESIONAL PARA REFORZAMIENTO A LA OFICINA DE DESARROLLO PRODUCTIVO DEPENDIENTE DE LA ILUSTRE MUNICIPALIDAD DE GENERAL LAGOS, PARA EL PRIMER SEMESTRE DEL AÑO 2027.-",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
-"etapas": "Una Etapa",
-"fechas": {
-"publicacion": "21-12-2026 17:45:00",
-"fin_preguntas": "24-12-2026 19:30:00",
-"respuestas": "25-12-2026 19:35:00",
-"cierre": "31-12-2026 11:00:00",
-"adjudicacion": "14-01-2027 15:00:00"
-},
-"persona_natural": true,
-"docs_persona_natural": [
-"Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
-],
-"criterios": [
-{
-"nombre": "Cumplimiento de los requisitos",
-"peso": "5%",
-"detalle": "- Cumple con la presentación de los antecedentes al momento de la apertura de las ofertas =100 - Entrega los antecedentes con posterioridad a la apertura de las ofertas= 20"
-},
-{
-"nombre": "Precio",
-"peso": "40%",
-"detalle": "Puntaje = (PMmin / PMi) *100 Dónde: PMmin: Oferta económica más conveniente PMi: Oferta económica del oferente i"
-},
-{
-"nombre": "Experiencia de los Oferentes",
-"peso": "40%",
-"detalle": "Experiencia superior a 5 servicios similares = 100 puntos Experiencia entre 4 y 5 servicios similares = 80 puntos Experiencia entre 3 y 2 servicios similares = 40 puntos Experiencia de 1 servicio similar o sin experiencia = 10 puntos"
-},
-{
-"nombre": "Programa de Integridad",
-"peso": "5%",
-"detalle": "Se evaluará si el oferente cuenta o no con Programa de Integridad que sean conocidos por su Personal. Si cuenta = 100 puntos. - Si no cuenta = 0 puntos."
-},
-{
-"nombre": "AÑO DE FABRICACIÓN DEL VEHICULO",
-"peso": "10%",
-"detalle": "Año de fabricación 2016 o superior =100 Año de fabricación 2014 a 2015=80 Año de fabricación 2012 a 2013=60 Año de fabricación 2012 a 2013=40 Año de fabricación inferior a 2010 = se declarar inadmisible la oferta"
-}
-],
-"monto": "No informado",
-"estimacion": "Precio Referencial",
-"duracion": "",
-"pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "No hay información de Garantías",
-"contacto": "secretario_municipal@portalvisviri.cl",
 "bases_boton": false
 }
 },
@@ -909,6 +902,84 @@
 }
 },
 {
+"codigo": "1260-29-LE26",
+"nombre": "Consultoría Plan Fortalecimiento y Desarrollo",
+"nivel": "medio",
+"descripcion": "CONTRATACIÓN DE SERVICIO DE CONSULTORÍA DE APOYO TÉCNICO PARA EL PLAN DE FORTALECIMIENTO Y DESARROLLO SOSTENIBLE PARA LA COMUNA DE TIL TIL 2022-2030",
+"organismo": "GOBIERNO REGIONAL REGION METROPOLITANA",
+"unidad": "ADQUISICIONES - PROGRAMA 01",
+"region": "Región Metropolitana de Santiago",
+"monto": "No informado",
+"tipo": "LE",
+"cierre": "15-01-2027 15:01",
+"preguntas": "07-01-2027 15:00",
+"publicacion": "31-12-2026 08:14",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1260-29-LE26",
+"ficha": {
+"descripcion": "CONTRATACIÓN DE SERVICIO DE CONSULTORÍA DE APOYO TÉCNICO PARA EL PLAN DE FORTALECIMIENTO Y DESARROLLO SOSTENIBLE PARA LA COMUNA DE TIL TIL 2022-2030",
+"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+"etapas": "Una Etapa",
+"fechas": {
+"publicacion": "31-12-2026 8:14:18",
+"fin_preguntas": "07-01-2027 15:00:00",
+"respuestas": "11-01-2027 15:00:00",
+"cierre": "15-01-2027 15:01:00",
+"adjudicacion": "05-02-2027 15:30:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [
+"Fotocopia Legalizada de Cédula de Identidad",
+"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
+],
+"criterios": [
+{
+"nombre": "Experiencia de los Oferentes",
+"peso": "20%",
+"detalle": "Se evaluará la experiencia del oferente en la ejecución de contratos o servicios similares al objeto de la presente licitación ejecutados por el oferente en los últimos 10 años, declarados en el Anexo N°8 “Experiencia del oferente”. Ver archivo adjunto RES_EXENTA_N°3782_Aprueba Bases.pdf"
+},
+{
+"nombre": "Precio",
+"peso": "15%",
+"detalle": "Se evaluará el precio total ofertado en el Anexo N°7 “Oferta Económica”, considerando el valor total por el servicio ofertado, impuestos incluidos, según corresponda. En la evaluación económica se aplicará el “Análisis del mínimo costo”, donde se considerará la relación entre cada oferta y la de menor costo, de acuerdo con la siguiente fórmula: Oferta Económica = (Menor precio ofertado / Precio de la oferta evaluada) × 15 Serán declaradas INADMISIBLES las ofertas que excedan el presupuesto máximo disponible establecido en las bases administrativas."
+},
+{
+"nombre": "8.1. Propuesta técnica y metodológica (PM=30%)",
+"peso": "30%",
+"detalle": "Se evaluará la propuesta técnica y metodológica presentada por el oferente en el Anexo N°12, considerando su coherencia con las prestaciones y productos establecidos en las Bases Técnicas, de acuerdo con...Ver archivo adjunto RES_EXENTA_N°3782_Aprueba Bases.pdf"
+},
+{
+"nombre": "8.7. Sustentabilidad e Inclusión (2%)",
+"peso": "2%",
+"detalle": "Este criterio evaluará la acreditación por parte del oferente de condiciones de sustentabilidad e inclusión, conforme a lo declarado en el Anexo N°6 “Sustentabilidad e Inclusión” ...Ver archivo adjunto RES_EXENTA_N°3782_Aprueba Bases.pdf"
+},
+{
+"nombre": "8.3. Experiencia y formación del equipo profesiona",
+"peso": "25%",
+"detalle": "Se evaluará la experiencia específica y la formación de cada uno de los tres profesionales que conforman el equipo mínimo exigido en el numeral 3 de las Bases Técnicas, conforme a los antecedentes presentados en los Anexos N° 9, N° 10 y N° 11.Ver archivo adjunto RES_EXENTA_N°3782_Aprueba Bases.pdf"
+},
+{
+"nombre": "Cumplimiento de los requisitos",
+"peso": "5%",
+"detalle": "Este criterio evaluará el cumplimiento de los requisitos formales de presentación de las ofertas, considerando si la Comisión Evaluadora requiere solicitar aclaraciones, subsanar errores u omisiones formales o complementar antecedentes a través del foro inverso del portal www.mercadopublico.cl, conforme a lo dispuesto en el artículo 56...ver archivo adjunto RES_EXENTA_N°3782_Aprueba Bases.pdf"
+},
+{
+"nombre": "8.6. Programa de Integridad (PI=3%)",
+"peso": "3%",
+"detalle": "se considerará si el oferente cuenta con un Programa de Integridad, Código de Ética, Código de Conducta o instrumento equivalente vigente, relacionado con las materias de integridad contempladas en las presentes Bases y que haya sido dado a conocer a sus trabajadores, cuando corresponda. El oferente deberá presentar el Anexo N° 5... ver archivo adjunto RES_EXENTA_N°3782_Aprueba Bases.pdf"
+}
+],
+"monto": "No informado",
+"estimacion": "Presupuesto Disponible",
+"duracion": "270 Días",
+"pago": "30 días contra la recepción conforme de la factura",
+"subcontratacion": "Se permite subcontratación",
+"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Gobierno Regional Región Metropolitana RUT 61.923.200-3 Fecha de vencimiento: 03-04-2028 Monto: 5 % Descripción: 5.3.1 La garantía de fiel y oportuno cumplimiento del contrato será exigible en las contrataciones superiores a 1.000 UTM. En las contrataciones iguales o inferiores a dicho monto podrá requerirse fundadamente, atendido el riesgo involucrado en la contratación, conforme al artículo 121 del Reglamento, sin perjuicio de los casos en que la normativa permita eximir al adjudicatario de su constitución. 5.3.2 Las Bases Administrativ",
+"contacto": "rgaray@gobiernosantiago.cl",
+"bases_boton": false
+}
+},
+{
 "codigo": "1596-79-LP26",
 "nombre": "CONSULTORÍA: DIAGNÓSTICO PLAN MARCO DE DESARROLLO",
 "nivel": "medio",
@@ -1062,7 +1133,7 @@
 "cierre": "20-01-2027 15:01",
 "preguntas": "06-01-2027 15:00",
 "publicacion": "30-12-2026 10:05",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2675-177-LP26",
 "ficha": {
 "descripcion": "“CONSULTORÍA DISEÑO CONSTRUCCIÓN INTERCONEXIÓN VIAL LOS JAZMINES - SERRANO - COSTANERA, MOSTAZAL”, CÓDIGO BIP N° 40018295-0",
@@ -1201,76 +1272,184 @@
 }
 },
 {
-"codigo": "1725-263-LE26",
-"nombre": "SERVICIO ASISTENCIA TÉCNICA PARA LA ACTUALIZACIÓN.",
-"nivel": "amplio",
-"descripcion": "SERVICIO DE ASISTENCIA TÉCNICA PARA LA ACTUALIZACIÓN DE CUATRO PLANES REGIONALES DE LECTURA, ESCRITURA Y ORALIDAD",
-"organismo": "SUBSECRETARÍA DE LAS CULTURAS Y LAS ARTES",
-"unidad": "SUBSECRETARIA DE LAS CULTURAS Y LAS ARTES",
-"region": "Región de Valparaíso",
-"monto": "$60.000.000",
-"tipo": "LE",
-"cierre": "31-12-2026 11:59",
-"preguntas": "18-12-2026 12:00",
-"publicacion": "15-12-2026 16:16",
-"nueva": false,
-"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1725-263-LE26",
+"codigo": "1095439-35-LP26",
+"nombre": "DIAGNÓSTICO Y POLÍTICA ADULTOS MAYORES GORE AYSÉN",
+"nivel": "medio",
+"descripcion": "Diagnóstico y Elaboración de la Política de Personas Mayores para la Región de Aysén, Proyecto Código BIP 40076292-0, que permita articular y orientar decisiones de inversión– según bases administrativas y Términos Técnicos de Referencia.",
+"organismo": "GOBIERNO REGIONAL DE AYSEN",
+"unidad": "Gobierno Regional de Aysén - DIT",
+"region": "Región Aysén del General Carlos Ibáñez del Campo",
+"monto": "$340.984.000",
+"tipo": "LP",
+"cierre": "25-01-2027 15:00",
+"preguntas": "12-01-2027 23:59",
+"publicacion": "30-12-2026 19:56",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1095439-35-LP26",
 "ficha": {
-"descripcion": "SERVICIO DE ASISTENCIA TÉCNICA PARA LA ACTUALIZACIÓN DE CUATRO PLANES REGIONALES DE LECTURA, ESCRITURA Y ORALIDAD",
-"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+"descripcion": "Diagnóstico y Elaboración de la Política de Personas Mayores para la Región de Aysén, Proyecto Código BIP 40076292-0, que permita articular y orientar decisiones de inversión– según bases administrativas y Términos Técnicos de Referencia.",
+"tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
 "etapas": "Una Etapa",
 "fechas": {
-"publicacion": "15-12-2026 16:16:00",
-"fin_preguntas": "18-12-2026 12:00:00",
-"respuestas": "22-12-2026 18:00:00",
-"cierre": "31-12-2026 11:59:00",
-"adjudicacion": "12-01-2027 18:00:00"
+"publicacion": "30-12-2026 19:56:09",
+"fin_preguntas": "12-01-2027 23:59:00",
+"respuestas": "19-01-2027 18:00:00",
+"cierre": "25-01-2027 15:00:00",
+"adjudicacion": "15-02-2027 18:00:00"
 },
 "persona_natural": true,
 "docs_persona_natural": [
 "Fotocopia Legalizada de Cédula de Identidad",
-"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi",
-"SEGUN LO ESTABLECIDOEN EL PUNTO 9 DE LAS BASES."
+"Declaración jurada acreditando que no se encuentra afecto al art. 4 inciso 6 de la ley 19.886, en el cual se establece que \"ningún órgano de la administración del Estado podrá suscribir contratos admi"
 ],
 "criterios": [
 {
-"nombre": "Experiencia de los Oferentes",
+"nombre": "2. Programa de Integridad y Compliance",
+"peso": "5%",
+"detalle": "Ver detalles en Art. 20 de bases Puntaje Máximo Criterio: 5 puntos a) Cuenta con Programa(s) de Integridad y Compliance que sean conocido(s) por su personal, y presenta medio de verificación adecuado: 5 puntos b) No cuenta con Programa(s) de Integridad y Compliance que sean conocido(s) por su personal, o no acredita o no informa: 0 puntos"
+},
+{
+"nombre": "1. Cumplimiento de Requisitos Formales",
+"peso": "5%",
+"detalle": "Ver detalles en Art. 20 de bases Puntaje Máximo Criterio: 5 puntos a) Presenta todos los formatos completados y antecedentes requeridos: 5 puntos b) Debe salvar errores u omisiones formales por 1 ó 2 formatos no presentados, incompletos o disconformes con lo declarado en formato (Según Art. 19, letra b): 3 puntos c) Debe salvar errores u omisiones formales por 3 ó más formatos no presentados, incompletos o disconformes con lo declarado en formato (Según Art. 19, letra b): 0 puntos"
+},
+{
+"nombre": "5. Equipo Propuesto",
 "peso": "20%",
-"detalle": "CRITERIOS DE EVALUACIÓN Y PONDERACIONES."
+"detalle": "Revisar detalles en artículo 20 Criterios de Evaluación. Corresponde a las competencias y experiencia demostrable tanto de los profesionales como de los técnicos, según Formulario A-3 y Formulario B-1. – I. Calidad equipo propuesto (máximo 15 puntos): Número de profesionales especialistas del equipo con experiencia en temas atingentes a las áreas de intervención: máximo 10 puntos; Calidad Curricular de los profesionales propuestos (formulario B-1) – máximo 5 puntos. II Suficiencia del equipo propuesto: (máximo 5 puntos) - Horas comprometidas por cada profesional, según cartas de compromiso firmadas. Formulario B-3= Máximo 5 puntos"
 },
 {
-"nombre": "PACTO DE INTEGRIDAD O CUMPLIMIENTO NORMATIVO",
-"peso": "5%",
-"detalle": "CRITERIOS DE EVALUACIÓN Y PONDERACIONES."
+"nombre": "6. Propuesta Económica",
+"peso": "20%",
+"detalle": "Ver detalles en Art. 20 de bases - Puntaje Máximo 20 puntos. El puntaje se asignará de acuerdo a la aplicación de la siguiente fórmula: (menor precio ofertado en la licitación / precio oferta evaluada) * puntaje máximo (20) - (Se considerará el valor bruto ofertado)"
 },
 {
-"nombre": "INCLUSION DE ENFOQUE DE GENERO",
-"peso": "5%",
-"detalle": "CRITERIOS DE EVALUACIÓN Y PONDERACIONES."
-},
-{
-"nombre": "PRESENTACIÓN DE ANTECEDENTES",
-"peso": "5%",
-"detalle": "CRITERIOS DE EVALUACIÓN Y PONDERACIONES."
-},
-{
-"nombre": "Precio",
+"nombre": "3. Experiencia del Oferente",
 "peso": "25%",
-"detalle": "CRITERIOS DE EVALUACIÓN Y PONDERACIONES."
+"detalle": "Ver detalles en Art. 20 de bases Puntaje Máximo Criterio:25 puntos I. Experiencia del equipo de trabajo, acreditada en Formularios A-3, B-1 y B-2: 8 puntos II. Experiencia del Oferente en consultorías de similar naturaleza ejecutadas en los últimos cinco años. Formulario A-4.: 8 puntos III. Experiencia del equipo de trabajo en consultorías de similar naturaleza en los últimos cinco años en la Región de Aysén. Formularios A-3 y B-1: 4 puntos IV. Comportamiento contractual del Oferente en los últimos cinco años. Formulario A-10: 5 puntos"
 },
 {
-"nombre": "EXPERIENCIA DEL EQUIPO",
+"nombre": "4. Propuesta Metodológica",
+"peso": "25%",
+"detalle": "Ver detalles en Art. 20 de bases Puntaje Máximo Criterio:25 puntos I. Presenta Metodología de Trabajo; presenta productos extra. Formulario B-6: 10 puntos II. Presenta Cronograma de Actividades. Formulario B-4: 5 puntos III. Presenta Plan de Participación Ciudadana. Formulario B-6: 5 puntos IV. Presenta Herramientas de Apoyo. Formulario A-7: 5 puntos"
+}
+],
+"monto": "$340.984.000",
+"estimacion": "Presupuesto Disponible",
+"duracion": "240 Días",
+"pago": "30 días contra la recepción conforme de la factura",
+"subcontratacion": "Se permite subcontratación",
+"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: GOBIERNO REGIONAL DE AYSEN Fecha de vencimiento: 30-04-2028 Monto: 5 % Descripción: Generalidades: Aplica para Garantía de Seriedad de la Oferta y de Fiel Cumplimiento del Contrato. Para efectos de las garantías que se requieren en las presentes bases el oferente deberá considerar lo establecido en el Reglamento de la Ley N°19.886, principalmente en los artículos 52, 53, 121 y siguientes. La garantía podrá otorgarse física o electrónicamente, mediante uno o varios instrumentos financieros, irrevocables y pagaderos a la vista y al primer r",
+"contacto": "carlosalvaradoa@goreaysen.cl",
+"bases_boton": false
+}
+},
+{
+"codigo": "1148-45-O126",
+"nombre": "Diagnóstico Control Aluvional Quebradas de Queule,Toltén, Región de La Arau",
+"nivel": "medio",
+"descripcion": "Diagnóstico Control Aluvional quebradas de Queule, Comuna de Toltén, Región de la Araucanía",
+"organismo": "MINISTERIO DE OBRAS PUBLICAS DIREC CION GRAL DE OO PP DCYF",
+"unidad": "Dirección de Obras Hidráulicas  - IX Región",
+"region": "Región de la Araucanía",
+"monto": "No informado",
+"tipo": "O1",
+"cierre": "28-01-2027 08:00",
+"preguntas": "11-01-2027 15:00",
+"publicacion": "30-12-2026 18:54",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1148-45-O126",
+"ficha": {
+"descripcion": "Diagnóstico Control Aluvional quebradas de Queule, Comuna de Toltén, Región de la Araucanía",
+"tipo": "Licitación Pública de Obra",
+"etapas": "Dos Etapas",
+"fechas": {
+"publicacion": "30-12-2026 18:54:34",
+"fin_preguntas": "11-01-2027 15:00:00",
+"respuestas": "18-01-2027 19:00:00",
+"cierre": "28-01-2027 8:00:00",
+"adjudicacion": "31-07-2027 19:00:00"
+},
+"persona_natural": false,
+"docs_persona_natural": [],
+"criterios": [],
+"monto": "No informado",
+"estimacion": "",
+"duracion": "",
+"pago": "",
+"subcontratacion": "",
+"garantias": "No informado",
+"contacto": "",
+"bases_boton": false
+}
+},
+{
+"codigo": "638-33-LE26",
+"nombre": "CONSULTORIA ACTUALIZACIÓN DEL DISEÑO DE LA ETAPA 4 MEJORAMIENTO COSTANERA PEDRO MONTT NORTE PUERTO NATALES",
+"nivel": "medio",
+"descripcion": "ACTUALIZACIÓN DISEÑO",
+"organismo": "SERVIU REGION DE MAGALLANES Y DE LA ANTARTICA CHILENA",
+"unidad": "SERVIU XII Región",
+"region": "Región de Magallanes y de la Antártica",
+"monto": "$60.000.000",
+"tipo": "LE",
+"cierre": "09-02-2027 10:00",
+"preguntas": "11-01-2027 10:00",
+"publicacion": "31-12-2026 08:10",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=638-33-LE26",
+"ficha": {
+"descripcion": "ACTUALIZACIÓN DISEÑO",
+"tipo": "Pública-Licitación Pública igual o superior a 100 UTM e inferior a 1.000 UTM (LE)",
+"etapas": "Una Etapa",
+"fechas": {
+"publicacion": "31-12-2026 8:10:36",
+"fin_preguntas": "11-01-2027 10:00:00",
+"respuestas": "02-02-2027 17:00:00",
+"cierre": "09-02-2027 10:00:00",
+"adjudicacion": "31-03-2027 18:00:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [],
+"criterios": [
+{
+"nombre": "Metodología y Plan de Trabajo (MPT)",
+"peso": "25%",
+"detalle": "SEGÚN BASES DE LICITACIÓN"
+},
+{
+"nombre": "Experiencia Equipo Profesional",
 "peso": "40%",
-"detalle": "CRITERIOS DE EVALUACIÓN Y PONDERACIONES."
+"detalle": "SEGÚN BASES DE LICITACIÓN"
+},
+{
+"nombre": "Precio de la Oferta Económica (POE)",
+"peso": "15%",
+"detalle": "SEGÚN BASES DE LICITACIÓN"
+},
+{
+"nombre": "CUMPLIMIENTO REQUISITOS FORMALES (CRF)",
+"peso": "10%",
+"detalle": "SEGÚN BASES DE LICITACIÓN"
+},
+{
+"nombre": "Sello Huella Chile (SE)",
+"peso": "5%",
+"detalle": "SEGÚN BAESS DE LICITACIÓN"
+},
+{
+"nombre": "Sello Mujer Consultor (SMC)",
+"peso": "5%",
+"detalle": "SEGÚN BASES DE LICITACIÓN"
 }
 ],
 "monto": "$60.000.000",
 "estimacion": "Presupuesto Disponible",
-"duracion": "",
+"duracion": "180 Días",
 "pago": "30 días contra la recepción conforme de la factura",
-"subcontratacion": "Se permite subcontratación",
-"garantias": "No hay información de Garantías",
-"contacto": "INFOPROVEEDORESCNCA@CULTURA.GOB.CL",
+"subcontratacion": "No permite subcontratación",
+"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: GOBIERNO REGIONAL DE MAGALLANES Y DE LA ANTÁRTICA CHILENA Fecha de vencimiento: 31-08-2027 Monto: 5 % Descripción: Se requiere una Garantía de Fiel y Oportuno Cumplimiento del Contrato, la cual podrá otorgarse mediante uno o varios instrumentos financieros que, en conjunto, representen el monto a caucionar. La garantía deberá ser emitida a la orden del Servicio de Vivienda y Urbanización de la Región de Magallanes y de la Antártica Chilena, ser pagadera a la vista, de carácter irrevocable y de cobro rápido y efectivo, por un monto equival",
+"contacto": "cbustamante@minvu.cl",
 "bases_boton": false
 }
 },
@@ -1287,7 +1466,7 @@
 "cierre": "08-01-2027 15:00",
 "preguntas": "03-01-2027 18:00",
 "publicacion": "29-12-2026 17:43",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4079-60-LE26",
 "ficha": {
 "descripcion": "1. La necesidad de realizar una auditoría integral que evalué la razonabilidad de los estados financieros, por área Municipal, Educación, Salud y no consolidado el cumplimiento de la normativa legal y reglamentaria, la ejecución presupuestaria, el control interno y la correcta administración de los recursos municipales.",
@@ -1350,7 +1529,7 @@
 "cierre": "11-01-2027 15:00",
 "preguntas": "04-01-2027 15:30",
 "publicacion": "30-12-2026 15:41",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1729-54-LE26",
 "ficha": {
 "descripcion": "SE NECESITA ADQUIRIR EL SERVICIO DE SOPORTE Y ASISTENCIA TECNICA DE SISTEMAS MUNICIPALES PARA EL AÑO 2027, SEGUN BASES TECNICAS Y ADMINISTRATIVAS.",
@@ -1609,7 +1788,7 @@
 "cierre": "13-01-2027 09:30",
 "preguntas": "05-01-2027 12:00",
 "publicacion": "29-12-2026 15:56",
-"nueva": true,
+"nueva": false,
 "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=6-45-LE26",
 "ficha": {
 "descripcion": "LP 35-2026 ASISTENCIA TÉCNICA CONTRATACIÓN DE CUATRO PROFESIONALES SOCIALES, CAMPAMENTO TOMA PROTESTA, COMUNA DE ALTO HOSPICIO.",
@@ -1792,6 +1971,71 @@
 "subcontratacion": "No permite subcontratación",
 "garantias": "No hay información de Garantías",
 "contacto": "eduardo.cespedes@siss.gob.cl",
+"bases_boton": false
+}
+},
+{
+"codigo": "1170507-9-LP26",
+"nombre": "Servicio de Certificación de Integridad del Proceso Electoral CIPE para los períodos 2027 2028 y 2029",
+"nivel": "amplio",
+"descripcion": "Con el objetivo de dar cumplimiento a la obligación legal citada para los procesos eleccionarios de los años 2028 y 2029, de acuerdo con las fechas definidas en el cronograma electoral, y con el fin de resguardar la calidad de la información electoral que se transmite desde los locales de votación de todo el país y que da origen a los Resultados Preliminares y, de manera posterior, a los Resultados Provisorios generados por los Colegios Escrutadores, el Servicio Electoral convoca a Propuesta Pública para la ejecución del “Servicio de Certificación de Integridad del Proceso Electoral (CIPE) para los períodos 2027, 2028 y 2029”, que comprende una etapa de preparación durante el año 2027 y la certificación de los actos electorales ordinarios y eventuales de los años 2028 y 2029.",
+"organismo": "SERVICIO ELECTORAL",
+"unidad": "SERVEL",
+"region": "Región Metropolitana de Santiago",
+"monto": "No informado",
+"tipo": "LP",
+"cierre": "20-01-2027 15:00",
+"preguntas": "07-01-2027 15:00",
+"publicacion": "31-12-2026 12:26",
+"nueva": true,
+"url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1170507-9-LP26",
+"ficha": {
+"descripcion": "Con el objetivo de dar cumplimiento a la obligación legal citada para los procesos eleccionarios de los años 2028 y 2029, de acuerdo con las fechas definidas en el cronograma electoral, y con el fin de resguardar la calidad de la información electoral que se transmite desde los locales de votación de todo el país y que da origen a los Resultados Preliminares y, de manera posterior, a los Resultados Provisorios generados por los Colegios Escrutadores, el Servicio Electoral convoca a Propuesta Pública para la ejecución del “Servicio de Certificación de Integridad del Proceso Electoral (CIPE) para los períodos 2027, 2028 y 2029”, que comprende una etapa de preparación durante el año 2027 y la certificación de los actos electorales ordinarios y eventuales de los años 2028 y 2029.",
+"tipo": "Pública-Licitación Pública igual o superior a 1.000 UTM e inferior a 5.000 UTM (LP)",
+"etapas": "Una Etapa",
+"fechas": {
+"publicacion": "31-12-2026 12:26:58",
+"fin_preguntas": "07-01-2027 15:00:00",
+"respuestas": "11-01-2027 15:00:00",
+"cierre": "20-01-2027 15:00:00",
+"adjudicacion": "22-02-2027 17:00:00"
+},
+"persona_natural": true,
+"docs_persona_natural": [],
+"criterios": [
+{
+"nombre": "4. Cumplimiento Requisitos formales",
+"peso": "3%",
+"detalle": "Ver Punto N°15 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
+},
+{
+"nombre": "1. Oferta Técnica",
+"peso": "40%",
+"detalle": "Ver Punto N°15 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
+},
+{
+"nombre": "2. Oferta Económica",
+"peso": "25%",
+"detalle": "Ver Punto N°15 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
+},
+{
+"nombre": "3. Experiencia",
+"peso": "30%",
+"detalle": "Ver Punto N°15 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
+},
+{
+"nombre": "5. Cumplimiento Programa de Integridad",
+"peso": "2%",
+"detalle": "Ver Punto N°15 EVALUACIÓN DE LAS OFERTAS en bases administrativas."
+}
+],
+"monto": "No informado",
+"estimacion": "Precio Referencial",
+"duracion": "38 Meses",
+"pago": "30 días contra la recepción conforme de la factura",
+"subcontratacion": "Se permite subcontratación",
+"garantias": "Garantía fiel de Cumplimiento de Contrato Beneficiario: Servicio Electoral - RUT 60.504.000-4 Fecha de vencimiento: 01-07-2030 Monto: 5 % Descripción: Ver Punto N°22 GARANTÍA DE FIEL Y OPORTUNO CUMPLIMIENTO DEL CONTRATO en bases administrativas. Glosa: Ver Punto N°22 GARANTÍA DE FIEL Y OPORTUNO CUMPLIMIENTO DEL CONTRATO en bases administrativas. Forma y oportunidad de restitución: Ver Punto N°22 GARANTÍA DE FIEL Y OPORTUNO CUMPLIMIENTO DEL CONTRATO en bases administrativas.",
+"contacto": "uadquisiciones@servel.cl",
 "bases_boton": false
 }
 },
